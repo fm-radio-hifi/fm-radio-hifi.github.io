@@ -1,6 +1,6 @@
 # FM Radio: HiFi Radio AM FM (Android)
 
-> Official multilingual web portal for FM Radio: HiFi Radio AM FM by Phoenix Global Studios (Android 8.0+ · v1.50.56).
+> Official multilingual web portal for FM Radio: HiFi Radio AM FM by Phoenix Global Studios (Android 8.0+ · v1.50.60).
 > Google Play: https://play.google.com/store/apps/details?id=com.hifiradio.fmradio
 > Official Website: https://fm-radio-hifi.github.io/
 > Sitemap Index (1024 URLs across 32 languages): https://fm-radio-hifi.github.io/sitemap.xml
