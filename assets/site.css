@@ -1771,12 +1771,12 @@ html[data-theme="riviera"] .btn--cta-main {
 
 .mobile-dock {
   position: fixed;
-  inset: auto 12px calc(10px + env(safe-area-inset-bottom, 0px)) 12px;
+  inset: auto 10px calc(10px + env(safe-area-inset-bottom, 0px)) 10px;
   z-index: 55;
   display: flex;
   align-items: center;
-  gap: 11px;
-  padding: 9px 11px 9px 10px;
+  gap: 9px;
+  padding: 8px 10px;
   border-radius: 22px;
   background: var(--dock-bg);
   backdrop-filter: blur(22px) saturate(180%);
@@ -1817,16 +1817,16 @@ html[data-theme="riviera"] .mobile-dock {
 
 .mobile-dock__badge {
   position: relative;
-  width: 40px;
-  height: 40px;
+  width: 38px;
+  height: 38px;
   flex: none;
 }
 
 .mobile-dock__icon {
   display: block;
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
   overflow: hidden;
   border: 1px solid var(--gold-line);
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.42);
@@ -1855,14 +1855,14 @@ html[data-theme="riviera"] .mobile-dock {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 1px;
+  gap: 2px;
 }
 
 .mobile-dock__title {
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   font-weight: 800;
   color: var(--fg);
-  line-height: 1.2;
+  line-height: 1.18;
   letter-spacing: -0.01em;
   white-space: nowrap;
   overflow: hidden;
@@ -1870,10 +1870,10 @@ html[data-theme="riviera"] .mobile-dock {
 }
 
 .mobile-dock__sub {
-  font-size: 0.72rem;
+  font-size: 0.69rem;
   color: var(--gold-hi);
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.22;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1883,16 +1883,16 @@ html[data-theme="riviera"] .mobile-dock {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
-  min-height: 40px;
-  padding: 0 15px;
+  gap: 5px;
+  min-height: 38px;
+  padding: 0 12px;
   border-radius: 999px;
   flex: none;
   background: var(--btn-primary-bg);
   color: var(--btn-primary-fg);
   border: 1px solid var(--line-gold-hi);
   box-shadow: var(--btn-primary-shadow);
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.01em;
   white-space: nowrap;
@@ -1900,7 +1900,7 @@ html[data-theme="riviera"] .mobile-dock {
 }
 
 .mobile-dock__cta:active { transform: scale(0.96); }
-.mobile-dock__cta .gp-prism { width: 15px; height: 15px; }
+.mobile-dock__cta .gp-prism { width: 14px; height: 14px; }
 
 /* ==================== 32-LANGUAGE MODAL ==================== */
 .modal-overlay {
