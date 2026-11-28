@@ -261,6 +261,8 @@ body {
 img, svg { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; cursor: pointer; background: none; border: none; }
+button:focus:not(:focus-visible), a:focus:not(:focus-visible) { outline: none; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 h1, h2, h3, h4 { color: var(--fg); font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
 p { text-wrap: pretty; }
 .mono { font-family: var(--font-mono); }
@@ -581,16 +583,23 @@ html[data-theme="riviera"] .theme-swatch {
 .drawer-theme-opt {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 11px 14px;
-  border-radius: 14px;
+  gap: 8px;
+  padding: 10px 11px;
+  border-radius: 13px;
   background: var(--surface);
   border: 1.5px solid var(--line);
   color: var(--fg);
-  font-size: 0.84rem;
+  font-size: 0.79rem;
   font-weight: 700;
   text-align: start;
+  white-space: nowrap;
+  overflow: hidden;
   transition: all 0.18s var(--ease);
+}
+
+.drawer-theme-opt span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .drawer-theme-opt.is-active {
@@ -1532,10 +1541,13 @@ html[data-theme="riviera"] .btn--cta-main {
 
 /* ---- Redesigned Zero-Squeeze Luxury Sister Flagship App Card ---- */
 .studio-promo {
-  display: flex;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
   align-items: center;
-  gap: 14px;
-  padding: 15px 18px;
+  column-gap: 14px;
+  row-gap: 3px;
+  padding: 16px 18px;
   border-radius: 18px;
   background: var(--promo-bg);
   border: 1px solid var(--line-gold);
@@ -1552,7 +1564,7 @@ html[data-theme="riviera"] .btn--cta-main {
   inset: 0 0 auto 0;
   height: 2px;
   background: var(--console-trim);
-  opacity: 0.78;
+  opacity: 0.82;
 }
 
 .studio-promo:hover {
@@ -1563,53 +1575,64 @@ html[data-theme="riviera"] .btn--cta-main {
 }
 
 .studio-promo__icon {
-  flex: none;
-  width: 50px;
-  height: 50px;
-  border-radius: 13px;
+  grid-column: 1;
+  grid-row: 1 / 3;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
   overflow: hidden;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.36);
 }
 
-.studio-promo__meta {
-  flex: 1 1 auto;
+.studio-promo__head {
+  grid-column: 2;
+  grid-row: 1;
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 2px;
 }
 
 .studio-promo__eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.67rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent);
   line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .studio-promo__title {
   font-size: 0.98rem;
   font-weight: 800;
   color: var(--fg);
-  line-height: 1.28;
-  letter-spacing: -0.01em;
+  line-height: 1.26;
+  letter-spacing: -0.012em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .studio-promo__sub {
+  grid-column: 2;
+  grid-row: 2;
   font-size: 0.81rem;
   color: var(--fg-3);
   line-height: 1.44;
 }
 
 .studio-promo__cta {
-  flex: none;
+  grid-column: 3;
+  grid-row: 1 / 3;
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  min-height: 36px;
-  padding: 0 14px;
+  min-height: 38px;
+  padding: 0 15px;
   border-radius: 999px;
   background: var(--badge-bg);
   border: 1px solid var(--badge-line);
@@ -1628,9 +1651,10 @@ html[data-theme="riviera"] .btn--cta-main {
 
 .studio-promo__arrow {
   display: none;
-  flex: none;
-  width: 34px;
-  height: 34px;
+  grid-column: 3;
+  grid-row: 1;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   align-items: center;
   justify-content: center;
@@ -1639,12 +1663,31 @@ html[data-theme="riviera"] .btn--cta-main {
   color: var(--badge-fg);
 }
 
+/* Mobile 2-Tier Apple App Store Showcase Layout: Crisp Single-Line Header + Full-Width Description */
 @media (max-width: 640px) {
-  .studio-promo { padding: 13px 14px; gap: 12px; border-radius: 16px; }
-  .studio-promo__icon { width: 46px; height: 46px; border-radius: 12px; }
-  .studio-promo__eyebrow { font-size: 0.64rem; letter-spacing: 0.04em; }
-  .studio-promo__title { font-size: 0.92rem; }
-  .studio-promo__sub { font-size: 0.77rem; line-height: 1.42; }
+  .studio-promo {
+    grid-template-columns: 44px minmax(0, 1fr) 32px;
+    column-gap: 11px;
+    row-gap: 10px;
+    padding: 14px 14px;
+    border-radius: 16px;
+  }
+  .studio-promo__icon {
+    grid-row: 1;
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+  }
+  .studio-promo__eyebrow { font-size: 0.62rem; letter-spacing: 0.03em; }
+  .studio-promo__title { font-size: 0.90rem; }
+  .studio-promo__sub {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    font-size: 0.78rem;
+    line-height: 1.48;
+    padding-top: 9px;
+    border-top: 1px solid var(--line);
+  }
   .studio-promo__cta { display: none; }
   .studio-promo__arrow { display: inline-flex; }
 }

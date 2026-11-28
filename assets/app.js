@@ -347,7 +347,11 @@
     function setDrawer(open) {
       if (!menuBtn || !drawer) { return; }
       menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      if (open) { drawer.removeAttribute('hidden'); }
+      if (open) {
+        drawer.removeAttribute('hidden');
+        var tEl = document.getElementById('themeToast');
+        if (tEl) { tEl.classList.remove('is-shown'); }
+      }
       else { drawer.setAttribute('hidden', ''); }
       syncDock();
     }
