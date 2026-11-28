@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.hifiradio.fmradio",
       "sha256_cert_fingerprints": [
-        "C8:FC:E0:DF:29:34:1F:53:7E:6A:6F:A4:1D:94:1D:DF:71:5F:5E:B5:D5:3C:A2:EC:44:C1:90:7C:64:C7:BC:9F"
+        "C8:FC:E0:DF:29:34:1F:53:7E:6A:6F:A4:1D:94:1D:DF:71:5F:5E:B5:D5:3C:A2:EC:44:C1:90:7C:64:C7:BC:9F",
+        "04:5A:17:2D:AC:06:EF:55:D3:60:D8:20:EC:D0:F8:10:84:C7:33:41:05:37:CC:FC:E8:77:85:03:3C:1E:50:04"
       ]
     }
   }
