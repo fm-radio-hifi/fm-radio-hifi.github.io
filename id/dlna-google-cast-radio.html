@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#E8F3FF">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <title>Pemutar Radio FM &amp; FLAC DLNA / UPnP dan Google Cast | HiFi Radio</title>
+  <meta name="description" content="Kirim radio AM/FM online live dan album FLAC lossless offline ke Smart TV, receiver AV, dan speaker Chromecast via DLNA/UPnP serta Google Cast dengan kontrol tombol volume HP.">
+  <meta name="keywords" content="pemutar radio dlna android, google cast radio fm, cast flac ke smart tv, aplikasi audio receiver av upnp, streaming hifi nirkabel android">
+  <meta name="author" content="Phoenix Global Studios">
+  <meta name="google-play-app" content="app-id=com.hifiradio.fmradio">
+
+  <link rel="canonical" href="https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://fm-radio-hifi.github.io/zh-tw/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="hi" href="https://fm-radio-hifi.github.io/hi/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="id" href="https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="es" href="https://fm-radio-hifi.github.io/es/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://fm-radio-hifi.github.io/pt/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="de" href="https://fm-radio-hifi.github.io/de/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="fr" href="https://fm-radio-hifi.github.io/fr/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="ja" href="https://fm-radio-hifi.github.io/ja/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="ko" href="https://fm-radio-hifi.github.io/ko/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="ru" href="https://fm-radio-hifi.github.io/ru/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="ar" href="https://fm-radio-hifi.github.io/ar/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="vi" href="https://fm-radio-hifi.github.io/vi/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="tr" href="https://fm-radio-hifi.github.io/tr/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="bn" href="https://fm-radio-hifi.github.io/bn/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="ur" href="https://fm-radio-hifi.github.io/ur/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="fa" href="https://fm-radio-hifi.github.io/fa/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="mr" href="https://fm-radio-hifi.github.io/mr/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="te" href="https://fm-radio-hifi.github.io/te/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="ta" href="https://fm-radio-hifi.github.io/ta/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="gu" href="https://fm-radio-hifi.github.io/gu/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="kn" href="https://fm-radio-hifi.github.io/kn/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="pa" href="https://fm-radio-hifi.github.io/pa/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="th" href="https://fm-radio-hifi.github.io/th/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="ms" href="https://fm-radio-hifi.github.io/ms/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="fil" href="https://fm-radio-hifi.github.io/fil/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="it" href="https://fm-radio-hifi.github.io/it/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="pl" href="https://fm-radio-hifi.github.io/pl/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="uk" href="https://fm-radio-hifi.github.io/uk/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="nl" href="https://fm-radio-hifi.github.io/nl/dlna-google-cast-radio.html">
+  <link rel="alternate" hreflang="sw" href="https://fm-radio-hifi.github.io/sw/dlna-google-cast-radio.html">
+  <link rel="alternate" type="application/rss+xml" title="FM Radio: HiFi Radio AM FM Feed" href="https://fm-radio-hifi.github.io/feed.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FM Radio: HiFi Radio AM FM">
+  <meta property="og:title" content="Pemutar Radio FM &amp; FLAC DLNA / UPnP dan Google Cast | HiFi Radio">
+  <meta property="og:description" content="Kirim radio AM/FM online live dan album FLAC lossless offline ke Smart TV, receiver AV, dan speaker Chromecast via DLNA/UPnP serta Google Cast dengan kontrol tombol volume HP.">
+  <meta property="og:url" content="https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:image" content="https://fm-radio-hifi.github.io/assets/media/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pemutar Radio FM &amp; FLAC DLNA / UPnP dan Google Cast | HiFi Radio">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pemutar Radio FM &amp; FLAC DLNA / UPnP dan Google Cast | HiFi Radio">
+  <meta name="twitter:description" content="Kirim radio AM/FM online live dan album FLAC lossless offline ke Smart TV, receiver AV, dan speaker Chromecast via DLNA/UPnP serta Google Cast dengan kontrol tombol volume HP.">
+  <meta name="twitter:image" content="https://fm-radio-hifi.github.io/assets/media/og-cover.png">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+      ],
+      "@id": "https://fm-radio-hifi.github.io/#app",
+      "name": "FM Radio: HiFi Radio AM FM",
+      "alternateName": [
+        "DLNA & Google Cast",
+        "HiFi Radio AM FM",
+        "FM Radio Android"
+      ],
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "MusicApplication",
+      "applicationSubCategory": "Online FM/AM Radio, 32-Band Equalizer & Offline Lossless Player",
+      "inLanguage": "id",
+      "softwareVersion": "1.50.56",
+      "identifier": "com.hifiradio.fmradio",
+      "url": "https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=id&referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Ddlna-google-cast-radio",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=id&referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Ddlna-google-cast-radio",
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=id"
+      ],
+      "image": "https://fm-radio-hifi.github.io/assets/media/og-cover.png",
+      "screenshot": [
+        "https://fm-radio-hifi.github.io/assets/gallery/id/01_global_radio_hifi.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/id/02_32band_eq_dsp.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/id/03_ai_live_subtitles.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/id/04_lossless_local_hub.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/id/05_synced_lrc_lyrics.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/id/06_smart_geo_search.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/id/07_cast_dlna_auto.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/id/08_13_studio_themes.webp"
+      ],
+      "featureList": [
+        "DLNA Cepat & Ekosistem Google Cast",
+        "Streaming Audio Lossless Lokal via Wi-Fi",
+        "Tombol Volume Fisik & Isolasi Cast",
+        "Radio FM Online Live",
+        "Subtitle Inggris Live",
+        "Equalizer Grafis 32-Band",
+        "Pemutar FLAC Offline",
+        "DLNA & Google Cast"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "potentialAction": [
+        {
+          "@type": "InstallAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=id&referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Ddlna-google-cast-radio",
+            "actionPlatform": [
+              "http://schema.org/AndroidPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          }
+        },
+        {
+          "@type": "ViewAction",
+          "name": "Buka di Aplikasi",
+          "target": [
+            "https://fm-radio-hifi.github.io/open/?to=home&lang=id",
+            "android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/open/home"
+          ]
+        }
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Phoenix Global Studios",
+        "url": "https://fm-radio-hifi.github.io/"
+      },
+      "dateModified": "2026-11-28"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "FM Radio: HiFi Radio AM FM",
+          "item": "https://fm-radio-hifi.github.io/id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "DLNA & Google Cast",
+          "item": "https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Mulai dalam 3 Langkah Mudah: DLNA & Google Cast",
+      "description": "Kirim radio AM/FM online live dan album FLAC lossless offline ke Smart TV, receiver AV, dan speaker Chromecast via DLNA/UPnP serta Google Cast dengan kontrol tombol volume HP.",
+      "totalTime": "PT2M",
+      "inLanguage": "id",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Terhubung ke Jaringan Wi-Fi yang Sama",
+          "text": "Pastikan ponsel Android serta Smart TV, receiver AV, atau speaker Google Cast Anda berada di satu jaringan Wi-Fi lokal.",
+          "url": "https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html#step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Ketuk Cast & Pilih Protokol",
+          "text": "Ketuk ikon Cast di aplikasi, pilih antara DLNA Cepat dan Google Eco (Cast), lalu ketuk perangkat ruang tamu yang terdeteksi.",
+          "url": "https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html#step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Atur Volume Lewat Tombol Samping",
+          "text": "Sesuaikan volume perangkat tujuan memakai tombol volume fisik ponsel, atau putuskan sambungan kapan saja dalam sekali ketuk.",
+          "url": "https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html#step-3"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fm-radio-hifi.github.io/id/dlna-google-cast-radio.html#faq",
+      "inLanguage": "id",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa perbedaan DLNA/UPnP dan Google Cast di dalam aplikasi ini?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DLNA/UPnP terhubung langsung ke Smart TV, receiver jaringan HiFi, dan amplifier AV, sedangkan Google Cast terhubung ke perangkat Chromecast dan speaker ekosistem Google Home."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bisakah saya mengirim file FLAC lokal offline ke Smart TV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Proksi Wi-Fi lokal bawaan mengalirkan lagu lokal impor Anda secara bersih ke receiver DLNA dan Google Cast yang kompatibel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mengapa aplikasi menyertakan Sakelar Isolasi Cast?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Penggemar audio yang hanya memakai headphone kabel dapat mengisolasi pemindaian Cast sepenuhnya untuk menghemat baterai dan menjaga jalur audio lokal 100% khusus."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fm-radio-hifi.github.io/#website",
+      "name": "FM Radio: HiFi Radio AM FM",
+      "url": "https://fm-radio-hifi.github.io/",
+      "inLanguage": "id",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Phoenix Global Studios",
+        "url": "https://fm-radio-hifi.github.io/"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="dlna-google-cast-radio" data-lang="id">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="fm-bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C24"/><stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="fm-ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/><stop offset="50%" stop-color="#8A2BE2"/><stop offset="100%" stop-color="#FF0055"/>
+    </linearGradient>
+  </defs>
+  <symbol id="fm-logo" viewBox="4 4 100 100">
+    <rect x="4" y="4" width="100" height="100" rx="24" fill="url(#fm-bg)"/>
+    <path fill-rule="evenodd" fill="url(#fm-ring)" d="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z M54,32 A22,22 0 1,1 54,76 A22,22 0 1,1 54,32 Z"/>
+    <circle cx="54" cy="54" r="4" fill="#E0E0E0"/>
+    <line x1="40" y1="48" x2="40" y2="60" stroke="#00E5FF" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="30" x2="54" y2="44" stroke="#8A2BE2" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="64" x2="54" y2="78" stroke="#E040FB" stroke-width="5" stroke-linecap="round"/>
+    <line x1="68" y1="45" x2="68" y2="63" stroke="#FF0055" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/>
+    <path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/>
+    <path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/>
+    <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="sc-mini" viewBox="16 12 76 76"><rect x="16" y="12" width="76" height="76" rx="18" fill="#0B1526"/><path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/><path fill="#00C6FF" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/><path fill="#00C6FF" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="brand__text">
+        <span class="brand__name">FM Radio</span>
+        <span class="brand__sub">HiFi Radio AM FM</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Navigation">
+      <a href="fm-radio-online.html">Radio FM &amp; AM</a>
+      <a href="english-radio-live-subtitles.html">Subtitle AI</a>
+      <a href="32-band-equalizer-android.html">EQ 32-Band</a>
+      <a href="offline-flac-music-player.html">Lossless &amp; Podcast</a>
+      <a href="android-auto-car-radio.html">Mobil &amp; Cast</a>
+      <a href="user-guide.html">Panduan Pengguna</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang" type="button" aria-label="Pilih Bahasa">
+        <svg aria-hidden="true"><use href="#i-globe"/></svg>
+        <span>ID</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=id&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Ddlna-google-cast-radio" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span>Unduh di Google Play</span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="Direktori Situs Lengkap">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7.5h16M4 12h16M4 16.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="siteDrawer" hidden>
+  <nav class="container" aria-label="Direktori Situs Lengkap">
+    <div class="drawer__head">
+      <div class="drawer__title">Direktori Situs Lengkap</div>
+      <span class="drawer__badge">32 Halaman · 32 Bahasa</span>
+    </div>
+    <div class="drawer__grid">
+      <div class="drawer__group pastel-0">
+        <div class="drawer__group-title">Radio FM &amp; AM Live Global</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="index.html"><span>Beranda FM Radio</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="fm-radio-online.html"><span>Radio FM Online Live</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="am-fm-radio-app.html"><span>Aplikasi Radio AM &amp; FM</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="analog-fm-tuner.html"><span>Tuner FM Analog</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="fm-radio-without-headphones.html"><span>Radio FM Tanpa Headset</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="local-radio-stations-nearby.html"><span>Radio Lokal &amp; Kota</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="high-bitrate-hifi-radio.html"><span>Radio Master HiFi</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-1">
+        <div class="drawer__group-title">Subtitle Live AI Offline</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="english-radio-live-subtitles.html"><span>Subtitle Inggris Live</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="bilingual-radio-translation.html"><span>Terjemahan Radio Dwibahasa</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="learn-english-with-radio.html"><span>Belajar Inggris Lewat Radio</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="podcast-live-subtitles.html"><span>Subtitle Live Podcast</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="offline-ai-speech-privacy.html"><span>AI Offline &amp; Privasi</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-2">
+        <div class="drawer__group-title">EQ 32-Band &amp; Mastering</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="32-band-equalizer-android.html"><span>Equalizer Grafis 32-Band</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="hifi-mastering-console.html"><span>Konsol Mastering HiFi</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="acoustic-presets-profiles.html"><span>12 Preset &amp; Profil Perangkat</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="pro-eco-battery-audio.html"><span>PRO/ECO &amp; Pelindung Daya</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-3">
+        <div class="drawer__group-title">Pemutar Lossless &amp; Podcast</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="offline-flac-music-player.html"><span>Pemutar FLAC Offline</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="synced-lrc-lyrics-player.html"><span>Lirik LRC Tersinkronisasi</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="local-playlists-library.html"><span>Playlist &amp; Pustaka Lokal</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="open-rss-podcast-player.html"><span>Podcast RSS Terbuka</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-4">
+        <div class="drawer__group-title">Mobil, Cast &amp; Tema Studio</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="android-auto-car-radio.html"><span>Radio Mobil Android Auto</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link is-current" href="dlna-google-cast-radio.html"><span>DLNA &amp; Google Cast</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="sleep-timer-bedtime-radio.html"><span>Radio Pengatur Waktu Tidur</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="studio-themes-tablet-mode.html"><span>13 Tema &amp; Mode Tablet</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="music-genres-live-channels.html"><span>8 Kanal Radio Pilihan</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-5">
+        <div class="drawer__group-title">Panduan &amp; Pusat Kepercayaan</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="user-guide.html"><span>Panduan Pengguna Lengkap</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-analog-tuner-search.html"><span>Panduan: Tuner &amp; Cari</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-equalizer-mastering.html"><span>Panduan: Setelan EQ 32-Band</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-subtitles-lyrics.html"><span>Panduan: Subtitle &amp; Lirik</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-cast-android-auto.html"><span>Panduan: Cast, Auto &amp; Daya</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="faq-help-center.html"><span>FAQ &amp; Pusat Bantuan</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="privacy-legal-dmca.html"><span>Privasi, Open Source &amp; DMCA</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<main id="top">
+  <nav class="crumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="crumb-list">
+        <li><a href="index.html">Beranda</a></li>
+        <li class="crumb-sep" aria-hidden="true">/</li>
+        <li><span>Mobil, Cast &amp; Tema Studio</span></li>
+        <li class="crumb-sep" aria-hidden="true">/</li>
+        <li class="crumb-current" aria-current="page">DLNA &amp; Google Cast</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero__grid">
+        <div>
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>PILAR 05 · CASTING NIRKABEL RUANG TAMU</span>
+          </div>
+          <h1 class="hero-h1">Penuhi Ruang Tamu Anda dengan DLNA / UPnP &amp; Google Cast</h1>
+          <p class="hero-lead">Berpindah mulus dari earphone ke Smart TV ruang tamu, amplifier AV, atau speaker pintar nirkabel. Penemuan hibrida dua protokol terhubung cepat dan menyinkronkan tombol volume fisik ponsel Anda secara langsung.</p>
+          <p class="snippet-definition">FM Radio: HiFi Radio AM FM mendukung DLNA/UPnP sekaligus Google Cast di Android, memungkinkan Anda mengirim siaran radio AM/FM langsung maupun musik lossless FLAC/WAV lokal ke Smart TV, receiver HiFi, dan speaker kompatibel—lengkap dengan kontrol tombol volume fisik dan sakelar isolasi Cast.</p>
+
+          <div class="hero__cta" id="heroCta">
+            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=id&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Ddlna-google-cast-radio" target="_blank" rel="noopener" class="btn btn--primary">
+              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>Unduh di Google Play</span>
+            </a>
+            <a href="../open/?to=home&amp;lang=id" class="btn btn--glass">
+              <span>Buka di Aplikasi</span>
+              <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="user-guide.html" class="btn btn--glass">
+              <span>Panduan Pengguna</span>
+            </a>
+          </div>
+
+          <dl class="spec-strip">
+            <div class="spec-card"><dt>AM · FM</dt><dd>Radio Live Global</dd></div>
+            <div class="spec-card"><dt>32-Band</dt><dd>Equalizer Studio</dd></div>
+            <div class="spec-card"><dt>AI · CC</dt><dd>Subtitle Offline</dd></div>
+            <div class="spec-card"><dt>32</dt><dd>Bahasa &amp; 13 Tema</dd></div>
+          </dl>
+        </div>
+
+        <div class="studio-console" id="hifiConsole">
+          <div class="console-head">
+            <div class="console-brand">
+              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>Pratinjau Studio Pastel Riviera</span>
+            </div>
+            <span class="console-badge">INTERAKTIF</span>
+          </div>
+
+          <div class="console-tabs" role="tablist">
+            <button type="button" class="console-tab is-active" data-panel="tuner" role="tab" aria-selected="true">Tuner FM / AM</button>
+            <button type="button" class="console-tab" data-panel="eq" role="tab" aria-selected="false">EQ 32-Band</button>
+            <button type="button" class="console-tab" data-panel="cc" role="tab" aria-selected="false">Subtitle AI</button>
+          </div>
+
+          <div class="console-panel is-active" data-panel="tuner">
+            <div class="tuner-readout">
+              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+              <div class="tuner-meta">
+                <div class="tuner-live">&#9679; STEREO · SIARAN LANGSUNG &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+                <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+              </div>
+            </div>
+            <div class="tuner-band-row">
+              <div class="band-pills">
+                <button type="button" class="band-pill is-active" data-band="FM">FM</button>
+                <button type="button" class="band-pill" data-band="AM">AM</button>
+              </div>
+              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Geser dial untuk menjelajahi frekuensi</span>
+            </div>
+            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
+            <div class="tuner-presets" id="tunerPresets"></div>
+          </div>
+
+          <div class="console-panel" data-panel="eq">
+            <div class="eq-stage" id="eqStage32" aria-label="32-Band Graphic Equalizer Preview"></div>
+            <div class="eq-metrics">
+              <div class="eq-metric"><b id="eqDrOut">+4.2 dB</b><span>Rentang Dinamis</span></div>
+              <div class="eq-metric"><b id="eqSwOut">124%</b><span>Lebar Stereo</span></div>
+              <div class="eq-metric"><b id="eqModeOut">PRO</b><span>Mode Audio</span></div>
+            </div>
+            <div class="tuner-presets">
+              <button type="button" class="chip-btn is-active" data-eq-preset="master">Master Phoenix</button>
+              <button type="button" class="chip-btn" data-eq-preset="pop">Badai Pop</button>
+              <button type="button" class="chip-btn" data-eq-preset="jazz">Blues Jazz</button>
+              <button type="button" class="chip-btn" data-eq-preset="tutor">Tutor Bahasa Inggris</button>
+              <button type="button" class="chip-btn" data-eq-preset="bass">Super Bass</button>
+              <button type="button" class="chip-btn" data-eq-preset="sleep">Tidur Nyenyak</button>
+            </div>
+          </div>
+
+          <div class="console-panel" data-panel="cc">
+            <div class="cc-box">
+              <div class="cc-en-line"><button type="button" class="cc-word" data-def="Welcome — greeting / warm start">Welcome</button><button type="button" class="cc-word" data-def="to — preposition">to</button><button type="button" class="cc-word is-picked" data-def="global — worldwide, international">global</button><button type="button" class="cc-word" data-def="acoustic — natural sound clarity">acoustic</button><button type="button" class="cc-word" data-def="live — real-time broadcast">live</button><button type="button" class="cc-word" data-def="radio — AM/FM audio broadcast">radio</button><button type="button" class="cc-word" data-def="with — accompanied by">with</button><button type="button" class="cc-word" data-def="crystal — ultra-clear tone">crystal</button><button type="button" class="cc-word" data-def="clarity — crisp, sharp speech">clarity.</button></div>
+              <div class="cc-native-line">Subtitle bahasa Inggris real-time disinkronkan lokal di perangkat dengan terjemahan dwibahasa opsional ke 32 bahasa.</div>
+            </div>
+            <div class="cc-tip-bar">
+              <span id="ccLookupOut">Ketuk kata bahasa Inggris di atas untuk pratinjau kamus</span>
+              <span class="console-badge">100% DI PERANGKAT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tinted" id="screenshots">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">TANGKAPAN LAYAR ANDROID ASLI</div>
+        <h2 class="sec-title">Lihat FM Radio: HiFi Radio AM FM Beraksi</h2>
+        <p class="sec-lead">Geser tangkapan layar Android asli yang menampilkan kanal AM/FM langsung, equalizer 32 band, subtitle bahasa Inggris AI offline, pemutar FLAC lossless, dan 13 tema studio.</p>
+      </div>
+      <div class="gp-stage">
+        <button type="button" class="gp-nav gp-nav--prev is-hidden" id="gpPrev" aria-label="Previous">&#8249;</button>
+        <div class="gp-rail" id="gpRail">
+          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — Radio AM/FM Online Live, EQ 32-Band &amp; Subtitle AI Offline"><img src="../assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — Radio AM/FM Online Live, EQ 32-Band &amp; Subtitle AI Offline" alt="FM Radio: HiFi Radio AM FM — Radio AM/FM Online Live, EQ 32-Band &amp; Subtitle AI Offline" width="1024" height="500" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA, Google Cast &amp; Android Auto — Cast ke ruang tamu &amp; dengarkan nyaman di mobil"><img src="../assets/gallery/id/07_cast_dlna_auto.webp" data-cap="DLNA, Google Cast &amp; Android Auto — Cast ke ruang tamu &amp; dengarkan nyaman di mobil" alt="DLNA, Google Cast &amp; Android Auto — Cast ke ruang tamu &amp; dengarkan nyaman di mobil" width="540" height="960" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Radio AM/FM Online Global — 8 kanal pilihan, stasiun terdekat &amp; bitrate live"><img src="../assets/gallery/id/01_global_radio_hifi.webp" data-cap="Radio AM/FM Online Global — 8 kanal pilihan, stasiun terdekat &amp; bitrate live" alt="Radio AM/FM Online Global — 8 kanal pilihan, stasiun terdekat &amp; bitrate live" width="540" height="960" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Equalizer 32-Band &amp; Konsol Studio — 12 preset studio, Mid/Side EQ &amp; Mastering"><img src="../assets/gallery/id/02_32band_eq_dsp.webp" data-cap="Equalizer 32-Band &amp; Konsol Studio — 12 preset studio, Mid/Side EQ &amp; Mastering" alt="Equalizer 32-Band &amp; Konsol Studio — 12 preset studio, Mid/Side EQ &amp; Mastering" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Subtitle Inggris Dwibahasa Live — 100% lokal di perangkat · Ketuk kata untuk terjemah"><img src="../assets/gallery/id/03_ai_live_subtitles.webp" data-cap="Subtitle Inggris Dwibahasa Live — 100% lokal di perangkat · Ketuk kata untuk terjemah" alt="Subtitle Inggris Dwibahasa Live — 100% lokal di perangkat · Ketuk kata untuk terjemah" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Pemutar Hi-Res Offline Lossless — FLAC, WAV, ALAC, APE · Folder &amp; playlist"><img src="../assets/gallery/id/04_lossless_local_hub.webp" data-cap="Pemutar Hi-Res Offline Lossless — FLAC, WAV, ALAC, APE · Folder &amp; playlist" alt="Pemutar Hi-Res Offline Lossless — FLAC, WAV, ALAC, APE · Folder &amp; playlist" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Lirik Sinkron Presisi Tinggi — Dukung .lrc lokal, ketuk lompat &amp; atur ±0,2 dtk"><img src="../assets/gallery/id/05_synced_lrc_lyrics.webp" data-cap="Lirik Sinkron Presisi Tinggi — Dukung .lrc lokal, ketuk lompat &amp; atur ±0,2 dtk" alt="Lirik Sinkron Presisi Tinggi — Dukung .lrc lokal, ketuk lompat &amp; atur ±0,2 dtk" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Cari Radio dari Kota atau Genre — Pencarian global cepat nama, tag &amp; lokasi"><img src="../assets/gallery/id/06_smart_geo_search.webp" data-cap="Cari Radio dari Kota atau Genre — Pencarian global cepat nama, tag &amp; lokasi" alt="Cari Radio dari Kota atau Genre — Pencarian global cepat nama, tag &amp; lokasi" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="13 Tema Estetik &amp; Timer Tidur — 32 bahasa antarmuka · Timer otomatis 1–720 mnt"><img src="../assets/gallery/id/08_13_studio_themes.webp" data-cap="13 Tema Estetik &amp; Timer Tidur — 32 bahasa antarmuka · Timer otomatis 1–720 mnt" alt="13 Tema Estetik &amp; Timer Tidur — 32 bahasa antarmuka · Timer otomatis 1–720 mnt" width="540" height="960" loading="lazy" decoding="async"></button>
+        </div>
+        <button type="button" class="gp-nav gp-nav--next" id="gpNext" aria-label="Next">&#8250;</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">KEMAMPUAN UTAMA</div>
+        <h2 class="sec-title">DLNA &amp; Google Cast</h2>
+      </div>
+      <div class="card-grid card-grid--3">
+        <article class="card pastel-4">
+          <div>
+            <span class="card__tag">DUA PROTOKOL</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">DLNA Cepat &amp; Ekosistem Google Cast</h3>
+            <p>Pilih antara receiver DLNA/UPnP (Smart TV, amplifier HiFi, streamer jaringan) dan speaker Google Cast di dalam satu panel casting terpadu.</p>
+          </div>
+        </article>
+        <article class="card pastel-5">
+          <div>
+            <span class="card__tag">CAST FLAC LOKAL</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">Streaming Audio Lossless Lokal via Wi-Fi</h3>
+            <p>Jembatan audio lokal otomatis memungkinkan speaker dan Smart TV yang kompatibel memutar koleksi FLAC, WAV, dan MP3 offline Anda dengan mudah.</p>
+          </div>
+        </article>
+        <article class="card pastel-0">
+          <div>
+            <span class="card__tag">SAKELAR ISOLASI</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">Tombol Volume Fisik &amp; Isolasi Cast</h3>
+            <p>Ubah volume speaker jauh memakai tombol samping ponsel, atau nyalakan Isolasi Cast bila Anda ingin 100% mendengarkan lewat headphone lokal tanpa pemindaian jaringan.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section section--tinted" id="comparison">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">ALASAN PENDENGAR BERALIH</div>
+        <h2 class="sec-title">Aplikasi Radio Biasa vs FM Radio: HiFi Radio AM FM</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>Kemampuan</th>
+              <th>Aplikasi Radio Standar</th>
+              <th>FM Radio: HiFi Radio AM FM</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>AM/FM Global + Dial Analog</strong></td><td class="cmp-muted">Hanya daftar datar sederhana</td><td class="cmp-yes">8 kanal pilihan + dial FM Analog &amp; AM Nasional taktil</td></tr>
+            <tr><td><strong>Subtitle Inggris Live &amp; Terjemahan</strong></td><td class="cmp-muted">Tidak tersedia</td><td class="cmp-yes">Subtitle AI offline 100% di perangkat + terjemahan 32 bahasa</td></tr>
+            <tr><td><strong>Equalizer Audio Presisi</strong></td><td class="cmp-muted">Tidak ada atau 5-band dasar</td><td class="cmp-yes">Equalizer grafis 32 band + Konsol Mastering Mid/Side + 12 preset</td></tr>
+            <tr><td><strong>Musik Lossless Offline &amp; Lirik</strong></td><td class="cmp-muted">Hanya streaming radio</td><td class="cmp-yes">Pemutar FLAC, WAV, ALAC, APE + lirik LRC sinkron 120Hz</td></tr>
+            <tr><td><strong>Podcast RSS Terbuka</strong></td><td class="cmp-muted">Perlu aplikasi terpisah</td><td class="cmp-yes">Pusat podcast RSS terbuka 14 kategori terpadu dengan subtitle live</td></tr>
+            <tr><td><strong>Ekosistem Ruang Tamu &amp; Mobil</strong></td><td class="cmp-muted">Terbatas atau terkunci</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto dengan kontrol HiFi di dasbor</td></tr>
+            <tr><td><strong>Estetika Visual &amp; Bahasa</strong></td><td class="cmp-muted">1-2 tema, sedikit bahasa</td><td class="cmp-yes">13 tema studio gelap &amp; terang + 32 bahasa asli (termasuk RTL)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="howto">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">PANDUAN MULAI CEPAT</div>
+        <h2 class="sec-title">Mulai dalam 3 Langkah Mudah</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" id="step-1">
+          <div class="step-num">01</div>
+          <h3>Terhubung ke Jaringan Wi-Fi yang Sama</h3>
+          <p>Pastikan ponsel Android serta Smart TV, receiver AV, atau speaker Google Cast Anda berada di satu jaringan Wi-Fi lokal.</p>
+        </div>
+        <div class="step-card" id="step-2">
+          <div class="step-num">02</div>
+          <h3>Ketuk Cast &amp; Pilih Protokol</h3>
+          <p>Ketuk ikon Cast di aplikasi, pilih antara DLNA Cepat dan Google Eco (Cast), lalu ketuk perangkat ruang tamu yang terdeteksi.</p>
+        </div>
+        <div class="step-card" id="step-3">
+          <div class="step-num">03</div>
+          <h3>Atur Volume Lewat Tombol Samping</h3>
+          <p>Sesuaikan volume perangkat tujuan memakai tombol volume fisik ponsel, atau putuskan sambungan kapan saja dalam sekali ketuk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tinted" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">PERTANYAAN YANG SERING DIAJUKAN</div>
+        <h2 class="sec-title">Jawaban untuk Pendengar</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary><span>Apa perbedaan DLNA/UPnP dan Google Cast di dalam aplikasi ini?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">DLNA/UPnP terhubung langsung ke Smart TV, receiver jaringan HiFi, dan amplifier AV, sedangkan Google Cast terhubung ke perangkat Chromecast dan speaker ekosistem Google Home.</div>
+        </details>
+        <details class="faq-item">
+          <summary><span>Bisakah saya mengirim file FLAC lokal offline ke Smart TV?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">Ya. Proksi Wi-Fi lokal bawaan mengalirkan lagu lokal impor Anda secara bersih ke receiver DLNA dan Google Cast yang kompatibel.</div>
+        </details>
+        <details class="faq-item">
+          <summary><span>Mengapa aplikasi menyertakan Sakelar Isolasi Cast?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">Penggemar audio yang hanya memakai headphone kabel dapat mengisolasi pemindaian Cast sepenuhnya untuk menghemat baterai dan menjaga jalur audio lokal 100% khusus.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="related">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">TERUS JELAJAHI</div>
+        <h2 class="sec-title">Fitur &amp; Panduan Terkait</h2>
+      </div>
+      <div class="card-grid card-grid--3">
+        <a href="android-auto-car-radio.html" class="card pastel-2">
+          <div>
+            <span class="card__tag">Mobil, Cast &amp; Tema Studio</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">Radio Mobil Android Auto</h3>
+            <p>Streaming radio AM/FM live dan musik FLAC offline di layar dasbor mobil dengan Android Auto. Pencarian suara, peredaman navigasi otomatis, dan tombol HiFi 3 tahap di dasbor.</p>
+          </div>
+          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="offline-flac-music-player.html" class="card pastel-3">
+          <div>
+            <span class="card__tag">Pemutar Lossless &amp; Podcast</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">Pemutar FLAC Offline</h3>
+            <p>Putar musik FLAC, WAV, ALAC, APE, M4A, OGG, dan MP3 lokal 100% offline di Android. Impor folder aman, equalizer 32 band, lirik LRC sinkron, dan cast DLNA/Google Cast.</p>
+          </div>
+          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="high-bitrate-hifi-radio.html" class="card pastel-4">
+          <div>
+            <span class="card__tag">Radio FM &amp; AM Live Global</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">Radio Master HiFi</h3>
+            <p>Streaming radio internet audiofil bitrate tinggi di Android. Kanal khusus Master HiFi, telemetri kbps real-time, profil headphone Bluetooth, dan equalizer studio 32 band.</p>
+          </div>
+          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="guide-cast-android-auto.html" class="card pastel-5">
+          <div>
+            <span class="card__tag">Panduan &amp; Pusat Kepercayaan</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">Panduan: Cast, Auto &amp; Daya</h3>
+            <p>Panduan praktis cast radio FM dan musik FLAC ke Smart TV serta speaker, menghubungkan Android Auto, dan mencegah penghemat baterai Android memutus audio layar mati.</p>
+          </div>
+          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="fm-radio-online.html" class="card pastel-0">
+          <div>
+            <span class="card__tag">Radio FM &amp; AM Live Global</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">Radio FM Online Live</h3>
+            <p>Dengarkan radio FM online langsung dari seluruh dunia di Android. Nikmati 8 kanal pilihan, info bitrate real-time, favorit instan, dan pencarian pintar via Wi-Fi atau 5G.</p>
+          </div>
+          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="studio-themes-tablet-mode.html" class="card pastel-1">
+          <div>
+            <span class="card__tag">Mobil, Cast &amp; Tema Studio</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">13 Tema &amp; Mode Tablet</h3>
+            <p>Personalisasi pemutar radio Android Anda dengan 13 tema studio gelap dan terang termasuk Pastel Riviera &amp; Titanium Orpheus, vinil berputar, gelombang suara, dan mode tablet.</p>
+          </div>
+          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+      </div>
+
+      <div class="callout-legal" style="margin-top:28px">
+        <strong>Persyaratan &amp; Pemberitahuan Hukum:</strong> Streaming stasiun radio AM/FM online langsung dan podcast RSS terbuka memerlukan koneksi Wi-Fi atau data seluler (tidak memerlukan chip FM perangkat keras atau antena headset kabel). File audio lokal yang diimpor dan paket subtitle offline yang diunduh berjalan 100% offline di perangkat Anda. Aplikasi berisi iklan dengan langganan VIP opsional untuk menghapus iklan dan membuka subtitle langsung tanpa batas. Hanya beroperasi sebagai pemutar independen &amp; direktori teknis—kami tidak menghosting, menyimpan, atau menyiarkan ulang aliran pihak ketiga. Pertanyaan DMCA &amp; hak cipta: phoenixglobalstudios@gmail.com.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cta">
+      <div>
+        <h2>Nikmati Radio AM/FM Global dengan Kejernihan Kelas Studio</h2>
+        <p>Instal FM Radio: HiFi Radio AM FM di Android 8.0+ untuk siaran global langsung, equalizer 32 band, pemutar musik FLAC offline, dan subtitle dwibahasa Inggris di perangkat.</p>
+      </div>
+      <div class="footer-cta__btns">
+        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=id&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Ddlna-google-cast-radio" target="_blank" rel="noopener" class="btn btn--white">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span>Unduh di Google Play</span>
+        </a>
+        <a href="../open/?to=home&amp;lang=id" class="btn btn--outline-white">
+          <span>Buka di Aplikasi</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:10px">
+          <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+          <span class="brand__text">
+            <span class="brand__name">FM Radio: HiFi Radio AM FM</span>
+            <span class="brand__sub">Phoenix Global Studios</span>
+          </span>
+        </a>
+        <p style="font-size:0.88rem;color:var(--fg-3);max-width:34ch">Radio AM/FM online global, equalizer studio 32 band, pemutar musik lossless offline, podcast RSS terbuka, dan subtitle live AI di perangkat untuk Android.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Radio FM &amp; AM</h4>
+        <ul>
+          <li><a href="fm-radio-online.html">Radio FM Online Live</a></li>
+          <li><a href="am-fm-radio-app.html">Aplikasi Radio AM &amp; FM</a></li>
+          <li><a href="analog-fm-tuner.html">Tuner FM Analog</a></li>
+          <li><a href="fm-radio-without-headphones.html">Radio FM Tanpa Headset</a></li>
+          <li><a href="local-radio-stations-nearby.html">Radio Lokal &amp; Kota</a></li>
+          <li><a href="high-bitrate-hifi-radio.html">Radio Master HiFi</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Subtitle AI &amp; EQ HiFi</h4>
+        <ul>
+          <li><a href="english-radio-live-subtitles.html">Subtitle Inggris Live</a></li>
+          <li><a href="bilingual-radio-translation.html">Terjemahan Radio Dwibahasa</a></li>
+          <li><a href="learn-english-with-radio.html">Belajar Inggris Lewat Radio</a></li>
+          <li><a href="32-band-equalizer-android.html">Equalizer Grafis 32-Band</a></li>
+          <li><a href="offline-flac-music-player.html">Pemutar FLAC Offline</a></li>
+          <li><a href="synced-lrc-lyrics-player.html">Lirik LRC Tersinkronisasi</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ekosistem &amp; Panduan</h4>
+        <ul>
+          <li><a href="open-rss-podcast-player.html">Podcast RSS Terbuka</a></li>
+          <li><a href="android-auto-car-radio.html">Radio Mobil Android Auto</a></li>
+          <li><a href="dlna-google-cast-radio.html">DLNA &amp; Google Cast</a></li>
+          <li><a href="user-guide.html">Panduan Pengguna Lengkap</a></li>
+          <li><a href="faq-help-center.html">FAQ &amp; Pusat Bantuan</a></li>
+          <li><a href="privacy-legal-dmca.html">Privasi, Open Source &amp; DMCA</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <a class="studio-promo" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=id&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener">
+      <svg width="42" height="42" aria-hidden="true" style="flex:none"><use href="#sc-mini"/></svg>
+      <span class="studio-promo__meta">
+        <span class="studio-promo__eyebrow">KARYA LAIN PHOENIX GLOBAL STUDIOS</span>
+        <span class="studio-promo__title">Editor Kode: SuperCode IDE</span>
+        <span class="studio-promo__sub">IDE seluler offline Python, C17, C++20, Java 17, Web/PHP &amp; SQL untuk Android</span>
+      </span>
+      <span class="btn btn--glass btn--sm">Unduh di Google Play</span>
+    </a>
+
+    <div class="footer-legal">
+      <div>© 2026 Phoenix Global Studios. Hak cipta dilindungi. &middot; <span class="mono">com.hifiradio.fmradio</span> &middot; <a href="mailto:phoenixglobalstudios@gmail.com">phoenixglobalstudios@gmail.com</a></div>
+      <div>Android Auto &amp; Google Cast are trademarks of Google LLC. DLNA is a trademark of the Digital Living Network Alliance.</div>
+    </div>
+  </div>
+</footer>
+
+<aside class="mobile-dock" id="mobileDock" aria-label="Quick App Actions">
+  <span class="brand__icon" style="width:36px;height:36px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+  <div class="mobile-dock__info">
+    <div class="mobile-dock__title">FM Radio: HiFi Radio</div>
+    <div class="mobile-dock__sub">AM/FM · EQ 32-Band · AI CC</div>
+  </div>
+  <div class="mobile-dock__actions">
+    <a href="../open/?to=home&amp;lang=id" class="btn btn--glass btn--sm">Panduan Pengguna</a>
+    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=id&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Ddlna-google-cast-radio" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Instal</a>
+  </div>
+</aside>
+
+<div class="lb-modal" id="lbModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="lb-top">
+    <div class="lb-meta">
+      <span class="lb-counter" id="lbCounter">1 / 9</span>
+      <span class="lb-title" id="lbTitle"></span>
+    </div>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Tutup">&times;</button>
+  </div>
+  <div class="lb-stage">
+    <button type="button" class="lb-arrow lb-arrow--prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <img class="lb-img" id="lbImg" src="" alt="FM Radio: HiFi Radio AM FM">
+    <button type="button" class="lb-arrow lb-arrow--next" id="lbNext" aria-label="Next">&#8250;</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="langModalHeading">
+  <div class="lang-modal">
+    <div class="lang-modal__head">
+      <h3 id="langModalHeading">Pilih Bahasa <span class="drawer__badge">32</span></h3>
+      <button type="button" class="menu-btn" id="langModalClose" aria-label="Tutup">&times;</button>
+    </div>
+    <div class="lang-grid">
+        <a class="lang-opt" href="../dlna-google-cast-radio.html" hreflang="en"><span>English</span><span class="lang-opt__code">EN</span></a>
+        <a class="lang-opt" href="../zh/dlna-google-cast-radio.html" hreflang="zh-Hans"><span>简体中文</span><span class="lang-opt__code">简中</span></a>
+        <a class="lang-opt" href="../zh-tw/dlna-google-cast-radio.html" hreflang="zh-Hant"><span>繁體中文</span><span class="lang-opt__code">繁中</span></a>
+        <a class="lang-opt" href="../hi/dlna-google-cast-radio.html" hreflang="hi"><span>हिन्दी</span><span class="lang-opt__code">HI</span></a>
+        <a class="lang-opt active" href="dlna-google-cast-radio.html" hreflang="id"><span>Bahasa Indonesia</span><span class="lang-opt__code">ID</span></a>
+        <a class="lang-opt" href="../es/dlna-google-cast-radio.html" hreflang="es"><span>Español</span><span class="lang-opt__code">ES</span></a>
+        <a class="lang-opt" href="../pt/dlna-google-cast-radio.html" hreflang="pt-BR"><span>Português (Brasil)</span><span class="lang-opt__code">PT</span></a>
+        <a class="lang-opt" href="../de/dlna-google-cast-radio.html" hreflang="de"><span>Deutsch</span><span class="lang-opt__code">DE</span></a>
+        <a class="lang-opt" href="../fr/dlna-google-cast-radio.html" hreflang="fr"><span>Français</span><span class="lang-opt__code">FR</span></a>
+        <a class="lang-opt" href="../ja/dlna-google-cast-radio.html" hreflang="ja"><span>日本語</span><span class="lang-opt__code">日本語</span></a>
+        <a class="lang-opt" href="../ko/dlna-google-cast-radio.html" hreflang="ko"><span>한국어</span><span class="lang-opt__code">한국어</span></a>
+        <a class="lang-opt" href="../ru/dlna-google-cast-radio.html" hreflang="ru"><span>Русский</span><span class="lang-opt__code">RU</span></a>
+        <a class="lang-opt" href="../ar/dlna-google-cast-radio.html" hreflang="ar"><span>العربية</span><span class="lang-opt__code">AR</span></a>
+        <a class="lang-opt" href="../vi/dlna-google-cast-radio.html" hreflang="vi"><span>Tiếng Việt</span><span class="lang-opt__code">VI</span></a>
+        <a class="lang-opt" href="../tr/dlna-google-cast-radio.html" hreflang="tr"><span>Türkçe</span><span class="lang-opt__code">TR</span></a>
+        <a class="lang-opt" href="../bn/dlna-google-cast-radio.html" hreflang="bn"><span>বাংলা</span><span class="lang-opt__code">BN</span></a>
+        <a class="lang-opt" href="../ur/dlna-google-cast-radio.html" hreflang="ur"><span>اردو</span><span class="lang-opt__code">UR</span></a>
+        <a class="lang-opt" href="../fa/dlna-google-cast-radio.html" hreflang="fa"><span>فارسی</span><span class="lang-opt__code">FA</span></a>
+        <a class="lang-opt" href="../mr/dlna-google-cast-radio.html" hreflang="mr"><span>मराठी</span><span class="lang-opt__code">MR</span></a>
+        <a class="lang-opt" href="../te/dlna-google-cast-radio.html" hreflang="te"><span>తెలుగు</span><span class="lang-opt__code">TE</span></a>
+        <a class="lang-opt" href="../ta/dlna-google-cast-radio.html" hreflang="ta"><span>தமிழ்</span><span class="lang-opt__code">TA</span></a>
+        <a class="lang-opt" href="../gu/dlna-google-cast-radio.html" hreflang="gu"><span>ગુજરાતી</span><span class="lang-opt__code">GU</span></a>
+        <a class="lang-opt" href="../kn/dlna-google-cast-radio.html" hreflang="kn"><span>ಕನ್ನಡ</span><span class="lang-opt__code">KN</span></a>
+        <a class="lang-opt" href="../pa/dlna-google-cast-radio.html" hreflang="pa"><span>ਪੰਜਾਬੀ</span><span class="lang-opt__code">PA</span></a>
+        <a class="lang-opt" href="../th/dlna-google-cast-radio.html" hreflang="th"><span>ไทย</span><span class="lang-opt__code">ไทย</span></a>
+        <a class="lang-opt" href="../ms/dlna-google-cast-radio.html" hreflang="ms"><span>Bahasa Melayu</span><span class="lang-opt__code">MS</span></a>
+        <a class="lang-opt" href="../fil/dlna-google-cast-radio.html" hreflang="fil"><span>Filipino</span><span class="lang-opt__code">FIL</span></a>
+        <a class="lang-opt" href="../it/dlna-google-cast-radio.html" hreflang="it"><span>Italiano</span><span class="lang-opt__code">IT</span></a>
+        <a class="lang-opt" href="../pl/dlna-google-cast-radio.html" hreflang="pl"><span>Polski</span><span class="lang-opt__code">PL</span></a>
+        <a class="lang-opt" href="../uk/dlna-google-cast-radio.html" hreflang="uk"><span>Українська</span><span class="lang-opt__code">UK</span></a>
+        <a class="lang-opt" href="../nl/dlna-google-cast-radio.html" hreflang="nl"><span>Nederlands</span><span class="lang-opt__code">NL</span></a>
+        <a class="lang-opt" href="../sw/dlna-google-cast-radio.html" hreflang="sw"><span>Kiswahili</span><span class="lang-opt__code">SW</span></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="../assets/app.js"></script>
+</body>
+</html>

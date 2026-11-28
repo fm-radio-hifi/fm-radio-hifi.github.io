@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#E8F3FF">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <title>Android 免插耳機 FM 收音機 — 無 3.5mm 孔與晶片也能聽廣播 | HiFi Radio</title>
+  <meta name="description" content="專為取消耳機孔與 FM 晶片的現代 Android 手機打造：免插有線耳機當天線，透過 Wi-Fi、4G/5G 以手機喇叭或藍牙耳機清晰暢聽 FM 與 AM 廣播。">
+  <meta name="keywords" content="免耳機FM收音機, 不插耳機聽廣播, 無FM晶片收音機, Type-C手機聽FM, 藍牙耳機聽電台">
+  <meta name="author" content="Phoenix Global Studios">
+  <meta name="google-play-app" content="app-id=com.hifiradio.fmradio">
+
+  <link rel="canonical" href="https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="hi" href="https://fm-radio-hifi.github.io/hi/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="id" href="https://fm-radio-hifi.github.io/id/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="es" href="https://fm-radio-hifi.github.io/es/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://fm-radio-hifi.github.io/pt/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="de" href="https://fm-radio-hifi.github.io/de/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="fr" href="https://fm-radio-hifi.github.io/fr/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="ja" href="https://fm-radio-hifi.github.io/ja/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="ko" href="https://fm-radio-hifi.github.io/ko/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="ru" href="https://fm-radio-hifi.github.io/ru/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="ar" href="https://fm-radio-hifi.github.io/ar/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="vi" href="https://fm-radio-hifi.github.io/vi/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="tr" href="https://fm-radio-hifi.github.io/tr/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="bn" href="https://fm-radio-hifi.github.io/bn/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="ur" href="https://fm-radio-hifi.github.io/ur/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="fa" href="https://fm-radio-hifi.github.io/fa/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="mr" href="https://fm-radio-hifi.github.io/mr/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="te" href="https://fm-radio-hifi.github.io/te/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="ta" href="https://fm-radio-hifi.github.io/ta/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="gu" href="https://fm-radio-hifi.github.io/gu/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="kn" href="https://fm-radio-hifi.github.io/kn/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="pa" href="https://fm-radio-hifi.github.io/pa/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="th" href="https://fm-radio-hifi.github.io/th/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="ms" href="https://fm-radio-hifi.github.io/ms/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="fil" href="https://fm-radio-hifi.github.io/fil/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="it" href="https://fm-radio-hifi.github.io/it/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="pl" href="https://fm-radio-hifi.github.io/pl/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="uk" href="https://fm-radio-hifi.github.io/uk/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="nl" href="https://fm-radio-hifi.github.io/nl/fm-radio-without-headphones.html">
+  <link rel="alternate" hreflang="sw" href="https://fm-radio-hifi.github.io/sw/fm-radio-without-headphones.html">
+  <link rel="alternate" type="application/rss+xml" title="FM Radio: HiFi Radio AM FM Feed" href="https://fm-radio-hifi.github.io/feed.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FM Radio: HiFi Radio AM FM">
+  <meta property="og:title" content="Android 免插耳機 FM 收音機 — 無 3.5mm 孔與晶片也能聽廣播 | HiFi Radio">
+  <meta property="og:description" content="專為取消耳機孔與 FM 晶片的現代 Android 手機打造：免插有線耳機當天線，透過 Wi-Fi、4G/5G 以手機喇叭或藍牙耳機清晰暢聽 FM 與 AM 廣播。">
+  <meta property="og:url" content="https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:image" content="https://fm-radio-hifi.github.io/assets/media/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Android 免插耳機 FM 收音機 — 無 3.5mm 孔與晶片也能聽廣播 | HiFi Radio">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Android 免插耳機 FM 收音機 — 無 3.5mm 孔與晶片也能聽廣播 | HiFi Radio">
+  <meta name="twitter:description" content="專為取消耳機孔與 FM 晶片的現代 Android 手機打造：免插有線耳機當天線，透過 Wi-Fi、4G/5G 以手機喇叭或藍牙耳機清晰暢聽 FM 與 AM 廣播。">
+  <meta name="twitter:image" content="https://fm-radio-hifi.github.io/assets/media/og-cover.png">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+      ],
+      "@id": "https://fm-radio-hifi.github.io/#app",
+      "name": "FM Radio: HiFi Radio AM FM",
+      "alternateName": [
+        "免耳機聽 FM 電台",
+        "HiFi Radio AM FM",
+        "FM Radio Android"
+      ],
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "MusicApplication",
+      "applicationSubCategory": "Online FM/AM Radio, 32-Band Equalizer & Offline Lossless Player",
+      "inLanguage": "zh-Hant",
+      "softwareVersion": "1.50.56",
+      "identifier": "com.hifiradio.fmradio",
+      "url": "https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=zh-TW&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dfm-radio-without-headphones",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=zh-TW&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dfm-radio-without-headphones",
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=zh-TW"
+      ],
+      "image": "https://fm-radio-hifi.github.io/assets/media/og-cover.png",
+      "screenshot": [
+        "https://fm-radio-hifi.github.io/assets/gallery/zh-tw/01_global_radio_hifi.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/zh-tw/02_32band_eq_dsp.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/zh-tw/03_ai_live_subtitles.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/zh-tw/04_lossless_local_hub.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/zh-tw/05_synced_lrc_lyrics.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/zh-tw/06_smart_geo_search.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/zh-tw/07_cast_dlna_auto.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/zh-tw/08_13_studio_themes.webp"
+      ],
+      "featureList": [
+        "專為 Type-C 與無線耳機時代而生",
+        "告別室內雜訊與訊號斷續",
+        "無網路時暢聽本機無損音樂",
+        "線上 FM 電台直播",
+        "英文電台即時字幕",
+        "32段專業圖示等化器",
+        "離線 FLAC 無損播放器",
+        "DLNA 與 Google Cast 投放"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "potentialAction": [
+        {
+          "@type": "InstallAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=zh-TW&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dfm-radio-without-headphones",
+            "actionPlatform": [
+              "http://schema.org/AndroidPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          }
+        },
+        {
+          "@type": "ViewAction",
+          "name": "在 App 內開啟",
+          "target": [
+            "https://fm-radio-hifi.github.io/open/?to=home&lang=zh-tw",
+            "android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/open/home"
+          ]
+        }
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Phoenix Global Studios",
+        "url": "https://fm-radio-hifi.github.io/"
+      },
+      "dateModified": "2026-11-28"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "FM Radio: HiFi Radio AM FM",
+          "item": "https://fm-radio-hifi.github.io/zh-tw/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "免耳機聽 FM 電台",
+          "item": "https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "三個步驟，即刻展開高傳真聆聽: 免耳機聽 FM 電台",
+      "description": "專為取消耳機孔與 FM 晶片的現代 Android 手機打造：免插有線耳機當天線，透過 Wi-Fi、4G/5G 以手機喇叭或藍牙耳機清晰暢聽 FM 與 AM 廣播。",
+      "totalTime": "PT2M",
+      "inLanguage": "zh-Hant",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "連上 Wi-Fi 或開啟行動網路",
+          "text": "確認 Android 手機或平板具備穩定的 Wi-Fi、4G 或 5G 連線，完全無須插入有線耳機。",
+          "url": "https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html#step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "開啟附近電台或搜尋城市頻率",
+          "text": "進入附近電台或復古類比調頻挑選喜愛頻道，直接透過手機喇叭或藍牙耳機開始聆聽。",
+          "url": "https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html#step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "出發前匯入本機無損音樂庫",
+          "text": "若有離線搭機需求，可先在「本機」分頁匯入音樂資料夾，全程離線同享 32段等化器調音。",
+          "url": "https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html#step-3"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fm-radio-hifi.github.io/zh-tw/fm-radio-without-headphones.html#faq",
+      "inLanguage": "zh-Hant",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "沒有 Wi-Fi 也沒有行動網路時，可以離線收聽即時 FM 廣播嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不行。為完整相容所有未配備硬體 FM 晶片的現代 Android 裝置並維持透明揭露，即時線上 AM/FM 廣播與播客需使用 Wi-Fi 或行動網路；已匯入的本機音訊檔案及下載後的離線字幕模型則可 100% 離線使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能直接用手機喇叭外放或藍牙耳機聽 FM 廣播嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "當然可以。音訊能順暢輸出至手機喇叭、真無線藍牙耳機、有線 USB-C DAC、Android Auto 車載及 DLNA/Google Cast 裝置。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用行動網路收聽線上 FM 電台大約會耗多少流量？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "標準位元率電台每小時大約消耗 30 至 60 MB 行動數據，實際用量取決於原電台串流位元率，您可在 App 內即時檢視 kbps 數值。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fm-radio-hifi.github.io/#website",
+      "name": "FM Radio: HiFi Radio AM FM",
+      "url": "https://fm-radio-hifi.github.io/",
+      "inLanguage": "zh-Hant",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Phoenix Global Studios",
+        "url": "https://fm-radio-hifi.github.io/"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="fm-radio-without-headphones" data-lang="zh-tw">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="fm-bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C24"/><stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="fm-ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/><stop offset="50%" stop-color="#8A2BE2"/><stop offset="100%" stop-color="#FF0055"/>
+    </linearGradient>
+  </defs>
+  <symbol id="fm-logo" viewBox="4 4 100 100">
+    <rect x="4" y="4" width="100" height="100" rx="24" fill="url(#fm-bg)"/>
+    <path fill-rule="evenodd" fill="url(#fm-ring)" d="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z M54,32 A22,22 0 1,1 54,76 A22,22 0 1,1 54,32 Z"/>
+    <circle cx="54" cy="54" r="4" fill="#E0E0E0"/>
+    <line x1="40" y1="48" x2="40" y2="60" stroke="#00E5FF" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="30" x2="54" y2="44" stroke="#8A2BE2" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="64" x2="54" y2="78" stroke="#E040FB" stroke-width="5" stroke-linecap="round"/>
+    <line x1="68" y1="45" x2="68" y2="63" stroke="#FF0055" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/>
+    <path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/>
+    <path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/>
+    <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="sc-mini" viewBox="16 12 76 76"><rect x="16" y="12" width="76" height="76" rx="18" fill="#0B1526"/><path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/><path fill="#00C6FF" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/><path fill="#00C6FF" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="brand__text">
+        <span class="brand__name">FM Radio</span>
+        <span class="brand__sub">HiFi Radio AM FM</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Navigation">
+      <a href="fm-radio-online.html">FM/AM 電台</a>
+      <a href="english-radio-live-subtitles.html">AI 雙語字幕</a>
+      <a href="32-band-equalizer-android.html">32段等化器</a>
+      <a href="offline-flac-music-player.html">無損與播客</a>
+      <a href="android-auto-car-radio.html">車載與投放</a>
+      <a href="user-guide.html">使用指南</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang" type="button" aria-label="選擇語言">
+        <svg aria-hidden="true"><use href="#i-globe"/></svg>
+        <span>繁中</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span>前往 Google Play 下載</span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="全站功能與指南目錄">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7.5h16M4 12h16M4 16.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="siteDrawer" hidden>
+  <nav class="container" aria-label="全站功能與指南目錄">
+    <div class="drawer__head">
+      <div class="drawer__title">全站功能與指南目錄</div>
+      <span class="drawer__badge">32 個專頁 · 32 種語言</span>
+    </div>
+    <div class="drawer__grid">
+      <div class="drawer__group pastel-0">
+        <div class="drawer__group-title">全球線上 FM/AM 網路電台</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="index.html"><span>FM Radio 首頁</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="fm-radio-online.html"><span>線上 FM 電台直播</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="am-fm-radio-app.html"><span>AM 與 FM 雙波段電台</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="analog-fm-tuner.html"><span>復古類比調頻刻度盤</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link is-current" href="fm-radio-without-headphones.html"><span>免耳機聽 FM 電台</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="local-radio-stations-nearby.html"><span>附近電台與家鄉頻道</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="high-bitrate-hifi-radio.html"><span>HiFi 高位元率電台</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-1">
+        <div class="drawer__group-title">離線 AI 即時雙語字幕</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="english-radio-live-subtitles.html"><span>英文電台即時字幕</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="bilingual-radio-translation.html"><span>英文雙語即時翻譯</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="learn-english-with-radio.html"><span>聽英文廣播練聽力</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="podcast-live-subtitles.html"><span>播客 AI 即時字幕</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="offline-ai-speech-privacy.html"><span>離線 AI 與隱私守護</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-2">
+        <div class="drawer__group-title">32段等化器與母帶調音</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="32-band-equalizer-android.html"><span>32段專業圖示等化器</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="hifi-mastering-console.html"><span>母帶精密調音台</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="acoustic-presets-profiles.html"><span>12 組預設與三端設定</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="pro-eco-battery-audio.html"><span>PRO/ECO 與背景電源守護</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-3">
+        <div class="drawer__group-title">無損音樂與開放式播客</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="offline-flac-music-player.html"><span>離線 FLAC 無損播放器</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="synced-lrc-lyrics-player.html"><span>同步 LRC 歌詞舞台</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="local-playlists-library.html"><span>播放清單與本機曲庫</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="open-rss-podcast-player.html"><span>開放式 RSS 播客</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-4">
+        <div class="drawer__group-title">車載、投放與美學主題</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="android-auto-car-radio.html"><span>Android Auto 車載收音機</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="dlna-google-cast-radio.html"><span>DLNA 與 Google Cast 投放</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="sleep-timer-bedtime-radio.html"><span>智慧睡眠定時器</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="studio-themes-tablet-mode.html"><span>13 套主題與平板模式</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="music-genres-live-channels.html"><span>8 大精選直播頻道</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-5">
+        <div class="drawer__group-title">使用教學與法規中心</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="user-guide.html"><span>完整使用指南</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-analog-tuner-search.html"><span>教學：類比調頻與搜尋</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-equalizer-mastering.html"><span>教學：32段 EQ 調音設定</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-subtitles-lyrics.html"><span>教學：即時字幕與 LRC 歌詞</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-cast-android-auto.html"><span>教學：投放、車載與電源守護</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="faq-help-center.html"><span>常見問題與支援中心</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="privacy-legal-dmca.html"><span>隱私權、開源與 DMCA</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<main id="top">
+  <nav class="crumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="crumb-list">
+        <li><a href="index.html">首頁</a></li>
+        <li class="crumb-sep" aria-hidden="true">/</li>
+        <li><span>全球線上 FM/AM 網路電台</span></li>
+        <li class="crumb-sep" aria-hidden="true">/</li>
+        <li class="crumb-current" aria-current="page">免耳機聽 FM 電台</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero__grid">
+        <div>
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>單元 01 · 擺脫有線耳機天線限制</span>
+          </div>
+          <h1 class="hero-h1">免插有線耳機與 3.5mm 接口，輕鬆暢聽 FM/AM 廣播</h1>
+          <p class="hero-lead">現今多數 Android 旗艦機已移除耳機孔與硬體 FM 晶片。透過 Wi-Fi、4G 或 5G 網路串流，無論手機雙喇叭或真無線藍牙耳機都能隨時收聽立體聲廣播。</p>
+          <p class="snippet-definition">FM Radio: HiFi Radio AM FM 讓任何 Android 8.0+ 手機免插有線耳機作為天線即可收聽即時 FM 與 AM 廣播。線上串流不仰賴硬體 FM 晶片，經由 Wi-Fi 或行動網路帶來純淨音訊；搭機無網路時則可切換至本機音樂庫 100% 離線播放 FLAC 與 MP3。</p>
+
+          <div class="hero__cta" id="heroCta">
+            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" class="btn btn--primary">
+              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>前往 Google Play 下載</span>
+            </a>
+            <a href="../open/?to=home&amp;lang=zh-tw" class="btn btn--glass">
+              <span>在 App 內開啟</span>
+              <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="user-guide.html" class="btn btn--glass">
+              <span>使用指南</span>
+            </a>
+          </div>
+
+          <dl class="spec-strip">
+            <div class="spec-card"><dt>AM · FM</dt><dd>全球線上電台</dd></div>
+            <div class="spec-card"><dt>32 段</dt><dd>專業等化器</dd></div>
+            <div class="spec-card"><dt>AI · CC</dt><dd>本機離線字幕</dd></div>
+            <div class="spec-card"><dt>32</dt><dd>種語言與 13 套主題</dd></div>
+          </dl>
+        </div>
+
+        <div class="studio-console" id="hifiConsole">
+          <div class="console-head">
+            <div class="console-brand">
+              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>天際流光工作室預覽</span>
+            </div>
+            <span class="console-badge">即時互動</span>
+          </div>
+
+          <div class="console-tabs" role="tablist">
+            <button type="button" class="console-tab is-active" data-panel="tuner" role="tab" aria-selected="true">FM / AM 調頻</button>
+            <button type="button" class="console-tab" data-panel="eq" role="tab" aria-selected="false">32段等化器</button>
+            <button type="button" class="console-tab" data-panel="cc" role="tab" aria-selected="false">AI 字幕</button>
+          </div>
+
+          <div class="console-panel is-active" data-panel="tuner">
+            <div class="tuner-readout">
+              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+              <div class="tuner-meta">
+                <div class="tuner-live">&#9679; 立體聲 · 直播中 &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+                <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+              </div>
+            </div>
+            <div class="tuner-band-row">
+              <div class="band-pills">
+                <button type="button" class="band-pill is-active" data-band="FM">FM</button>
+                <button type="button" class="band-pill" data-band="AM">AM</button>
+              </div>
+              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">滑動刻度盤探索全球頻率</span>
+            </div>
+            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
+            <div class="tuner-presets" id="tunerPresets"></div>
+          </div>
+
+          <div class="console-panel" data-panel="eq">
+            <div class="eq-stage" id="eqStage32" aria-label="32-Band Graphic Equalizer Preview"></div>
+            <div class="eq-metrics">
+              <div class="eq-metric"><b id="eqDrOut">+4.2 dB</b><span>動態範圍</span></div>
+              <div class="eq-metric"><b id="eqSwOut">124%</b><span>音場寬度</span></div>
+              <div class="eq-metric"><b id="eqModeOut">PRO</b><span>音訊模式</span></div>
+            </div>
+            <div class="tuner-presets">
+              <button type="button" class="chip-btn is-active" data-eq-preset="master">鳳凰母帶</button>
+              <button type="button" class="chip-btn" data-eq-preset="pop">流行風暴</button>
+              <button type="button" class="chip-btn" data-eq-preset="jazz">藍調爵士</button>
+              <button type="button" class="chip-btn" data-eq-preset="tutor">英語助教</button>
+              <button type="button" class="chip-btn" data-eq-preset="bass">超重低音</button>
+              <button type="button" class="chip-btn" data-eq-preset="sleep">深度助眠</button>
+            </div>
+          </div>
+
+          <div class="console-panel" data-panel="cc">
+            <div class="cc-box">
+              <div class="cc-en-line"><button type="button" class="cc-word" data-def="Welcome — greeting / warm start">Welcome</button><button type="button" class="cc-word" data-def="to — preposition">to</button><button type="button" class="cc-word is-picked" data-def="global — worldwide, international">global</button><button type="button" class="cc-word" data-def="acoustic — natural sound clarity">acoustic</button><button type="button" class="cc-word" data-def="live — real-time broadcast">live</button><button type="button" class="cc-word" data-def="radio — AM/FM audio broadcast">radio</button><button type="button" class="cc-word" data-def="with — accompanied by">with</button><button type="button" class="cc-word" data-def="crystal — ultra-clear tone">crystal</button><button type="button" class="cc-word" data-def="clarity — crisp, sharp speech">clarity.</button></div>
+              <div class="cc-native-line">即時英文字幕全程於本機離線同步產生，並支援 32 種語言雙語對照翻譯。</div>
+            </div>
+            <div class="cc-tip-bar">
+              <span id="ccLookupOut">點擊上方任一英文單字即可預覽即時查字</span>
+              <span class="console-badge">100% 本機離線</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tinted" id="screenshots">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Android 實機介面截圖</div>
+        <h2 class="sec-title">直擊 FM Radio: HiFi Radio AM FM 旗艦聽覺介面</h2>
+        <p class="sec-lead">左右滑動瀏覽真實 Android 截圖，一次掌握全球線上 AM/FM 頻道、32段等化器、本機離線英文即時雙語字幕、離線 FLAC 無損音樂與 13 套高質感主題。</p>
+      </div>
+      <div class="gp-stage">
+        <button type="button" class="gp-nav gp-nav--prev is-hidden" id="gpPrev" aria-label="Previous">&#8249;</button>
+        <div class="gp-rail" id="gpRail">
+          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — 全球線上 AM/FM 網路收音機、32段等化器與離線 AI 雙語字幕"><img src="../assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — 全球線上 AM/FM 網路收音機、32段等化器與離線 AI 雙語字幕" alt="FM Radio: HiFi Radio AM FM — 全球線上 AM/FM 網路收音機、32段等化器與離線 AI 雙語字幕" width="1024" height="500" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="全球線上 AM/FM 網路電台 — 8大精選頻道 · 附近電台 · 即時位元率"><img src="../assets/gallery/zh-tw/01_global_radio_hifi.webp" data-cap="全球線上 AM/FM 網路電台 — 8大精選頻道 · 附近電台 · 即時位元率" alt="全球線上 AM/FM 網路電台 — 8大精選頻道 · 附近電台 · 即時位元率" width="540" height="960" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="32段專業EQ 與母帶調音台 — 12組聲學預設 · 人聲與伴奏獨立微調"><img src="../assets/gallery/zh-tw/02_32band_eq_dsp.webp" data-cap="32段專業EQ 與母帶調音台 — 12組聲學預設 · 人聲與伴奏獨立微調" alt="32段專業EQ 與母帶調音台 — 12組聲學預設 · 人聲與伴奏獨立微調" width="540" height="960" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="英文廣播即時 雙語同步字幕 — 100%本機離線辨識 · 點詞即查即譯"><img src="../assets/gallery/zh-tw/03_ai_live_subtitles.webp" data-cap="英文廣播即時 雙語同步字幕 — 100%本機離線辨識 · 點詞即查即譯" alt="英文廣播即時 雙語同步字幕 — 100%本機離線辨識 · 點詞即查即譯" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="本機Hi-Res 無損音樂播放 — 支援FLAC/WAV/ALAC/APE · 自訂清單"><img src="../assets/gallery/zh-tw/04_lossless_local_hub.webp" data-cap="本機Hi-Res 無損音樂播放 — 支援FLAC/WAV/ALAC/APE · 自訂清單" alt="本機Hi-Res 無損音樂播放 — 支援FLAC/WAV/ALAC/APE · 自訂清單" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="精準LRC歌詞 點擊時間軸跳轉 — 支援本機.lrc掛載與±0.2秒同步微調"><img src="../assets/gallery/zh-tw/05_synced_lrc_lyrics.webp" data-cap="精準LRC歌詞 點擊時間軸跳轉 — 支援本機.lrc掛載與±0.2秒同步微調" alt="精準LRC歌詞 點擊時間軸跳轉 — 支援本機.lrc掛載與±0.2秒同步微調" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="按名稱、曲風 或城市找電台 — 雙模式探索全球頻率 · 一鍵加入最愛"><img src="../assets/gallery/zh-tw/06_smart_geo_search.webp" data-cap="按名稱、曲風 或城市找電台 — 雙模式探索全球頻率 · 一鍵加入最愛" alt="按名稱、曲風 或城市找電台 — 雙模式探索全球頻率 · 一鍵加入最愛" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA無線投放 與Android Auto — 客廳音響串流 · 行車語音安全聆聽"><img src="../assets/gallery/zh-tw/07_cast_dlna_auto.webp" data-cap="DLNA無線投放 與Android Auto — 客廳音響串流 · 行車語音安全聆聽" alt="DLNA無線投放 與Android Auto — 客廳音響串流 · 行車語音安全聆聽" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="13套質感主題 與睡眠定時器 — 32種語言介面 · 1至720分鐘自動停止"><img src="../assets/gallery/zh-tw/08_13_studio_themes.webp" data-cap="13套質感主題 與睡眠定時器 — 32種語言介面 · 1至720分鐘自動停止" alt="13套質感主題 與睡眠定時器 — 32種語言介面 · 1至720分鐘自動停止" width="540" height="960" loading="lazy" decoding="async"></button>
+        </div>
+        <button type="button" class="gp-nav gp-nav--next" id="gpNext" aria-label="Next">&#8250;</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">核心亮點</div>
+        <h2 class="sec-title">免耳機聽 FM 電台</h2>
+      </div>
+      <div class="card-grid card-grid--3">
+        <article class="card pastel-0">
+          <div>
+            <span class="card__tag">無線自在</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">專為 Type-C 與無線耳機時代而生</h3>
+            <p>不再受限於有線耳機天線，支援手機內建喇叭、藍牙耳機、USB-C DAC、車載音響與智慧喇叭全面暢聽。</p>
+          </div>
+        </article>
+        <article class="card pastel-1">
+          <div>
+            <span class="card__tag">穩定清晰</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">告別室內雜訊與訊號斷續</h3>
+            <p>只要具備 Wi-Fi 或行動網路，身處辦公大樓、地下室或跨國旅途中都不會因移動手機而出現沙沙雜音。</p>
+          </div>
+        </article>
+        <article class="card pastel-2">
+          <div>
+            <span class="card__tag">離線備案</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">無網路時暢聽本機無損音樂</h3>
+            <p>長途飛行或進入無訊號山區時，切換至「本機」分頁即可 100% 離線播放已匯入的 FLAC、WAV、ALAC 與 MP3 專輯。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section section--tinted" id="comparison">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">聽覺體驗全面升級</div>
+        <h2 class="sec-title">一般收音機 App vs FM Radio: HiFi Radio AM FM</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>核心規格</th>
+              <th>一般收音機 App</th>
+              <th>FM Radio: HiFi Radio AM FM</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>全球 AM/FM + 復古類比調頻</strong></td><td class="cmp-muted">僅提供平面文字清單</td><td class="cmp-yes">8 大精選頻道 + 復古類比 FM 與國家 AM 刻度盤</td></tr>
+            <tr><td><strong>英文即時字幕與雙語翻譯</strong></td><td class="cmp-muted">無此功能</td><td class="cmp-yes">100% 本機離線 AI 即時字幕 + 32 種語言雙語翻譯</td></tr>
+            <tr><td><strong>精準音訊等化器</strong></td><td class="cmp-muted">無等化器或僅 5 段調整</td><td class="cmp-yes">32段量子級等化器 + 人聲/伴奏母帶調音台 + 12 組預設</td></tr>
+            <tr><td><strong>離線無損音樂與同步歌詞</strong></td><td class="cmp-muted">僅能收聽線上串流</td><td class="cmp-yes">FLAC/WAV/ALAC/APE 離線無損播放 + 120Hz 同步 LRC 歌詞</td></tr>
+            <tr><td><strong>開放式 RSS 播客中心</strong></td><td class="cmp-muted">需另裝 Podcast 軟體</td><td class="cmp-yes">內建 14 大分類開放式 RSS 播客，支援即時字幕</td></tr>
+            <tr><td><strong>客廳無線投放與車載支援</strong></td><td class="cmp-muted">受限或缺乏支援</td><td class="cmp-yes">支援 DLNA/UPnP、Google Cast 投放與 Android Auto 車載</td></tr>
+            <tr><td><strong>視覺美學與多語系介面</strong></td><td class="cmp-muted">僅 1–2 種外觀、語系少</td><td class="cmp-yes">13 套深淺工作室主題 + 32 種原生語系（含 RTL）</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="howto">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">快速入門</div>
+        <h2 class="sec-title">三個步驟，即刻展開高傳真聆聽</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" id="step-1">
+          <div class="step-num">01</div>
+          <h3>連上 Wi-Fi 或開啟行動網路</h3>
+          <p>確認 Android 手機或平板具備穩定的 Wi-Fi、4G 或 5G 連線，完全無須插入有線耳機。</p>
+        </div>
+        <div class="step-card" id="step-2">
+          <div class="step-num">02</div>
+          <h3>開啟附近電台或搜尋城市頻率</h3>
+          <p>進入附近電台或復古類比調頻挑選喜愛頻道，直接透過手機喇叭或藍牙耳機開始聆聽。</p>
+        </div>
+        <div class="step-card" id="step-3">
+          <div class="step-num">03</div>
+          <h3>出發前匯入本機無損音樂庫</h3>
+          <p>若有離線搭機需求，可先在「本機」分頁匯入音樂資料夾，全程離線同享 32段等化器調音。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tinted" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">常見問題解答</div>
+        <h2 class="sec-title">聽眾最常詢問的疑問</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary><span>沒有 Wi-Fi 也沒有行動網路時，可以離線收聽即時 FM 廣播嗎？</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">不行。為完整相容所有未配備硬體 FM 晶片的現代 Android 裝置並維持透明揭露，即時線上 AM/FM 廣播與播客需使用 Wi-Fi 或行動網路；已匯入的本機音訊檔案及下載後的離線字幕模型則可 100% 離線使用。</div>
+        </details>
+        <details class="faq-item">
+          <summary><span>能直接用手機喇叭外放或藍牙耳機聽 FM 廣播嗎？</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">當然可以。音訊能順暢輸出至手機喇叭、真無線藍牙耳機、有線 USB-C DAC、Android Auto 車載及 DLNA/Google Cast 裝置。</div>
+        </details>
+        <details class="faq-item">
+          <summary><span>用行動網路收聽線上 FM 電台大約會耗多少流量？</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">標準位元率電台每小時大約消耗 30 至 60 MB 行動數據，實際用量取決於原電台串流位元率，您可在 App 內即時檢視 kbps 數值。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="related">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">延伸探索</div>
+        <h2 class="sec-title">相關功能專頁與教學</h2>
+      </div>
+      <div class="card-grid card-grid--3">
+        <a href="fm-radio-online.html" class="card pastel-2">
+          <div>
+            <span class="card__tag">全球線上 FM/AM 網路電台</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">線上 FM 電台直播</h3>
+            <p>透過 Wi-Fi 或 5G 在 Android 手機即時收聽全球線上 FM 網路電台，收錄 8 大精選頻道、即時串流位元率顯示、一鍵收藏與智慧搜尋，免登入直接開聽。</p>
+          </div>
+          <div class="card__foot"><span>查看詳情</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="am-fm-radio-app.html" class="card pastel-3">
+          <div>
+            <span class="card__tag">全球線上 FM/AM 網路電台</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">AM 與 FM 雙波段電台</h3>
+            <p>在 Android 裝置自由切換區域 FM 與專屬國家 AM 波段，清晰收聽國內外新聞廣播、財經訪談、路況天氣與體育轉播，內建電台人聲強化等化器預設。</p>
+          </div>
+          <div class="card__foot"><span>查看詳情</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="analog-fm-tuner.html" class="card pastel-4">
+          <div>
+            <span class="card__tag">全球線上 FM/AM 網路電台</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">復古類比調頻刻度盤</h3>
+            <p>在 Android 手機重溫經典音響類比頻率刻度手感：120Hz 絲滑滑動調頻、SEEK +/- 一鍵尋台、立體聲鎖定顯示，並直達全球 32×32 熱門城市區域頻段。</p>
+          </div>
+          <div class="card__foot"><span>查看詳情</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="local-radio-stations-nearby.html" class="card pastel-5">
+          <div>
+            <span class="card__tag">全球線上 FM/AM 網路電台</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">附近電台與家鄉頻道</h3>
+            <p>一鍵收聽身邊的在地交通與音樂電台，或在海外留學、旅遊時按城市搜尋家鄉 FM/AM 廣播。提供名稱/曲風與城市位置雙模式搜尋及全球 32×32 熱門城市。</p>
+          </div>
+          <div class="card__foot"><span>查看詳情</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="offline-flac-music-player.html" class="card pastel-0">
+          <div>
+            <span class="card__tag">無損音樂與開放式播客</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">離線 FLAC 無損播放器</h3>
+            <p>100% 離線播放本機 FLAC、WAV、ALAC、APE、M4A、OGG 與 MP3 音樂。透過 Android 系統安全資料夾匯入，支援 32段等化器、同步 LRC 歌詞與 DLNA/Google Cast 投放。</p>
+          </div>
+          <div class="card__foot"><span>查看詳情</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="faq-help-center.html" class="card pastel-1">
+          <div>
+            <span class="card__tag">使用教學與法規中心</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">常見問題與支援中心</h3>
+            <p>一次解答 FM Radio: HiFi Radio AM FM 最常見問題：免耳機串流、離線音樂與線上電台差異、VIP 會員與恢復購買、即時字幕、無線投放與官方客服聯繫。</p>
+          </div>
+          <div class="card__foot"><span>查看詳情</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+      </div>
+
+      <div class="callout-legal" style="margin-top:28px">
+        <strong>連線需求與法律免責聲明:</strong> 串流收聽線上 AM/FM 網路電台及開放式 RSS 播客需要 Wi-Fi 或行動網路（無須內建硬體 FM 晶片或插入有線耳機作為天線）。已匯入的本機音訊檔案與已下載的離線字幕語言包皆可 100% 於本機離線運作。本應用程式包含廣告，並提供選配 VIP 訂閱以移除廣告及解鎖無限時數即時字幕。本應用僅為獨立音訊播放器與技術索引介面，不託管、儲存或轉播任何第三方音訊串流。DMCA 及版權聯絡信箱：phoenixglobalstudios@gmail.com。
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cta">
+      <div>
+        <h2>以錄音室級純淨解析力，暢聽全球線上 AM/FM 廣播</h2>
+        <p>在 Android 8.0 以上裝置安裝 FM Radio: HiFi Radio AM FM，一次享有全球網路電台、32段等化器、離線 FLAC 無損播放與本機英文即時雙語字幕。</p>
+      </div>
+      <div class="footer-cta__btns">
+        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" class="btn btn--white">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span>前往 Google Play 下載</span>
+        </a>
+        <a href="../open/?to=home&amp;lang=zh-tw" class="btn btn--outline-white">
+          <span>在 App 內開啟</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:10px">
+          <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+          <span class="brand__text">
+            <span class="brand__name">FM Radio: HiFi Radio AM FM</span>
+            <span class="brand__sub">Phoenix Global Studios</span>
+          </span>
+        </a>
+        <p style="font-size:0.88rem;color:var(--fg-3);max-width:34ch">專為 Android 打造的全球線上 AM/FM 網路收音機、32段專業等化器、離線無損音樂播放器、開放式 RSS 播客與本機離線 AI 即時字幕應用。</p>
+      </div>
+      <div class="footer-col">
+        <h4>FM 與 AM 廣播</h4>
+        <ul>
+          <li><a href="fm-radio-online.html">線上 FM 電台直播</a></li>
+          <li><a href="am-fm-radio-app.html">AM 與 FM 雙波段電台</a></li>
+          <li><a href="analog-fm-tuner.html">復古類比調頻刻度盤</a></li>
+          <li><a href="fm-radio-without-headphones.html">免耳機聽 FM 電台</a></li>
+          <li><a href="local-radio-stations-nearby.html">附近電台與家鄉頻道</a></li>
+          <li><a href="high-bitrate-hifi-radio.html">HiFi 高位元率電台</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>AI 字幕與 HiFi 調音</h4>
+        <ul>
+          <li><a href="english-radio-live-subtitles.html">英文電台即時字幕</a></li>
+          <li><a href="bilingual-radio-translation.html">英文雙語即時翻譯</a></li>
+          <li><a href="learn-english-with-radio.html">聽英文廣播練聽力</a></li>
+          <li><a href="32-band-equalizer-android.html">32段專業圖示等化器</a></li>
+          <li><a href="offline-flac-music-player.html">離線 FLAC 無損播放器</a></li>
+          <li><a href="synced-lrc-lyrics-player.html">同步 LRC 歌詞舞台</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>車載生態與指南</h4>
+        <ul>
+          <li><a href="open-rss-podcast-player.html">開放式 RSS 播客</a></li>
+          <li><a href="android-auto-car-radio.html">Android Auto 車載收音機</a></li>
+          <li><a href="dlna-google-cast-radio.html">DLNA 與 Google Cast 投放</a></li>
+          <li><a href="user-guide.html">完整使用指南</a></li>
+          <li><a href="faq-help-center.html">常見問題與支援中心</a></li>
+          <li><a href="privacy-legal-dmca.html">隱私權、開源與 DMCA</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <a class="studio-promo" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=zh-TW&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener">
+      <svg width="42" height="42" aria-hidden="true" style="flex:none"><use href="#sc-mini"/></svg>
+      <span class="studio-promo__meta">
+        <span class="studio-promo__eyebrow">Phoenix Global Studios 姊妹作品</span>
+        <span class="studio-promo__title">程式碼編輯器：SuperCode IDE</span>
+        <span class="studio-promo__sub">支援離線 Python、C17、C++20、Java 17、Web/PHP 與 SQL 的 Android 行動開發 IDE</span>
+      </span>
+      <span class="btn btn--glass btn--sm">前往 Google Play 下載</span>
+    </a>
+
+    <div class="footer-legal">
+      <div>© 2026 Phoenix Global Studios. 保留所有權利。 &middot; <span class="mono">com.hifiradio.fmradio</span> &middot; <a href="mailto:phoenixglobalstudios@gmail.com">phoenixglobalstudios@gmail.com</a></div>
+      <div>Android Auto &amp; Google Cast are trademarks of Google LLC. DLNA is a trademark of the Digital Living Network Alliance.</div>
+    </div>
+  </div>
+</footer>
+
+<aside class="mobile-dock" id="mobileDock" aria-label="Quick App Actions">
+  <span class="brand__icon" style="width:36px;height:36px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+  <div class="mobile-dock__info">
+    <div class="mobile-dock__title">FM Radio: HiFi Radio</div>
+    <div class="mobile-dock__sub">AM/FM · 32段等化器 · AI 字幕</div>
+  </div>
+  <div class="mobile-dock__actions">
+    <a href="../open/?to=home&amp;lang=zh-tw" class="btn btn--glass btn--sm">使用指南</a>
+    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" class="btn btn--primary btn--sm">立即安裝</a>
+  </div>
+</aside>
+
+<div class="lb-modal" id="lbModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="lb-top">
+    <div class="lb-meta">
+      <span class="lb-counter" id="lbCounter">1 / 9</span>
+      <span class="lb-title" id="lbTitle"></span>
+    </div>
+    <button type="button" class="lb-close" id="lbClose" aria-label="關閉">&times;</button>
+  </div>
+  <div class="lb-stage">
+    <button type="button" class="lb-arrow lb-arrow--prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <img class="lb-img" id="lbImg" src="" alt="FM Radio: HiFi Radio AM FM">
+    <button type="button" class="lb-arrow lb-arrow--next" id="lbNext" aria-label="Next">&#8250;</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="langModalHeading">
+  <div class="lang-modal">
+    <div class="lang-modal__head">
+      <h3 id="langModalHeading">選擇語言 <span class="drawer__badge">32</span></h3>
+      <button type="button" class="menu-btn" id="langModalClose" aria-label="關閉">&times;</button>
+    </div>
+    <div class="lang-grid">
+        <a class="lang-opt" href="../fm-radio-without-headphones.html" hreflang="en"><span>English</span><span class="lang-opt__code">EN</span></a>
+        <a class="lang-opt" href="../zh/fm-radio-without-headphones.html" hreflang="zh-Hans"><span>简体中文</span><span class="lang-opt__code">简中</span></a>
+        <a class="lang-opt active" href="fm-radio-without-headphones.html" hreflang="zh-Hant"><span>繁體中文</span><span class="lang-opt__code">繁中</span></a>
+        <a class="lang-opt" href="../hi/fm-radio-without-headphones.html" hreflang="hi"><span>हिन्दी</span><span class="lang-opt__code">HI</span></a>
+        <a class="lang-opt" href="../id/fm-radio-without-headphones.html" hreflang="id"><span>Bahasa Indonesia</span><span class="lang-opt__code">ID</span></a>
+        <a class="lang-opt" href="../es/fm-radio-without-headphones.html" hreflang="es"><span>Español</span><span class="lang-opt__code">ES</span></a>
+        <a class="lang-opt" href="../pt/fm-radio-without-headphones.html" hreflang="pt-BR"><span>Português (Brasil)</span><span class="lang-opt__code">PT</span></a>
+        <a class="lang-opt" href="../de/fm-radio-without-headphones.html" hreflang="de"><span>Deutsch</span><span class="lang-opt__code">DE</span></a>
+        <a class="lang-opt" href="../fr/fm-radio-without-headphones.html" hreflang="fr"><span>Français</span><span class="lang-opt__code">FR</span></a>
+        <a class="lang-opt" href="../ja/fm-radio-without-headphones.html" hreflang="ja"><span>日本語</span><span class="lang-opt__code">日本語</span></a>
+        <a class="lang-opt" href="../ko/fm-radio-without-headphones.html" hreflang="ko"><span>한국어</span><span class="lang-opt__code">한국어</span></a>
+        <a class="lang-opt" href="../ru/fm-radio-without-headphones.html" hreflang="ru"><span>Русский</span><span class="lang-opt__code">RU</span></a>
+        <a class="lang-opt" href="../ar/fm-radio-without-headphones.html" hreflang="ar"><span>العربية</span><span class="lang-opt__code">AR</span></a>
+        <a class="lang-opt" href="../vi/fm-radio-without-headphones.html" hreflang="vi"><span>Tiếng Việt</span><span class="lang-opt__code">VI</span></a>
+        <a class="lang-opt" href="../tr/fm-radio-without-headphones.html" hreflang="tr"><span>Türkçe</span><span class="lang-opt__code">TR</span></a>
+        <a class="lang-opt" href="../bn/fm-radio-without-headphones.html" hreflang="bn"><span>বাংলা</span><span class="lang-opt__code">BN</span></a>
+        <a class="lang-opt" href="../ur/fm-radio-without-headphones.html" hreflang="ur"><span>اردو</span><span class="lang-opt__code">UR</span></a>
+        <a class="lang-opt" href="../fa/fm-radio-without-headphones.html" hreflang="fa"><span>فارسی</span><span class="lang-opt__code">FA</span></a>
+        <a class="lang-opt" href="../mr/fm-radio-without-headphones.html" hreflang="mr"><span>मराठी</span><span class="lang-opt__code">MR</span></a>
+        <a class="lang-opt" href="../te/fm-radio-without-headphones.html" hreflang="te"><span>తెలుగు</span><span class="lang-opt__code">TE</span></a>
+        <a class="lang-opt" href="../ta/fm-radio-without-headphones.html" hreflang="ta"><span>தமிழ்</span><span class="lang-opt__code">TA</span></a>
+        <a class="lang-opt" href="../gu/fm-radio-without-headphones.html" hreflang="gu"><span>ગુજરાતી</span><span class="lang-opt__code">GU</span></a>
+        <a class="lang-opt" href="../kn/fm-radio-without-headphones.html" hreflang="kn"><span>ಕನ್ನಡ</span><span class="lang-opt__code">KN</span></a>
+        <a class="lang-opt" href="../pa/fm-radio-without-headphones.html" hreflang="pa"><span>ਪੰਜਾਬੀ</span><span class="lang-opt__code">PA</span></a>
+        <a class="lang-opt" href="../th/fm-radio-without-headphones.html" hreflang="th"><span>ไทย</span><span class="lang-opt__code">ไทย</span></a>
+        <a class="lang-opt" href="../ms/fm-radio-without-headphones.html" hreflang="ms"><span>Bahasa Melayu</span><span class="lang-opt__code">MS</span></a>
+        <a class="lang-opt" href="../fil/fm-radio-without-headphones.html" hreflang="fil"><span>Filipino</span><span class="lang-opt__code">FIL</span></a>
+        <a class="lang-opt" href="../it/fm-radio-without-headphones.html" hreflang="it"><span>Italiano</span><span class="lang-opt__code">IT</span></a>
+        <a class="lang-opt" href="../pl/fm-radio-without-headphones.html" hreflang="pl"><span>Polski</span><span class="lang-opt__code">PL</span></a>
+        <a class="lang-opt" href="../uk/fm-radio-without-headphones.html" hreflang="uk"><span>Українська</span><span class="lang-opt__code">UK</span></a>
+        <a class="lang-opt" href="../nl/fm-radio-without-headphones.html" hreflang="nl"><span>Nederlands</span><span class="lang-opt__code">NL</span></a>
+        <a class="lang-opt" href="../sw/fm-radio-without-headphones.html" hreflang="sw"><span>Kiswahili</span><span class="lang-opt__code">SW</span></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="../assets/app.js"></script>
+</body>
+</html>

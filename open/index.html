@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#E8F3FF">
+  <title>Open FM Radio: HiFi Radio AM FM</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body style="display:grid;place-items:center;min-height:100vh;padding:20px">
+  <main class="studio-console" style="max-width:480px;width:100%;text-align:center;padding:28px">
+    <img src="../favicon.svg" alt="FM Radio: HiFi Radio AM FM" width="68" height="68" style="margin:0 auto 14px;border-radius:18px;box-shadow:0 10px 26px rgba(0,122,255,0.28)">
+    <h1 style="font-size:1.45rem;margin-bottom:8px">FM Radio: HiFi Radio AM FM</h1>
+    <p id="bridgeDesc" style="font-size:0.94rem;color:var(--fg-3);margin-bottom:20px">Launch the Android app directly via Verified App Links, or install it free on Google Play.</p>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <a id="playBtn" class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio" target="_blank" rel="noopener">Get on Google Play</a>
+      <a id="webBtn" class="btn btn--glass" href="../index.html">Explore Official Website</a>
+    </div>
+  </main>
+  <script>
+    (function(){
+      var HL = {"en": "en-US", "zh": "zh-CN", "zh-tw": "zh-TW", "hi": "hi-IN", "id": "id", "es": "es-419", "pt": "pt-BR", "de": "de-DE", "fr": "fr-FR", "ja": "ja-JP", "ko": "ko-KR", "ru": "ru-RU", "ar": "ar", "vi": "vi", "tr": "tr-TR", "bn": "bn-BD", "ur": "ur", "fa": "fa", "mr": "mr-IN", "te": "te-IN", "ta": "ta-IN", "gu": "gu", "kn": "kn-IN", "pa": "pa", "th": "th", "ms": "ms", "fil": "fil", "it": "it-IT", "pl": "pl-PL", "uk": "uk", "nl": "nl-NL", "sw": "sw"};
+      var p = new URLSearchParams(window.location.search);
+      var lang = p.get('lang') || 'en';
+      var to = p.get('to') || 'home';
+      var hl = HL[lang] || 'en-US';
+      var gp = 'https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=' + encodeURIComponent(hl) + '&referrer=' + encodeURIComponent('utm_source=fmradio_web&utm_medium=' + lang + '&utm_campaign=open_' + to);
+      document.getElementById('playBtn').href = gp;
+      document.getElementById('webBtn').href = (lang === 'en' ? '../' : '../' + lang + '/');
+      if (/Android/i.test(navigator.userAgent)) {
+        var intentUrl = 'intent://fm-radio-hifi.github.io/open/' + encodeURIComponent(to) + '#Intent;scheme=https;package=com.hifiradio.fmradio;S.browser_fallback_url=' + encodeURIComponent(gp) + ';end';
+        document.getElementById('playBtn').addEventListener('click', function(e){
+          e.preventDefault();
+          window.location.href = intentUrl;
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

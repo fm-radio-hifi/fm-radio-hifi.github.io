@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#E8F3FF">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <title>วิทยุ FM บน Android Auto &amp; เสียง HiFi ในรถยนต์ | HiFi Radio AM FM</title>
+  <meta name="description" content="ฟังวิทยุ AM/FM สดและเพลง FLAC ออฟไลน์บนหน้าจอรถยนต์ด้วย Android Auto สั่งงานด้วยเสียง ลดเสียงอัตโนมัติตอนนำทาง และสลับโหมด HiFi 3 ระดับบนจอรถ">
+  <meta name="keywords" content="android auto วิทยุ, วิทยุ fm ในรถยนต์, อีควอไลเซอร์ android auto, เล่นเพลง flac บน android auto, แอปวิทยุขับรถ">
+  <meta name="author" content="Phoenix Global Studios">
+  <meta name="google-play-app" content="app-id=com.hifiradio.fmradio">
+
+  <link rel="canonical" href="https://fm-radio-hifi.github.io/th/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://fm-radio-hifi.github.io/zh-tw/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="hi" href="https://fm-radio-hifi.github.io/hi/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="id" href="https://fm-radio-hifi.github.io/id/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="es" href="https://fm-radio-hifi.github.io/es/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://fm-radio-hifi.github.io/pt/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="de" href="https://fm-radio-hifi.github.io/de/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="fr" href="https://fm-radio-hifi.github.io/fr/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="ja" href="https://fm-radio-hifi.github.io/ja/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="ko" href="https://fm-radio-hifi.github.io/ko/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="ru" href="https://fm-radio-hifi.github.io/ru/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="ar" href="https://fm-radio-hifi.github.io/ar/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="vi" href="https://fm-radio-hifi.github.io/vi/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="tr" href="https://fm-radio-hifi.github.io/tr/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="bn" href="https://fm-radio-hifi.github.io/bn/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="ur" href="https://fm-radio-hifi.github.io/ur/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="fa" href="https://fm-radio-hifi.github.io/fa/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="mr" href="https://fm-radio-hifi.github.io/mr/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="te" href="https://fm-radio-hifi.github.io/te/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="ta" href="https://fm-radio-hifi.github.io/ta/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="gu" href="https://fm-radio-hifi.github.io/gu/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="kn" href="https://fm-radio-hifi.github.io/kn/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="pa" href="https://fm-radio-hifi.github.io/pa/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="th" href="https://fm-radio-hifi.github.io/th/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="ms" href="https://fm-radio-hifi.github.io/ms/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="fil" href="https://fm-radio-hifi.github.io/fil/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="it" href="https://fm-radio-hifi.github.io/it/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="pl" href="https://fm-radio-hifi.github.io/pl/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="uk" href="https://fm-radio-hifi.github.io/uk/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="nl" href="https://fm-radio-hifi.github.io/nl/android-auto-car-radio.html">
+  <link rel="alternate" hreflang="sw" href="https://fm-radio-hifi.github.io/sw/android-auto-car-radio.html">
+  <link rel="alternate" type="application/rss+xml" title="FM Radio: HiFi Radio AM FM Feed" href="https://fm-radio-hifi.github.io/feed.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FM Radio: HiFi Radio AM FM">
+  <meta property="og:title" content="วิทยุ FM บน Android Auto &amp; เสียง HiFi ในรถยนต์ | HiFi Radio AM FM">
+  <meta property="og:description" content="ฟังวิทยุ AM/FM สดและเพลง FLAC ออฟไลน์บนหน้าจอรถยนต์ด้วย Android Auto สั่งงานด้วยเสียง ลดเสียงอัตโนมัติตอนนำทาง และสลับโหมด HiFi 3 ระดับบนจอรถ">
+  <meta property="og:url" content="https://fm-radio-hifi.github.io/th/android-auto-car-radio.html">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:image" content="https://fm-radio-hifi.github.io/assets/media/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="วิทยุ FM บน Android Auto &amp; เสียง HiFi ในรถยนต์ | HiFi Radio AM FM">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="วิทยุ FM บน Android Auto &amp; เสียง HiFi ในรถยนต์ | HiFi Radio AM FM">
+  <meta name="twitter:description" content="ฟังวิทยุ AM/FM สดและเพลง FLAC ออฟไลน์บนหน้าจอรถยนต์ด้วย Android Auto สั่งงานด้วยเสียง ลดเสียงอัตโนมัติตอนนำทาง และสลับโหมด HiFi 3 ระดับบนจอรถ">
+  <meta name="twitter:image" content="https://fm-radio-hifi.github.io/assets/media/og-cover.png">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+      ],
+      "@id": "https://fm-radio-hifi.github.io/#app",
+      "name": "FM Radio: HiFi Radio AM FM",
+      "alternateName": [
+        "วิทยุรถยนต์ Android Auto",
+        "HiFi Radio AM FM",
+        "FM Radio Android"
+      ],
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "MusicApplication",
+      "applicationSubCategory": "Online FM/AM Radio, 32-Band Equalizer & Offline Lossless Player",
+      "inLanguage": "th",
+      "softwareVersion": "1.50.56",
+      "identifier": "com.hifiradio.fmradio",
+      "url": "https://fm-radio-hifi.github.io/th/android-auto-car-radio.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=th&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dandroid-auto-car-radio",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=th&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dandroid-auto-car-radio",
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=th"
+      ],
+      "image": "https://fm-radio-hifi.github.io/assets/media/og-cover.png",
+      "screenshot": [
+        "https://fm-radio-hifi.github.io/assets/gallery/th/01_global_radio_hifi.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/th/02_32band_eq_dsp.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/th/03_ai_live_subtitles.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/th/04_lossless_local_hub.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/th/05_synced_lrc_lyrics.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/th/06_smart_geo_search.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/th/07_cast_dlna_auto.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/th/08_13_studio_themes.webp"
+      ],
+      "featureList": [
+        "สวิตช์สลับโหมด HiFi 3 ระดับบนแดชบอร์ด",
+        "สั่งงานด้วยเสียง & ลดเสียงนำทางอัตโนมัติ",
+        "แผนผังอะคูสติกรถยนต์เฉพาะตัว",
+        "วิทยุ FM ออนไลน์สด",
+        "ซับภาษาอังกฤษสด AI",
+        "อีควอไลเซอร์ 32 แบนด์",
+        "เครื่องเล่น FLAC ออฟไลน์",
+        "DLNA & Google Cast"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "potentialAction": [
+        {
+          "@type": "InstallAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=th&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dandroid-auto-car-radio",
+            "actionPlatform": [
+              "http://schema.org/AndroidPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          }
+        },
+        {
+          "@type": "ViewAction",
+          "name": "เปิดในแอป",
+          "target": [
+            "https://fm-radio-hifi.github.io/open/?to=home&lang=th",
+            "android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/open/home"
+          ]
+        }
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Phoenix Global Studios",
+        "url": "https://fm-radio-hifi.github.io/"
+      },
+      "dateModified": "2026-11-28"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fm-radio-hifi.github.io/th/android-auto-car-radio.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "FM Radio: HiFi Radio AM FM",
+          "item": "https://fm-radio-hifi.github.io/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "วิทยุรถยนต์ Android Auto",
+          "item": "https://fm-radio-hifi.github.io/th/android-auto-car-radio.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "เริ่มฟังเสียงระดับสตูดิโอใน 3 ขั้นตอนง่าย ๆ: วิทยุรถยนต์ Android Auto",
+      "description": "ฟังวิทยุ AM/FM สดและเพลง FLAC ออฟไลน์บนหน้าจอรถยนต์ด้วย Android Auto สั่งงานด้วยเสียง ลดเสียงอัตโนมัติตอนนำทาง และสลับโหมด HiFi 3 ระดับบนจอรถ",
+      "totalTime": "PT2M",
+      "inLanguage": "th",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "เชื่อมมือถือกับ Android Auto",
+          "text": "เสียบสาย USB หรือเชื่อมต่อ Android Auto แบบไร้สายเข้ากับหน้าจอเครื่องเสียงรถยนต์ที่รองรับ",
+          "url": "https://fm-radio-hifi.github.io/th/android-auto-car-radio.html#step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "เลือก FM Radio: HiFi Radio AM FM",
+          "text": "เปิดแอปจากเมนูสื่อบนหน้าจอรถเพื่อเลือกสถานีโปรด ใกล้เคียง ช่องทั่วโลก และเพลย์ลิสต์ในเครื่องอย่างปลอดภัย",
+          "url": "https://fm-radio-hifi.github.io/th/android-auto-car-radio.html#step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "ปรับ HiFi บนจอรถและเปิดดูแลพลังงาน",
+          "text": "แตะปุ่ม HiFi บนหน้าจอรถเพื่อเลือก PRO หรือ ECO และตั้งค่าแบตเตอรี่เป็น ไม่จำกัด ในศูนย์ควบคุมเพื่อไม่ให้เสียงหลุดตอนดับจอ",
+          "url": "https://fm-radio-hifi.github.io/th/android-auto-car-radio.html#step-3"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fm-radio-hifi.github.io/th/android-auto-car-radio.html#faq",
+      "inLanguage": "th",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ขณะขับรถบน Android Auto จะมีโฆษณาเต็มจอเด้งมาขัดจังหวะไหม?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่มีครับ ระบบตรวจจับโหมดรถยนต์จะปิดกั้นโฆษณาเต็มจอขณะเชื่อมต่อ Android Auto อย่างเคร่งครัด เพื่อให้การขับขี่มีสมาธิและต่อเนื่อง"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เปิดเล่นอัลบั้ม FLAC ออฟไลน์ในเครื่องบน Android Auto ได้ไหม?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ได้ครับ เพลง Lossless และเพลย์ลิสต์ส่วนตัวในเครื่องจะปรากฏในเมนูสื่อของ Android Auto อย่างเป็นระเบียบ"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Android Auto เป็นเครื่องหมายการค้าของ Google หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ใช่ครับ Android Auto เป็นเครื่องหมายการค้าของ Google LLC โดย FM Radio: HiFi Radio AM FM เป็นแอปพลิเคชันสื่ออิสระที่รองรับการใช้งานร่วมกัน"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fm-radio-hifi.github.io/#website",
+      "name": "FM Radio: HiFi Radio AM FM",
+      "url": "https://fm-radio-hifi.github.io/",
+      "inLanguage": "th",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Phoenix Global Studios",
+        "url": "https://fm-radio-hifi.github.io/"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="android-auto-car-radio" data-lang="th">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="fm-bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C24"/><stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="fm-ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/><stop offset="50%" stop-color="#8A2BE2"/><stop offset="100%" stop-color="#FF0055"/>
+    </linearGradient>
+  </defs>
+  <symbol id="fm-logo" viewBox="4 4 100 100">
+    <rect x="4" y="4" width="100" height="100" rx="24" fill="url(#fm-bg)"/>
+    <path fill-rule="evenodd" fill="url(#fm-ring)" d="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z M54,32 A22,22 0 1,1 54,76 A22,22 0 1,1 54,32 Z"/>
+    <circle cx="54" cy="54" r="4" fill="#E0E0E0"/>
+    <line x1="40" y1="48" x2="40" y2="60" stroke="#00E5FF" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="30" x2="54" y2="44" stroke="#8A2BE2" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="64" x2="54" y2="78" stroke="#E040FB" stroke-width="5" stroke-linecap="round"/>
+    <line x1="68" y1="45" x2="68" y2="63" stroke="#FF0055" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/>
+    <path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/>
+    <path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/>
+    <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="sc-mini" viewBox="16 12 76 76"><rect x="16" y="12" width="76" height="76" rx="18" fill="#0B1526"/><path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/><path fill="#00C6FF" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/><path fill="#00C6FF" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="brand__text">
+        <span class="brand__name">FM Radio</span>
+        <span class="brand__sub">HiFi Radio AM FM</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Navigation">
+      <a href="fm-radio-online.html">วิทยุ FM และ AM</a>
+      <a href="english-radio-live-subtitles.html">ซับอังกฤษ AI</a>
+      <a href="32-band-equalizer-android.html">EQ 32 แบนด์</a>
+      <a href="offline-flac-music-player.html">Lossless และพอดแคสต์</a>
+      <a href="android-auto-car-radio.html" class="is-current">รถยนต์และ Cast</a>
+      <a href="user-guide.html">คู่มือใช้งาน</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang" type="button" aria-label="เลือกภาษา">
+        <svg aria-hidden="true"><use href="#i-globe"/></svg>
+        <span>ไทย</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dandroid-auto-car-radio" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span>ดาวน์โหลดบน Google Play</span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="สารบัญเว็บไซต์ทั้งหมด">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7.5h16M4 12h16M4 16.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="siteDrawer" hidden>
+  <nav class="container" aria-label="สารบัญเว็บไซต์ทั้งหมด">
+    <div class="drawer__head">
+      <div class="drawer__title">สารบัญเว็บไซต์ทั้งหมด</div>
+      <span class="drawer__badge">32 หน้า · 32 ภาษา</span>
+    </div>
+    <div class="drawer__grid">
+      <div class="drawer__group pastel-0">
+        <div class="drawer__group-title">วิทยุ FM และ AM สดทั่วโลก</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="index.html"><span>หน้าแรก FM Radio</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="fm-radio-online.html"><span>วิทยุ FM ออนไลน์สด</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="am-fm-radio-app.html"><span>แอปวิทยุ AM &amp; FM</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="analog-fm-tuner.html"><span>จูนเนอร์ FM แอนะล็อก</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="fm-radio-without-headphones.html"><span>วิทยุ FM ไม่ต้องใช้หูฟัง</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="local-radio-stations-nearby.html"><span>วิทยุใกล้เคียงและตามเมือง</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="high-bitrate-hifi-radio.html"><span>วิทยุ HiFi บิตเรตสูง</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-1">
+        <div class="drawer__group-title">ซับไตเติลสด AI แบบออฟไลน์</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="english-radio-live-subtitles.html"><span>ซับภาษาอังกฤษสด AI</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="bilingual-radio-translation.html"><span>แปลซับวิทยุสองภาษา</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="learn-english-with-radio.html"><span>ฝึกภาษาอังกฤษจากวิทยุ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="podcast-live-subtitles.html"><span>ซับสดพอดแคสต์ AI</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="offline-ai-speech-privacy.html"><span>AI ออฟไลน์และความเป็นส่วนตัว</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-2">
+        <div class="drawer__group-title">EQ 32 แบนด์ และมาสเตอริง</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="32-band-equalizer-android.html"><span>อีควอไลเซอร์ 32 แบนด์</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="hifi-mastering-console.html"><span>คอนโซลมาสเตอริง HiFi</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="acoustic-presets-profiles.html"><span>12 พรีเซ็ตและโปรไฟล์อุปกรณ์</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="pro-eco-battery-audio.html"><span>โหมด PRO/ECO &amp; ดูแลพลังงาน</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-3">
+        <div class="drawer__group-title">เครื่องเล่น Lossless และพอดแคสต์</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="offline-flac-music-player.html"><span>เครื่องเล่น FLAC ออฟไลน์</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="synced-lrc-lyrics-player.html"><span>เนื้อเพลง LRC ซิงก์เวลา</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="local-playlists-library.html"><span>เพลย์ลิสต์และคลังเพลงในเครื่อง</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="open-rss-podcast-player.html"><span>พอดแคสต์ RSS แบบเปิด</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-4">
+        <div class="drawer__group-title">รถยนต์, Cast และธีมสตูดิโอ</div>
+        <div class="drawer__links">
+          <a class="drawer__link is-current" href="android-auto-car-radio.html"><span>วิทยุรถยนต์ Android Auto</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="dlna-google-cast-radio.html"><span>DLNA &amp; Google Cast</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="sleep-timer-bedtime-radio.html"><span>ตั้งเวลาปิดวิทยุก่อนนอน</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="studio-themes-tablet-mode.html"><span>13 ธีมสตูดิโอและโหมดแท็บเล็ต</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="music-genres-live-channels.html"><span>8 ช่องวิทยุสดคัดสรร</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-5">
+        <div class="drawer__group-title">คู่มือใช้งานและศูนย์ความโปร่งใส</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="user-guide.html"><span>คู่มือใช้งานฉบับสมบูรณ์</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-analog-tuner-search.html"><span>คู่มือ: จูนเนอร์และค้นหา</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-equalizer-mastering.html"><span>คู่มือ: ตั้งค่า EQ 32 แบนด์</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-subtitles-lyrics.html"><span>คู่มือ: ซับสดและเนื้อเพลง LRC</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-cast-android-auto.html"><span>คู่มือ: Cast, รถยนต์ &amp; พลังงาน</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="faq-help-center.html"><span>คำถามที่พบบ่อย &amp; ช่วยเหลือ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="privacy-legal-dmca.html"><span>ความเป็นส่วนตัว, โอเพ่นซอร์ส &amp; DMCA</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<main id="top">
+  <nav class="crumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="crumb-list">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li class="crumb-sep" aria-hidden="true">/</li>
+        <li><span>รถยนต์, Cast และธีมสตูดิโอ</span></li>
+        <li class="crumb-sep" aria-hidden="true">/</li>
+        <li class="crumb-current" aria-current="page">วิทยุรถยนต์ Android Auto</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero__grid">
+        <div>
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>เสาหลักที่ 05 · ประสบการณ์เสียงในรถยนต์</span>
+          </div>
+          <h1 class="hero-h1">สร้างเพื่อทุกเส้นทาง: วิทยุ Android Auto และเสียง HiFi บนหน้าจอรถ</h1>
+          <p class="hero-lead">มือจับพวงมาลัย สายตามองถนน เปิดคลื่น FM/AM โปรดและอัลบั้ม Lossless ในเครื่องได้จากหน้าจอรถโดยตรง พร้อมสั่งงานด้วยเสียงและปุ่มสลับโหมด HiFi กลางคอนโซล</p>
+          <p class="snippet-definition">FM Radio: HiFi Radio AM FM รองรับ Android Auto เพื่อการฟังในรถอย่างปลอดภัย เลือกสถานี AM/FM สดและไฟล์ FLAC ในเครื่องได้จากจอรถ พร้อมค้นหาด้วยเสียง ลดเสียงอัตโนมัติเมื่อระบบนำทางพูด และสวิตช์ HiFi 3 ระดับ (ปิด, PRO, ECO)</p>
+
+          <div class="hero__cta" id="heroCta">
+            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dandroid-auto-car-radio" target="_blank" rel="noopener" class="btn btn--primary">
+              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>ดาวน์โหลดบน Google Play</span>
+            </a>
+            <a href="../open/?to=home&amp;lang=th" class="btn btn--glass">
+              <span>เปิดในแอป</span>
+              <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="user-guide.html" class="btn btn--glass">
+              <span>คู่มือใช้งาน</span>
+            </a>
+          </div>
+
+          <dl class="spec-strip">
+            <div class="spec-card"><dt>AM · FM</dt><dd>วิทยุสดทั่วโลก</dd></div>
+            <div class="spec-card"><dt>32 แบนด์</dt><dd>อีควอไลเซอร์สตูดิโอ</dd></div>
+            <div class="spec-card"><dt>AI · CC</dt><dd>ซับไตเติลออฟไลน์</dd></div>
+            <div class="spec-card"><dt>32</dt><dd>ภาษาและ 13 ธีม</dd></div>
+          </dl>
+        </div>
+
+        <div class="studio-console" id="hifiConsole">
+          <div class="console-head">
+            <div class="console-brand">
+              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>พรีวิวสตูดิโอ Riviera Sky</span>
+            </div>
+            <span class="console-badge">โต้ตอบได้</span>
+          </div>
+
+          <div class="console-tabs" role="tablist">
+            <button type="button" class="console-tab is-active" data-panel="tuner" role="tab" aria-selected="true">จูนเนอร์ FM / AM</button>
+            <button type="button" class="console-tab" data-panel="eq" role="tab" aria-selected="false">EQ 32 แบนด์</button>
+            <button type="button" class="console-tab" data-panel="cc" role="tab" aria-selected="false">ซับอังกฤษ AI</button>
+          </div>
+
+          <div class="console-panel is-active" data-panel="tuner">
+            <div class="tuner-readout">
+              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+              <div class="tuner-meta">
+                <div class="tuner-live">&#9679; STEREO · ออกอากาศสด &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+                <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+              </div>
+            </div>
+            <div class="tuner-band-row">
+              <div class="band-pills">
+                <button type="button" class="band-pill is-active" data-band="FM">FM</button>
+                <button type="button" class="band-pill" data-band="AM">AM</button>
+              </div>
+              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">เลื่อนแป้นหมุนเพื่อสำรวจคลื่นความถี่</span>
+            </div>
+            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
+            <div class="tuner-presets" id="tunerPresets"></div>
+          </div>
+
+          <div class="console-panel" data-panel="eq">
+            <div class="eq-stage" id="eqStage32" aria-label="32-Band Graphic Equalizer Preview"></div>
+            <div class="eq-metrics">
+              <div class="eq-metric"><b id="eqDrOut">+4.2 dB</b><span>ไดนามิกเรนจ์</span></div>
+              <div class="eq-metric"><b id="eqSwOut">124%</b><span>ความกว้างสเตอริโอ</span></div>
+              <div class="eq-metric"><b id="eqModeOut">PRO</b><span>โหมดเสียง</span></div>
+            </div>
+            <div class="tuner-presets">
+              <button type="button" class="chip-btn is-active" data-eq-preset="master">ฟีนิกซ์มาสเตอร์</button>
+              <button type="button" class="chip-btn" data-eq-preset="pop">ป๊อปสตอร์ม</button>
+              <button type="button" class="chip-btn" data-eq-preset="jazz">บลูส์แจ๊ส</button>
+              <button type="button" class="chip-btn" data-eq-preset="tutor">ติวอังกฤษ</button>
+              <button type="button" class="chip-btn" data-eq-preset="bass">ซูเปอร์เบส</button>
+              <button type="button" class="chip-btn" data-eq-preset="sleep">หลับลึก</button>
+            </div>
+          </div>
+
+          <div class="console-panel" data-panel="cc">
+            <div class="cc-box">
+              <div class="cc-en-line"><button type="button" class="cc-word" data-def="Welcome — greeting / warm start">Welcome</button><button type="button" class="cc-word" data-def="to — preposition">to</button><button type="button" class="cc-word is-picked" data-def="global — worldwide, international">global</button><button type="button" class="cc-word" data-def="acoustic — natural sound clarity">acoustic</button><button type="button" class="cc-word" data-def="live — real-time broadcast">live</button><button type="button" class="cc-word" data-def="radio — AM/FM audio broadcast">radio</button><button type="button" class="cc-word" data-def="with — accompanied by">with</button><button type="button" class="cc-word" data-def="crystal — ultra-clear tone">crystal</button><button type="button" class="cc-word" data-def="clarity — crisp, sharp speech">clarity.</button></div>
+              <div class="cc-native-line">คำบรรยายภาษาอังกฤษสดซิงก์บนเครื่องพร้อมตัวเลือกแปลสองภาษาเป็นภาษาไทยและอีก 31 ภาษา</div>
+            </div>
+            <div class="cc-tip-bar">
+              <span id="ccLookupOut">แตะคำภาษาอังกฤษด้านบนเพื่อดูตัวอย่างพจนานุกรมคำศัพท์</span>
+              <span class="console-badge">ประมวลผลบนเครื่อง 100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tinted" id="screenshots">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">ภาพหน้าจอจริงบน ANDROID</div>
+        <h2 class="sec-title">ชมการทำงานจริงของ FM Radio: HiFi Radio AM FM</h2>
+        <p class="sec-lead">เลื่อนดูภาพหน้าจอจริงจาก Android ที่แสดงช่องวิทยุ AM/FM สด อีควอไลเซอร์ 32 แบนด์ ซับอังกฤษ AI ออฟไลน์ การเล่นไฟล์ FLAC และธีมสตูดิโอ 13 แบบ</p>
+      </div>
+      <div class="gp-stage">
+        <button type="button" class="gp-nav gp-nav--prev is-hidden" id="gpPrev" aria-label="Previous">&#8249;</button>
+        <div class="gp-rail" id="gpRail">
+          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — วิทยุ FM/AM ออนไลน์สด, อีควอไลเซอร์ 32 แบนด์ และซับอังกฤษ AI ออฟไลน์"><img src="../assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — วิทยุ FM/AM ออนไลน์สด, อีควอไลเซอร์ 32 แบนด์ และซับอังกฤษ AI ออฟไลน์" alt="FM Radio: HiFi Radio AM FM — วิทยุ FM/AM ออนไลน์สด, อีควอไลเซอร์ 32 แบนด์ และซับอังกฤษ AI ออฟไลน์" width="1024" height="500" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA, Google Cast และ Android Auto — ส่งเสียงขึ้นลำโพงบ้านและฟังสบายขณะขับรถ"><img src="../assets/gallery/th/07_cast_dlna_auto.webp" data-cap="DLNA, Google Cast และ Android Auto — ส่งเสียงขึ้นลำโพงบ้านและฟังสบายขณะขับรถ" alt="DLNA, Google Cast และ Android Auto — ส่งเสียงขึ้นลำโพงบ้านและฟังสบายขณะขับรถ" width="540" height="960" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="วิทยุ AM/FM สด ออนไลน์ทั่วโลก — 8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด"><img src="../assets/gallery/th/01_global_radio_hifi.webp" data-cap="วิทยุ AM/FM สด ออนไลน์ทั่วโลก — 8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด" alt="วิทยุ AM/FM สด ออนไลน์ทั่วโลก — 8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด" width="540" height="960" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="อีควอไลเซอร์ 32 แบนด์ และคอนโซลเสียง — 12 พรีเซ็ตสตูดิโอ ปรับแยกเสียงร้องและดนตรี"><img src="../assets/gallery/th/02_32band_eq_dsp.webp" data-cap="อีควอไลเซอร์ 32 แบนด์ และคอนโซลเสียง — 12 พรีเซ็ตสตูดิโอ ปรับแยกเสียงร้องและดนตรี" alt="อีควอไลเซอร์ 32 แบนด์ และคอนโซลเสียง — 12 พรีเซ็ตสตูดิโอ ปรับแยกเสียงร้องและดนตรี" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="ซับภาษาอังกฤษสด แปลสองภาษาทันที — ประมวลผลบนเครื่อง 100% แตะคำเพื่อแปลได้"><img src="../assets/gallery/th/03_ai_live_subtitles.webp" data-cap="ซับภาษาอังกฤษสด แปลสองภาษาทันที — ประมวลผลบนเครื่อง 100% แตะคำเพื่อแปลได้" alt="ซับภาษาอังกฤษสด แปลสองภาษาทันที — ประมวลผลบนเครื่อง 100% แตะคำเพื่อแปลได้" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="เครื่องเล่น Hi-Res ออฟไลน์คมชัด — รองรับ FLAC, WAV, ALAC, APE และเพลย์ลิสต์"><img src="../assets/gallery/th/04_lossless_local_hub.webp" data-cap="เครื่องเล่น Hi-Res ออฟไลน์คมชัด — รองรับ FLAC, WAV, ALAC, APE และเพลย์ลิสต์" alt="เครื่องเล่น Hi-Res ออฟไลน์คมชัด — รองรับ FLAC, WAV, ALAC, APE และเพลย์ลิสต์" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="เนื้อเพลงซิงก์แม่นยำ แตะข้ามท่อนได้ — นำเข้าไฟล์ .lrc ในเครื่องและปรับเวลา ±0.2 วิ"><img src="../assets/gallery/th/05_synced_lrc_lyrics.webp" data-cap="เนื้อเพลงซิงก์แม่นยำ แตะข้ามท่อนได้ — นำเข้าไฟล์ .lrc ในเครื่องและปรับเวลา ±0.2 วิ" alt="เนื้อเพลงซิงก์แม่นยำ แตะข้ามท่อนได้ — นำเข้าไฟล์ .lrc ในเครื่องและปรับเวลา ±0.2 วิ" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="ค้นหาสถานีวิทยุ ตามเมืองหรือแนวเพลง — ค้นหาทั่วโลกเร็วทันใจทั้งชื่อ แท็ก และพื้นที่"><img src="../assets/gallery/th/06_smart_geo_search.webp" data-cap="ค้นหาสถานีวิทยุ ตามเมืองหรือแนวเพลง — ค้นหาทั่วโลกเร็วทันใจทั้งชื่อ แท็ก และพื้นที่" alt="ค้นหาสถานีวิทยุ ตามเมืองหรือแนวเพลง — ค้นหาทั่วโลกเร็วทันใจทั้งชื่อ แท็ก และพื้นที่" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="13 ธีมสวยประณีต พร้อมตั้งเวลาปิด — รองรับ 32 ภาษา ตั้งปิดอัตโนมัติ 1–720 นาที"><img src="../assets/gallery/th/08_13_studio_themes.webp" data-cap="13 ธีมสวยประณีต พร้อมตั้งเวลาปิด — รองรับ 32 ภาษา ตั้งปิดอัตโนมัติ 1–720 นาที" alt="13 ธีมสวยประณีต พร้อมตั้งเวลาปิด — รองรับ 32 ภาษา ตั้งปิดอัตโนมัติ 1–720 นาที" width="540" height="960" loading="lazy" decoding="async"></button>
+        </div>
+        <button type="button" class="gp-nav gp-nav--next" id="gpNext" aria-label="Next">&#8250;</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">ความสามารถหลัก</div>
+        <h2 class="sec-title">วิทยุรถยนต์ Android Auto</h2>
+      </div>
+      <div class="card-grid card-grid--3">
+        <article class="card pastel-4">
+          <div>
+            <span class="card__tag">HIFI บนจอรถ</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">สวิตช์สลับโหมด HiFi 3 ระดับบนแดชบอร์ด</h3>
+            <p>แตะสลับบนจอรถยนต์ได้โดยตรงระหว่าง HiFi ปิด, HiFi PRO และ HiFi ECO · Matrix โดยไม่ต้องหยิบมือถือขึ้นมาดู</p>
+          </div>
+        </article>
+        <article class="card pastel-5">
+          <div>
+            <span class="card__tag">ปลอดภัยไร้กวนใจ</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">สั่งงานด้วยเสียง &amp; ลดเสียงนำทางอัตโนมัติ</h3>
+            <p>สั่งหาคลื่นวิทยุแบบแฮนด์ฟรี เสียงเพลงหรี่ลงอย่างนุ่มนวลเมื่อแผนที่นำทางแจ้งเตือน และไม่มีโฆษณาเต็มจอมารบกวนขณะขับรถ</p>
+          </div>
+        </article>
+        <article class="card pastel-0">
+          <div>
+            <span class="card__tag">โปรไฟล์รถยนต์</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">แผนผังอะคูสติกรถยนต์เฉพาะตัว</h3>
+            <p>จับคู่กับโปรไฟล์ EQ รถยนต์ที่คุณบันทึกไว้โดยอัตโนมัติ เพื่อชดเชยเสียงลม เสียงยาง และตำแหน่งลำโพงประตูรถ</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section section--tinted" id="comparison">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">ทำไมนักฟังจึงอัปเกรด</div>
+        <h2 class="sec-title">เปรียบเทียบแอปวิทยุทั่วไปกับ FM Radio: HiFi Radio AM FM</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>ฟีเจอร์หลัก</th>
+              <th>แอปวิทยุทั่วไป</th>
+              <th>FM Radio: HiFi Radio AM FM</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>วิทยุ AM/FM ทั่วโลก + แป้นหมุนแอนะล็อก</strong></td><td class="cmp-muted">มีเพียงรายการสถานีพื้นฐาน</td><td class="cmp-yes">8 ช่องคัดสรร + จูนเนอร์แป้นหมุน FM และ National AM</td></tr>
+            <tr><td><strong>ซับภาษาอังกฤษสดและการแปล</strong></td><td class="cmp-muted">ไม่มีฟีเจอร์นี้</td><td class="cmp-yes">ซับ AI ออฟไลน์บนเครื่อง 100% + แปลสองภาษา 32 ภาษา</td></tr>
+            <tr><td><strong>อีควอไลเซอร์ปรับแต่งเสียงละเอียด</strong></td><td class="cmp-muted">ไม่มี หรือมีเพียง 5 แบนด์</td><td class="cmp-yes">EQ กราฟิก 32 แบนด์ + คอนโซลมาสเตอริง Mid/Side + 12 พรีเซ็ต</td></tr>
+            <tr><td><strong>เพลง Lossless ออฟไลน์และเนื้อเพลง</strong></td><td class="cmp-muted">สตรีมวิทยุอย่างเดียว</td><td class="cmp-yes">เล่นไฟล์ FLAC, WAV, ALAC, APE + เนื้อเพลง LRC ซิงก์ 120Hz</td></tr>
+            <tr><td><strong>พอดแคสต์ RSS แบบเปิด</strong></td><td class="cmp-muted">ต้องลงแอปแยกต่างหาก</td><td class="cmp-yes">ศูนย์รวมพอดแคสต์ RSS 14 หมวดหมู่ในตัวพร้อมซับสด</td></tr>
+            <tr><td><strong>ระบบนิเวศห้องนั่งเล่นและรถยนต์</strong></td><td class="cmp-muted">จำกัดหรือไม่รองรับ</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto พร้อม HiFi บนหน้าจอรถ</td></tr>
+            <tr><td><strong>งานออกแบบภาพและภาษา</strong></td><td class="cmp-muted">1–2 ธีม รองรับไม่กี่ภาษา</td><td class="cmp-yes">13 ธีมสตูดิโอโทนมืดและสว่าง + 32 ภาษา (รวม RTL)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="howto">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">เริ่มต้นอย่างรวดเร็ว</div>
+        <h2 class="sec-title">เริ่มฟังเสียงระดับสตูดิโอใน 3 ขั้นตอนง่าย ๆ</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" id="step-1">
+          <div class="step-num">01</div>
+          <h3>เชื่อมมือถือกับ Android Auto</h3>
+          <p>เสียบสาย USB หรือเชื่อมต่อ Android Auto แบบไร้สายเข้ากับหน้าจอเครื่องเสียงรถยนต์ที่รองรับ</p>
+        </div>
+        <div class="step-card" id="step-2">
+          <div class="step-num">02</div>
+          <h3>เลือก FM Radio: HiFi Radio AM FM</h3>
+          <p>เปิดแอปจากเมนูสื่อบนหน้าจอรถเพื่อเลือกสถานีโปรด ใกล้เคียง ช่องทั่วโลก และเพลย์ลิสต์ในเครื่องอย่างปลอดภัย</p>
+        </div>
+        <div class="step-card" id="step-3">
+          <div class="step-num">03</div>
+          <h3>ปรับ HiFi บนจอรถและเปิดดูแลพลังงาน</h3>
+          <p>แตะปุ่ม HiFi บนหน้าจอรถเพื่อเลือก PRO หรือ ECO และตั้งค่าแบตเตอรี่เป็น ไม่จำกัด ในศูนย์ควบคุมเพื่อไม่ให้เสียงหลุดตอนดับจอ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tinted" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">คำถามที่พบบ่อย</div>
+        <h2 class="sec-title">คำตอบสำหรับผู้ฟัง</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary><span>ขณะขับรถบน Android Auto จะมีโฆษณาเต็มจอเด้งมาขัดจังหวะไหม?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">ไม่มีครับ ระบบตรวจจับโหมดรถยนต์จะปิดกั้นโฆษณาเต็มจอขณะเชื่อมต่อ Android Auto อย่างเคร่งครัด เพื่อให้การขับขี่มีสมาธิและต่อเนื่อง</div>
+        </details>
+        <details class="faq-item">
+          <summary><span>เปิดเล่นอัลบั้ม FLAC ออฟไลน์ในเครื่องบน Android Auto ได้ไหม?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">ได้ครับ เพลง Lossless และเพลย์ลิสต์ส่วนตัวในเครื่องจะปรากฏในเมนูสื่อของ Android Auto อย่างเป็นระเบียบ</div>
+        </details>
+        <details class="faq-item">
+          <summary><span>Android Auto เป็นเครื่องหมายการค้าของ Google หรือไม่?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">ใช่ครับ Android Auto เป็นเครื่องหมายการค้าของ Google LLC โดย FM Radio: HiFi Radio AM FM เป็นแอปพลิเคชันสื่ออิสระที่รองรับการใช้งานร่วมกัน</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="related">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">สำรวจต่อ</div>
+        <h2 class="sec-title">ฟีเจอร์และคู่มือที่เกี่ยวข้อง</h2>
+      </div>
+      <div class="card-grid card-grid--3">
+        <a href="dlna-google-cast-radio.html" class="card pastel-2">
+          <div>
+            <span class="card__tag">รถยนต์, Cast และธีมสตูดิโอ</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">DLNA &amp; Google Cast</h3>
+            <p>ส่งเสียงวิทยุ AM/FM สดและอัลบั้ม FLAC ออฟไลน์ไปยังสมาร์ททีวี เครื่องรับ AV และลำโพง Chromecast ผ่าน DLNA/UPnP และ Google Cast พร้อมคุมเสียงด้วยปุ่มข้างเครื่อง</p>
+          </div>
+          <div class="card__foot"><span>อ่านคู่มือเพิ่มเติม</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="pro-eco-battery-audio.html" class="card pastel-3">
+          <div>
+            <span class="card__tag">EQ 32 แบนด์ และมาสเตอริง</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">โหมด PRO/ECO &amp; ดูแลพลังงาน</h3>
+            <p>ฟังวิทยุ FM สดและเพลง Lossless ต่อเนื่องแม้ปิดหน้าจอบน Android สลับโหมดเสียง PRO หรือ ECO และตั้งค่าประหยัดแบตพื้นหลังให้เสถียรในสองแตะ</p>
+          </div>
+          <div class="card__foot"><span>อ่านคู่มือเพิ่มเติม</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="acoustic-presets-profiles.html" class="card pastel-4">
+          <div>
+            <span class="card__tag">EQ 32 แบนด์ และมาสเตอริง</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">12 พรีเซ็ตและโปรไฟล์อุปกรณ์</h3>
+            <p>สลับ 12 พรีเซ็ตเสียงอะคูสติกได้ในแตะเดียว พร้อมแผนผังอะคูสติกฮาร์ดแวร์แยกอัตโนมัติสำหรับลำโพงมือถือ หูฟัง และเครื่องเสียงรถยนต์บน Android</p>
+          </div>
+          <div class="card__foot"><span>อ่านคู่มือเพิ่มเติม</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="am-fm-radio-app.html" class="card pastel-5">
+          <div>
+            <span class="card__tag">วิทยุ FM และ AM สดทั่วโลก</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">แอปวิทยุ AM &amp; FM</h3>
+            <p>ฟังวิทยุสด AM และ FM บน Android พร้อมโหมด National AM แยกตามประเทศ พรีเซ็ต EQ เน้นเสียงพูดคมชัด สำหรับรายการข่าว ทอล์กโชว์ กีฬา และเพลง</p>
+          </div>
+          <div class="card__foot"><span>อ่านคู่มือเพิ่มเติม</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="offline-flac-music-player.html" class="card pastel-0">
+          <div>
+            <span class="card__tag">เครื่องเล่น Lossless และพอดแคสต์</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">เครื่องเล่น FLAC ออฟไลน์</h3>
+            <p>เล่นไฟล์เพลง FLAC, WAV, ALAC, APE, M4A, OGG และ MP3 แบบออฟไลน์ 100% บน Android นำเข้าโฟลเดอร์ปลอดภัย ปรับ EQ 32 แบนด์ ซิงก์เนื้อเพลง LRC และ Cast ไร้สาย</p>
+          </div>
+          <div class="card__foot"><span>อ่านคู่มือเพิ่มเติม</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="guide-cast-android-auto.html" class="card pastel-1">
+          <div>
+            <span class="card__tag">คู่มือใช้งานและศูนย์ความโปร่งใส</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">คู่มือ: Cast, รถยนต์ &amp; พลังงาน</h3>
+            <p>คู่มือตั้งค่า Cast วิทยุ FM และไฟล์ FLAC ขึ้นสมาร์ททีวีและลำโพง เชื่อมต่อ Android Auto และตั้งค่าแบตเตอรี่ Android ไม่ให้หยุดเสียงเมื่อปิดหน้าจอ</p>
+          </div>
+          <div class="card__foot"><span>อ่านคู่มือเพิ่มเติม</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+      </div>
+
+      <div class="callout-legal" style="margin-top:28px">
+        <strong>ข้อกำหนดและคำชี้แจงทางกฎหมาย:</strong> การฟังสถานีวิทยุ AM/FM ออนไลน์สดและพอดแคสต์ RSS แบบเปิดต้องเชื่อมต่อ Wi-Fi หรืออินเทอร์เน็ตมือถือ (ไม่ต้องใช้ชิป FM ในตัวหรือสายหูฟังเป็นเสาอากาศ) ส่วนไฟล์เพลงที่นำเข้าจากเครื่องและชุดโมเดลซับไตเติลที่ดาวน์โหลดไว้จะทำงานแบบออฟไลน์ 100% บนอุปกรณ์ แอปมีโฆษณาพร้อมแพ็กเกจ VIP เสริมเพื่อปิดโฆษณาและปลดล็อกซับไตเติลสดต่อเนื่องไม่จำกัด ทำหน้าที่เป็นเครื่องเล่นอิสระและไดเรกทอรีเทคนิคเท่านั้น เราไม่ได้โฮสต์ จัดเก็บ หรือออกอากาศซ้ำสตรีมของบุคคลที่สาม ติดต่อเรื่อง DMCA และลิขสิทธิ์ได้ที่ phoenixglobalstudios@gmail.com
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cta">
+      <div>
+        <h2>เปิดรับฟังวิทยุ AM/FM ทั่วโลกด้วยความคมชัดระดับสตูดิโอ</h2>
+        <p>ติดตั้ง FM Radio: HiFi Radio AM FM บน Android 8.0+ เพื่อฟังวิทยุสดทั่วโลก ปรับ EQ 32 แบนด์ เล่นไฟล์ FLAC ออฟไลน์ และเปิดซับอังกฤษสองภาษาบนเครื่อง</p>
+      </div>
+      <div class="footer-cta__btns">
+        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dandroid-auto-car-radio" target="_blank" rel="noopener" class="btn btn--white">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span>ดาวน์โหลดบน Google Play</span>
+        </a>
+        <a href="../open/?to=home&amp;lang=th" class="btn btn--outline-white">
+          <span>เปิดในแอป</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:10px">
+          <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+          <span class="brand__text">
+            <span class="brand__name">FM Radio: HiFi Radio AM FM</span>
+            <span class="brand__sub">Phoenix Global Studios</span>
+          </span>
+        </a>
+        <p style="font-size:0.88rem;color:var(--fg-3);max-width:34ch">วิทยุ AM/FM ออนไลน์ทั่วโลก อีควอไลเซอร์สตูดิโอ 32 แบนด์ เครื่องเล่นเพลง Lossless ออฟไลน์ พอดแคสต์ RSS แบบเปิด และซับอังกฤษ AI สดบนเครื่องสำหรับ Android</p>
+      </div>
+      <div class="footer-col">
+        <h4>วิทยุ FM และ AM</h4>
+        <ul>
+          <li><a href="fm-radio-online.html">วิทยุ FM ออนไลน์สด</a></li>
+          <li><a href="am-fm-radio-app.html">แอปวิทยุ AM &amp; FM</a></li>
+          <li><a href="analog-fm-tuner.html">จูนเนอร์ FM แอนะล็อก</a></li>
+          <li><a href="fm-radio-without-headphones.html">วิทยุ FM ไม่ต้องใช้หูฟัง</a></li>
+          <li><a href="local-radio-stations-nearby.html">วิทยุใกล้เคียงและตามเมือง</a></li>
+          <li><a href="high-bitrate-hifi-radio.html">วิทยุ HiFi บิตเรตสูง</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>ซับ AI และ HiFi EQ</h4>
+        <ul>
+          <li><a href="english-radio-live-subtitles.html">ซับภาษาอังกฤษสด AI</a></li>
+          <li><a href="bilingual-radio-translation.html">แปลซับวิทยุสองภาษา</a></li>
+          <li><a href="learn-english-with-radio.html">ฝึกภาษาอังกฤษจากวิทยุ</a></li>
+          <li><a href="32-band-equalizer-android.html">อีควอไลเซอร์ 32 แบนด์</a></li>
+          <li><a href="offline-flac-music-player.html">เครื่องเล่น FLAC ออฟไลน์</a></li>
+          <li><a href="synced-lrc-lyrics-player.html">เนื้อเพลง LRC ซิงก์เวลา</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>ระบบเชื่อมต่อและคู่มือ</h4>
+        <ul>
+          <li><a href="open-rss-podcast-player.html">พอดแคสต์ RSS แบบเปิด</a></li>
+          <li><a href="android-auto-car-radio.html">วิทยุรถยนต์ Android Auto</a></li>
+          <li><a href="dlna-google-cast-radio.html">DLNA &amp; Google Cast</a></li>
+          <li><a href="user-guide.html">คู่มือใช้งานฉบับสมบูรณ์</a></li>
+          <li><a href="faq-help-center.html">คำถามที่พบบ่อย &amp; ช่วยเหลือ</a></li>
+          <li><a href="privacy-legal-dmca.html">ความเป็นส่วนตัว, โอเพ่นซอร์ส &amp; DMCA</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <a class="studio-promo" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener">
+      <svg width="42" height="42" aria-hidden="true" style="flex:none"><use href="#sc-mini"/></svg>
+      <span class="studio-promo__meta">
+        <span class="studio-promo__eyebrow">แอปคุณภาพอื่นจาก PHOENIX GLOBAL STUDIOS</span>
+        <span class="studio-promo__title">Code Editor: SuperCode IDE</span>
+        <span class="studio-promo__sub">IDE มือถือออฟไลน์สำหรับ Python, C17, C++20, Java 17, Web/PHP และ SQL บน Android</span>
+      </span>
+      <span class="btn btn--glass btn--sm">ดาวน์โหลดบน Google Play</span>
+    </a>
+
+    <div class="footer-legal">
+      <div>© 2026 Phoenix Global Studios สงวนลิขสิทธิ์ทั้งหมด &middot; <span class="mono">com.hifiradio.fmradio</span> &middot; <a href="mailto:phoenixglobalstudios@gmail.com">phoenixglobalstudios@gmail.com</a></div>
+      <div>Android Auto &amp; Google Cast are trademarks of Google LLC. DLNA is a trademark of the Digital Living Network Alliance.</div>
+    </div>
+  </div>
+</footer>
+
+<aside class="mobile-dock" id="mobileDock" aria-label="Quick App Actions">
+  <span class="brand__icon" style="width:36px;height:36px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+  <div class="mobile-dock__info">
+    <div class="mobile-dock__title">FM Radio: HiFi Radio</div>
+    <div class="mobile-dock__sub">AM/FM · EQ 32 แบนด์ · ซับ AI</div>
+  </div>
+  <div class="mobile-dock__actions">
+    <a href="../open/?to=home&amp;lang=th" class="btn btn--glass btn--sm">คู่มือใช้งาน</a>
+    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dandroid-auto-car-radio" target="_blank" rel="noopener" class="btn btn--primary btn--sm">ติดตั้ง</a>
+  </div>
+</aside>
+
+<div class="lb-modal" id="lbModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="lb-top">
+    <div class="lb-meta">
+      <span class="lb-counter" id="lbCounter">1 / 9</span>
+      <span class="lb-title" id="lbTitle"></span>
+    </div>
+    <button type="button" class="lb-close" id="lbClose" aria-label="ปิด">&times;</button>
+  </div>
+  <div class="lb-stage">
+    <button type="button" class="lb-arrow lb-arrow--prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <img class="lb-img" id="lbImg" src="" alt="FM Radio: HiFi Radio AM FM">
+    <button type="button" class="lb-arrow lb-arrow--next" id="lbNext" aria-label="Next">&#8250;</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="langModalHeading">
+  <div class="lang-modal">
+    <div class="lang-modal__head">
+      <h3 id="langModalHeading">เลือกภาษา <span class="drawer__badge">32</span></h3>
+      <button type="button" class="menu-btn" id="langModalClose" aria-label="ปิด">&times;</button>
+    </div>
+    <div class="lang-grid">
+        <a class="lang-opt" href="../android-auto-car-radio.html" hreflang="en"><span>English</span><span class="lang-opt__code">EN</span></a>
+        <a class="lang-opt" href="../zh/android-auto-car-radio.html" hreflang="zh-Hans"><span>简体中文</span><span class="lang-opt__code">简中</span></a>
+        <a class="lang-opt" href="../zh-tw/android-auto-car-radio.html" hreflang="zh-Hant"><span>繁體中文</span><span class="lang-opt__code">繁中</span></a>
+        <a class="lang-opt" href="../hi/android-auto-car-radio.html" hreflang="hi"><span>हिन्दी</span><span class="lang-opt__code">HI</span></a>
+        <a class="lang-opt" href="../id/android-auto-car-radio.html" hreflang="id"><span>Bahasa Indonesia</span><span class="lang-opt__code">ID</span></a>
+        <a class="lang-opt" href="../es/android-auto-car-radio.html" hreflang="es"><span>Español</span><span class="lang-opt__code">ES</span></a>
+        <a class="lang-opt" href="../pt/android-auto-car-radio.html" hreflang="pt-BR"><span>Português (Brasil)</span><span class="lang-opt__code">PT</span></a>
+        <a class="lang-opt" href="../de/android-auto-car-radio.html" hreflang="de"><span>Deutsch</span><span class="lang-opt__code">DE</span></a>
+        <a class="lang-opt" href="../fr/android-auto-car-radio.html" hreflang="fr"><span>Français</span><span class="lang-opt__code">FR</span></a>
+        <a class="lang-opt" href="../ja/android-auto-car-radio.html" hreflang="ja"><span>日本語</span><span class="lang-opt__code">日本語</span></a>
+        <a class="lang-opt" href="../ko/android-auto-car-radio.html" hreflang="ko"><span>한국어</span><span class="lang-opt__code">한국어</span></a>
+        <a class="lang-opt" href="../ru/android-auto-car-radio.html" hreflang="ru"><span>Русский</span><span class="lang-opt__code">RU</span></a>
+        <a class="lang-opt" href="../ar/android-auto-car-radio.html" hreflang="ar"><span>العربية</span><span class="lang-opt__code">AR</span></a>
+        <a class="lang-opt" href="../vi/android-auto-car-radio.html" hreflang="vi"><span>Tiếng Việt</span><span class="lang-opt__code">VI</span></a>
+        <a class="lang-opt" href="../tr/android-auto-car-radio.html" hreflang="tr"><span>Türkçe</span><span class="lang-opt__code">TR</span></a>
+        <a class="lang-opt" href="../bn/android-auto-car-radio.html" hreflang="bn"><span>বাংলা</span><span class="lang-opt__code">BN</span></a>
+        <a class="lang-opt" href="../ur/android-auto-car-radio.html" hreflang="ur"><span>اردو</span><span class="lang-opt__code">UR</span></a>
+        <a class="lang-opt" href="../fa/android-auto-car-radio.html" hreflang="fa"><span>فارسی</span><span class="lang-opt__code">FA</span></a>
+        <a class="lang-opt" href="../mr/android-auto-car-radio.html" hreflang="mr"><span>मराठी</span><span class="lang-opt__code">MR</span></a>
+        <a class="lang-opt" href="../te/android-auto-car-radio.html" hreflang="te"><span>తెలుగు</span><span class="lang-opt__code">TE</span></a>
+        <a class="lang-opt" href="../ta/android-auto-car-radio.html" hreflang="ta"><span>தமிழ்</span><span class="lang-opt__code">TA</span></a>
+        <a class="lang-opt" href="../gu/android-auto-car-radio.html" hreflang="gu"><span>ગુજરાતી</span><span class="lang-opt__code">GU</span></a>
+        <a class="lang-opt" href="../kn/android-auto-car-radio.html" hreflang="kn"><span>ಕನ್ನಡ</span><span class="lang-opt__code">KN</span></a>
+        <a class="lang-opt" href="../pa/android-auto-car-radio.html" hreflang="pa"><span>ਪੰਜਾਬੀ</span><span class="lang-opt__code">PA</span></a>
+        <a class="lang-opt active" href="android-auto-car-radio.html" hreflang="th"><span>ไทย</span><span class="lang-opt__code">ไทย</span></a>
+        <a class="lang-opt" href="../ms/android-auto-car-radio.html" hreflang="ms"><span>Bahasa Melayu</span><span class="lang-opt__code">MS</span></a>
+        <a class="lang-opt" href="../fil/android-auto-car-radio.html" hreflang="fil"><span>Filipino</span><span class="lang-opt__code">FIL</span></a>
+        <a class="lang-opt" href="../it/android-auto-car-radio.html" hreflang="it"><span>Italiano</span><span class="lang-opt__code">IT</span></a>
+        <a class="lang-opt" href="../pl/android-auto-car-radio.html" hreflang="pl"><span>Polski</span><span class="lang-opt__code">PL</span></a>
+        <a class="lang-opt" href="../uk/android-auto-car-radio.html" hreflang="uk"><span>Українська</span><span class="lang-opt__code">UK</span></a>
+        <a class="lang-opt" href="../nl/android-auto-car-radio.html" hreflang="nl"><span>Nederlands</span><span class="lang-opt__code">NL</span></a>
+        <a class="lang-opt" href="../sw/android-auto-car-radio.html" hreflang="sw"><span>Kiswahili</span><span class="lang-opt__code">SW</span></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="../assets/app.js"></script>
+</body>
+</html>

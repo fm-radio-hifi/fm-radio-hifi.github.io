@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hifiradio.fmradio",
+      "sha256_cert_fingerprints": [
+        "C8:FC:E0:DF:29:34:1F:53:7E:6A:6F:A4:1D:94:1D:DF:71:5F:5E:B5:D5:3C:A2:EC:44:C1:90:7C:64:C7:BC:9F"
+      ]
+    }
+  }
+]

@@ -1,0 +1,28 @@
+# FM Radio: HiFi Radio AM FM Official Website — Search & AI Crawler Directives
+User-agent: Googlebot
+Allow: /
+Allow: /.well-known/
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: *
+Allow: /
+Allow: /.well-known/
+
+Sitemap: https://fm-radio-hifi.github.io/sitemap.xml

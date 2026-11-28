@@ -1,0 +1,338 @@
+/* FM Radio: HiFi Radio AM FM — Interactive Sky Aurora Studio, Gallery Lightbox & Navigation */
+(function () {
+  var FM_PRESETS = [
+    { freq: 98.5, label: 'Skyline Acoustic FM', kbps: '320 kbps' },
+    { freq: 101.7, label: 'Metro Jazz Lounge', kbps: '256 kbps' },
+    { freq: 89.9, label: 'World News Live', kbps: '192 kbps' },
+    { freq: 104.3, label: 'Pacific Pop Hits', kbps: '320 kbps' },
+    { freq: 93.1, label: 'Classical HiFi Hall', kbps: '320 kbps' }
+  ];
+  var AM_PRESETS = [
+    { freq: 710, label: 'National News AM', kbps: '128 kbps' },
+    { freq: 880, label: 'Morning Talk AM', kbps: '128 kbps' },
+    { freq: 1010, label: 'Sports & Traffic AM', kbps: '128 kbps' },
+    { freq: 1130, label: 'Global Finance AM', kbps: '160 kbps' }
+  ];
+
+  var EQ_PRESETS = {
+    master: { dr: '+4.2 dB', sw: '124%', mode: 'PRO', bars: [52,58,64,68,66,60,55,50,48,47,48,50,53,56,60,64,66,64,60,56,54,56,60,65,70,74,76,74,70,66,62,58] },
+    pop:    { dr: '+3.8 dB', sw: '118%', mode: 'PRO', bars: [66,72,76,72,64,54,48,46,48,52,56,60,62,60,56,52,50,52,56,62,68,72,74,72,68,64,60,58,56,54,52,50] },
+    jazz:   { dr: '+4.8 dB', sw: '132%', mode: 'PRO', bars: [46,50,56,62,64,62,58,56,58,62,66,68,66,62,58,56,58,62,66,68,66,62,58,56,58,62,64,62,58,54,50,48] },
+    tutor:  { dr: '+2.4 dB', sw: '100%', mode: 'PRO', bars: [24,26,28,32,36,42,50,60,72,80,86,88,88,86,82,78,74,70,66,60,54,48,44,40,38,36,34,32,30,28,26,24] },
+    bass:   { dr: '+5.4 dB', sw: '120%', mode: 'PRO', bars: [92,90,88,84,78,70,60,52,46,44,44,46,48,50,52,54,54,52,50,50,52,54,58,62,64,62,58,54,50,46,44,42] },
+    sleep:  { dr: '+1.2 dB', sw: '108%', mode: 'ECO', bars: [42,46,48,48,46,44,42,40,38,36,36,36,38,40,40,38,36,34,32,30,28,26,24,22,20,20,18,18,18,16,16,16] }
+  };
+
+  function initConsole() {
+    var root = document.getElementById('hifiConsole');
+    if (!root) { return; }
+
+    var tabs = root.querySelectorAll('.console-tab');
+    var panels = root.querySelectorAll('.console-panel');
+    tabs.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var key = btn.getAttribute('data-panel');
+        tabs.forEach(function (b) {
+          var active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('is-active', p.getAttribute('data-panel') === key);
+        });
+      });
+    });
+
+    // Analog FM / AM Tuner interactive controls
+    var band = 'FM';
+    var slider = document.getElementById('tunerSlider');
+    var freqOut = document.getElementById('tunerFreqOut');
+    var unitOut = document.getElementById('tunerUnitOut');
+    var stOut = document.getElementById('tunerStationOut');
+    var kbpsOut = document.getElementById('tunerKbpsOut');
+    var scaleBox = document.getElementById('tunerScale');
+    var presetBox = document.getElementById('tunerPresets');
+    var bandBtns = root.querySelectorAll('.band-pill');
+
+    function updateTunerDisplay(val) {
+      var num = parseFloat(val);
+      if (band === 'FM') {
+        if (freqOut) { freqOut.textContent = num.toFixed(1); }
+        if (unitOut) { unitOut.textContent = 'MHz'; }
+        var nearest = FM_PRESETS.reduce(function (a, b) {
+          return Math.abs(b.freq - num) < Math.abs(a.freq - num) ? b : a;
+        });
+        if (stOut) { stOut.textContent = nearest.label; }
+        if (kbpsOut) { kbpsOut.textContent = nearest.kbps; }
+      } else {
+        var amVal = Math.round(num);
+        if (freqOut) { freqOut.textContent = String(amVal); }
+        if (unitOut) { unitOut.textContent = 'kHz'; }
+        var nearestAm = AM_PRESETS.reduce(function (a, b) {
+          return Math.abs(b.freq - amVal) < Math.abs(a.freq - amVal) ? b : a;
+        });
+        if (stOut) { stOut.textContent = nearestAm.label; }
+        if (kbpsOut) { kbpsOut.textContent = nearestAm.kbps; }
+      }
+    }
+
+    function renderPresets() {
+      if (!presetBox || !slider) { return; }
+      var list = band === 'FM' ? FM_PRESETS : AM_PRESETS;
+      presetBox.innerHTML = '';
+      list.forEach(function (item, idx) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip-btn' + (idx === 0 ? ' is-active' : '');
+        b.textContent = band === 'FM' ? (item.freq.toFixed(1) + ' FM') : (item.freq + ' AM');
+        b.addEventListener('click', function () {
+          slider.value = String(item.freq);
+          updateTunerDisplay(item.freq);
+          presetBox.querySelectorAll('.chip-btn').forEach(function (x) { x.classList.remove('is-active'); });
+          b.classList.add('is-active');
+        });
+        presetBox.appendChild(b);
+      });
+      if (scaleBox) {
+        scaleBox.innerHTML = band === 'FM'
+          ? '<span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span>'
+          : '<span>530</span><span>750</span><span>980</span><span>1200</span><span>1450</span><span>1710</span>';
+      }
+    }
+
+    bandBtns.forEach(function (bb) {
+      bb.addEventListener('click', function () {
+        band = bb.getAttribute('data-band') || 'FM';
+        bandBtns.forEach(function (x) { x.classList.toggle('is-active', x === bb); });
+        if (slider) {
+          if (band === 'FM') {
+            slider.min = '87.5'; slider.max = '108.0'; slider.step = '0.1'; slider.value = '98.5';
+          } else {
+            slider.min = '530'; slider.max = '1710'; slider.step = '10'; slider.value = '710';
+          }
+          renderPresets();
+          updateTunerDisplay(slider.value);
+        }
+      });
+    });
+
+    if (slider) {
+      slider.addEventListener('input', function () { updateTunerDisplay(slider.value); });
+      renderPresets();
+      updateTunerDisplay(slider.value);
+    }
+
+    // 32-Band Graphic EQ Interactive Stage
+    var eqStage = document.getElementById('eqStage32');
+    var eqDr = document.getElementById('eqDrOut');
+    var eqSw = document.getElementById('eqSwOut');
+    var eqMode = document.getElementById('eqModeOut');
+    if (eqStage) {
+      eqStage.innerHTML = '';
+      var bars = [];
+      for (var i = 0; i < 32; i++) {
+        var bar = document.createElement('span');
+        bar.className = 'eq-bar';
+        bar.style.height = '50%';
+        eqStage.appendChild(bar);
+        bars.push(bar);
+      }
+      function applyEqPreset(key) {
+        var cfg = EQ_PRESETS[key] || EQ_PRESETS.master;
+        bars.forEach(function (bar, idx) {
+          bar.style.height = (cfg.bars[idx] || 50) + '%';
+        });
+        if (eqDr) { eqDr.textContent = cfg.dr; }
+        if (eqSw) { eqSw.textContent = cfg.sw; }
+        if (eqMode) { eqMode.textContent = cfg.mode; }
+      }
+      root.querySelectorAll('[data-eq-preset]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          root.querySelectorAll('[data-eq-preset]').forEach(function (x) { x.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          applyEqPreset(btn.getAttribute('data-eq-preset'));
+        });
+      });
+      applyEqPreset('master');
+    }
+
+    // Offline AI Subtitles Tap-to-Look-Up Interactive Demo
+    var ccWords = root.querySelectorAll('.cc-word');
+    var ccLookup = document.getElementById('ccLookupOut');
+    ccWords.forEach(function (w) {
+      w.addEventListener('click', function () {
+        ccWords.forEach(function (x) { x.classList.remove('is-picked'); });
+        w.classList.add('is-picked');
+        if (ccLookup) {
+          ccLookup.textContent = w.getAttribute('data-def') || w.textContent;
+        }
+      });
+    });
+  }
+
+  function initGallery() {
+    var rail = document.getElementById('gpRail');
+    var prev = document.getElementById('gpPrev');
+    var next = document.getElementById('gpNext');
+    var modal = document.getElementById('lbModal');
+    var lbImg = document.getElementById('lbImg');
+    var lbTitle = document.getElementById('lbTitle');
+    var lbCounter = document.getElementById('lbCounter');
+    var lbClose = document.getElementById('lbClose');
+    var lbPrev = document.getElementById('lbPrev');
+    var lbNext = document.getElementById('lbNext');
+    if (!rail || !modal) { return; }
+
+    function items() { return Array.prototype.slice.call(rail.querySelectorAll('.gp-item')); }
+    function syncArrows() {
+      if (!prev || !next) { return; }
+      var maxScroll = Math.max(0, rail.scrollWidth - rail.clientWidth);
+      var pos = Math.abs(rail.scrollLeft);
+      prev.classList.toggle('is-hidden', pos <= 8);
+      next.classList.toggle('is-hidden', pos >= maxScroll - 8);
+    }
+    var dirMult = document.documentElement.getAttribute('dir') === 'rtl' ? -1 : 1;
+    if (prev) { prev.addEventListener('click', function () { rail.scrollBy({ left: -dirMult * Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
+    if (next) { next.addEventListener('click', function () { rail.scrollBy({ left: dirMult * Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
+    rail.addEventListener('scroll', syncArrows, { passive: true });
+    window.addEventListener('resize', syncArrows, { passive: true });
+    syncArrows();
+
+    var cur = 0;
+    function show(idx) {
+      var list = items();
+      if (!list.length) { return; }
+      cur = (idx + list.length) % list.length;
+      var img = list[cur].querySelector('img');
+      if (img && lbImg) {
+        lbImg.src = img.getAttribute('src') || img.src;
+        lbImg.alt = img.alt || '';
+        if (lbTitle) { lbTitle.textContent = img.getAttribute('data-cap') || img.alt || ''; }
+      }
+      if (lbCounter) { lbCounter.textContent = (cur + 1) + ' / ' + list.length; }
+    }
+    function open(idx) {
+      show(idx);
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.documentElement.style.overflow = 'hidden';
+    }
+    function close() {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.documentElement.style.overflow = '';
+    }
+
+    rail.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('.gp-item') : null;
+      if (!btn) { return; }
+      var idx = items().indexOf(btn);
+      if (idx >= 0) { open(idx); }
+    });
+    if (lbClose) { lbClose.addEventListener('click', close); }
+    if (lbPrev) { lbPrev.addEventListener('click', function (e) { e.stopPropagation(); show(cur - 1); }); }
+    if (lbNext) { lbNext.addEventListener('click', function (e) { e.stopPropagation(); show(cur + 1); }); }
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal || e.target.classList.contains('lb-stage')) { close(); }
+    });
+    window.addEventListener('keydown', function (e) {
+      if (!modal.classList.contains('is-open')) { return; }
+      if (e.key === 'Escape') { close(); }
+      else if (e.key === 'ArrowLeft') { show(cur - 1); }
+      else if (e.key === 'ArrowRight') { show(cur + 1); }
+    });
+
+    var sx = 0, sy = 0;
+    modal.addEventListener('touchstart', function (e) {
+      if (e.touches && e.touches.length === 1) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }
+    }, { passive: true });
+    modal.addEventListener('touchend', function (e) {
+      if (!e.changedTouches || !e.changedTouches.length) { return; }
+      var dx = e.changedTouches[0].clientX - sx;
+      var dy = e.changedTouches[0].clientY - sy;
+      if (Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy)) { show(dx < 0 ? cur + 1 : cur - 1); }
+      else if (dy > 76 && Math.abs(dy) > Math.abs(dx)) { close(); }
+    }, { passive: true });
+  }
+
+  function initNavigation() {
+    var menuBtn = document.getElementById('menuBtn');
+    var drawer = document.getElementById('siteDrawer');
+    var dock = document.getElementById('mobileDock');
+    var heroCta = document.getElementById('heroCta');
+    var footer = document.getElementById('siteFooter');
+    var langModal = document.getElementById('langModal');
+    var langBtn = document.getElementById('langModalBtn');
+    var langClose = document.getElementById('langModalClose');
+
+    function syncDock() {
+      if (!dock) { return; }
+      var drawerOpen = drawer && !drawer.hasAttribute('hidden');
+      var modalOpen = langModal && langModal.classList.contains('show');
+      var vh = window.innerHeight || 800;
+      var heroVisible = false;
+      if (heroCta) {
+        var hr = heroCta.getBoundingClientRect();
+        heroVisible = hr.bottom > 0 && hr.top < vh;
+      }
+      var footerVisible = false;
+      if (footer) {
+        var fr = footer.getBoundingClientRect();
+        footerVisible = fr.top < vh + 24;
+      }
+      dock.classList.toggle('is-visible', !drawerOpen && !modalOpen && !heroVisible && !footerVisible);
+    }
+
+    function setDrawer(open) {
+      if (!menuBtn || !drawer) { return; }
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) { drawer.removeAttribute('hidden'); }
+      else { drawer.setAttribute('hidden', ''); }
+      syncDock();
+    }
+
+    if (menuBtn && drawer) {
+      menuBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        setDrawer(menuBtn.getAttribute('aria-expanded') !== 'true');
+      });
+      drawer.addEventListener('click', function (e) {
+        if (e.target && e.target.closest('a')) { setDrawer(false); }
+      });
+    }
+
+    function setLangModal(open) {
+      if (!langModal) { return; }
+      langModal.classList.toggle('show', open);
+      langModal.setAttribute('aria-hidden', open ? 'false' : 'true');
+      syncDock();
+    }
+
+    if (langBtn) { langBtn.addEventListener('click', function () { setLangModal(true); }); }
+    if (langClose) { langClose.addEventListener('click', function () { setLangModal(false); }); }
+    if (langModal) {
+      langModal.addEventListener('click', function (e) {
+        if (e.target === langModal) { setLangModal(false); }
+      });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        setDrawer(false);
+        setLangModal(false);
+      }
+    });
+
+    if (dock) {
+      window.addEventListener('scroll', syncDock, { passive: true });
+      window.addEventListener('resize', syncDock, { passive: true });
+      syncDock();
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    initConsole();
+    initGallery();
+    initNavigation();
+  });
+})();

@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="ta" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#E8F3FF">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <title>32-பேண்ட் ஈக்வலைசர் &amp; மாஸ்டரிங் கன்சோலை எப்படி அமைப்பது | HiFi Radio</title>
+  <meta name="description" content="32-பேண்ட் EQ கொண்டு பாஸ், குரல் மற்றும் தெளிவைச் செதுக்குதல், போன்/ஹெட்ஃபோன்/கார் வரைபடங்கள் அமைத்தல், 3 தனிப்பயன் பிரிசெட் சேமிப்பு மற்றும் PRO vs ECO தேர்வுக்கான வழிகாட்டி.">
+  <meta name="keywords" content="32 பேண்ட் ஈக்வலைசர் அமைப்பு, Android EQ வழிகாட்டி, குரல் தெளிவு EQ, தனிப்பயன் EQ பிரிசெட் சேமிப்பு, HiFi மாஸ்டரிங் பயிற்சி">
+  <meta name="author" content="Phoenix Global Studios">
+  <meta name="google-play-app" content="app-id=com.hifiradio.fmradio">
+
+  <link rel="canonical" href="https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://fm-radio-hifi.github.io/zh-tw/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="hi" href="https://fm-radio-hifi.github.io/hi/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="id" href="https://fm-radio-hifi.github.io/id/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="es" href="https://fm-radio-hifi.github.io/es/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://fm-radio-hifi.github.io/pt/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="de" href="https://fm-radio-hifi.github.io/de/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="fr" href="https://fm-radio-hifi.github.io/fr/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="ja" href="https://fm-radio-hifi.github.io/ja/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="ko" href="https://fm-radio-hifi.github.io/ko/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="ru" href="https://fm-radio-hifi.github.io/ru/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="ar" href="https://fm-radio-hifi.github.io/ar/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="vi" href="https://fm-radio-hifi.github.io/vi/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="tr" href="https://fm-radio-hifi.github.io/tr/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="bn" href="https://fm-radio-hifi.github.io/bn/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="ur" href="https://fm-radio-hifi.github.io/ur/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="fa" href="https://fm-radio-hifi.github.io/fa/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="mr" href="https://fm-radio-hifi.github.io/mr/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="te" href="https://fm-radio-hifi.github.io/te/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="ta" href="https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="gu" href="https://fm-radio-hifi.github.io/gu/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="kn" href="https://fm-radio-hifi.github.io/kn/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="pa" href="https://fm-radio-hifi.github.io/pa/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="th" href="https://fm-radio-hifi.github.io/th/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="ms" href="https://fm-radio-hifi.github.io/ms/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="fil" href="https://fm-radio-hifi.github.io/fil/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="it" href="https://fm-radio-hifi.github.io/it/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="pl" href="https://fm-radio-hifi.github.io/pl/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="uk" href="https://fm-radio-hifi.github.io/uk/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="nl" href="https://fm-radio-hifi.github.io/nl/guide-equalizer-mastering.html">
+  <link rel="alternate" hreflang="sw" href="https://fm-radio-hifi.github.io/sw/guide-equalizer-mastering.html">
+  <link rel="alternate" type="application/rss+xml" title="FM Radio: HiFi Radio AM FM Feed" href="https://fm-radio-hifi.github.io/feed.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FM Radio: HiFi Radio AM FM">
+  <meta property="og:title" content="32-பேண்ட் ஈக்வலைசர் &amp; மாஸ்டரிங் கன்சோலை எப்படி அமைப்பது | HiFi Radio">
+  <meta property="og:description" content="32-பேண்ட் EQ கொண்டு பாஸ், குரல் மற்றும் தெளிவைச் செதுக்குதல், போன்/ஹெட்ஃபோன்/கார் வரைபடங்கள் அமைத்தல், 3 தனிப்பயன் பிரிசெட் சேமிப்பு மற்றும் PRO vs ECO தேர்வுக்கான வழிகாட்டி.">
+  <meta property="og:url" content="https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html">
+  <meta property="og:locale" content="ta_IN">
+  <meta property="og:image" content="https://fm-radio-hifi.github.io/assets/media/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="32-பேண்ட் ஈக்வலைசர் &amp; மாஸ்டரிங் கன்சோலை எப்படி அமைப்பது | HiFi Radio">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="32-பேண்ட் ஈக்வலைசர் &amp; மாஸ்டரிங் கன்சோலை எப்படி அமைப்பது | HiFi Radio">
+  <meta name="twitter:description" content="32-பேண்ட் EQ கொண்டு பாஸ், குரல் மற்றும் தெளிவைச் செதுக்குதல், போன்/ஹெட்ஃபோன்/கார் வரைபடங்கள் அமைத்தல், 3 தனிப்பயன் பிரிசெட் சேமிப்பு மற்றும் PRO vs ECO தேர்வுக்கான வழிகாட்டி.">
+  <meta name="twitter:image" content="https://fm-radio-hifi.github.io/assets/media/og-cover.png">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+      ],
+      "@id": "https://fm-radio-hifi.github.io/#app",
+      "name": "FM Radio: HiFi Radio AM FM",
+      "alternateName": [
+        "வழிகாட்டி: 32-பேண்ட் EQ அமைப்பு",
+        "HiFi Radio AM FM",
+        "FM Radio Android"
+      ],
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "MusicApplication",
+      "applicationSubCategory": "Online FM/AM Radio, 32-Band Equalizer & Offline Lossless Player",
+      "inLanguage": "ta",
+      "softwareVersion": "1.50.56",
+      "identifier": "com.hifiradio.fmradio",
+      "url": "https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=ta-IN&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dguide-equalizer-mastering",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=ta-IN&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dguide-equalizer-mastering",
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=ta-IN"
+      ],
+      "image": "https://fm-radio-hifi.github.io/assets/media/og-cover.png",
+      "screenshot": [
+        "https://fm-radio-hifi.github.io/assets/gallery/ta/01_global_radio_hifi.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/ta/02_32band_eq_dsp.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/ta/03_ai_live_subtitles.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/ta/04_lossless_local_hub.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/ta/05_synced_lrc_lyrics.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/ta/06_smart_geo_search.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/ta/07_cast_dlna_auto.webp",
+        "https://fm-radio-hifi.github.io/assets/gallery/ta/08_13_studio_themes.webp"
+      ],
+      "featureList": [
+        "பிரிசெட்டில் தொடங்கி உயர்த்துவதற்கு முன் குறையுங்கள்",
+        "எளிதான தெளிவிற்கு Mid/Side பயன்படுத்துங்கள்",
+        "சூழலுக்கு ஏற்ப PRO / ECO தேர்ந்தெடுக்கவும்",
+        "நேரடி FM ரேடியோ ஆன்லைன்",
+        "நேரடி ஆங்கில சப்டைட்டில்",
+        "32-பேண்ட் கிராஃபிக் EQ",
+        "ஆஃப்லைன் FLAC பிளேயர்",
+        "DLNA & Google Cast"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "potentialAction": [
+        {
+          "@type": "InstallAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=ta-IN&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dguide-equalizer-mastering",
+            "actionPlatform": [
+              "http://schema.org/AndroidPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          }
+        },
+        {
+          "@type": "ViewAction",
+          "name": "செயலியில் திற",
+          "target": [
+            "https://fm-radio-hifi.github.io/open/?to=hifi&lang=ta",
+            "android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/open/hifi"
+          ]
+        }
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Phoenix Global Studios",
+        "url": "https://fm-radio-hifi.github.io/"
+      },
+      "dateModified": "2026-11-28"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "FM Radio: HiFi Radio AM FM",
+          "item": "https://fm-radio-hifi.github.io/ta/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "வழிகாட்டி: 32-பேண்ட் EQ அமைப்பு",
+          "item": "https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "3 எளிய படிகளில் தொடங்குங்கள்: வழிகாட்டி: 32-பேண்ட் EQ அமைப்பு",
+      "description": "32-பேண்ட் EQ கொண்டு பாஸ், குரல் மற்றும் தெளிவைச் செதுக்குதல், போன்/ஹெட்ஃபோன்/கார் வரைபடங்கள் அமைத்தல், 3 தனிப்பயன் பிரிசெட் சேமிப்பு மற்றும் PRO vs ECO தேர்வுக்கான வழிகாட்டி.",
+      "totalTime": "PT2M",
+      "inLanguage": "ta",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "முதலில் உங்கள் சாதன சுயவிவரத்தைத் தேர்ந்தெடுக்கவும்",
+          "text": "உங்கள் அமைப்பு சரியான கருவியில் சேமிக்கப்பட HiFi -> ஹார்டுவேர் அகௌஸ்டிக் மேப் திறந்து போன், ஆடியோ (ஹெட்ஃபோன்) அல்லது ஆட்டோ (கார்) தேர்ந்தெடுக்கவும்.",
+          "url": "https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html#step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "32 பேண்டுகள் & மாஸ்டரிங் ஸ்லைடர்களைச் செதுக்குங்கள்",
+          "text": "ஆழத்திற்கு சப்-பாஸ் (20–60 Hz), மந்தத்தை நீக்க கீழ்-மிட் (250–500 Hz), குரலுக்கு பிரசன்ஸ் (2–4 kHz) மற்றும் மெருகேற்ற Smart HiFi Air அமைக்கவும்.",
+          "url": "https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html#step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "பெயரிட்டு கஸ்டம் 1–3 இல் சேமிக்கவும்",
+          "text": "பிரிசெட் சேமி தொட்டு நினைவில் நிற்கும் பெயரிட்டு (எ.கா. 'ஸ்டுடியோ IEM' அல்லது 'நெடுஞ்சாலை') எப்போதும் ஒரே தட்டில் அழைக்கவும்.",
+          "url": "https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html#step-3"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fm-radio-hifi.github.io/ta/guide-equalizer-mastering.html#faq",
+      "inLanguage": "ta",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AM/FM பேச்சு வானொலியில் குரல் தெளிவை எந்த அலைவரிசை வரம்பு கட்டுப்படுத்துகிறது?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "மனிதப் பேச்சுத் தெளிவு முக்கியமாக 1 kHz முதல் 4 kHz வரை இருக்கும். 150–300 Hz மந்தத்தைச் சிறிது குறைத்து 2–3 kHz உயர்த்தினால் குரல் தெளிவாகும்—அல்லது ரேடியோ குரல் / ஆங்கில ட்யூட்டர் தொடவும்."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "அனைத்து 32 பாஸ் ஸ்லைடர்களையும் முழுமையாக உயர்த்தினால் ஒலி மங்கலாகக் கேட்பது ஏன்?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "அருகிலுள்ள தாழ் அலைவரிசைகளை அதிகமாக உயர்த்தினால் குரலும் தாளமும் மறைந்துவிடும். டைனமிக் ரேஞ்ச் கட்டுப்பாட்டுடன் 40–80 Hz பகுதியில் மென்மையான வளைவு உயர்த்துதல் இறுக்கமான, ஆழமான பாஸைத் தரும்."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "எனது EQ-ஐ மீண்டும் இயல்பு நிலைக்கு எவ்வாறு மீட்டமைப்பது?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "உடனடி நிறுத்தத்திற்கு மாஸ்டர் சுவிட்சை ஆஃப் செய்யவும், அல்லது Phoenix மாஸ்டர் போன்ற தூய அடிப்படைப் பிரிசெட்டைத் தேர்ந்தெடுக்கவும்."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fm-radio-hifi.github.io/#website",
+      "name": "FM Radio: HiFi Radio AM FM",
+      "url": "https://fm-radio-hifi.github.io/",
+      "inLanguage": "ta",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Phoenix Global Studios",
+        "url": "https://fm-radio-hifi.github.io/"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="guide-equalizer-mastering" data-lang="ta">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="fm-bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1C24"/><stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <linearGradient id="fm-ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/><stop offset="50%" stop-color="#8A2BE2"/><stop offset="100%" stop-color="#FF0055"/>
+    </linearGradient>
+  </defs>
+  <symbol id="fm-logo" viewBox="4 4 100 100">
+    <rect x="4" y="4" width="100" height="100" rx="24" fill="url(#fm-bg)"/>
+    <path fill-rule="evenodd" fill="url(#fm-ring)" d="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z M54,32 A22,22 0 1,1 54,76 A22,22 0 1,1 54,32 Z"/>
+    <circle cx="54" cy="54" r="4" fill="#E0E0E0"/>
+    <line x1="40" y1="48" x2="40" y2="60" stroke="#00E5FF" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="30" x2="54" y2="44" stroke="#8A2BE2" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="64" x2="54" y2="78" stroke="#E040FB" stroke-width="5" stroke-linecap="round"/>
+    <line x1="68" y1="45" x2="68" y2="63" stroke="#FF0055" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="gp-prism" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M3.6,2.4C3.3,2.7,3.1,3.2,3.1,3.8v16.4c0,0.6,0.2,1.1,0.5,1.4l0.1,0.1L12.9,12v-0.2L3.7,2.3L3.6,2.4z"/>
+    <path fill="#34A853" d="M16,15.1l-3.1-3.1v-0.2L16,8.7l0.1,0.1l3.6,2.1c1,0.6,1,1.5,0,2.1l-3.6,2.1L16,15.1z"/>
+    <path fill="#FBBC05" d="M16.1,15.1L12.9,12L3.6,21.3c0.3,0.4,0.9,0.4,1.6,0.1L16.1,15.1z"/>
+    <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="sc-mini" viewBox="16 12 76 76"><rect x="16" y="12" width="76" height="76" rx="18" fill="#0B1526"/><path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/><path fill="#00C6FF" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/><path fill="#00C6FF" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
+      <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="brand__text">
+        <span class="brand__name">FM Radio</span>
+        <span class="brand__sub">HiFi Radio AM FM</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary Navigation">
+      <a href="fm-radio-online.html">FM &amp; AM வானொலி</a>
+      <a href="english-radio-live-subtitles.html">AI சப்டைட்டில்</a>
+      <a href="32-band-equalizer-android.html">32-பேண்ட் EQ</a>
+      <a href="offline-flac-music-player.html">லாஸ்லெஸ் &amp; பாட்காஸ்ட்</a>
+      <a href="android-auto-car-radio.html">கார் &amp; காஸ்ட்</a>
+      <a href="user-guide.html">பயனர் வழிகாட்டி</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button id="langModalBtn" class="btn-lang" type="button" aria-label="மொழியைத் தேர்ந்தெடுக்கவும்">
+        <svg aria-hidden="true"><use href="#i-globe"/></svg>
+        <span>TA</span>
+      </button>
+      <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ta-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dguide-equalizer-mastering" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span>Google Play-இல் பெறுக</span>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="முழு தள அடைவு">
+        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7.5h16M4 12h16M4 16.5h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="siteDrawer" hidden>
+  <nav class="container" aria-label="முழு தள அடைவு">
+    <div class="drawer__head">
+      <div class="drawer__title">முழு தள அடைவு</div>
+      <span class="drawer__badge">32 பக்கங்கள் · 32 மொழிகள்</span>
+    </div>
+    <div class="drawer__grid">
+      <div class="drawer__group pastel-0">
+        <div class="drawer__group-title">உலகளாவிய நேரடி FM &amp; AM வானொலி</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="index.html"><span>FM ரேடியோ முகப்பு</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="fm-radio-online.html"><span>நேரடி FM ரேடியோ ஆன்லைன்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="am-fm-radio-app.html"><span>AM &amp; FM வானொலி செயலி</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="analog-fm-tuner.html"><span>அனலாக் FM டியூனர்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="fm-radio-without-headphones.html"><span>ஹெட்ஃபோன் இல்லாத FM ரேடியோ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="local-radio-stations-nearby.html"><span>உள்ளூர் &amp; நகர வானொலி</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="high-bitrate-hifi-radio.html"><span>HiFi மாஸ்டர் வானொலி</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-1">
+        <div class="drawer__group-title">ஆஃப்லைன் AI நேரடி சப்டைட்டில்</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="english-radio-live-subtitles.html"><span>நேரடி ஆங்கில சப்டைட்டில்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="bilingual-radio-translation.html"><span>இருமொழி வானொலி மொழிபெயர்ப்பு</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="learn-english-with-radio.html"><span>வானொலி மூலம் ஆங்கிலம் கற்க</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="podcast-live-subtitles.html"><span>பாட்காஸ்ட் நேரடி சப்டைட்டில்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="offline-ai-speech-privacy.html"><span>ஆஃப்லைன் AI &amp; தனியுரிமை</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-2">
+        <div class="drawer__group-title">32-பேண்ட் EQ &amp; மாஸ்டரிங்</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="32-band-equalizer-android.html"><span>32-பேண்ட் கிராஃபிக் EQ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="hifi-mastering-console.html"><span>HiFi மாஸ்டரிங் கன்சோல்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="acoustic-presets-profiles.html"><span>12 பிரிசெட்கள் &amp; சாதன சுயவிவரம்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="pro-eco-battery-audio.html"><span>PRO/ECO &amp; மின் பாதுகாப்பு</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-3">
+        <div class="drawer__group-title">லாஸ்லெஸ் பிளேயர் &amp; பாட்காஸ்ட்</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="offline-flac-music-player.html"><span>ஆஃப்லைன் FLAC பிளேயர்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="synced-lrc-lyrics-player.html"><span>ஒத்திசைக்கப்பட்ட LRC வரிகள்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="local-playlists-library.html"><span>பிளேலிஸ்ட் &amp; உள்ளூர் நூலகம்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="open-rss-podcast-player.html"><span>திறந்த RSS பாட்காஸ்ட்கள்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-4">
+        <div class="drawer__group-title">கார், காஸ்ட் &amp; ஸ்டுடியோ தீம்கள்</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="android-auto-car-radio.html"><span>Android Auto கார் ரேடியோ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="dlna-google-cast-radio.html"><span>DLNA &amp; Google Cast</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="sleep-timer-bedtime-radio.html"><span>ஸ்லீப் டைமர் வானொலி</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="studio-themes-tablet-mode.html"><span>13 தீம்கள் &amp; டேப்லெட் நிலை</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="music-genres-live-channels.html"><span>8 தேர்ந்தெடுக்கப்பட்ட சேனல்கள்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-5">
+        <div class="drawer__group-title">பயனர் வழிகாட்டி &amp; நம்பிக்கை மையம்</div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="user-guide.html"><span>முழு பயனர் வழிகாட்டி</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-analog-tuner-search.html"><span>வழிகாட்டி: டியூனர் &amp; தேடல்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link is-current" href="guide-equalizer-mastering.html"><span>வழிகாட்டி: 32-பேண்ட் EQ அமைப்பு</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-subtitles-lyrics.html"><span>வழிகாட்டி: சப்டைட்டில் &amp; வரிகள்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="guide-cast-android-auto.html"><span>வழிகாட்டி: காஸ்ட், ஆட்டோ &amp; பவர்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="faq-help-center.html"><span>கேள்விகள் &amp; உதவி மையம்</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="privacy-legal-dmca.html"><span>தனியுரிமை, திறந்த மூலம் &amp; DMCA</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<main id="top">
+  <nav class="crumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="crumb-list">
+        <li><a href="index.html">முகப்பு</a></li>
+        <li class="crumb-sep" aria-hidden="true">/</li>
+        <li><span>பயனர் வழிகாட்டி &amp; நம்பிக்கை மையம்</span></li>
+        <li class="crumb-sep" aria-hidden="true">/</li>
+        <li class="crumb-current" aria-current="page">வழிகாட்டி: 32-பேண்ட் EQ அமைப்பு</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero__grid">
+        <div>
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>தூண் 06 · ஆடியோஃபைல் டியூனிங் பயிற்சி</span>
+          </div>
+          <h1 class="hero-h1">பயனர் வழிகாட்டி: நிபுணர் போல் 32-பேண்ட் EQ &amp; மாஸ்டரிங் கன்சோலை அமைத்தல்</h1>
+          <p class="hero-lead">32 ஸ்லைடர்களில் எங்கிருந்து தொடங்குவது எனத் தெரியவில்லையா? எந்த இயர்பட்ஸ் அல்லது கார் ஸ்பீக்கரிலும் மந்தமான ஒலிபரப்புகளை இனிமையான, விரிவான ஒலியாக மாற்ற இந்த எளிய ஸ்டுடியோ விதிகளைப் பின்பற்றுங்கள்.</p>
+          <p class="snippet-definition">FM Radio: HiFi Radio AM FM-இல் 32-பேண்ட் ஈக்வலைசரை அமைக்க, ஹார்டுவேர் அகௌஸ்டிக் மேப்பில் உங்கள் சாதனத்தை (போன், ஆடியோ அல்லது ஆட்டோ) தேர்ந்தெடுத்து, Phoenix மாஸ்டர் அல்லது ப்ளூஸ் ஜாஸ் பிரிசெட்டிலிருந்து ±2 முதல் ±4 dB நுட்ப மாற்றம் செய்து கஸ்டம் 1–3 இல் சேமிக்கவும்.</p>
+
+          <div class="hero__cta" id="heroCta">
+            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ta-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dguide-equalizer-mastering" target="_blank" rel="noopener" class="btn btn--primary">
+              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>Google Play-இல் பெறுக</span>
+            </a>
+            <a href="../open/?to=hifi&amp;lang=ta" class="btn btn--glass">
+              <span>செயலியில் திற</span>
+              <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="user-guide.html" class="btn btn--glass">
+              <span>பயனர் வழிகாட்டி</span>
+            </a>
+          </div>
+
+          <dl class="spec-strip">
+            <div class="spec-card"><dt>AM · FM</dt><dd>உலகளாவிய நேரடி வானொலி</dd></div>
+            <div class="spec-card"><dt>32-பேண்ட்</dt><dd>ஸ்டுடியோ ஈக்வலைசர்</dd></div>
+            <div class="spec-card"><dt>AI · CC</dt><dd>ஆஃப்லைன் சப்டைட்டில்</dd></div>
+            <div class="spec-card"><dt>32</dt><dd>மொழிகள் &amp; 13 தீம்கள்</dd></div>
+          </dl>
+        </div>
+
+        <div class="studio-console" id="hifiConsole">
+          <div class="console-head">
+            <div class="console-brand">
+              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>ரிவியரா ஸ்கை ஸ்டுடியோ முன்னோட்டம்</span>
+            </div>
+            <span class="console-badge">ஊடாடும் காட்சி</span>
+          </div>
+
+          <div class="console-tabs" role="tablist">
+            <button type="button" class="console-tab" data-panel="tuner" role="tab" aria-selected="false">FM / AM டியூனர்</button>
+            <button type="button" class="console-tab is-active" data-panel="eq" role="tab" aria-selected="true">32-பேண்ட் EQ</button>
+            <button type="button" class="console-tab" data-panel="cc" role="tab" aria-selected="false">AI சப்டைட்டில்</button>
+          </div>
+
+          <div class="console-panel" data-panel="tuner">
+            <div class="tuner-readout">
+              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+              <div class="tuner-meta">
+                <div class="tuner-live">&#9679; STEREO · ON AIR &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+                <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+              </div>
+            </div>
+            <div class="tuner-band-row">
+              <div class="band-pills">
+                <button type="button" class="band-pill is-active" data-band="FM">FM</button>
+                <button type="button" class="band-pill" data-band="AM">AM</button>
+              </div>
+              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">அலைவரிசைகளை ஆராய டயலை நகர்த்தவும்</span>
+            </div>
+            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
+            <div class="tuner-presets" id="tunerPresets"></div>
+          </div>
+
+          <div class="console-panel is-active" data-panel="eq">
+            <div class="eq-stage" id="eqStage32" aria-label="32-Band Graphic Equalizer Preview"></div>
+            <div class="eq-metrics">
+              <div class="eq-metric"><b id="eqDrOut">+4.2 dB</b><span>டைனமிக் ரேஞ்ச்</span></div>
+              <div class="eq-metric"><b id="eqSwOut">124%</b><span>ஸ்டீரியோ அகலம்</span></div>
+              <div class="eq-metric"><b id="eqModeOut">PRO</b><span>ஆடியோ நிலை</span></div>
+            </div>
+            <div class="tuner-presets">
+              <button type="button" class="chip-btn is-active" data-eq-preset="master">Phoenix மாஸ்டர்</button>
+              <button type="button" class="chip-btn" data-eq-preset="pop">பாப் ஸ்டார்ம்</button>
+              <button type="button" class="chip-btn" data-eq-preset="jazz">ப்ளூஸ் ஜாஸ்</button>
+              <button type="button" class="chip-btn" data-eq-preset="tutor">ஆங்கில ட்யூட்டர்</button>
+              <button type="button" class="chip-btn" data-eq-preset="bass">சூப்பர் பாஸ்</button>
+              <button type="button" class="chip-btn" data-eq-preset="sleep">ஆழ்ந்த உறக்கம்</button>
+            </div>
+          </div>
+
+          <div class="console-panel" data-panel="cc">
+            <div class="cc-box">
+              <div class="cc-en-line"><button type="button" class="cc-word" data-def="Welcome — greeting / warm start">Welcome</button><button type="button" class="cc-word" data-def="to — preposition">to</button><button type="button" class="cc-word is-picked" data-def="global — worldwide, international">global</button><button type="button" class="cc-word" data-def="acoustic — natural sound clarity">acoustic</button><button type="button" class="cc-word" data-def="live — real-time broadcast">live</button><button type="button" class="cc-word" data-def="radio — AM/FM audio broadcast">radio</button><button type="button" class="cc-word" data-def="with — accompanied by">with</button><button type="button" class="cc-word" data-def="crystal — ultra-clear tone">crystal</button><button type="button" class="cc-word" data-def="clarity — crisp, sharp speech">clarity.</button></div>
+              <div class="cc-native-line">32 மொழிகளில் விருப்ப இருமொழி மொழிபெயர்ப்புடன் சாதனத்திலேயே ஒத்திசைக்கப்படும் நேரடி ஆங்கில சப்டைட்டில்.</div>
+            </div>
+            <div class="cc-tip-bar">
+              <span id="ccLookupOut">அகராதி பொருளைப் பார்க்க மேலே உள்ள எந்த ஆங்கிலச் சொல்லையும் தொடவும்</span>
+              <span class="console-badge">100% சாதனத்திலேயே</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tinted" id="screenshots">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">உண்மையான ANDROID திரைக்காட்சிகள்</div>
+        <h2 class="sec-title">FM Radio: HiFi Radio AM FM நேரடி செயல்பாடு</h2>
+        <p class="sec-lead">நேரடி AM/FM சேனல்கள், 32-பேண்ட் ஈக்வலைசர், ஆஃப்லைன் AI ஆங்கில சப்டைட்டில், லாஸ்லெஸ் FLAC இசை மற்றும் 13 ஸ்டுடியோ தீம்களைக் காட்டும் உண்மையான Android திரைக்காட்சிகளைப் புரட்டிப் பாருங்கள்.</p>
+      </div>
+      <div class="gp-stage">
+        <button type="button" class="gp-nav gp-nav--prev is-hidden" id="gpPrev" aria-label="Previous">&#8249;</button>
+        <div class="gp-rail" id="gpRail">
+          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — நேரடி ஆன்லைன் AM/FM வானொலி, 32-பேண்ட் EQ &amp; ஆஃப்லைன் AI சப்டைட்டில்"><img src="../assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — நேரடி ஆன்லைன் AM/FM வானொலி, 32-பேண்ட் EQ &amp; ஆஃப்லைன் AI சப்டைட்டில்" alt="FM Radio: HiFi Radio AM FM — நேரடி ஆன்லைன் AM/FM வானொலி, 32-பேண்ட் EQ &amp; ஆஃப்லைன் AI சப்டைட்டில்" width="1024" height="500" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="ஸ்டுடியோ 32-பேண்ட் ஈக்வலைசர் &amp; DSP — 12 பிரிசெட்கள், குரல்/இசை சமநிலை &amp; மாஸ்டரிங்"><img src="../assets/gallery/ta/02_32band_eq_dsp.webp" data-cap="ஸ்டுடியோ 32-பேண்ட் ஈக்வலைசர் &amp; DSP — 12 பிரிசெட்கள், குரல்/இசை சமநிலை &amp; மாஸ்டரிங்" alt="ஸ்டுடியோ 32-பேண்ட் ஈக்வலைசர் &amp; DSP — 12 பிரிசெட்கள், குரல்/இசை சமநிலை &amp; மாஸ்டரிங்" width="540" height="960" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="உலகளாவிய நேரடி AM &amp; FM வானொலி — 8 சேனல்கள், அருகிலுள்ள நிலையங்கள் &amp; நேரடி பிட்ரேட்"><img src="../assets/gallery/ta/01_global_radio_hifi.webp" data-cap="உலகளாவிய நேரடி AM &amp; FM வானொலி — 8 சேனல்கள், அருகிலுள்ள நிலையங்கள் &amp; நேரடி பிட்ரேட்" alt="உலகளாவிய நேரடி AM &amp; FM வானொலி — 8 சேனல்கள், அருகிலுள்ள நிலையங்கள் &amp; நேரடி பிட்ரேட்" width="540" height="960" loading="eager" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="நேரடி ஆங்கில &amp; இருமொழி சப்டைட்டில் — 100% சாதனத்திலேயே · சொல்லைத் தொட்டு மொழிபெயர்"><img src="../assets/gallery/ta/03_ai_live_subtitles.webp" data-cap="நேரடி ஆங்கில &amp; இருமொழி சப்டைட்டில் — 100% சாதனத்திலேயே · சொல்லைத் தொட்டு மொழிபெயர்" alt="நேரடி ஆங்கில &amp; இருமொழி சப்டைட்டில் — 100% சாதனத்திலேயே · சொல்லைத் தொட்டு மொழிபெயர்" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Hi-Res ஆஃப்லைன் இசை பிளேயர் — FLAC, WAV, ALAC, APE · கோப்புறை &amp; பிளேலிஸ்ட்"><img src="../assets/gallery/ta/04_lossless_local_hub.webp" data-cap="Hi-Res ஆஃப்லைன் இசை பிளேயர் — FLAC, WAV, ALAC, APE · கோப்புறை &amp; பிளேலிஸ்ட்" alt="Hi-Res ஆஃப்லைன் இசை பிளேயர் — FLAC, WAV, ALAC, APE · கோப்புறை &amp; பிளேலிஸ்ட்" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="துல்லிய LRC பாடல் வரி மேடை — உள்ளூர் .lrc கோப்புகள் &amp; ±0.2 வினாடி ஒத்திசைவு"><img src="../assets/gallery/ta/05_synced_lrc_lyrics.webp" data-cap="துல்லிய LRC பாடல் வரி மேடை — உள்ளூர் .lrc கோப்புகள் &amp; ±0.2 வினாடி ஒத்திசைவு" alt="துல்லிய LRC பாடல் வரி மேடை — உள்ளூர் .lrc கோப்புகள் &amp; ±0.2 வினாடி ஒத்திசைவு" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="நகரம் அல்லது வகையில் நிலையம் தேடுங்கள் — பெயர், குறிச்சொல் &amp; இருப்பிட உலகளாவிய தேடல்"><img src="../assets/gallery/ta/06_smart_geo_search.webp" data-cap="நகரம் அல்லது வகையில் நிலையம் தேடுங்கள் — பெயர், குறிச்சொல் &amp; இருப்பிட உலகளாவிய தேடல்" alt="நகரம் அல்லது வகையில் நிலையம் தேடுங்கள் — பெயர், குறிச்சொல் &amp; இருப்பிட உலகளாவிய தேடல்" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA, Google Cast &amp; Android Auto — வீட்டு ஸ்பீக்கர் ஒளிபரப்பு &amp; பாதுகாப்பான பயண இசை"><img src="../assets/gallery/ta/07_cast_dlna_auto.webp" data-cap="DLNA, Google Cast &amp; Android Auto — வீட்டு ஸ்பீக்கர் ஒளிபரப்பு &amp; பாதுகாப்பான பயண இசை" alt="DLNA, Google Cast &amp; Android Auto — வீட்டு ஸ்பீக்கர் ஒளிபரப்பு &amp; பாதுகாப்பான பயண இசை" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="13 அழகிய தீம்கள் &amp; ஸ்லீப் டைமர் — 32 மொழி இடைமுகம் · 1–720 நிமிட டைமர்"><img src="../assets/gallery/ta/08_13_studio_themes.webp" data-cap="13 அழகிய தீம்கள் &amp; ஸ்லீப் டைமர் — 32 மொழி இடைமுகம் · 1–720 நிமிட டைமர்" alt="13 அழகிய தீம்கள் &amp; ஸ்லீப் டைமர் — 32 மொழி இடைமுகம் · 1–720 நிமிட டைமர்" width="540" height="960" loading="lazy" decoding="async"></button>
+        </div>
+        <button type="button" class="gp-nav gp-nav--next" id="gpNext" aria-label="Next">&#8250;</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">முக்கியத் திறன்கள்</div>
+        <h2 class="sec-title">வழிகாட்டி: 32-பேண்ட் EQ அமைப்பு</h2>
+      </div>
+      <div class="card-grid card-grid--3">
+        <article class="card pastel-5">
+          <div>
+            <span class="card__tag">விதி 01</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">பிரிசெட்டில் தொடங்கி உயர்த்துவதற்கு முன் குறையுங்கள்</h3>
+            <p>எல்லா ஸ்லைடர்களையும் +12 dB வரை உயர்த்தாமல் பொருத்தமான பிரிசெட்டைத் (Phoenix மாஸ்டர் அல்லது ரேடியோ குரல்) தேர்ந்தெடுத்து ±2–4 dB மென்மையான மாற்றங்களைச் செய்யுங்கள்.</p>
+          </div>
+        </article>
+        <article class="card pastel-0">
+          <div>
+            <span class="card__tag">விதி 02</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">எளிதான தெளிவிற்கு Mid/Side பயன்படுத்துங்கள்</h3>
+            <p>விவாத வானொலி மற்றும் பாட்காஸ்ட்களுக்குக் குரல் EQ (Mid) சிறிது உயர்த்துங்கள்; நேரடி ஜாஸ் மற்றும் செவ்வியல் கச்சேரிகளுக்கு இசை EQ (Side) மற்றும் ஸ்டீரியோ அகலம் சிறிது சேருங்கள்.</p>
+          </div>
+        </article>
+        <article class="card pastel-1">
+          <div>
+            <span class="card__tag">விதி 03</span>
+            <h3 style="margin-top:10px;margin-bottom:8px">சூழலுக்கு ஏற்ப PRO / ECO தேர்ந்தெடுக்கவும்</h3>
+            <p>வீட்டிலோ தரமான ஹெட்ஃபோனிலோ PRO நிலையை அனுபவியுங்கள்; நீண்ட பயணங்களில் போனைக் குளிராக வைத்து பேட்டரி சேமிக்க ECO நிலைக்கு மாறுங்கள்.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section section--tinted" id="comparison">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">நேயர்கள் ஏன் மேம்படுத்துகிறார்கள்</div>
+        <h2 class="sec-title">சாதாரண வானொலி செயலிகள் vs FM Radio: HiFi Radio AM FM</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>வசதி</th>
+              <th>சாதாரண ரேடியோ செயலி</th>
+              <th>FM Radio: HiFi Radio AM FM</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>உலகளாவிய AM/FM + அனலாக் டயல்</strong></td><td class="cmp-muted">சாதாரண பட்டியல் மட்டும்</td><td class="cmp-yes">8 தேர்ந்தெடுக்கப்பட்ட சேனல்கள் + தொடு-உணர்வு FM &amp; தேசிய AM டயல்</td></tr>
+            <tr><td><strong>நேரடி ஆங்கில சப்டைட்டில் &amp; மொழிபெயர்ப்பு</strong></td><td class="cmp-muted">கிடைக்காது</td><td class="cmp-yes">100% சாதனத்தில் இயங்கும் ஆஃப்லைன் AI சப்டைட்டில் + 32 மொழிபெயர்ப்பு</td></tr>
+            <tr><td><strong>துல்லிய ஆடியோ ஈக்வலைசர்</strong></td><td class="cmp-muted">இல்லை அல்லது 5-பேண்ட்</td><td class="cmp-yes">32-பேண்ட் கிராஃபிக் EQ + Mid/Side மாஸ்டரிங் கன்சோல் + 12 பிரிசெட்கள்</td></tr>
+            <tr><td><strong>ஆஃப்லைன் லாஸ்லெஸ் இசை &amp; பாடல் வரிகள்</strong></td><td class="cmp-muted">வானொலி ஸ்ட்ரீமிங் மட்டும்</td><td class="cmp-yes">FLAC, WAV, ALAC, APE பிளேயர் + 120Hz ஒத்திசைக்கப்பட்ட LRC வரிகள்</td></tr>
+            <tr><td><strong>திறந்த RSS பாட்காஸ்ட்கள்</strong></td><td class="cmp-muted">தனி செயலி தேவை</td><td class="cmp-yes">நேரடி சப்டைட்டிலுடன் 14 வகை திறந்த RSS பாட்காஸ்ட் மையம்</td></tr>
+            <tr><td><strong>வரவேற்பறை &amp; கார் இணைப்பு</strong></td><td class="cmp-muted">வரம்புக்குட்பட்டது</td><td class="cmp-yes">DLNA/UPnP, Google Cast + டாஷ்போர்டு HiFi உடன் Android Auto</td></tr>
+            <tr><td><strong>காட்சி அழகியல் &amp; மொழிகள்</strong></td><td class="cmp-muted">1-2 தீம்கள், சில மொழிகள்</td><td class="cmp-yes">13 இருண்ட &amp; ஒளி ஸ்டுடியோ தீம்கள் + 32 தாய்மொழிகள் (RTL உட்பட)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="howto">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">விரைவு தொடக்க வழிகாட்டி</div>
+        <h2 class="sec-title">3 எளிய படிகளில் தொடங்குங்கள்</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" id="step-1">
+          <div class="step-num">01</div>
+          <h3>முதலில் உங்கள் சாதன சுயவிவரத்தைத் தேர்ந்தெடுக்கவும்</h3>
+          <p>உங்கள் அமைப்பு சரியான கருவியில் சேமிக்கப்பட HiFi -&gt; ஹார்டுவேர் அகௌஸ்டிக் மேப் திறந்து போன், ஆடியோ (ஹெட்ஃபோன்) அல்லது ஆட்டோ (கார்) தேர்ந்தெடுக்கவும்.</p>
+        </div>
+        <div class="step-card" id="step-2">
+          <div class="step-num">02</div>
+          <h3>32 பேண்டுகள் &amp; மாஸ்டரிங் ஸ்லைடர்களைச் செதுக்குங்கள்</h3>
+          <p>ஆழத்திற்கு சப்-பாஸ் (20–60 Hz), மந்தத்தை நீக்க கீழ்-மிட் (250–500 Hz), குரலுக்கு பிரசன்ஸ் (2–4 kHz) மற்றும் மெருகேற்ற Smart HiFi Air அமைக்கவும்.</p>
+        </div>
+        <div class="step-card" id="step-3">
+          <div class="step-num">03</div>
+          <h3>பெயரிட்டு கஸ்டம் 1–3 இல் சேமிக்கவும்</h3>
+          <p>பிரிசெட் சேமி தொட்டு நினைவில் நிற்கும் பெயரிட்டு (எ.கா. &#x27;ஸ்டுடியோ IEM&#x27; அல்லது &#x27;நெடுஞ்சாலை&#x27;) எப்போதும் ஒரே தட்டில் அழைக்கவும்.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tinted" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">அடிக்கடி கேட்கப்படும் கேள்விகள்</div>
+        <h2 class="sec-title">நேயர்களுக்கான தெளிவான பதில்கள்</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary><span>AM/FM பேச்சு வானொலியில் குரல் தெளிவை எந்த அலைவரிசை வரம்பு கட்டுப்படுத்துகிறது?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">மனிதப் பேச்சுத் தெளிவு முக்கியமாக 1 kHz முதல் 4 kHz வரை இருக்கும். 150–300 Hz மந்தத்தைச் சிறிது குறைத்து 2–3 kHz உயர்த்தினால் குரல் தெளிவாகும்—அல்லது ரேடியோ குரல் / ஆங்கில ட்யூட்டர் தொடவும்.</div>
+        </details>
+        <details class="faq-item">
+          <summary><span>அனைத்து 32 பாஸ் ஸ்லைடர்களையும் முழுமையாக உயர்த்தினால் ஒலி மங்கலாகக் கேட்பது ஏன்?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">அருகிலுள்ள தாழ் அலைவரிசைகளை அதிகமாக உயர்த்தினால் குரலும் தாளமும் மறைந்துவிடும். டைனமிக் ரேஞ்ச் கட்டுப்பாட்டுடன் 40–80 Hz பகுதியில் மென்மையான வளைவு உயர்த்துதல் இறுக்கமான, ஆழமான பாஸைத் தரும்.</div>
+        </details>
+        <details class="faq-item">
+          <summary><span>எனது EQ-ஐ மீண்டும் இயல்பு நிலைக்கு எவ்வாறு மீட்டமைப்பது?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-answer">உடனடி நிறுத்தத்திற்கு மாஸ்டர் சுவிட்சை ஆஃப் செய்யவும், அல்லது Phoenix மாஸ்டர் போன்ற தூய அடிப்படைப் பிரிசெட்டைத் தேர்ந்தெடுக்கவும்.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="related">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-eyebrow">மேலும் ஆராயுங்கள்</div>
+        <h2 class="sec-title">தொடர்புடைய அம்சங்கள் &amp; வழிகாட்டிகள்</h2>
+      </div>
+      <div class="card-grid card-grid--3">
+        <a href="user-guide.html" class="card pastel-2">
+          <div>
+            <span class="card__tag">பயனர் வழிகாட்டி &amp; நம்பிக்கை மையம்</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">முழு பயனர் வழிகாட்டி</h3>
+            <p>Android-இல் FM Radio: HiFi Radio AM FM-இன் அனைத்து அம்சங்களையும் கற்றுக்கொள்ளுங்கள். 5 தாவல்கள், அனலாக் FM/AM டியூனர், 32-பேண்ட் EQ, ஆஃப்லைன் AI சப்டைட்டில், FLAC, பாட்காஸ்ட் &amp; காஸ்ட் முழு வழிகாட்டி.</p>
+          </div>
+          <div class="card__foot"><span>வழிகாட்டி காண்க</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="32-band-equalizer-android.html" class="card pastel-3">
+          <div>
+            <span class="card__tag">32-பேண்ட் EQ &amp; மாஸ்டரிங்</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">32-பேண்ட் கிராஃபிக் EQ</h3>
+            <p>Android-இல் உண்மையான 32-பேண்ட் ஈக்வலைசர் மூலம் நேரடி FM வானொலி, பாட்காஸ்ட் மற்றும் ஆஃப்லைன் FLAC இசையைத் துல்லியமாக மெருகேற்றுங்கள். 12 பிரிசெட்கள் &amp; 3 தனிப்பயன் சேமிப்புகள்.</p>
+          </div>
+          <div class="card__foot"><span>வழிகாட்டி காண்க</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="hifi-mastering-console.html" class="card pastel-4">
+          <div>
+            <span class="card__tag">32-பேண்ட் EQ &amp; மாஸ்டரிங்</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">HiFi மாஸ்டரிங் கன்சோல்</h3>
+            <p>Android-இல் ஒலிக்கள அகலம், டைனமிக் ரேஞ்ச், Smart HiFi Air, மாஸ்டரிங் கம்ப்ரெஷன் மற்றும் தனி குரல் (Mid) vs இசை (Side) சமநிலையை வடிவமைக்கவும்.</p>
+          </div>
+          <div class="card__foot"><span>வழிகாட்டி காண்க</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="acoustic-presets-profiles.html" class="card pastel-5">
+          <div>
+            <span class="card__tag">32-பேண்ட் EQ &amp; மாஸ்டரிங்</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">12 பிரிசெட்கள் &amp; சாதன சுயவிவரம்</h3>
+            <p>Android-இல் 12 வடிவமைக்கப்பட்ட அகௌஸ்டிக் பிரிசெட்கள் மற்றும் போன் ஸ்பீக்கர், ஹெட்ஃபோன், கார் ஆடியோவுக்கான ஹார்டுவேர் அகௌஸ்டிக் மேப்களுக்கு இடையே உடனே மாறுங்கள்.</p>
+          </div>
+          <div class="card__foot"><span>வழிகாட்டி காண்க</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="pro-eco-battery-audio.html" class="card pastel-0">
+          <div>
+            <span class="card__tag">32-பேண்ட் EQ &amp; மாஸ்டரிங்</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">PRO/ECO &amp; மின் பாதுகாப்பு</h3>
+            <p>திரை அணைக்கப்பட்டாலும் நேரடி FM வானொலி மற்றும் லாஸ்லெஸ் இசை தடையின்றி இயங்க வையுங்கள். PRO தரம் அல்லது ECO மின்சேமிப்பு தேர்வு செய்து Android பேட்டரி கொள்கையை எளிதில் சரிசெய்யவும்.</p>
+          </div>
+          <div class="card__foot"><span>வழிகாட்டி காண்க</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+        <a href="offline-flac-music-player.html" class="card pastel-1">
+          <div>
+            <span class="card__tag">லாஸ்லெஸ் பிளேயர் &amp; பாட்காஸ்ட்</span>
+            <h3 style="margin-top:8px;margin-bottom:6px">ஆஃப்லைன் FLAC பிளேயர்</h3>
+            <p>Android-இல் உள்ளூர் FLAC, WAV, ALAC, APE, M4A, OGG மற்றும் MP3 இசையை 100% ஆஃப்லைனில் கேளுங்கள். பாதுகாப்பான கோப்புறை இறக்குமதி, 32-பேண்ட் EQ, LRC வரிகள் &amp; DLNA/Google Cast.</p>
+          </div>
+          <div class="card__foot"><span>வழிகாட்டி காண்க</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+        </a>
+      </div>
+
+      <div class="callout-legal" style="margin-top:28px">
+        <strong>தேவைகள் &amp; சட்ட அறிவிப்பு:</strong> நேரடி ஆன்லைன் AM/FM வானொலி நிலையங்கள் மற்றும் திறந்த RSS பாட்காஸ்ட்களைக் கேட்க Wi-Fi அல்லது மொபைல் டேட்டா தேவை (ஹார்டுவேர் FM சிப் அல்லது ஹெட்ஃபோன் ஆண்டெனா தேவையில்லை). இறக்குமதி செய்யப்பட்ட உள்ளூர் ஆடியோ கோப்புகள் மற்றும் பதிவிறக்கப்பட்ட ஆஃப்லைன் சப்டைட்டில் தொகுப்புகள் உங்கள் சாதனத்தில் 100% ஆஃப்லைனில் இயங்கும். இதில் விளம்பரங்கள் உள்ளன; விளம்பரங்களை நீக்கி வரம்பற்ற நேரடி சப்டைட்டில்களைப் பெற விருப்ப VIP சந்தா உள்ளது. இது சுயாதீன பிளேயர் &amp; தொழில்நுட்ப அடைவு மட்டுமே—மூன்றாம் தரப்பு ஒலிபரப்புகளை நாங்கள் ஹோஸ்ட் செய்யவோ, சேமிக்கவோ, மறுஒலிபரப்பவோ இல்லை. DMCA &amp; உரிமைத் தொடர்பு: phoenixglobalstudios@gmail.com.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-cta">
+      <div>
+        <h2>ஸ்டுடியோ தரத் தெளிவுடன் உலகளாவிய AM/FM வானொலியைக் கேளுங்கள்</h2>
+        <p>நேரடி உலக ஒலிபரப்புகள், 32-பேண்ட் EQ, ஆஃப்லைன் FLAC இசை மற்றும் சாதனத்திலேயே இயங்கும் ஆங்கில இருமொழி சப்டைட்டில்களுக்கு Android 8.0+ இல் FM Radio: HiFi Radio AM FM நிறுவுங்கள்.</p>
+      </div>
+      <div class="footer-cta__btns">
+        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ta-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dguide-equalizer-mastering" target="_blank" rel="noopener" class="btn btn--white">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span>Google Play-இல் பெறுக</span>
+        </a>
+        <a href="../open/?to=hifi&amp;lang=ta" class="btn btn--outline-white">
+          <span>செயலியில் திற</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:10px">
+          <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+          <span class="brand__text">
+            <span class="brand__name">FM Radio: HiFi Radio AM FM</span>
+            <span class="brand__sub">Phoenix Global Studios</span>
+          </span>
+        </a>
+        <p style="font-size:0.88rem;color:var(--fg-3);max-width:34ch">Android-க்காக உருவாக்கப்பட்ட உலகளாவிய ஆன்லைன் AM/FM வானொலி, 32-பேண்ட் ஸ்டுடியோ ஈக்வலைசர், ஆஃப்லைன் லாஸ்லெஸ் இசை பிளேயர், திறந்த RSS பாட்காஸ்ட்கள் மற்றும் சாதனத்தில் இயங்கும் AI நேரடி சப்டைட்டில்.</p>
+      </div>
+      <div class="footer-col">
+        <h4>FM &amp; AM வானொலி</h4>
+        <ul>
+          <li><a href="fm-radio-online.html">நேரடி FM ரேடியோ ஆன்லைன்</a></li>
+          <li><a href="am-fm-radio-app.html">AM &amp; FM வானொலி செயலி</a></li>
+          <li><a href="analog-fm-tuner.html">அனலாக் FM டியூனர்</a></li>
+          <li><a href="fm-radio-without-headphones.html">ஹெட்ஃபோன் இல்லாத FM ரேடியோ</a></li>
+          <li><a href="local-radio-stations-nearby.html">உள்ளூர் &amp; நகர வானொலி</a></li>
+          <li><a href="high-bitrate-hifi-radio.html">HiFi மாஸ்டர் வானொலி</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>AI சப்டைட்டில் &amp; HiFi EQ</h4>
+        <ul>
+          <li><a href="english-radio-live-subtitles.html">நேரடி ஆங்கில சப்டைட்டில்</a></li>
+          <li><a href="bilingual-radio-translation.html">இருமொழி வானொலி மொழிபெயர்ப்பு</a></li>
+          <li><a href="learn-english-with-radio.html">வானொலி மூலம் ஆங்கிலம் கற்க</a></li>
+          <li><a href="32-band-equalizer-android.html">32-பேண்ட் கிராஃபிக் EQ</a></li>
+          <li><a href="offline-flac-music-player.html">ஆஃப்லைன் FLAC பிளேயர்</a></li>
+          <li><a href="synced-lrc-lyrics-player.html">ஒத்திசைக்கப்பட்ட LRC வரிகள்</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>இணைப்பு &amp; வழிகாட்டிகள்</h4>
+        <ul>
+          <li><a href="open-rss-podcast-player.html">திறந்த RSS பாட்காஸ்ட்கள்</a></li>
+          <li><a href="android-auto-car-radio.html">Android Auto கார் ரேடியோ</a></li>
+          <li><a href="dlna-google-cast-radio.html">DLNA &amp; Google Cast</a></li>
+          <li><a href="user-guide.html">முழு பயனர் வழிகாட்டி</a></li>
+          <li><a href="faq-help-center.html">கேள்விகள் &amp; உதவி மையம்</a></li>
+          <li><a href="privacy-legal-dmca.html">தனியுரிமை, திறந்த மூலம் &amp; DMCA</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <a class="studio-promo" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=ta-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener">
+      <svg width="42" height="42" aria-hidden="true" style="flex:none"><use href="#sc-mini"/></svg>
+      <span class="studio-promo__meta">
+        <span class="studio-promo__eyebrow">PHOENIX GLOBAL STUDIOS-இன் மற்றொரு படைப்பு</span>
+        <span class="studio-promo__title">Code Editor: SuperCode IDE</span>
+        <span class="studio-promo__sub">Android-க்கான ஆஃப்லைன் Python, C17, C++20, Java 17, Web/PHP &amp; SQL மொபைல் IDE</span>
+      </span>
+      <span class="btn btn--glass btn--sm">Google Play-இல் பெறுக</span>
+    </a>
+
+    <div class="footer-legal">
+      <div>© 2026 Phoenix Global Studios. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை. &middot; <span class="mono">com.hifiradio.fmradio</span> &middot; <a href="mailto:phoenixglobalstudios@gmail.com">phoenixglobalstudios@gmail.com</a></div>
+      <div>Android Auto &amp; Google Cast are trademarks of Google LLC. DLNA is a trademark of the Digital Living Network Alliance.</div>
+    </div>
+  </div>
+</footer>
+
+<aside class="mobile-dock" id="mobileDock" aria-label="Quick App Actions">
+  <span class="brand__icon" style="width:36px;height:36px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+  <div class="mobile-dock__info">
+    <div class="mobile-dock__title">FM Radio: HiFi Radio</div>
+    <div class="mobile-dock__sub">AM/FM · 32-பேண்ட் EQ · AI CC</div>
+  </div>
+  <div class="mobile-dock__actions">
+    <a href="../open/?to=hifi&amp;lang=ta" class="btn btn--glass btn--sm">பயனர் வழிகாட்டி</a>
+    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ta-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dguide-equalizer-mastering" target="_blank" rel="noopener" class="btn btn--primary btn--sm">நிறுவு</a>
+  </div>
+</aside>
+
+<div class="lb-modal" id="lbModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="lb-top">
+    <div class="lb-meta">
+      <span class="lb-counter" id="lbCounter">1 / 9</span>
+      <span class="lb-title" id="lbTitle"></span>
+    </div>
+    <button type="button" class="lb-close" id="lbClose" aria-label="மூடு">&times;</button>
+  </div>
+  <div class="lb-stage">
+    <button type="button" class="lb-arrow lb-arrow--prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <img class="lb-img" id="lbImg" src="" alt="FM Radio: HiFi Radio AM FM">
+    <button type="button" class="lb-arrow lb-arrow--next" id="lbNext" aria-label="Next">&#8250;</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="langModalHeading">
+  <div class="lang-modal">
+    <div class="lang-modal__head">
+      <h3 id="langModalHeading">மொழியைத் தேர்ந்தெடுக்கவும் <span class="drawer__badge">32</span></h3>
+      <button type="button" class="menu-btn" id="langModalClose" aria-label="மூடு">&times;</button>
+    </div>
+    <div class="lang-grid">
+        <a class="lang-opt" href="../guide-equalizer-mastering.html" hreflang="en"><span>English</span><span class="lang-opt__code">EN</span></a>
+        <a class="lang-opt" href="../zh/guide-equalizer-mastering.html" hreflang="zh-Hans"><span>简体中文</span><span class="lang-opt__code">简中</span></a>
+        <a class="lang-opt" href="../zh-tw/guide-equalizer-mastering.html" hreflang="zh-Hant"><span>繁體中文</span><span class="lang-opt__code">繁中</span></a>
+        <a class="lang-opt" href="../hi/guide-equalizer-mastering.html" hreflang="hi"><span>हिन्दी</span><span class="lang-opt__code">HI</span></a>
+        <a class="lang-opt" href="../id/guide-equalizer-mastering.html" hreflang="id"><span>Bahasa Indonesia</span><span class="lang-opt__code">ID</span></a>
+        <a class="lang-opt" href="../es/guide-equalizer-mastering.html" hreflang="es"><span>Español</span><span class="lang-opt__code">ES</span></a>
+        <a class="lang-opt" href="../pt/guide-equalizer-mastering.html" hreflang="pt-BR"><span>Português (Brasil)</span><span class="lang-opt__code">PT</span></a>
+        <a class="lang-opt" href="../de/guide-equalizer-mastering.html" hreflang="de"><span>Deutsch</span><span class="lang-opt__code">DE</span></a>
+        <a class="lang-opt" href="../fr/guide-equalizer-mastering.html" hreflang="fr"><span>Français</span><span class="lang-opt__code">FR</span></a>
+        <a class="lang-opt" href="../ja/guide-equalizer-mastering.html" hreflang="ja"><span>日本語</span><span class="lang-opt__code">日本語</span></a>
+        <a class="lang-opt" href="../ko/guide-equalizer-mastering.html" hreflang="ko"><span>한국어</span><span class="lang-opt__code">한국어</span></a>
+        <a class="lang-opt" href="../ru/guide-equalizer-mastering.html" hreflang="ru"><span>Русский</span><span class="lang-opt__code">RU</span></a>
+        <a class="lang-opt" href="../ar/guide-equalizer-mastering.html" hreflang="ar"><span>العربية</span><span class="lang-opt__code">AR</span></a>
+        <a class="lang-opt" href="../vi/guide-equalizer-mastering.html" hreflang="vi"><span>Tiếng Việt</span><span class="lang-opt__code">VI</span></a>
+        <a class="lang-opt" href="../tr/guide-equalizer-mastering.html" hreflang="tr"><span>Türkçe</span><span class="lang-opt__code">TR</span></a>
+        <a class="lang-opt" href="../bn/guide-equalizer-mastering.html" hreflang="bn"><span>বাংলা</span><span class="lang-opt__code">BN</span></a>
+        <a class="lang-opt" href="../ur/guide-equalizer-mastering.html" hreflang="ur"><span>اردو</span><span class="lang-opt__code">UR</span></a>
+        <a class="lang-opt" href="../fa/guide-equalizer-mastering.html" hreflang="fa"><span>فارسی</span><span class="lang-opt__code">FA</span></a>
+        <a class="lang-opt" href="../mr/guide-equalizer-mastering.html" hreflang="mr"><span>मराठी</span><span class="lang-opt__code">MR</span></a>
+        <a class="lang-opt" href="../te/guide-equalizer-mastering.html" hreflang="te"><span>తెలుగు</span><span class="lang-opt__code">TE</span></a>
+        <a class="lang-opt active" href="guide-equalizer-mastering.html" hreflang="ta"><span>தமிழ்</span><span class="lang-opt__code">TA</span></a>
+        <a class="lang-opt" href="../gu/guide-equalizer-mastering.html" hreflang="gu"><span>ગુજરાતી</span><span class="lang-opt__code">GU</span></a>
+        <a class="lang-opt" href="../kn/guide-equalizer-mastering.html" hreflang="kn"><span>ಕನ್ನಡ</span><span class="lang-opt__code">KN</span></a>
+        <a class="lang-opt" href="../pa/guide-equalizer-mastering.html" hreflang="pa"><span>ਪੰਜਾਬੀ</span><span class="lang-opt__code">PA</span></a>
+        <a class="lang-opt" href="../th/guide-equalizer-mastering.html" hreflang="th"><span>ไทย</span><span class="lang-opt__code">ไทย</span></a>
+        <a class="lang-opt" href="../ms/guide-equalizer-mastering.html" hreflang="ms"><span>Bahasa Melayu</span><span class="lang-opt__code">MS</span></a>
+        <a class="lang-opt" href="../fil/guide-equalizer-mastering.html" hreflang="fil"><span>Filipino</span><span class="lang-opt__code">FIL</span></a>
+        <a class="lang-opt" href="../it/guide-equalizer-mastering.html" hreflang="it"><span>Italiano</span><span class="lang-opt__code">IT</span></a>
+        <a class="lang-opt" href="../pl/guide-equalizer-mastering.html" hreflang="pl"><span>Polski</span><span class="lang-opt__code">PL</span></a>
+        <a class="lang-opt" href="../uk/guide-equalizer-mastering.html" hreflang="uk"><span>Українська</span><span class="lang-opt__code">UK</span></a>
+        <a class="lang-opt" href="../nl/guide-equalizer-mastering.html" hreflang="nl"><span>Nederlands</span><span class="lang-opt__code">NL</span></a>
+        <a class="lang-opt" href="../sw/guide-equalizer-mastering.html" hreflang="sw"><span>Kiswahili</span><span class="lang-opt__code">SW</span></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="../assets/app.js"></script>
+</body>
+</html>
