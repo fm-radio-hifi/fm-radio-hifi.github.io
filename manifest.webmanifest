@@ -1,0 +1,26 @@
+{
+  "name": "FM Radio: HiFi Radio AM FM",
+  "short_name": "FM Radio HiFi",
+  "description": "Global live online AM & FM radio tuner, offline AI live English subtitles, 32-band studio equalizer, and lossless offline FLAC player for Android.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#05080D",
+  "theme_color": "#05080D",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
+      "id": "com.hifiradio.fmradio"
+    }
+  ]
+}

@@ -1,41 +1,54 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="orpheus">
+<html lang="en" data-theme="sapphire">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#080B10">
+  <meta name="theme-color" content="#05080D">
   <script>(function(){try{if(localStorage.getItem('fmradio_theme')==='riviera')document.documentElement.setAttribute('data-theme','riviera');}catch(e){}})();</script>
   <title>Open FM Radio: HiFi Radio AM FM</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/site.css?v=3">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="../assets/site.css?v=4">
 </head>
 <body style="display:grid;place-items:center;min-height:100vh;padding:20px">
   <main class="studio-console" style="max-width:480px;width:100%;text-align:center;padding:28px">
-    <img src="../favicon.svg" alt="FM Radio: HiFi Radio AM FM" width="68" height="68" style="margin:0 auto 14px;border-radius:18px;box-shadow:0 10px 26px rgba(0,122,255,0.28)">
+    <img src="../favicon.svg" alt="FM Radio: HiFi Radio AM FM" width="68" height="68" style="margin:0 auto 14px;border-radius:18px;box-shadow:0 10px 28px rgba(0,210,255,0.28)">
     <h1 style="font-size:1.45rem;margin-bottom:8px">FM Radio: HiFi Radio AM FM</h1>
     <p id="bridgeDesc" style="font-size:0.94rem;color:var(--fg-3);margin-bottom:20px">Launch the Android app directly via Verified App Links, or install it free on Google Play.</p>
     <div style="display:flex;flex-direction:column;gap:10px">
-      <a id="playBtn" class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio" target="_blank" rel="noopener">Get on Google Play</a>
-      <a id="webBtn" class="btn btn--glass" href="../index.html">Explore Official Website</a>
+      <a id="openAppBtn" class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio">Open in App</a>
+      <a id="playBtn" class="btn btn--glass" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio" target="_blank" rel="noopener">Get on Google Play</a>
+      <a id="webBtn" class="btn btn--glass" href="../index.html">Official Website</a>
     </div>
   </main>
   <script>
     (function(){
       var HL = {"en": "en-US", "zh": "zh-CN", "zh-tw": "zh-TW", "hi": "hi-IN", "id": "id", "es": "es-419", "pt": "pt-BR", "de": "de-DE", "fr": "fr-FR", "ja": "ja-JP", "ko": "ko-KR", "ru": "ru-RU", "ar": "ar", "vi": "vi", "tr": "tr-TR", "bn": "bn-BD", "ur": "ur", "fa": "fa", "mr": "mr-IN", "te": "te-IN", "ta": "ta-IN", "gu": "gu", "kn": "kn-IN", "pa": "pa", "th": "th", "ms": "ms", "fil": "fil", "it": "it-IT", "pl": "pl-PL", "uk": "uk", "nl": "nl-NL", "sw": "sw"};
+      var I18N = {"en": {"open": "Open in App", "play": "Get on Google Play", "web": "Official Site", "sub": "AM/FM · 32-Band EQ · AI CC", "rtl": false}, "zh": {"open": "在应用内打开", "play": "前往 Google Play 获取", "web": "访问官网", "sub": "AM/FM · 32段均衡器 · AI 字幕", "rtl": false}, "zh-tw": {"open": "在 App 內開啟", "play": "前往 Google Play 下載", "web": "訪問官網", "sub": "AM/FM · 32段等化器 · AI 字幕", "rtl": false}, "hi": {"open": "ऐप में खोलें", "play": "Google Play पर पाएं", "web": "आधिकारिक साइट", "sub": "AM/FM · 32-बैंड EQ · AI CC", "rtl": false}, "id": {"open": "Buka di Aplikasi", "play": "Unduh di Google Play", "web": "Situs Resmi", "sub": "AM/FM · EQ 32-Band · AI CC", "rtl": false}, "es": {"open": "Abrir en la App", "play": "Descargar en Google Play", "web": "Sitio oficial", "sub": "AM/FM · EQ 32 Bandas · IA CC", "rtl": false}, "pt": {"open": "Abrir no App", "play": "Baixar no Google Play", "web": "Site oficial", "sub": "AM/FM · EQ 32 Bandas · IA CC", "rtl": false}, "de": {"open": "In App öffnen", "play": "Bei Google Play laden", "web": "Offizielle Site", "sub": "AM/UKW · 32-Band-EQ · KI-CC", "rtl": false}, "fr": {"open": "Ouvrir dans l'app", "play": "Télécharger sur Google Play", "web": "Site officiel", "sub": "AM/FM · EQ 32 Bandes · IA CC", "rtl": false}, "ja": {"open": "アプリで開く", "play": "Google Play で入手", "web": "公式サイト", "sub": "AM/FM · 32バンドEQ · AI字幕", "rtl": false}, "ko": {"open": "앱에서 열기", "play": "Google Play에서 받기", "web": "공식 사이트", "sub": "AM/FM · 32밴드 EQ · AI 자막", "rtl": false}, "ru": {"open": "Открыть в приложении", "play": "Скачать в Google Play", "web": "Офиц. сайт", "sub": "AM/FM · 32-пол. EQ · ИИ CC", "rtl": false}, "ar": {"open": "فتح في التطبيق", "play": "احصل عليه من Google Play", "web": "الموقع الرسمي", "sub": "AM/FM · معادل 32 نطاقاً · AI CC", "rtl": true}, "vi": {"open": "Mở trong Ứng dụng", "play": "Tải trên Google Play", "web": "Trang chính", "sub": "AM/FM · EQ 32 Dải · AI CC", "rtl": false}, "tr": {"open": "Uygulamada Aç", "play": "Google Play'den İndir", "web": "Resmi Site", "sub": "AM/FM · 32 Bant EQ · AI CC", "rtl": false}, "bn": {"open": "অ্যাপে খুলুন", "play": "Google Play থেকে নিন", "web": "অফিশিয়াল সাইট", "sub": "AM/FM · ৩২-ব্যান্ড EQ · AI CC", "rtl": false}, "ur": {"open": "ایپ میں کھولیں", "play": "Google Play سے حاصل کریں", "web": "آفیشل سائٹ", "sub": "AM/FM · 32 بینڈ EQ · AI CC", "rtl": true}, "fa": {"open": "باز کردن در برنامه", "play": "دریافت از Google Play", "web": "وب‌سایت رسمی", "sub": "AM/FM · اکولایزر ۳۲ بانده · AI CC", "rtl": true}, "mr": {"open": "अ‍ॅपमध्ये उघडा", "play": "Google Play वर मिळवा", "web": "अधिकृत साइट", "sub": "AM/FM · ३२-बँड EQ · AI CC", "rtl": false}, "te": {"open": "యాప్‌లో తెరవండి", "play": "Google Play లో పొందండి", "web": "అధికారిక సైట్", "sub": "AM/FM · 32-బ్యాండ్ EQ · AI CC", "rtl": false}, "ta": {"open": "செயலியில் திற", "play": "Google Play-இல் பெறுக", "web": "அதிகாரப்பூர்வ தளம்", "sub": "AM/FM · 32-பேண்ட் EQ · AI CC", "rtl": false}, "gu": {"open": "એપમાં ખોલો", "play": "Google Play પર મેળવો", "web": "સત્તાવાર સાઇટ", "sub": "AM/FM · 32-બેન્ડ EQ · AI CC", "rtl": false}, "kn": {"open": "ಆ್ಯಪ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ", "play": "Google Play ನಲ್ಲಿ ಪಡೆಯಿರಿ", "web": "ಅಧಿಕೃತ ಸೈಟ್", "sub": "AM/FM · 32-ಬ್ಯಾಂಡ್ EQ · AI CC", "rtl": false}, "pa": {"open": "ਐਪ ਵਿੱਚ ਖੋਲ੍ਹੋ", "play": "Google Play ਤੋਂ ਲਓ", "web": "ਅਧਿਕਾਰਤ ਸਾਈਟ", "sub": "AM/FM · 32-ਬੈਂਡ EQ · AI CC", "rtl": false}, "th": {"open": "เปิดในแอป", "play": "ดาวน์โหลดบน Google Play", "web": "เว็บทางการ", "sub": "AM/FM · EQ 32 แบนด์ · ซับ AI", "rtl": false}, "ms": {"open": "Buka dalam Aplikasi", "play": "Muat Turun di Google Play", "web": "Laman Rasmi", "sub": "AM/FM · EQ 32-Jalur · AI CC", "rtl": false}, "fil": {"open": "Buksan sa App", "play": "Kunin sa Google Play", "web": "Opisyal na Site", "sub": "AM/FM · 32-Band EQ · AI CC", "rtl": false}, "it": {"open": "Apri nell'app", "play": "Scarica su Google Play", "web": "Sito ufficiale", "sub": "AM/FM · EQ 32 Bande · IA CC", "rtl": false}, "pl": {"open": "Otwórz w aplikacji", "play": "Pobierz z Google Play", "web": "Oficjalna strona", "sub": "AM/FM · 32-pasm. EQ · AI CC", "rtl": false}, "uk": {"open": "Відкрити у додатку", "play": "Завантажити в Google Play", "web": "Офіц. сайт", "sub": "AM/FM · 32-смуговий EQ · AI CC", "rtl": false}, "nl": {"open": "Open in app", "play": "Download op Google Play", "web": "Officiële site", "sub": "AM/FM · 32-Bands EQ · AI CC", "rtl": false}, "sw": {"open": "Fungua kwenye App", "play": "Pata kwenye Google Play", "web": "Tovuti Rasmi", "sub": "AM/FM · EQ Bendi 32 · AI CC", "rtl": false}};
       var p = new URLSearchParams(window.location.search);
       var lang = p.get('lang') || 'en';
       var to = p.get('to') || 'home';
       var hl = HL[lang] || 'en-US';
+      var loc = I18N[lang] || I18N.en;
+      if (loc) {
+        if (loc.rtl) { document.documentElement.setAttribute('dir', 'rtl'); }
+        document.getElementById('openAppBtn').textContent = loc.open;
+        document.getElementById('playBtn').textContent = loc.play;
+        document.getElementById('webBtn').textContent = loc.web;
+        if (loc.sub) { document.getElementById('bridgeDesc').textContent = loc.sub; }
+      }
       var gp = 'https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=' + encodeURIComponent(hl) + '&referrer=' + encodeURIComponent('utm_source=fmradio_web&utm_medium=' + lang + '&utm_campaign=open_' + to);
       document.getElementById('playBtn').href = gp;
       document.getElementById('webBtn').href = (lang === 'en' ? '../' : '../' + lang + '/');
+      var openBtn = document.getElementById('openAppBtn');
       if (/Android/i.test(navigator.userAgent)) {
         var intentUrl = 'intent://fm-radio-hifi.github.io/open/' + encodeURIComponent(to) + '#Intent;scheme=https;package=com.hifiradio.fmradio;S.browser_fallback_url=' + encodeURIComponent(gp) + ';end';
-        document.getElementById('playBtn').addEventListener('click', function(e){
-          e.preventDefault();
-          window.location.href = intentUrl;
-        });
+        openBtn.href = intentUrl;
+      } else {
+        openBtn.href = gp;
+        openBtn.target = '_blank';
+        openBtn.rel = 'noopener';
       }
     })();
   </script>

@@ -1,7 +1,7 @@
 /* FM Radio: HiFi Radio AM FM — Dual Flagship Theme Switcher, Interactive Console, Gallery & Smart Dock */
 (function () {
   var THEME_KEY = 'fmradio_theme';
-  var THEME_COLORS = { orpheus: '#080B10', riviera: '#E8F3FF' };
+  var THEME_COLORS = { sapphire: '#05080D', riviera: '#E8F3FF' };
 
   var FM_PRESETS = [
     { freq: 98.5, label: 'Skyline Acoustic FM', kbps: '320 kbps' },
@@ -36,12 +36,12 @@
     var toastTimer = null;
 
     var names = {
-      orpheus: (btn && btn.getAttribute('data-name-orpheus')) || 'Orpheus Titanium',
+      sapphire: (btn && btn.getAttribute('data-name-sapphire')) || 'Sapphire Gold',
       riviera: (btn && btn.getAttribute('data-name-riviera')) || 'Riviera Pastel'
     };
 
     function applyTheme(theme, notify) {
-      var mode = (theme === 'riviera') ? 'riviera' : 'orpheus';
+      var mode = (theme === 'riviera') ? 'riviera' : 'sapphire';
       html.setAttribute('data-theme', mode);
       try { localStorage.setItem(THEME_KEY, mode); } catch (e) {}
       var metaTheme = document.querySelector('meta[name="theme-color"]');
@@ -52,7 +52,7 @@
       var consoleTitle = document.getElementById('consoleThemeTitle');
       if (consoleTitle) { consoleTitle.textContent = names[mode]; }
       if (btn) {
-        var next = mode === 'orpheus' ? 'riviera' : 'orpheus';
+        var next = mode === 'sapphire' ? 'riviera' : 'sapphire';
         btn.setAttribute('title', names[mode] + ' -> ' + names[next]);
         btn.setAttribute('aria-label', names[mode]);
       }
@@ -67,13 +67,13 @@
       }
     }
 
-    var initial = html.getAttribute('data-theme') || 'orpheus';
+    var initial = html.getAttribute('data-theme') === 'riviera' ? 'riviera' : 'sapphire';
     applyTheme(initial, false);
 
     if (btn) {
       btn.addEventListener('click', function () {
-        var cur = html.getAttribute('data-theme') === 'riviera' ? 'riviera' : 'orpheus';
-        applyTheme(cur === 'orpheus' ? 'riviera' : 'orpheus', true);
+        var cur = html.getAttribute('data-theme') === 'riviera' ? 'riviera' : 'sapphire';
+        applyTheme(cur === 'sapphire' ? 'riviera' : 'sapphire', true);
       });
     }
     drawerOpts.forEach(function (opt) {
@@ -395,10 +395,34 @@
     }
   }
 
+  function initRelatedAppDetection() {
+    if (!navigator || typeof navigator.getInstalledRelatedApps !== 'function') { return; }
+    navigator.getInstalledRelatedApps().then(function (apps) {
+      var installed = Array.isArray(apps) && apps.some(function (a) {
+        return a && a.id === 'com.hifiradio.fmradio';
+      });
+      if (!installed) { return; }
+      var dockBtn = document.getElementById('dockActionBtn');
+      var dockLabel = document.getElementById('dockActionLabel');
+      if (dockBtn) {
+        var openHref = dockBtn.getAttribute('data-open-href');
+        var openLabel = dockBtn.getAttribute('data-open-label');
+        if (openHref) {
+          dockBtn.setAttribute('href', openHref);
+          dockBtn.removeAttribute('target');
+        }
+        if (dockLabel && openLabel) {
+          dockLabel.textContent = openLabel;
+        }
+      }
+    }).catch(function () {});
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initDualTheme();
     initConsole();
     initGallery();
     initNavigation();
+    initRelatedAppDetection();
   });
 })();

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="uk" dir="ltr" data-theme="orpheus">
+<html lang="uk" dir="ltr" data-theme="sapphire">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#080B10">
+  <meta name="theme-color" content="#05080D">
   <meta name="color-scheme" content="dark">
   <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -15,6 +15,8 @@
   <meta name="google-play-app" content="app-id=com.hifiradio.fmradio">
 
   <link rel="canonical" href="https://fm-radio-hifi.github.io/uk/">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/uk/">
   <link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/">
   <link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/">
   <link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/">
@@ -68,7 +70,7 @@
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
-  <link rel="stylesheet" href="../assets/site.css?v=3">
+  <link rel="stylesheet" href="../assets/site.css?v=4">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -142,14 +144,20 @@
           "name": "Відкрити у додатку",
           "target": [
             "https://fm-radio-hifi.github.io/open/?to=home&lang=uk",
-            "android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/open/home"
+            "android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/uk/"
           ]
         }
       ],
       "author": {
         "@type": "Organization",
         "name": "Phoenix Global Studios",
-        "url": "https://fm-radio-hifi.github.io/"
+        "url": "https://fm-radio-hifi.github.io/",
+        "sameAs": [
+          "https://fm-radio-hifi.github.io/",
+          "https://supercode-ide.github.io/",
+          "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
+          "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor"
+        ]
       },
       "dateModified": "2026-11-28"
     },
@@ -235,7 +243,13 @@
       "publisher": {
         "@type": "Organization",
         "name": "Phoenix Global Studios",
-        "url": "https://fm-radio-hifi.github.io/"
+        "url": "https://fm-radio-hifi.github.io/",
+        "sameAs": [
+          "https://fm-radio-hifi.github.io/",
+          "https://supercode-ide.github.io/",
+          "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
+          "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor"
+        ]
       }
     }
   ]
@@ -301,9 +315,9 @@
     </nav>
 
     <div class="topbar__actions">
-      <button id="themeToggleBtn" class="btn-theme" type="button" data-name-orpheus="Титан Orpheus" data-name-riviera="Пастельна Рив&#x27;єра" aria-label="Титан Orpheus" title="Титан Orpheus / Пастельна Рив&#x27;єра">
+      <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Сапфір і золото" data-name-riviera="Пастельна Рив&#x27;єра" aria-label="Сапфір і золото" title="Сапфір і золото / Пастельна Рив&#x27;єра">
         <span class="theme-swatch" aria-hidden="true"></span>
-        <span class="btn-theme__label" id="themeToggleLabel">Титан Orpheus</span>
+        <span class="btn-theme__label" id="themeToggleLabel">Сапфір і золото</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Оберіть мову">
         <svg aria-hidden="true"><use href="#i-globe"/></svg>
@@ -323,7 +337,7 @@
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
   <span class="theme-swatch" aria-hidden="true"></span>
-  <span id="themeToastText">Титан Orpheus</span>
+  <span id="themeToastText">Сапфір і золото</span>
 </div>
 
 <div class="drawer" id="siteDrawer" hidden>
@@ -333,9 +347,9 @@
       <span class="drawer__badge">32 сторінки · 32 мови</span>
     </div>
     <div class="drawer-themes">
-      <button type="button" class="drawer-theme-opt is-active" data-set-theme="orpheus">
-        <span class="swatch-dot swatch-dot--orpheus" aria-hidden="true"></span>
-        <span>Титан Orpheus</span>
+      <button type="button" class="drawer-theme-opt is-active" data-set-theme="sapphire">
+        <span class="swatch-dot swatch-dot--sapphire" aria-hidden="true"></span>
+        <span>Сапфір і золото</span>
       </button>
       <button type="button" class="drawer-theme-opt" data-set-theme="riviera">
         <span class="swatch-dot swatch-dot--riviera" aria-hidden="true"></span>
@@ -449,7 +463,7 @@
           <div class="console-head">
             <div class="console-brand">
               <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Титан Orpheus</span>
+              <span id="consoleThemeTitle">Сапфір і золото</span>
             </div>
             <span class="console-badge">ІНТЕРАКТИВ</span>
           </div>
@@ -1035,44 +1049,54 @@
       </div>
     </div>
 
-    <a class="studio-promo" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=uk&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Duk%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE">
-      <svg class="studio-promo__icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
-      <span class="studio-promo__head">
+    <div class="studio-promo" aria-label="Code Editor: SuperCode IDE">
+      <a class="studio-promo__icon-link" href="https://supercode-ide.github.io/uk/" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE">
+        <svg class="studio-promo__icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
+      </a>
+      <div class="studio-promo__head">
         <span class="studio-promo__eyebrow">БІЛЬШЕ ВІД PHOENIX GLOBAL STUDIOS</span>
-        <span class="studio-promo__title">Code Editor: SuperCode IDE</span>
-      </span>
-      <span class="studio-promo__sub">Офлайн мобільне IDE для Android: Python, C17, C++20, Java 17, Web/PHP та SQL</span>
-      <span class="studio-promo__cta">
-        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-        <span>Завантажити в Google Play</span>
-        <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-      </span>
-      <span class="studio-promo__arrow" aria-hidden="true">
-        <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-      </span>
-    </a>
+        <a class="studio-promo__title" href="https://supercode-ide.github.io/uk/" target="_blank" rel="noopener">Code Editor: SuperCode IDE</a>
+      </div>
+      <div class="studio-promo__sub">Офлайн мобільне IDE для Android: Python, C17, C++20, Java 17, Web/PHP та SQL</div>
+      <div class="studio-promo__actions">
+        <a class="studio-promo__btn studio-promo__btn--web" href="https://supercode-ide.github.io/uk/" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-globe"/></svg>
+          <span>Офіц. сайт</span>
+          <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+        </a>
+        <a class="studio-promo__btn studio-promo__btn--play" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=uk&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Duk%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener">
+          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+          <span>Google Play</span>
+          <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+        </a>
+      </div>
+    </div>
 
     <div class="footer-legal">
       <div class="footer-legal__row">
         <span>© 2026 Phoenix Global Studios. Усі права захищено.</span>
         <span class="mono">com.hifiradio.fmradio</span>
         <a href="mailto:phoenixglobalstudios@gmail.com">phoenixglobalstudios@gmail.com</a>
+        <a href="https://supercode-ide.github.io/uk/" target="_blank" rel="noopener">SuperCode IDE</a>
       </div>
       <div>Android Auto &amp; Google Cast are trademarks of Google LLC. DLNA is a trademark of the Digital Living Network Alliance.</div>
     </div>
   </div>
 </footer>
 
-<aside class="mobile-dock" id="mobileDock" aria-label="Quick App Actions">
-  <span class="brand__icon" style="width:36px;height:36px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+<aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
+  <div class="mobile-dock__badge">
+    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+  </div>
   <div class="mobile-dock__info">
     <div class="mobile-dock__title">FM Radio: HiFi Radio</div>
     <div class="mobile-dock__sub">AM/FM · 32-смуговий EQ · AI CC</div>
   </div>
-  <div class="mobile-dock__actions">
-    <a href="../open/?to=home&amp;lang=uk" class="btn btn--glass btn--sm">Посібник</a>
-    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=uk&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Duk%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Встановити</a>
-  </div>
+  <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=uk&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Duk%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=uk" data-open-label="Відкрити у додатку" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
+    <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+    <span id="dockActionLabel">Встановити</span>
+  </a>
 </aside>
 
 <div class="lb-modal" id="lbModal" role="dialog" aria-modal="true" aria-hidden="true">
@@ -1133,6 +1157,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=3"></script>
+<script defer src="../assets/app.js?v=4"></script>
 </body>
 </html>

@@ -5,6 +5,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/"/>
@@ -44,6 +45,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/fm-radio-online.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/fm-radio-online.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/fm-radio-online.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/fm-radio-online.html"/>
@@ -83,6 +85,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/am-fm-radio-app.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/am-fm-radio-app.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/am-fm-radio-app.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/am-fm-radio-app.html"/>
@@ -122,6 +125,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/analog-fm-tuner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/analog-fm-tuner.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/analog-fm-tuner.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/analog-fm-tuner.html"/>
@@ -161,6 +165,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/fm-radio-without-headphones.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/fm-radio-without-headphones.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/fm-radio-without-headphones.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/fm-radio-without-headphones.html"/>
@@ -200,6 +205,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/local-radio-stations-nearby.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/local-radio-stations-nearby.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/local-radio-stations-nearby.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/local-radio-stations-nearby.html"/>
@@ -239,6 +245,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/high-bitrate-hifi-radio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/high-bitrate-hifi-radio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/high-bitrate-hifi-radio.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/high-bitrate-hifi-radio.html"/>
@@ -278,6 +285,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/english-radio-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/english-radio-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/english-radio-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/english-radio-live-subtitles.html"/>
@@ -317,6 +325,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/bilingual-radio-translation.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/bilingual-radio-translation.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/bilingual-radio-translation.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/bilingual-radio-translation.html"/>
@@ -356,6 +365,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/learn-english-with-radio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/learn-english-with-radio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/learn-english-with-radio.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/learn-english-with-radio.html"/>
@@ -395,6 +405,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/podcast-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/podcast-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/podcast-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/podcast-live-subtitles.html"/>
@@ -434,6 +445,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/offline-ai-speech-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/offline-ai-speech-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/offline-ai-speech-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/offline-ai-speech-privacy.html"/>
@@ -473,6 +485,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/32-band-equalizer-android.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/32-band-equalizer-android.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/32-band-equalizer-android.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/32-band-equalizer-android.html"/>
@@ -512,6 +525,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/hifi-mastering-console.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/hifi-mastering-console.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/hifi-mastering-console.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/hifi-mastering-console.html"/>
@@ -551,6 +565,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/acoustic-presets-profiles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/acoustic-presets-profiles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/acoustic-presets-profiles.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/acoustic-presets-profiles.html"/>
@@ -590,6 +605,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/pro-eco-battery-audio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/pro-eco-battery-audio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/pro-eco-battery-audio.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/pro-eco-battery-audio.html"/>
@@ -629,6 +645,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.94</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/offline-flac-music-player.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/offline-flac-music-player.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/offline-flac-music-player.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/offline-flac-music-player.html"/>
@@ -668,6 +685,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/synced-lrc-lyrics-player.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/synced-lrc-lyrics-player.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/synced-lrc-lyrics-player.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/synced-lrc-lyrics-player.html"/>
@@ -707,6 +725,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/local-playlists-library.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/local-playlists-library.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/local-playlists-library.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/local-playlists-library.html"/>
@@ -746,6 +765,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/open-rss-podcast-player.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/open-rss-podcast-player.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/open-rss-podcast-player.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/open-rss-podcast-player.html"/>
@@ -785,6 +805,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/android-auto-car-radio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/android-auto-car-radio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/android-auto-car-radio.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/android-auto-car-radio.html"/>
@@ -824,6 +845,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/dlna-google-cast-radio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/dlna-google-cast-radio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/dlna-google-cast-radio.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/dlna-google-cast-radio.html"/>
@@ -863,6 +885,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/sleep-timer-bedtime-radio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/sleep-timer-bedtime-radio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/sleep-timer-bedtime-radio.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/sleep-timer-bedtime-radio.html"/>
@@ -902,6 +925,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/studio-themes-tablet-mode.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/studio-themes-tablet-mode.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/studio-themes-tablet-mode.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/studio-themes-tablet-mode.html"/>
@@ -941,6 +965,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/music-genres-live-channels.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/music-genres-live-channels.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/music-genres-live-channels.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/music-genres-live-channels.html"/>
@@ -980,6 +1005,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/user-guide.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/user-guide.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/user-guide.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/user-guide.html"/>
@@ -1019,6 +1045,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/guide-analog-tuner-search.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/guide-analog-tuner-search.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/guide-analog-tuner-search.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/guide-analog-tuner-search.html"/>
@@ -1058,6 +1085,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/guide-equalizer-mastering.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/guide-equalizer-mastering.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/guide-equalizer-mastering.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/guide-equalizer-mastering.html"/>
@@ -1097,6 +1125,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/guide-subtitles-lyrics.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/guide-subtitles-lyrics.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/guide-subtitles-lyrics.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/guide-subtitles-lyrics.html"/>
@@ -1136,6 +1165,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/guide-cast-android-auto.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/guide-cast-android-auto.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/guide-cast-android-auto.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/guide-cast-android-auto.html"/>
@@ -1175,6 +1205,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/faq-help-center.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/faq-help-center.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/faq-help-center.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/faq-help-center.html"/>
@@ -1214,6 +1245,7 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/fm-radio-hifi.github.io/ar/privacy-legal-dmca.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fm-radio-hifi.github.io/privacy-legal-dmca.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fm-radio-hifi.github.io/privacy-legal-dmca.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fm-radio-hifi.github.io/zh/privacy-legal-dmca.html"/>
