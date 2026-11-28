@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="vi" dir="ltr">
+<html lang="vi" dir="ltr" data-theme="orpheus">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#E8F3FF">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#080B10">
+  <meta name="color-scheme" content="dark">
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Phụ đề Radio Song ngữ &amp; Dịch Trực tiếp (32 Ngôn ngữ) | HiFi Radio</title>
@@ -67,7 +68,7 @@
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
-  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/site.css?v=2">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -274,8 +275,16 @@
     <path fill="#EA4335" d="M16.1,8.9L5.2,2.6C4.5,2.2,3.9,2.3,3.6,2.7L12.9,12L16.1,8.9z"/>
   </symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-  <symbol id="sc-mini" viewBox="16 12 76 76"><rect x="16" y="12" width="76" height="76" rx="18" fill="#0B1526"/><path fill="#FFD700" d="M52,28 L56,28 L56,80 L52,80 Z"/><path fill="#00C6FF" d="M48,54 L30,40 L30,46 L44,54 L30,62 L30,68 Z"/><path fill="#00C6FF" d="M60,54 L78,40 L78,46 L64,54 L78,62 L78,68 Z"/></symbol>
+  <symbol id="sc-logo-real" viewBox="10 10 88 88">
+    <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
+    <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
+    <path fill="#FF4500" d="M48,54 L28,39 L28,45.5 L43,54 L28,62.5 L28,69 Z"/>
+    <path fill="#FF4500" d="M60,54 L80,39 L80,45.5 L65,54 L80,62.5 L80,69 Z"/>
+    <circle cx="54" cy="21" r="3.4" fill="#FFF176"/>
+    <rect x="11" y="11" width="86" height="86" rx="21" fill="none" stroke="rgba(232,185,90,0.45)" stroke-width="1.8"/>
+  </symbol>
 </svg>
 
 <header class="topbar">
@@ -298,6 +307,10 @@
     </nav>
 
     <div class="topbar__actions">
+      <button id="themeToggleBtn" class="btn-theme" type="button" data-name-orpheus="Titan Orpheus" data-name-riviera="Pastel Riviera" aria-label="Titan Orpheus" title="Titan Orpheus / Pastel Riviera">
+        <span class="theme-swatch" aria-hidden="true"></span>
+        <span class="btn-theme__label" id="themeToggleLabel">Titan Orpheus</span>
+      </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Chọn Ngôn ngữ">
         <svg aria-hidden="true"><use href="#i-globe"/></svg>
         <span>VI</span>
@@ -314,11 +327,26 @@
   </div>
 </header>
 
+<div class="theme-toast" id="themeToast" role="status" aria-live="polite">
+  <span class="theme-swatch" aria-hidden="true"></span>
+  <span id="themeToastText">Titan Orpheus</span>
+</div>
+
 <div class="drawer" id="siteDrawer" hidden>
   <nav class="container" aria-label="Danh mục Trang Toàn diện">
     <div class="drawer__head">
       <div class="drawer__title">Danh mục Trang Toàn diện</div>
       <span class="drawer__badge">32 Trang · 32 Ngôn ngữ</span>
+    </div>
+    <div class="drawer-themes">
+      <button type="button" class="drawer-theme-opt is-active" data-set-theme="orpheus">
+        <span class="swatch-dot swatch-dot--orpheus" aria-hidden="true"></span>
+        <span>Titan Orpheus</span>
+      </button>
+      <button type="button" class="drawer-theme-opt" data-set-theme="riviera">
+        <span class="swatch-dot swatch-dot--riviera" aria-hidden="true"></span>
+        <span>Pastel Riviera</span>
+      </button>
     </div>
     <div class="drawer__grid">
       <div class="drawer__group pastel-0">
@@ -438,7 +466,7 @@
           <div class="console-head">
             <div class="console-brand">
               <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span>Xem trước Studio Pastel Riviera</span>
+              <span id="consoleThemeTitle">Titan Orpheus</span>
             </div>
             <span class="console-badge">TƯƠNG TÁC</span>
           </div>
@@ -709,11 +737,11 @@
         <p>Cài đặt FM Radio: HiFi Radio AM FM trên Android 8.0+ để nghe đài trực tuyến toàn cầu, chỉnh EQ 32 dải tần, nghe nhạc FLAC ngoại tuyến và xem phụ đề song ngữ tiếng Anh trên máy.</p>
       </div>
       <div class="footer-cta__btns">
-        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=vi&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dvi%26utm_campaign%3Dbilingual-radio-translation" target="_blank" rel="noopener" class="btn btn--white">
+        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=vi&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dvi%26utm_campaign%3Dbilingual-radio-translation" target="_blank" rel="noopener" class="btn btn--cta-main">
           <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
           <span>Tải trên Google Play</span>
         </a>
-        <a href="../open/?to=home&amp;lang=vi" class="btn btn--outline-white">
+        <a href="../open/?to=home&amp;lang=vi" class="btn btn--cta-sub">
           <span>Mở trong Ứng dụng</span>
         </a>
       </div>
@@ -765,18 +793,29 @@
       </div>
     </div>
 
-    <a class="studio-promo" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=vi&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dvi%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener">
-      <svg width="42" height="42" aria-hidden="true" style="flex:none"><use href="#sc-mini"/></svg>
+    <a class="studio-promo" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=vi&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dvi%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener" aria-label="Trình sửa Mã: SuperCode IDE">
+      <svg class="studio-promo__icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
       <span class="studio-promo__meta">
         <span class="studio-promo__eyebrow">SẢN PHẨM KHÁC TỪ PHOENIX GLOBAL STUDIOS</span>
         <span class="studio-promo__title">Trình sửa Mã: SuperCode IDE</span>
         <span class="studio-promo__sub">IDE di động ngoại tuyến Python, C17, C++20, Java 17, Web/PHP &amp; SQL cho Android</span>
       </span>
-      <span class="btn btn--glass btn--sm">Tải trên Google Play</span>
+      <span class="studio-promo__cta">
+        <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+        <span>Tải trên Google Play</span>
+        <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+      </span>
+      <span class="studio-promo__arrow" aria-hidden="true">
+        <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+      </span>
     </a>
 
     <div class="footer-legal">
-      <div>© 2026 Phoenix Global Studios. Bảo lưu mọi quyền. &middot; <span class="mono">com.hifiradio.fmradio</span> &middot; <a href="mailto:phoenixglobalstudios@gmail.com">phoenixglobalstudios@gmail.com</a></div>
+      <div class="footer-legal__row">
+        <span>© 2026 Phoenix Global Studios. Bảo lưu mọi quyền.</span>
+        <span class="mono">com.hifiradio.fmradio</span>
+        <a href="mailto:phoenixglobalstudios@gmail.com">phoenixglobalstudios@gmail.com</a>
+      </div>
       <div>Android Auto &amp; Google Cast are trademarks of Google LLC. DLNA is a trademark of the Digital Living Network Alliance.</div>
     </div>
   </div>
@@ -852,6 +891,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js"></script>
+<script defer src="../assets/app.js?v=2"></script>
 </body>
 </html>

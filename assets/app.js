@@ -1,5 +1,8 @@
-/* FM Radio: HiFi Radio AM FM — Interactive Sky Aurora Studio, Gallery Lightbox & Navigation */
+/* FM Radio: HiFi Radio AM FM — Dual Flagship Theme Switcher, Interactive Console, Gallery & Smart Dock */
 (function () {
+  var THEME_KEY = 'fmradio_theme';
+  var THEME_COLORS = { orpheus: '#080B10', riviera: '#E8F3FF' };
+
   var FM_PRESETS = [
     { freq: 98.5, label: 'Skyline Acoustic FM', kbps: '320 kbps' },
     { freq: 101.7, label: 'Metro Jazz Lounge', kbps: '256 kbps' },
@@ -23,6 +26,63 @@
     sleep:  { dr: '+1.2 dB', sw: '108%', mode: 'ECO', bars: [42,46,48,48,46,44,42,40,38,36,36,36,38,40,40,38,36,34,32,30,28,26,24,22,20,20,18,18,18,16,16,16] }
   };
 
+  function initDualTheme() {
+    var html = document.documentElement;
+    var btn = document.getElementById('themeToggleBtn');
+    var labelEl = document.getElementById('themeToggleLabel');
+    var toastEl = document.getElementById('themeToast');
+    var toastText = document.getElementById('themeToastText');
+    var drawerOpts = document.querySelectorAll('[data-set-theme]');
+    var toastTimer = null;
+
+    var names = {
+      orpheus: (btn && btn.getAttribute('data-name-orpheus')) || 'Orpheus Titanium',
+      riviera: (btn && btn.getAttribute('data-name-riviera')) || 'Riviera Pastel'
+    };
+
+    function applyTheme(theme, notify) {
+      var mode = (theme === 'riviera') ? 'riviera' : 'orpheus';
+      html.setAttribute('data-theme', mode);
+      try { localStorage.setItem(THEME_KEY, mode); } catch (e) {}
+      var metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) { metaTheme.setAttribute('content', THEME_COLORS[mode]); }
+      var metaScheme = document.querySelector('meta[name="color-scheme"]');
+      if (metaScheme) { metaScheme.setAttribute('content', mode === 'riviera' ? 'light' : 'dark'); }
+      if (labelEl) { labelEl.textContent = names[mode]; }
+      var consoleTitle = document.getElementById('consoleThemeTitle');
+      if (consoleTitle) { consoleTitle.textContent = names[mode]; }
+      if (btn) {
+        var next = mode === 'orpheus' ? 'riviera' : 'orpheus';
+        btn.setAttribute('title', names[mode] + ' -> ' + names[next]);
+        btn.setAttribute('aria-label', names[mode]);
+      }
+      drawerOpts.forEach(function (opt) {
+        opt.classList.toggle('is-active', opt.getAttribute('data-set-theme') === mode);
+      });
+      if (notify && toastEl && toastText) {
+        toastText.textContent = names[mode];
+        toastEl.classList.add('is-shown');
+        if (toastTimer) { clearTimeout(toastTimer); }
+        toastTimer = setTimeout(function () { toastEl.classList.remove('is-shown'); }, 1700);
+      }
+    }
+
+    var initial = html.getAttribute('data-theme') || 'orpheus';
+    applyTheme(initial, false);
+
+    if (btn) {
+      btn.addEventListener('click', function () {
+        var cur = html.getAttribute('data-theme') === 'riviera' ? 'riviera' : 'orpheus';
+        applyTheme(cur === 'orpheus' ? 'riviera' : 'orpheus', true);
+      });
+    }
+    drawerOpts.forEach(function (opt) {
+      opt.addEventListener('click', function () {
+        applyTheme(opt.getAttribute('data-set-theme'), true);
+      });
+    });
+  }
+
   function initConsole() {
     var root = document.getElementById('hifiConsole');
     if (!root) { return; }
@@ -43,7 +103,6 @@
       });
     });
 
-    // Analog FM / AM Tuner interactive controls
     var band = 'FM';
     var slider = document.getElementById('tunerSlider');
     var freqOut = document.getElementById('tunerFreqOut');
@@ -122,7 +181,6 @@
       updateTunerDisplay(slider.value);
     }
 
-    // 32-Band Graphic EQ Interactive Stage
     var eqStage = document.getElementById('eqStage32');
     var eqDr = document.getElementById('eqDrOut');
     var eqSw = document.getElementById('eqSwOut');
@@ -156,16 +214,13 @@
       applyEqPreset('master');
     }
 
-    // Offline AI Subtitles Tap-to-Look-Up Interactive Demo
     var ccWords = root.querySelectorAll('.cc-word');
     var ccLookup = document.getElementById('ccLookupOut');
     ccWords.forEach(function (w) {
       w.addEventListener('click', function () {
         ccWords.forEach(function (x) { x.classList.remove('is-picked'); });
         w.classList.add('is-picked');
-        if (ccLookup) {
-          ccLookup.textContent = w.getAttribute('data-def') || w.textContent;
-        }
+        if (ccLookup) { ccLookup.textContent = w.getAttribute('data-def') || w.textContent; }
       });
     });
   }
@@ -267,9 +322,15 @@
 
     function syncDock() {
       if (!dock) { return; }
+      var vw = window.innerWidth || 390;
+      var vh = window.innerHeight || 800;
+      if (vw >= 640 || vh <= 520) {
+        dock.classList.remove('is-visible');
+        return;
+      }
+      var scrollY = window.pageYOffset || window.scrollY || 0;
       var drawerOpen = drawer && !drawer.hasAttribute('hidden');
       var modalOpen = langModal && langModal.classList.contains('show');
-      var vh = window.innerHeight || 800;
       var heroVisible = false;
       if (heroCta) {
         var hr = heroCta.getBoundingClientRect();
@@ -280,7 +341,7 @@
         var fr = footer.getBoundingClientRect();
         footerVisible = fr.top < vh + 24;
       }
-      dock.classList.toggle('is-visible', !drawerOpen && !modalOpen && !heroVisible && !footerVisible);
+      dock.classList.toggle('is-visible', scrollY > 260 && !drawerOpen && !modalOpen && !heroVisible && !footerVisible);
     }
 
     function setDrawer(open) {
@@ -325,12 +386,13 @@
 
     if (dock) {
       window.addEventListener('scroll', syncDock, { passive: true });
-      window.addEventListener('resize', syncDock, { passive: true });
+      window.addEventListener('resize', syncDock);
       syncDock();
     }
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    initDualTheme();
     initConsole();
     initGallery();
     initNavigation();
