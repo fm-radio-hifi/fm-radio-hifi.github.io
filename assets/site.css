@@ -1005,11 +1005,14 @@ html[data-theme="riviera"] .hero-key--guide:hover {
 
 .console-tab {
   min-height: 36px;
-  padding: 6px 6px;
+  padding: 6px 3px;
   border-radius: 9px;
-  font-size: 0.77rem;
+  font-size: clamp(0.68rem, 2.95vw, 0.77rem);
   font-weight: 700;
   color: var(--fg-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   transition: all 0.18s var(--ease);
 }
 
