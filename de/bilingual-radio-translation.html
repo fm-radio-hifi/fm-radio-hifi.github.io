@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   <meta name="theme-color" content="#05080D">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="only dark">
+  <meta name="supported-color-schemes" content="dark">
   <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
@@ -70,7 +71,7 @@
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
-  <link rel="stylesheet" href="../assets/site.css?v=5">
+  <link rel="stylesheet" href="../assets/site.css?v=6">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -290,6 +291,7 @@
   </symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
@@ -455,16 +457,17 @@
           <p class="snippet-definition">FM Radio: HiFi Radio AM FM zeigt englische Live-Untertitel und synchrone zweisprachige Übersetzungen (z. B. Englisch + Deutsch) direkt untereinander auf Android. Nach einmaliger Vorbereitung des ~30-MB-Offline-Sprachpakets erfolgt jede Übersetzung lokal mit Ein-Tipp-Kopierfunktion.</p>
 
           <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=de-DE&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dde%26utm_campaign%3Dbilingual-radio-translation" target="_blank" rel="noopener" class="btn btn--primary">
+            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=de-DE&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dde%26utm_campaign%3Dbilingual-radio-translation" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Bei Google Play laden">
               <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span>Bei Google Play laden</span>
+              <span class="hero-key__text"><span class="hero-key__sm">Laden</span><span class="hero-key__lg">Bei Google Play laden</span></span>
             </a>
-            <a href="../open/?to=home&amp;lang=de" class="btn btn--glass">
-              <span>In App öffnen</span>
-              <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            <a href="../open/?to=home&amp;lang=de" class="hero-key hero-key--open" aria-label="In App öffnen">
+              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+              <span class="hero-key__text"><span class="hero-key__sm">Öffnen</span><span class="hero-key__lg">In App öffnen</span></span>
             </a>
-            <a href="user-guide.html" class="btn btn--glass">
-              <span>Handbuch</span>
+            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Handbuch">
+              <svg aria-hidden="true"><use href="#i-book"/></svg>
+              <span class="hero-key__text"><span class="hero-key__sm">Guide</span><span class="hero-key__lg">Handbuch</span></span>
             </a>
           </div>
 
@@ -508,7 +511,7 @@
             </div>
             <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
-            <div class="tuner-presets" id="tunerPresets"></div>
+            <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
 
           <div class="console-panel" data-panel="eq">
@@ -518,7 +521,7 @@
               <div class="eq-metric"><b id="eqSwOut">124%</b><span>Stereobreite</span></div>
               <div class="eq-metric"><b id="eqModeOut">PRO</b><span>Audiomodus</span></div>
             </div>
-            <div class="tuner-presets">
+            <div class="tuner-presets tuner-presets--6">
               <button type="button" class="chip-btn is-active" data-eq-preset="master">Phoenix Master</button>
               <button type="button" class="chip-btn" data-eq-preset="pop">Pop-Sturm</button>
               <button type="button" class="chip-btn" data-eq-preset="jazz">Blues &amp; Jazz</button>
@@ -879,42 +882,42 @@
       <button type="button" class="menu-btn" id="langModalClose" aria-label="Schließen">&times;</button>
     </div>
     <div class="lang-grid">
-        <a class="lang-opt" href="../bilingual-radio-translation.html" hreflang="en"><span>English</span><span class="lang-opt__code">EN</span></a>
-        <a class="lang-opt" href="../zh/bilingual-radio-translation.html" hreflang="zh-Hans"><span>简体中文</span><span class="lang-opt__code">简中</span></a>
-        <a class="lang-opt" href="../zh-tw/bilingual-radio-translation.html" hreflang="zh-Hant"><span>繁體中文</span><span class="lang-opt__code">繁中</span></a>
-        <a class="lang-opt" href="../hi/bilingual-radio-translation.html" hreflang="hi"><span>हिन्दी</span><span class="lang-opt__code">HI</span></a>
-        <a class="lang-opt" href="../id/bilingual-radio-translation.html" hreflang="id"><span>Bahasa Indonesia</span><span class="lang-opt__code">ID</span></a>
-        <a class="lang-opt" href="../es/bilingual-radio-translation.html" hreflang="es"><span>Español</span><span class="lang-opt__code">ES</span></a>
-        <a class="lang-opt" href="../pt/bilingual-radio-translation.html" hreflang="pt-BR"><span>Português (Brasil)</span><span class="lang-opt__code">PT</span></a>
-        <a class="lang-opt active" href="bilingual-radio-translation.html" hreflang="de"><span>Deutsch</span><span class="lang-opt__code">DE</span></a>
-        <a class="lang-opt" href="../fr/bilingual-radio-translation.html" hreflang="fr"><span>Français</span><span class="lang-opt__code">FR</span></a>
-        <a class="lang-opt" href="../ja/bilingual-radio-translation.html" hreflang="ja"><span>日本語</span><span class="lang-opt__code">日本語</span></a>
-        <a class="lang-opt" href="../ko/bilingual-radio-translation.html" hreflang="ko"><span>한국어</span><span class="lang-opt__code">한국어</span></a>
-        <a class="lang-opt" href="../ru/bilingual-radio-translation.html" hreflang="ru"><span>Русский</span><span class="lang-opt__code">RU</span></a>
-        <a class="lang-opt" href="../ar/bilingual-radio-translation.html" hreflang="ar"><span>العربية</span><span class="lang-opt__code">AR</span></a>
-        <a class="lang-opt" href="../vi/bilingual-radio-translation.html" hreflang="vi"><span>Tiếng Việt</span><span class="lang-opt__code">VI</span></a>
-        <a class="lang-opt" href="../tr/bilingual-radio-translation.html" hreflang="tr"><span>Türkçe</span><span class="lang-opt__code">TR</span></a>
-        <a class="lang-opt" href="../bn/bilingual-radio-translation.html" hreflang="bn"><span>বাংলা</span><span class="lang-opt__code">BN</span></a>
-        <a class="lang-opt" href="../ur/bilingual-radio-translation.html" hreflang="ur"><span>اردو</span><span class="lang-opt__code">UR</span></a>
-        <a class="lang-opt" href="../fa/bilingual-radio-translation.html" hreflang="fa"><span>فارسی</span><span class="lang-opt__code">FA</span></a>
-        <a class="lang-opt" href="../mr/bilingual-radio-translation.html" hreflang="mr"><span>मराठी</span><span class="lang-opt__code">MR</span></a>
-        <a class="lang-opt" href="../te/bilingual-radio-translation.html" hreflang="te"><span>తెలుగు</span><span class="lang-opt__code">TE</span></a>
-        <a class="lang-opt" href="../ta/bilingual-radio-translation.html" hreflang="ta"><span>தமிழ்</span><span class="lang-opt__code">TA</span></a>
-        <a class="lang-opt" href="../gu/bilingual-radio-translation.html" hreflang="gu"><span>ગુજરાતી</span><span class="lang-opt__code">GU</span></a>
-        <a class="lang-opt" href="../kn/bilingual-radio-translation.html" hreflang="kn"><span>ಕನ್ನಡ</span><span class="lang-opt__code">KN</span></a>
-        <a class="lang-opt" href="../pa/bilingual-radio-translation.html" hreflang="pa"><span>ਪੰਜਾਬੀ</span><span class="lang-opt__code">PA</span></a>
-        <a class="lang-opt" href="../th/bilingual-radio-translation.html" hreflang="th"><span>ไทย</span><span class="lang-opt__code">ไทย</span></a>
-        <a class="lang-opt" href="../ms/bilingual-radio-translation.html" hreflang="ms"><span>Bahasa Melayu</span><span class="lang-opt__code">MS</span></a>
-        <a class="lang-opt" href="../fil/bilingual-radio-translation.html" hreflang="fil"><span>Filipino</span><span class="lang-opt__code">FIL</span></a>
-        <a class="lang-opt" href="../it/bilingual-radio-translation.html" hreflang="it"><span>Italiano</span><span class="lang-opt__code">IT</span></a>
-        <a class="lang-opt" href="../pl/bilingual-radio-translation.html" hreflang="pl"><span>Polski</span><span class="lang-opt__code">PL</span></a>
-        <a class="lang-opt" href="../uk/bilingual-radio-translation.html" hreflang="uk"><span>Українська</span><span class="lang-opt__code">UK</span></a>
-        <a class="lang-opt" href="../nl/bilingual-radio-translation.html" hreflang="nl"><span>Nederlands</span><span class="lang-opt__code">NL</span></a>
-        <a class="lang-opt" href="../sw/bilingual-radio-translation.html" hreflang="sw"><span>Kiswahili</span><span class="lang-opt__code">SW</span></a>
+        <a class="lang-opt" data-lang-slug="en" href="../bilingual-radio-translation.html" hreflang="en"><span>English</span><span class="lang-opt__code">EN</span></a>
+        <a class="lang-opt" data-lang-slug="zh" href="../zh/bilingual-radio-translation.html" hreflang="zh-Hans"><span>简体中文</span><span class="lang-opt__code">简中</span></a>
+        <a class="lang-opt" data-lang-slug="zh-tw" href="../zh-tw/bilingual-radio-translation.html" hreflang="zh-Hant"><span>繁體中文</span><span class="lang-opt__code">繁中</span></a>
+        <a class="lang-opt" data-lang-slug="hi" href="../hi/bilingual-radio-translation.html" hreflang="hi"><span>हिन्दी</span><span class="lang-opt__code">HI</span></a>
+        <a class="lang-opt" data-lang-slug="id" href="../id/bilingual-radio-translation.html" hreflang="id"><span>Bahasa Indonesia</span><span class="lang-opt__code">ID</span></a>
+        <a class="lang-opt" data-lang-slug="es" href="../es/bilingual-radio-translation.html" hreflang="es"><span>Español</span><span class="lang-opt__code">ES</span></a>
+        <a class="lang-opt" data-lang-slug="pt" href="../pt/bilingual-radio-translation.html" hreflang="pt-BR"><span>Português (Brasil)</span><span class="lang-opt__code">PT</span></a>
+        <a class="lang-opt active" data-lang-slug="de" href="bilingual-radio-translation.html" hreflang="de"><span>Deutsch</span><span class="lang-opt__code">DE</span></a>
+        <a class="lang-opt" data-lang-slug="fr" href="../fr/bilingual-radio-translation.html" hreflang="fr"><span>Français</span><span class="lang-opt__code">FR</span></a>
+        <a class="lang-opt" data-lang-slug="ja" href="../ja/bilingual-radio-translation.html" hreflang="ja"><span>日本語</span><span class="lang-opt__code">日本語</span></a>
+        <a class="lang-opt" data-lang-slug="ko" href="../ko/bilingual-radio-translation.html" hreflang="ko"><span>한국어</span><span class="lang-opt__code">한국어</span></a>
+        <a class="lang-opt" data-lang-slug="ru" href="../ru/bilingual-radio-translation.html" hreflang="ru"><span>Русский</span><span class="lang-opt__code">RU</span></a>
+        <a class="lang-opt" data-lang-slug="ar" href="../ar/bilingual-radio-translation.html" hreflang="ar"><span>العربية</span><span class="lang-opt__code">AR</span></a>
+        <a class="lang-opt" data-lang-slug="vi" href="../vi/bilingual-radio-translation.html" hreflang="vi"><span>Tiếng Việt</span><span class="lang-opt__code">VI</span></a>
+        <a class="lang-opt" data-lang-slug="tr" href="../tr/bilingual-radio-translation.html" hreflang="tr"><span>Türkçe</span><span class="lang-opt__code">TR</span></a>
+        <a class="lang-opt" data-lang-slug="bn" href="../bn/bilingual-radio-translation.html" hreflang="bn"><span>বাংলা</span><span class="lang-opt__code">BN</span></a>
+        <a class="lang-opt" data-lang-slug="ur" href="../ur/bilingual-radio-translation.html" hreflang="ur"><span>اردو</span><span class="lang-opt__code">UR</span></a>
+        <a class="lang-opt" data-lang-slug="fa" href="../fa/bilingual-radio-translation.html" hreflang="fa"><span>فارسی</span><span class="lang-opt__code">FA</span></a>
+        <a class="lang-opt" data-lang-slug="mr" href="../mr/bilingual-radio-translation.html" hreflang="mr"><span>मराठी</span><span class="lang-opt__code">MR</span></a>
+        <a class="lang-opt" data-lang-slug="te" href="../te/bilingual-radio-translation.html" hreflang="te"><span>తెలుగు</span><span class="lang-opt__code">TE</span></a>
+        <a class="lang-opt" data-lang-slug="ta" href="../ta/bilingual-radio-translation.html" hreflang="ta"><span>தமிழ்</span><span class="lang-opt__code">TA</span></a>
+        <a class="lang-opt" data-lang-slug="gu" href="../gu/bilingual-radio-translation.html" hreflang="gu"><span>ગુજરાતી</span><span class="lang-opt__code">GU</span></a>
+        <a class="lang-opt" data-lang-slug="kn" href="../kn/bilingual-radio-translation.html" hreflang="kn"><span>ಕನ್ನಡ</span><span class="lang-opt__code">KN</span></a>
+        <a class="lang-opt" data-lang-slug="pa" href="../pa/bilingual-radio-translation.html" hreflang="pa"><span>ਪੰਜਾਬੀ</span><span class="lang-opt__code">PA</span></a>
+        <a class="lang-opt" data-lang-slug="th" href="../th/bilingual-radio-translation.html" hreflang="th"><span>ไทย</span><span class="lang-opt__code">ไทย</span></a>
+        <a class="lang-opt" data-lang-slug="ms" href="../ms/bilingual-radio-translation.html" hreflang="ms"><span>Bahasa Melayu</span><span class="lang-opt__code">MS</span></a>
+        <a class="lang-opt" data-lang-slug="fil" href="../fil/bilingual-radio-translation.html" hreflang="fil"><span>Filipino</span><span class="lang-opt__code">FIL</span></a>
+        <a class="lang-opt" data-lang-slug="it" href="../it/bilingual-radio-translation.html" hreflang="it"><span>Italiano</span><span class="lang-opt__code">IT</span></a>
+        <a class="lang-opt" data-lang-slug="pl" href="../pl/bilingual-radio-translation.html" hreflang="pl"><span>Polski</span><span class="lang-opt__code">PL</span></a>
+        <a class="lang-opt" data-lang-slug="uk" href="../uk/bilingual-radio-translation.html" hreflang="uk"><span>Українська</span><span class="lang-opt__code">UK</span></a>
+        <a class="lang-opt" data-lang-slug="nl" href="../nl/bilingual-radio-translation.html" hreflang="nl"><span>Nederlands</span><span class="lang-opt__code">NL</span></a>
+        <a class="lang-opt" data-lang-slug="sw" href="../sw/bilingual-radio-translation.html" hreflang="sw"><span>Kiswahili</span><span class="lang-opt__code">SW</span></a>
     </div>
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=4"></script>
+<script defer src="../assets/app.js?v=5"></script>
 </body>
 </html>

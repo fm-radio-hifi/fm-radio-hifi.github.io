@@ -7,8 +7,7 @@
     { freq: 98.5, label: 'Skyline Acoustic FM', kbps: '320 kbps' },
     { freq: 101.7, label: 'Metro Jazz Lounge', kbps: '256 kbps' },
     { freq: 89.9, label: 'World News Live', kbps: '192 kbps' },
-    { freq: 104.3, label: 'Pacific Pop Hits', kbps: '320 kbps' },
-    { freq: 93.1, label: 'Classical HiFi Hall', kbps: '320 kbps' }
+    { freq: 104.3, label: 'Pacific Pop Hits', kbps: '320 kbps' }
   ];
   var AM_PRESETS = [
     { freq: 710, label: 'National News AM', kbps: '128 kbps' },
@@ -47,7 +46,7 @@
       var metaTheme = document.querySelector('meta[name="theme-color"]');
       if (metaTheme) { metaTheme.setAttribute('content', THEME_COLORS[mode]); }
       var metaScheme = document.querySelector('meta[name="color-scheme"]');
-      if (metaScheme) { metaScheme.setAttribute('content', mode === 'riviera' ? 'light' : 'dark'); }
+      if (metaScheme) { metaScheme.setAttribute('content', mode === 'riviera' ? 'light' : 'only dark'); }
       if (labelEl) { labelEl.textContent = names[mode]; }
       var consoleTitle = document.getElementById('consoleThemeTitle');
       if (consoleTitle) { consoleTitle.textContent = names[mode]; }
@@ -377,7 +376,14 @@
     if (langClose) { langClose.addEventListener('click', function () { setLangModal(false); }); }
     if (langModal) {
       langModal.addEventListener('click', function (e) {
-        if (e.target === langModal) { setLangModal(false); }
+        if (e.target === langModal) { setLangModal(false); return; }
+        var opt = e.target && e.target.closest ? e.target.closest('.lang-opt') : null;
+        if (opt) {
+          var chosen = opt.getAttribute('data-lang-slug') || '';
+          if (chosen) {
+            try { localStorage.setItem('fmradio_lang_manual', chosen); } catch (err) {}
+          }
+        }
       });
     }
 

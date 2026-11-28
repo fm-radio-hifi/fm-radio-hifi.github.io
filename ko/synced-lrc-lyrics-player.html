@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   <meta name="theme-color" content="#05080D">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="only dark">
+  <meta name="supported-color-schemes" content="dark">
   <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
@@ -70,7 +71,7 @@
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
-  <link rel="stylesheet" href="../assets/site.css?v=5">
+  <link rel="stylesheet" href="../assets/site.css?v=6">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -290,6 +291,7 @@
   </symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
@@ -455,16 +457,17 @@
           <p class="snippet-definition">FM Radio: HiFi Radio AM FM의 실시간 동기화 가사 스테이지는 Android 로컬 음원에 매끄러운 120Hz 가사 스크롤을 제공하며, 로컬 .lrc 마운트, 선택형 수동 곡 매칭, 가사 줄 탭 구간 이동, 원터치 SYNC, ±0.2초 오프셋 조정 및 단어 탭 번역을 지원합니다.</p>
 
           <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ko-KR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dko%26utm_campaign%3Dsynced-lrc-lyrics-player" target="_blank" rel="noopener" class="btn btn--primary">
+            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ko-KR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dko%26utm_campaign%3Dsynced-lrc-lyrics-player" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play에서 받기">
               <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span>Google Play에서 받기</span>
+              <span class="hero-key__text"><span class="hero-key__sm">설치</span><span class="hero-key__lg">Google Play에서 받기</span></span>
             </a>
-            <a href="../open/?to=local&amp;lang=ko" class="btn btn--glass">
-              <span>앱에서 열기</span>
-              <svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            <a href="../open/?to=local&amp;lang=ko" class="hero-key hero-key--open" aria-label="앱에서 열기">
+              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+              <span class="hero-key__text"><span class="hero-key__sm">앱 열기</span><span class="hero-key__lg">앱에서 열기</span></span>
             </a>
-            <a href="user-guide.html" class="btn btn--glass">
-              <span>사용 가이드</span>
+            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="사용 가이드">
+              <svg aria-hidden="true"><use href="#i-book"/></svg>
+              <span class="hero-key__text"><span class="hero-key__sm">가이드</span><span class="hero-key__lg">사용 가이드</span></span>
             </a>
           </div>
 
@@ -508,7 +511,7 @@
             </div>
             <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
-            <div class="tuner-presets" id="tunerPresets"></div>
+            <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
 
           <div class="console-panel" data-panel="eq">
@@ -518,7 +521,7 @@
               <div class="eq-metric"><b id="eqSwOut">124%</b><span>스테레오 폭</span></div>
               <div class="eq-metric"><b id="eqModeOut">PRO</b><span>오디오 모드</span></div>
             </div>
-            <div class="tuner-presets">
+            <div class="tuner-presets tuner-presets--6">
               <button type="button" class="chip-btn is-active" data-eq-preset="master">피닉스 마스터</button>
               <button type="button" class="chip-btn" data-eq-preset="pop">팝 스톰</button>
               <button type="button" class="chip-btn" data-eq-preset="jazz">블루스 재즈</button>
@@ -879,42 +882,42 @@
       <button type="button" class="menu-btn" id="langModalClose" aria-label="닫기">&times;</button>
     </div>
     <div class="lang-grid">
-        <a class="lang-opt" href="../synced-lrc-lyrics-player.html" hreflang="en"><span>English</span><span class="lang-opt__code">EN</span></a>
-        <a class="lang-opt" href="../zh/synced-lrc-lyrics-player.html" hreflang="zh-Hans"><span>简体中文</span><span class="lang-opt__code">简中</span></a>
-        <a class="lang-opt" href="../zh-tw/synced-lrc-lyrics-player.html" hreflang="zh-Hant"><span>繁體中文</span><span class="lang-opt__code">繁中</span></a>
-        <a class="lang-opt" href="../hi/synced-lrc-lyrics-player.html" hreflang="hi"><span>हिन्दी</span><span class="lang-opt__code">HI</span></a>
-        <a class="lang-opt" href="../id/synced-lrc-lyrics-player.html" hreflang="id"><span>Bahasa Indonesia</span><span class="lang-opt__code">ID</span></a>
-        <a class="lang-opt" href="../es/synced-lrc-lyrics-player.html" hreflang="es"><span>Español</span><span class="lang-opt__code">ES</span></a>
-        <a class="lang-opt" href="../pt/synced-lrc-lyrics-player.html" hreflang="pt-BR"><span>Português (Brasil)</span><span class="lang-opt__code">PT</span></a>
-        <a class="lang-opt" href="../de/synced-lrc-lyrics-player.html" hreflang="de"><span>Deutsch</span><span class="lang-opt__code">DE</span></a>
-        <a class="lang-opt" href="../fr/synced-lrc-lyrics-player.html" hreflang="fr"><span>Français</span><span class="lang-opt__code">FR</span></a>
-        <a class="lang-opt" href="../ja/synced-lrc-lyrics-player.html" hreflang="ja"><span>日本語</span><span class="lang-opt__code">日本語</span></a>
-        <a class="lang-opt active" href="synced-lrc-lyrics-player.html" hreflang="ko"><span>한국어</span><span class="lang-opt__code">한국어</span></a>
-        <a class="lang-opt" href="../ru/synced-lrc-lyrics-player.html" hreflang="ru"><span>Русский</span><span class="lang-opt__code">RU</span></a>
-        <a class="lang-opt" href="../ar/synced-lrc-lyrics-player.html" hreflang="ar"><span>العربية</span><span class="lang-opt__code">AR</span></a>
-        <a class="lang-opt" href="../vi/synced-lrc-lyrics-player.html" hreflang="vi"><span>Tiếng Việt</span><span class="lang-opt__code">VI</span></a>
-        <a class="lang-opt" href="../tr/synced-lrc-lyrics-player.html" hreflang="tr"><span>Türkçe</span><span class="lang-opt__code">TR</span></a>
-        <a class="lang-opt" href="../bn/synced-lrc-lyrics-player.html" hreflang="bn"><span>বাংলা</span><span class="lang-opt__code">BN</span></a>
-        <a class="lang-opt" href="../ur/synced-lrc-lyrics-player.html" hreflang="ur"><span>اردو</span><span class="lang-opt__code">UR</span></a>
-        <a class="lang-opt" href="../fa/synced-lrc-lyrics-player.html" hreflang="fa"><span>فارسی</span><span class="lang-opt__code">FA</span></a>
-        <a class="lang-opt" href="../mr/synced-lrc-lyrics-player.html" hreflang="mr"><span>मराठी</span><span class="lang-opt__code">MR</span></a>
-        <a class="lang-opt" href="../te/synced-lrc-lyrics-player.html" hreflang="te"><span>తెలుగు</span><span class="lang-opt__code">TE</span></a>
-        <a class="lang-opt" href="../ta/synced-lrc-lyrics-player.html" hreflang="ta"><span>தமிழ்</span><span class="lang-opt__code">TA</span></a>
-        <a class="lang-opt" href="../gu/synced-lrc-lyrics-player.html" hreflang="gu"><span>ગુજરાતી</span><span class="lang-opt__code">GU</span></a>
-        <a class="lang-opt" href="../kn/synced-lrc-lyrics-player.html" hreflang="kn"><span>ಕನ್ನಡ</span><span class="lang-opt__code">KN</span></a>
-        <a class="lang-opt" href="../pa/synced-lrc-lyrics-player.html" hreflang="pa"><span>ਪੰਜਾਬੀ</span><span class="lang-opt__code">PA</span></a>
-        <a class="lang-opt" href="../th/synced-lrc-lyrics-player.html" hreflang="th"><span>ไทย</span><span class="lang-opt__code">ไทย</span></a>
-        <a class="lang-opt" href="../ms/synced-lrc-lyrics-player.html" hreflang="ms"><span>Bahasa Melayu</span><span class="lang-opt__code">MS</span></a>
-        <a class="lang-opt" href="../fil/synced-lrc-lyrics-player.html" hreflang="fil"><span>Filipino</span><span class="lang-opt__code">FIL</span></a>
-        <a class="lang-opt" href="../it/synced-lrc-lyrics-player.html" hreflang="it"><span>Italiano</span><span class="lang-opt__code">IT</span></a>
-        <a class="lang-opt" href="../pl/synced-lrc-lyrics-player.html" hreflang="pl"><span>Polski</span><span class="lang-opt__code">PL</span></a>
-        <a class="lang-opt" href="../uk/synced-lrc-lyrics-player.html" hreflang="uk"><span>Українська</span><span class="lang-opt__code">UK</span></a>
-        <a class="lang-opt" href="../nl/synced-lrc-lyrics-player.html" hreflang="nl"><span>Nederlands</span><span class="lang-opt__code">NL</span></a>
-        <a class="lang-opt" href="../sw/synced-lrc-lyrics-player.html" hreflang="sw"><span>Kiswahili</span><span class="lang-opt__code">SW</span></a>
+        <a class="lang-opt" data-lang-slug="en" href="../synced-lrc-lyrics-player.html" hreflang="en"><span>English</span><span class="lang-opt__code">EN</span></a>
+        <a class="lang-opt" data-lang-slug="zh" href="../zh/synced-lrc-lyrics-player.html" hreflang="zh-Hans"><span>简体中文</span><span class="lang-opt__code">简中</span></a>
+        <a class="lang-opt" data-lang-slug="zh-tw" href="../zh-tw/synced-lrc-lyrics-player.html" hreflang="zh-Hant"><span>繁體中文</span><span class="lang-opt__code">繁中</span></a>
+        <a class="lang-opt" data-lang-slug="hi" href="../hi/synced-lrc-lyrics-player.html" hreflang="hi"><span>हिन्दी</span><span class="lang-opt__code">HI</span></a>
+        <a class="lang-opt" data-lang-slug="id" href="../id/synced-lrc-lyrics-player.html" hreflang="id"><span>Bahasa Indonesia</span><span class="lang-opt__code">ID</span></a>
+        <a class="lang-opt" data-lang-slug="es" href="../es/synced-lrc-lyrics-player.html" hreflang="es"><span>Español</span><span class="lang-opt__code">ES</span></a>
+        <a class="lang-opt" data-lang-slug="pt" href="../pt/synced-lrc-lyrics-player.html" hreflang="pt-BR"><span>Português (Brasil)</span><span class="lang-opt__code">PT</span></a>
+        <a class="lang-opt" data-lang-slug="de" href="../de/synced-lrc-lyrics-player.html" hreflang="de"><span>Deutsch</span><span class="lang-opt__code">DE</span></a>
+        <a class="lang-opt" data-lang-slug="fr" href="../fr/synced-lrc-lyrics-player.html" hreflang="fr"><span>Français</span><span class="lang-opt__code">FR</span></a>
+        <a class="lang-opt" data-lang-slug="ja" href="../ja/synced-lrc-lyrics-player.html" hreflang="ja"><span>日本語</span><span class="lang-opt__code">日本語</span></a>
+        <a class="lang-opt active" data-lang-slug="ko" href="synced-lrc-lyrics-player.html" hreflang="ko"><span>한국어</span><span class="lang-opt__code">한국어</span></a>
+        <a class="lang-opt" data-lang-slug="ru" href="../ru/synced-lrc-lyrics-player.html" hreflang="ru"><span>Русский</span><span class="lang-opt__code">RU</span></a>
+        <a class="lang-opt" data-lang-slug="ar" href="../ar/synced-lrc-lyrics-player.html" hreflang="ar"><span>العربية</span><span class="lang-opt__code">AR</span></a>
+        <a class="lang-opt" data-lang-slug="vi" href="../vi/synced-lrc-lyrics-player.html" hreflang="vi"><span>Tiếng Việt</span><span class="lang-opt__code">VI</span></a>
+        <a class="lang-opt" data-lang-slug="tr" href="../tr/synced-lrc-lyrics-player.html" hreflang="tr"><span>Türkçe</span><span class="lang-opt__code">TR</span></a>
+        <a class="lang-opt" data-lang-slug="bn" href="../bn/synced-lrc-lyrics-player.html" hreflang="bn"><span>বাংলা</span><span class="lang-opt__code">BN</span></a>
+        <a class="lang-opt" data-lang-slug="ur" href="../ur/synced-lrc-lyrics-player.html" hreflang="ur"><span>اردو</span><span class="lang-opt__code">UR</span></a>
+        <a class="lang-opt" data-lang-slug="fa" href="../fa/synced-lrc-lyrics-player.html" hreflang="fa"><span>فارسی</span><span class="lang-opt__code">FA</span></a>
+        <a class="lang-opt" data-lang-slug="mr" href="../mr/synced-lrc-lyrics-player.html" hreflang="mr"><span>मराठी</span><span class="lang-opt__code">MR</span></a>
+        <a class="lang-opt" data-lang-slug="te" href="../te/synced-lrc-lyrics-player.html" hreflang="te"><span>తెలుగు</span><span class="lang-opt__code">TE</span></a>
+        <a class="lang-opt" data-lang-slug="ta" href="../ta/synced-lrc-lyrics-player.html" hreflang="ta"><span>தமிழ்</span><span class="lang-opt__code">TA</span></a>
+        <a class="lang-opt" data-lang-slug="gu" href="../gu/synced-lrc-lyrics-player.html" hreflang="gu"><span>ગુજરાતી</span><span class="lang-opt__code">GU</span></a>
+        <a class="lang-opt" data-lang-slug="kn" href="../kn/synced-lrc-lyrics-player.html" hreflang="kn"><span>ಕನ್ನಡ</span><span class="lang-opt__code">KN</span></a>
+        <a class="lang-opt" data-lang-slug="pa" href="../pa/synced-lrc-lyrics-player.html" hreflang="pa"><span>ਪੰਜਾਬੀ</span><span class="lang-opt__code">PA</span></a>
+        <a class="lang-opt" data-lang-slug="th" href="../th/synced-lrc-lyrics-player.html" hreflang="th"><span>ไทย</span><span class="lang-opt__code">ไทย</span></a>
+        <a class="lang-opt" data-lang-slug="ms" href="../ms/synced-lrc-lyrics-player.html" hreflang="ms"><span>Bahasa Melayu</span><span class="lang-opt__code">MS</span></a>
+        <a class="lang-opt" data-lang-slug="fil" href="../fil/synced-lrc-lyrics-player.html" hreflang="fil"><span>Filipino</span><span class="lang-opt__code">FIL</span></a>
+        <a class="lang-opt" data-lang-slug="it" href="../it/synced-lrc-lyrics-player.html" hreflang="it"><span>Italiano</span><span class="lang-opt__code">IT</span></a>
+        <a class="lang-opt" data-lang-slug="pl" href="../pl/synced-lrc-lyrics-player.html" hreflang="pl"><span>Polski</span><span class="lang-opt__code">PL</span></a>
+        <a class="lang-opt" data-lang-slug="uk" href="../uk/synced-lrc-lyrics-player.html" hreflang="uk"><span>Українська</span><span class="lang-opt__code">UK</span></a>
+        <a class="lang-opt" data-lang-slug="nl" href="../nl/synced-lrc-lyrics-player.html" hreflang="nl"><span>Nederlands</span><span class="lang-opt__code">NL</span></a>
+        <a class="lang-opt" data-lang-slug="sw" href="../sw/synced-lrc-lyrics-player.html" hreflang="sw"><span>Kiswahili</span><span class="lang-opt__code">SW</span></a>
     </div>
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=4"></script>
+<script defer src="../assets/app.js?v=5"></script>
 </body>
 </html>
