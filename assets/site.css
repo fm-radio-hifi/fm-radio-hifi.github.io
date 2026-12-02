@@ -140,11 +140,21 @@
   --shadow-lg: 0 20px 54px rgba(16, 18, 24, 0.13);
 }
 
+/* Samsung Internet Auto-Dark Safe Burnished Obsidian-Gold Controls (prevents light-gold -> brown inversion) */
+html.is-sbrowser[data-theme="sapphire"] {
+  --btn-primary-bg: linear-gradient(180deg, #2D2310 0%, #171208 100%);
+  --btn-primary-bg-hover: linear-gradient(180deg, #382C14 0%, #1F180B 100%);
+  --btn-primary-fg: #FFF3D1;
+  --btn-primary-border: #E6C378;
+  --btn-primary-shadow: 0 8px 24px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(246, 223, 159, 0.32);
+}
+
 /* ==================== 2. RESET & BASE ==================== */
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--topbar-h) + 16px);
   -webkit-text-size-adjust: 100%;
   background: var(--bg);
 }
@@ -623,17 +633,17 @@ ul, ol { padding: 0; list-style: none; }
 
 /* ==================== 7. FLAGSHIP ABOVE-THE-FOLD HERO ==================== */
 .hero {
-  padding: 20px 0 36px;
+  padding: 14px 0 32px;
 }
 
 @media (min-width: 960px) {
-  .hero { padding: 42px 0 56px; }
+  .hero { padding: 40px 0 56px; }
 }
 
 .hero__grid {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 14px;
 }
 
 .hero__left,
@@ -692,32 +702,34 @@ ul, ol { padding: 0; list-style: none; }
 }
 
 .hero-h1 {
-  font-size: clamp(1.74rem, 6.5vw, 3.12rem);
+  font-size: clamp(1.68rem, 6.2vw, 3.12rem);
   font-weight: 850;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+  line-height: 1.16;
+  letter-spacing: -0.028em;
   color: var(--fg);
-  background: var(--h1-grad);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  margin-bottom: 12px;
+  text-wrap: balance;
+  margin-bottom: 10px;
 }
 
 .hero-lead {
-  font-size: clamp(0.92rem, 2.5vw, 1.04rem);
-  line-height: 1.62;
+  font-size: clamp(0.90rem, 2.4vw, 1.04rem);
+  line-height: 1.58;
   color: var(--fg-3);
   max-width: 56ch;
-  margin-bottom: 20px;
+  margin-bottom: 14px;
 }
 
 /* Layered Conversion CTA Hierarchy (Dominant Gold Play Key + Subtle Utility Pair) */
 .hero__cta {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 9px;
-  margin-bottom: 20px;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+@media (min-width: 960px) {
+  .hero-lead { margin-bottom: 20px; }
+  .hero__cta { margin-bottom: 0; }
 }
 
 @media (min-width: 560px) {
@@ -926,10 +938,11 @@ ul, ol { padding: 0; list-style: none; }
 }
 
 .hero-visual__title {
-  font-size: 0.98rem;
+  font-size: 0.92rem;
   font-weight: 800;
-  line-height: 1.3;
+  line-height: 1.32;
   color: #FFFFFF;
+  text-wrap: balance;
 }
 
 .hero-visual__meta {
@@ -1236,24 +1249,24 @@ ul, ol { padding: 0; list-style: none; }
   -webkit-appearance: none;
   appearance: none;
   width: 100%;
-  height: 32px;
+  height: 34px;
   border-radius: 10px;
   background-color: var(--surface-oled);
   background-image:
     repeating-linear-gradient(
       to right,
-      rgba(230, 195, 120, 0.50) 0 1px,
-      transparent 1px 20%
+      rgba(230, 195, 120, 0.72) 0 1.5px,
+      transparent 1.5px 20%
     ),
     repeating-linear-gradient(
       to right,
-      rgba(255, 255, 255, 0.18) 0 1px,
+      rgba(255, 255, 255, 0.32) 0 1px,
       transparent 1px 4%
     );
-  background-size: 100% 18px, 100% 10px;
+  background-size: 100% 20px, 100% 11px;
   background-position: left bottom, left bottom;
   background-repeat: no-repeat;
-  border: 1px solid rgba(230, 195, 120, 0.24);
+  border: 1px solid rgba(230, 195, 120, 0.34);
   cursor: ew-resize;
   margin: 0;
 }
@@ -1262,16 +1275,23 @@ ul, ol { padding: 0; list-style: none; }
   -webkit-appearance: none;
   appearance: none;
   width: 5px;
-  height: 30px;
+  height: 32px;
   border-radius: 3px;
   background: linear-gradient(180deg, #FFF3CC 0%, #E6B954 100%);
   box-shadow: 0 0 14px rgba(246, 223, 159, 0.85), 0 0 0 1px rgba(9, 10, 13, 0.6);
   cursor: ew-resize;
 }
 
+html.is-sbrowser .tuner-slider::-webkit-slider-thumb {
+  width: 6px;
+  background: #2C210C;
+  border: 1.5px solid #F6DFA1;
+  box-shadow: 0 0 12px rgba(246, 223, 159, 0.9);
+}
+
 .tuner-slider::-moz-range-thumb {
   width: 5px;
-  height: 30px;
+  height: 32px;
   border: 0;
   border-radius: 3px;
   background: linear-gradient(180deg, #FFF3CC 0%, #E6B954 100%);
@@ -1443,7 +1463,12 @@ ul, ol { padding: 0; list-style: none; }
 
 /* ==================== 9. SECTIONS & ARCHITECTURAL CARDS ==================== */
 .section {
-  padding: 46px 0;
+  padding: 44px 0;
+  scroll-margin-top: calc(var(--topbar-h) + 14px);
+}
+
+.site-footer {
+  scroll-margin-top: calc(var(--topbar-h) + 14px);
 }
 
 @media (min-width: 768px) {
@@ -1473,9 +1498,10 @@ ul, ol { padding: 0; list-style: none; }
 .sec-title {
   font-size: clamp(1.38rem, 4.4vw, 2.08rem);
   font-weight: 850;
-  line-height: 1.2;
+  line-height: 1.22;
   letter-spacing: -0.028em;
   color: var(--fg);
+  text-wrap: balance;
   margin-bottom: 9px;
 }
 
@@ -2419,6 +2445,7 @@ a.card:hover {
 }
 
 .mobile-dock__sub {
+  display: none;
   font-size: 0.66rem;
   font-weight: 600;
   color: var(--gold);
@@ -2427,6 +2454,12 @@ a.card:hover {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+
+@media (min-width: 440px) {
+  .mobile-dock__sub { display: block; }
+}
+
+html.is-sbrowser .mobile-dock__sub { display: none; }
 
 .mobile-dock__cta {
   display: inline-flex;
