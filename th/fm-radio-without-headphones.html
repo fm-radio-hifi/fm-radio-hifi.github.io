@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=9">
+  <link rel="stylesheet" href="../assets/site.css?v=10">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -172,6 +172,15 @@
           "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
           "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor"
         ]
+      },
+      "video": {
+        "@type": "VideoObject",
+        "name": "FM Radio: HiFi Radio AM FM — Official Android Studio Walkthrough",
+        "description": "Official walkthrough of FM Radio: HiFi Radio AM FM on Android: global online AM/FM channels, 32-band graphic equalizer, offline FLAC/WAV playback, 120Hz synced LRC lyrics, and 100% on-device AI English bilingual subtitles.",
+        "thumbnailUrl": "https://fm-radio-hifi.github.io/assets/media/hero-video-poster.webp",
+        "uploadDate": "2026-12-02T00:00:00Z",
+        "duration": "PT39S",
+        "contentUrl": "https://fm-radio-hifi.github.io/assets/media/fm-radio-official-demo.mp4"
       },
       "dateModified": "2026-12-02"
     },
@@ -318,6 +327,8 @@
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
+  <symbol id="i-play-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.8c0-.8.9-1.3 1.6-.9l13.2 7.6c.7.4.7 1.4 0 1.8L6.6 19.9c-.7.4-1.6-.1-1.6-.9V3.8z"/><path d="M5.4 3.5l10.2 10.2" stroke-opacity="0.82"/><path d="M5.4 19.3l10.2-10.2" stroke-opacity="0.82"/></g></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></g></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -332,10 +343,8 @@
   <div class="container topbar__inner">
     <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
       <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-      <span class="brand__text">
-        <span class="brand__name">FM Radio</span>
-        <span class="brand__sub">HiFi Radio AM FM</span>
-      </span>
+      <span class="brand__name">FM Radio</span>
+      <span class="brand__tag">HiFi</span>
     </a>
 
     <nav class="nav" aria-label="Primary Navigation">
@@ -473,50 +482,43 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div class="hero__left">
-          <div class="hero__intro">
-            <div class="eyebrow-pill">
-              <span class="eyebrow-dot" aria-hidden="true"></span>
-              <span>เสาหลักที่ 01 · สตรีมไร้เสาอากาศ</span>
-            </div>
-            <h1 class="hero-h1">ฟังวิทยุ FM และ AM ได้โดยไม่ต้องเสียบสายหูฟังหรือช่อง 3.5 มม.</h1>
-            <p class="hero-lead">สมาร์ตโฟน Android รุ่นใหม่ส่วนใหญ่ตัดช่องหูฟังและชิปวิทยุ FM ออกไปแล้ว รับฟังคลื่นท้องถิ่นและทั่วโลกอย่างอิสระผ่าน Wi-Fi, 4G หรือ 5G ออกลำโพงเครื่องหรือหูฟังไร้สายได้ทันที</p>
+        <div class="hero__copy">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>เสาหลักที่ 01 · สตรีมไร้เสาอากาศ</span>
+          </div>
+          <h1 class="hero-h1">ฟังวิทยุ FM และ AM ได้โดยไม่ต้องเสียบสายหูฟังหรือช่อง 3.5 มม.</h1>
+          <p class="hero-lead">สมาร์ตโฟน Android รุ่นใหม่ส่วนใหญ่ตัดช่องหูฟังและชิปวิทยุ FM ออกไปแล้ว รับฟังคลื่นท้องถิ่นและทั่วโลกอย่างอิสระผ่าน Wi-Fi, 4G หรือ 5G ออกลำโพงเครื่องหรือหูฟังไร้สายได้ทันที</p>
 
-            <div class="hero__cta" id="heroCta">
-              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="ดาวน์โหลดบน Google Play">
-                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-                <span class="hero-key__text"><span class="hero-key__sm">ติดตั้ง</span><span class="hero-key__lg">ดาวน์โหลดบน Google Play</span></span>
-              </a>
-              <a href="../open/?to=home&amp;lang=th" rel="nofollow" class="hero-key hero-key--open" aria-label="เปิดในแอป">
-                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-                <span class="hero-key__text"><span class="hero-key__sm">เปิดแอป</span><span class="hero-key__lg">เปิดในแอป</span></span>
-              </a>
-              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="คู่มือใช้งาน">
-                <svg aria-hidden="true"><use href="#i-book"/></svg>
-                <span class="hero-key__text"><span class="hero-key__sm">คู่มือ</span><span class="hero-key__lg">คู่มือใช้งาน</span></span>
-              </a>
+          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
+            <div class="fm-hero-marquee__track">
+              <div class="fm-hero-marquee__group"><span>วิทยุ FM และ AM</span><span>EQ 32 แบนด์</span><span>ซับอังกฤษ AI</span><span>Lossless และพอดแคสต์</span><span>รถยนต์และ Cast</span><span>32 ภาษาและ 13 ธีม</span></div>
+              <div class="fm-hero-marquee__group" aria-hidden="true"><span>วิทยุ FM และ AM</span><span>EQ 32 แบนด์</span><span>ซับอังกฤษ AI</span><span>Lossless และพอดแคสต์</span><span>รถยนต์และ Cast</span><span>32 ภาษาและ 13 ธีม</span></div>
             </div>
           </div>
+        </div>
 
-          <dl class="spec-strip hero__specs">
+        <div class="hero__aside">
+          <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="ชมวิดีโอสาธิตอย่างเป็นทางการ FM Radio">
+            <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="ชมวิดีโอสาธิตอย่างเป็นทางการ FM Radio" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+            <span class="fm-hero-video__scrim" aria-hidden="true"></span>
+            <span class="fm-hero-video__play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
+            <span class="fm-hero-video__bar">
+              <span class="fm-hero-video__label">ชมวิดีโอสาธิตอย่างเป็นทางการ FM Radio</span>
+              <span class="fm-hero-video__badge">1080p · วิดีโอ</span>
+            </span>
+          </button>
+
+          <dl class="spec-strip">
             <div class="spec-card"><dt>AM · FM</dt><dd>วิทยุสดทั่วโลก</dd></div>
             <div class="spec-card"><dt>32 แบนด์</dt><dd>อีควอไลเซอร์สตูดิโอ</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>ซับไตเติลออฟไลน์</dd></div>
             <div class="spec-card"><dt>32</dt><dd>ภาษาและ 13 ธีม</dd></div>
           </dl>
         </div>
+      </div>
 
-        <div class="hero__right">
-        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="วิทยุ AM/FM สด ออนไลน์ทั่วโลก">
-          <span class="hero-visual__phone"><img src="../assets/gallery/th/01_global_radio_hifi.webp" alt="วิทยุ AM/FM สด ออนไลน์ทั่วโลก" width="540" height="960" fetchpriority="high" decoding="async"></span>
-          <span class="hero-visual__info">
-            <span class="hero-visual__eyebrow">AM · FM · HIFI</span>
-            <span class="hero-visual__title">วิทยุ AM/FM สด ออนไลน์ทั่วโลก</span>
-            <span class="hero-visual__meta">8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด</span>
-            <span class="hero-visual__tag">ภาพหน้าจอจริงบน ANDROID &#8599;</span>
-          </span>
-        </button>
-
+      <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -585,30 +587,39 @@
             </div>
           </div>
         </div>
-        </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--tinted" id="screenshots">
+  <section class="section section--tinted gp-section" id="screenshots">
     <div class="container">
-      <div class="sec-head">
-        <div class="sec-eyebrow">ภาพหน้าจอจริงบน ANDROID</div>
-        <h2 class="sec-title">ชมการทำงานจริงของ FM Radio: HiFi Radio AM FM</h2>
-        <p class="sec-lead">เลื่อนดูภาพหน้าจอจริงจาก Android ที่แสดงช่องวิทยุ AM/FM สด อีควอไลเซอร์ 32 แบนด์ ซับอังกฤษ AI ออฟไลน์ การเล่นไฟล์ FLAC และธีมสตูดิโอ 13 แบบ</p>
+      <div class="gp-head">
+        <div class="gp-head__left">
+          <div class="gp-eyebrow-live">ภาพหน้าจอจริงบน ANDROID</div>
+          <h2 class="sec-title">ชมการทำงานจริงของ FM Radio: HiFi Radio AM FM</h2>
+          <p class="sec-lead">เลื่อนดูภาพหน้าจอจริงจาก Android ที่แสดงช่องวิทยุ AM/FM สด อีควอไลเซอร์ 32 แบนด์ ซับอังกฤษ AI ออฟไลน์ การเล่นไฟล์ FLAC และธีมสตูดิโอ 13 แบบ</p>
+        </div>
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+          <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+          <span class="gp-store-bar__meta">
+            <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
+            <span class="gp-store-bar__dev">Phoenix Global Studios</span>
+          </span>
+          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+        </a>
       </div>
       <div class="gp-stage">
         <button type="button" class="gp-nav gp-nav--prev is-hidden" id="gpPrev" aria-label="Previous">&#8249;</button>
         <div class="gp-rail" id="gpRail">
-          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — วิทยุ FM/AM ออนไลน์สด, อีควอไลเซอร์ 32 แบนด์ และซับอังกฤษ AI ออฟไลน์"><img src="../assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — วิทยุ FM/AM ออนไลน์สด, อีควอไลเซอร์ 32 แบนด์ และซับอังกฤษ AI ออฟไลน์" alt="FM Radio: HiFi Radio AM FM — วิทยุ FM/AM ออนไลน์สด, อีควอไลเซอร์ 32 แบนด์ และซับอังกฤษ AI ออฟไลน์" width="1024" height="500" loading="eager" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="วิทยุ AM/FM สด ออนไลน์ทั่วโลก — 8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด"><img src="../assets/gallery/th/01_global_radio_hifi.webp" data-cap="วิทยุ AM/FM สด ออนไลน์ทั่วโลก — 8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด" alt="วิทยุ AM/FM สด ออนไลน์ทั่วโลก — 8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด" width="540" height="960" loading="eager" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="อีควอไลเซอร์ 32 แบนด์ และคอนโซลเสียง — 12 พรีเซ็ตสตูดิโอ ปรับแยกเสียงร้องและดนตรี"><img src="../assets/gallery/th/02_32band_eq_dsp.webp" data-cap="อีควอไลเซอร์ 32 แบนด์ และคอนโซลเสียง — 12 พรีเซ็ตสตูดิโอ ปรับแยกเสียงร้องและดนตรี" alt="อีควอไลเซอร์ 32 แบนด์ และคอนโซลเสียง — 12 พรีเซ็ตสตูดิโอ ปรับแยกเสียงร้องและดนตรี" width="540" height="960" loading="eager" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="ซับภาษาอังกฤษสด แปลสองภาษาทันที — ประมวลผลบนเครื่อง 100% แตะคำเพื่อแปลได้"><img src="../assets/gallery/th/03_ai_live_subtitles.webp" data-cap="ซับภาษาอังกฤษสด แปลสองภาษาทันที — ประมวลผลบนเครื่อง 100% แตะคำเพื่อแปลได้" alt="ซับภาษาอังกฤษสด แปลสองภาษาทันที — ประมวลผลบนเครื่อง 100% แตะคำเพื่อแปลได้" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="เครื่องเล่น Hi-Res ออฟไลน์คมชัด — รองรับ FLAC, WAV, ALAC, APE และเพลย์ลิสต์"><img src="../assets/gallery/th/04_lossless_local_hub.webp" data-cap="เครื่องเล่น Hi-Res ออฟไลน์คมชัด — รองรับ FLAC, WAV, ALAC, APE และเพลย์ลิสต์" alt="เครื่องเล่น Hi-Res ออฟไลน์คมชัด — รองรับ FLAC, WAV, ALAC, APE และเพลย์ลิสต์" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="เนื้อเพลงซิงก์แม่นยำ แตะข้ามท่อนได้ — นำเข้าไฟล์ .lrc ในเครื่องและปรับเวลา ±0.2 วิ"><img src="../assets/gallery/th/05_synced_lrc_lyrics.webp" data-cap="เนื้อเพลงซิงก์แม่นยำ แตะข้ามท่อนได้ — นำเข้าไฟล์ .lrc ในเครื่องและปรับเวลา ±0.2 วิ" alt="เนื้อเพลงซิงก์แม่นยำ แตะข้ามท่อนได้ — นำเข้าไฟล์ .lrc ในเครื่องและปรับเวลา ±0.2 วิ" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="ค้นหาสถานีวิทยุ ตามเมืองหรือแนวเพลง — ค้นหาทั่วโลกเร็วทันใจทั้งชื่อ แท็ก และพื้นที่"><img src="../assets/gallery/th/06_smart_geo_search.webp" data-cap="ค้นหาสถานีวิทยุ ตามเมืองหรือแนวเพลง — ค้นหาทั่วโลกเร็วทันใจทั้งชื่อ แท็ก และพื้นที่" alt="ค้นหาสถานีวิทยุ ตามเมืองหรือแนวเพลง — ค้นหาทั่วโลกเร็วทันใจทั้งชื่อ แท็ก และพื้นที่" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA, Google Cast และ Android Auto — ส่งเสียงขึ้นลำโพงบ้านและฟังสบายขณะขับรถ"><img src="../assets/gallery/th/07_cast_dlna_auto.webp" data-cap="DLNA, Google Cast และ Android Auto — ส่งเสียงขึ้นลำโพงบ้านและฟังสบายขณะขับรถ" alt="DLNA, Google Cast และ Android Auto — ส่งเสียงขึ้นลำโพงบ้านและฟังสบายขณะขับรถ" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="13 ธีมสวยประณีต พร้อมตั้งเวลาปิด — รองรับ 32 ภาษา ตั้งปิดอัตโนมัติ 1–720 นาที"><img src="../assets/gallery/th/08_13_studio_themes.webp" data-cap="13 ธีมสวยประณีต พร้อมตั้งเวลาปิด — รองรับ 32 ภาษา ตั้งปิดอัตโนมัติ 1–720 นาที" alt="13 ธีมสวยประณีต พร้อมตั้งเวลาปิด — รองรับ 32 ภาษา ตั้งปิดอัตโนมัติ 1–720 นาที" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — วิทยุ FM/AM ออนไลน์สด, อีควอไลเซอร์ 32 แบนด์ และซับอังกฤษ AI ออฟไลน์"><img src="../assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — วิทยุ FM/AM ออนไลน์สด, อีควอไลเซอร์ 32 แบนด์ และซับอังกฤษ AI ออฟไลน์" alt="FM Radio: HiFi Radio AM FM — วิทยุ FM/AM ออนไลน์สด, อีควอไลเซอร์ 32 แบนด์ และซับอังกฤษ AI ออฟไลน์" width="1024" height="500" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="วิทยุ AM/FM สด ออนไลน์ทั่วโลก — 8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด"><img src="../assets/gallery/th/01_global_radio_hifi.webp" data-cap="วิทยุ AM/FM สด ออนไลน์ทั่วโลก — 8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด" alt="วิทยุ AM/FM สด ออนไลน์ทั่วโลก — 8 ช่องคัดสรร สถานีใกล้เคียง และบิตเรตสด" width="540" height="960" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="อีควอไลเซอร์ 32 แบนด์ และคอนโซลเสียง — 12 พรีเซ็ตสตูดิโอ ปรับแยกเสียงร้องและดนตรี"><img src="../assets/gallery/th/02_32band_eq_dsp.webp" data-cap="อีควอไลเซอร์ 32 แบนด์ และคอนโซลเสียง — 12 พรีเซ็ตสตูดิโอ ปรับแยกเสียงร้องและดนตรี" alt="อีควอไลเซอร์ 32 แบนด์ และคอนโซลเสียง — 12 พรีเซ็ตสตูดิโอ ปรับแยกเสียงร้องและดนตรี" width="540" height="960" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="ซับภาษาอังกฤษสด แปลสองภาษาทันที — ประมวลผลบนเครื่อง 100% แตะคำเพื่อแปลได้"><img src="../assets/gallery/th/03_ai_live_subtitles.webp" data-cap="ซับภาษาอังกฤษสด แปลสองภาษาทันที — ประมวลผลบนเครื่อง 100% แตะคำเพื่อแปลได้" alt="ซับภาษาอังกฤษสด แปลสองภาษาทันที — ประมวลผลบนเครื่อง 100% แตะคำเพื่อแปลได้" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="เครื่องเล่น Hi-Res ออฟไลน์คมชัด — รองรับ FLAC, WAV, ALAC, APE และเพลย์ลิสต์"><img src="../assets/gallery/th/04_lossless_local_hub.webp" data-cap="เครื่องเล่น Hi-Res ออฟไลน์คมชัด — รองรับ FLAC, WAV, ALAC, APE และเพลย์ลิสต์" alt="เครื่องเล่น Hi-Res ออฟไลน์คมชัด — รองรับ FLAC, WAV, ALAC, APE และเพลย์ลิสต์" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="เนื้อเพลงซิงก์แม่นยำ แตะข้ามท่อนได้ — นำเข้าไฟล์ .lrc ในเครื่องและปรับเวลา ±0.2 วิ"><img src="../assets/gallery/th/05_synced_lrc_lyrics.webp" data-cap="เนื้อเพลงซิงก์แม่นยำ แตะข้ามท่อนได้ — นำเข้าไฟล์ .lrc ในเครื่องและปรับเวลา ±0.2 วิ" alt="เนื้อเพลงซิงก์แม่นยำ แตะข้ามท่อนได้ — นำเข้าไฟล์ .lrc ในเครื่องและปรับเวลา ±0.2 วิ" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="ค้นหาสถานีวิทยุ ตามเมืองหรือแนวเพลง — ค้นหาทั่วโลกเร็วทันใจทั้งชื่อ แท็ก และพื้นที่"><img src="../assets/gallery/th/06_smart_geo_search.webp" data-cap="ค้นหาสถานีวิทยุ ตามเมืองหรือแนวเพลง — ค้นหาทั่วโลกเร็วทันใจทั้งชื่อ แท็ก และพื้นที่" alt="ค้นหาสถานีวิทยุ ตามเมืองหรือแนวเพลง — ค้นหาทั่วโลกเร็วทันใจทั้งชื่อ แท็ก และพื้นที่" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA, Google Cast และ Android Auto — ส่งเสียงขึ้นลำโพงบ้านและฟังสบายขณะขับรถ"><img src="../assets/gallery/th/07_cast_dlna_auto.webp" data-cap="DLNA, Google Cast และ Android Auto — ส่งเสียงขึ้นลำโพงบ้านและฟังสบายขณะขับรถ" alt="DLNA, Google Cast และ Android Auto — ส่งเสียงขึ้นลำโพงบ้านและฟังสบายขณะขับรถ" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="13 ธีมสวยประณีต พร้อมตั้งเวลาปิด — รองรับ 32 ภาษา ตั้งปิดอัตโนมัติ 1–720 นาที"><img src="../assets/gallery/th/08_13_studio_themes.webp" data-cap="13 ธีมสวยประณีต พร้อมตั้งเวลาปิด — รองรับ 32 ภาษา ตั้งปิดอัตโนมัติ 1–720 นาที" alt="13 ธีมสวยประณีต พร้อมตั้งเวลาปิด — รองรับ 32 ภาษา ตั้งปิดอัตโนมัติ 1–720 นาที" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
         </div>
         <button type="button" class="gp-nav gp-nav--next" id="gpNext" aria-label="Next">&#8250;</button>
       </div>
@@ -810,15 +821,15 @@
     </div>
 
     <div class="footer-cols">
-      <div>
-        <a href="index.html" class="brand" style="margin-bottom:10px">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
           <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="brand__text">
             <span class="brand__name">FM Radio: HiFi Radio AM FM</span>
             <span class="brand__sub">Phoenix Global Studios</span>
           </span>
         </a>
-        <p style="font-size:0.88rem;color:var(--fg-3);max-width:34ch">วิทยุ AM/FM ออนไลน์ทั่วโลก อีควอไลเซอร์สตูดิโอ 32 แบนด์ เครื่องเล่นเพลง Lossless ออฟไลน์ พอดแคสต์ RSS แบบเปิด และซับอังกฤษ AI สดบนเครื่องสำหรับ Android</p>
+        <p>วิทยุ AM/FM ออนไลน์ทั่วโลก อีควอไลเซอร์สตูดิโอ 32 แบนด์ เครื่องเล่นเพลง Lossless ออฟไลน์ พอดแคสต์ RSS แบบเปิด และซับอังกฤษ AI สดบนเครื่องสำหรับ Android</p>
       </div>
       <div class="footer-col">
         <h4>วิทยุ FM และ AM</h4>
@@ -855,26 +866,28 @@
       </div>
     </div>
 
-    <div class="studio-promo" aria-label="Code Editor: SuperCode IDE">
-      <a class="studio-promo__icon-link" href="https://supercode-ide.github.io/th/" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE">
-        <svg class="studio-promo__icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
-      </a>
-      <div class="studio-promo__head">
-        <span class="studio-promo__eyebrow">แอปคุณภาพอื่นจาก PHOENIX GLOBAL STUDIOS</span>
-        <a class="studio-promo__title" href="https://supercode-ide.github.io/th/" target="_blank" rel="noopener">Code Editor: SuperCode IDE</a>
-      </div>
-      <div class="studio-promo__sub">IDE มือถือออฟไลน์สำหรับ Python, C17, C++20, Java 17, Web/PHP และ SQL บน Android</div>
-      <div class="studio-promo__actions">
-        <a class="studio-promo__btn studio-promo__btn--web" href="https://supercode-ide.github.io/th/" target="_blank" rel="noopener">
-          <svg aria-hidden="true"><use href="#i-globe"/></svg>
-          <span>เว็บทางการ</span>
-          <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+    <div class="studio-ecosystem">
+      <div class="studio-promo-card" aria-label="Code Editor: SuperCode IDE">
+        <a class="studio-promo-main" href="https://supercode-ide.github.io/th/" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE">
+          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
+          <span class="studio-promo-meta">
+            <span class="studio-promo-eyebrow">แอปคุณภาพอื่นจาก PHOENIX GLOBAL STUDIOS</span>
+            <span class="studio-promo-title">Code Editor: SuperCode IDE</span>
+            <span class="studio-promo-sub">IDE มือถือออฟไลน์สำหรับ Python, C17, C++20, Java 17, Web/PHP และ SQL บน Android</span>
+          </span>
         </a>
-        <a class="studio-promo__btn studio-promo__btn--play" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener">
-          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-          <span>Google Play</span>
-          <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-        </a>
+        <div class="studio-promo-actions">
+          <a class="studio-promo-web" href="https://supercode-ide.github.io/th/" target="_blank" rel="noopener" title="เว็บทางการ">
+            <svg class="promo-mico" aria-hidden="true"><use href="#i-globe"/></svg>
+            <span class="promo-lbl-full">เว็บทางการ</span>
+            <span class="promo-lbl-short">เว็บ</span>
+          </a>
+          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener" title="Google Play">
+            <svg class="promo-mico" aria-hidden="true"><use href="#i-play-mono"/></svg>
+            <span class="promo-lbl-full">Google Play</span>
+            <span class="promo-lbl-short">Play</span>
+          </a>
+        </div>
       </div>
     </div>
 
@@ -897,14 +910,17 @@
       <span class="mobile-dock__live-dot" aria-hidden="true"></span>
     </div>
     <div class="mobile-dock__info">
-      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__title">FM Radio</div>
       <div class="mobile-dock__sub">AM/FM · EQ 32 แบนด์ · ซับ AI</div>
     </div>
   </div>
-  <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dfm-radio-without-headphones" data-open-href="../open/?to=home&amp;lang=th" data-open-label="เปิดในแอป" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
-    <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-    <span id="dockActionLabel">ติดตั้ง</span>
-  </a>
+  <div class="mobile-dock__actions">
+    <a href="user-guide.html" class="mobile-dock__guide">คู่มือ</a>
+    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Dfm-radio-without-headphones" data-open-href="../open/?to=home&amp;lang=th" data-open-label="เปิดแอป" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
+      <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+      <span id="dockActionLabel">ติดตั้ง</span>
+    </a>
+  </div>
 </aside>
 
 <div class="lb-modal" id="lbModal" role="dialog" aria-modal="true" aria-hidden="true">
@@ -965,6 +981,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=6"></script>
+<script defer src="../assets/app.js?v=7"></script>
 </body>
 </html>

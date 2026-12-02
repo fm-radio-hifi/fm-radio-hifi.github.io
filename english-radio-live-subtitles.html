@@ -79,7 +79,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/site.css?v=9">
+  <link rel="stylesheet" href="assets/site.css?v=10">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -173,6 +173,15 @@
           "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
           "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor"
         ]
+      },
+      "video": {
+        "@type": "VideoObject",
+        "name": "FM Radio: HiFi Radio AM FM — Official Android Studio Walkthrough",
+        "description": "Official walkthrough of FM Radio: HiFi Radio AM FM on Android: global online AM/FM channels, 32-band graphic equalizer, offline FLAC/WAV playback, 120Hz synced LRC lyrics, and 100% on-device AI English bilingual subtitles.",
+        "thumbnailUrl": "https://fm-radio-hifi.github.io/assets/media/hero-video-poster.webp",
+        "uploadDate": "2026-12-02T00:00:00Z",
+        "duration": "PT39S",
+        "contentUrl": "https://fm-radio-hifi.github.io/assets/media/fm-radio-official-demo.mp4"
       },
       "dateModified": "2026-12-02"
     },
@@ -319,6 +328,8 @@
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
+  <symbol id="i-play-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.8c0-.8.9-1.3 1.6-.9l13.2 7.6c.7.4.7 1.4 0 1.8L6.6 19.9c-.7.4-1.6-.1-1.6-.9V3.8z"/><path d="M5.4 3.5l10.2 10.2" stroke-opacity="0.82"/><path d="M5.4 19.3l10.2-10.2" stroke-opacity="0.82"/></g></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></g></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -333,10 +344,8 @@
   <div class="container topbar__inner">
     <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
       <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-      <span class="brand__text">
-        <span class="brand__name">FM Radio</span>
-        <span class="brand__sub">HiFi Radio AM FM</span>
-      </span>
+      <span class="brand__name">FM Radio</span>
+      <span class="brand__tag">HiFi</span>
     </a>
 
     <nav class="nav" aria-label="Primary Navigation">
@@ -474,50 +483,43 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div class="hero__left">
-          <div class="hero__intro">
-            <div class="eyebrow-pill">
-              <span class="eyebrow-dot" aria-hidden="true"></span>
-              <span>PILLAR 02 · OFFLINE AI CAPTIONS</span>
-            </div>
-            <h1 class="hero-h1">Real-Time English Subtitles for Live FM Radio—100% On-Device</h1>
-            <p class="hero-lead">Turn any live English news, talk, or cultural radio broadcast into an interactive readable transcript. Captions stream live on screen with zero cloud audio uploads and zero extra mobile data.</p>
+        <div class="hero__copy">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>PILLAR 02 · OFFLINE AI CAPTIONS</span>
+          </div>
+          <h1 class="hero-h1">Real-Time English Subtitles for Live FM Radio—100% On-Device</h1>
+          <p class="hero-lead">Turn any live English news, talk, or cultural radio broadcast into an interactive readable transcript. Captions stream live on screen with zero cloud audio uploads and zero extra mobile data.</p>
 
-            <div class="hero__cta" id="heroCta">
-              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=en-US&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Get on Google Play">
-                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-                <span class="hero-key__text"><span class="hero-key__sm">Install</span><span class="hero-key__lg">Get on Google Play</span></span>
-              </a>
-              <a href="open/?to=home&amp;lang=en" rel="nofollow" class="hero-key hero-key--open" aria-label="Open in App">
-                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-                <span class="hero-key__text"><span class="hero-key__sm">Open App</span><span class="hero-key__lg">Open in App</span></span>
-              </a>
-              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="User Guide">
-                <svg aria-hidden="true"><use href="#i-book"/></svg>
-                <span class="hero-key__text"><span class="hero-key__sm">Guide</span><span class="hero-key__lg">User Guide</span></span>
-              </a>
+          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
+            <div class="fm-hero-marquee__track">
+              <div class="fm-hero-marquee__group"><span>FM &amp; AM Radio</span><span>32-Band EQ</span><span>AI Subtitles</span><span>Lossless &amp; Podcasts</span><span>Car &amp; Cast</span><span>32 Languages &amp; 13 Themes</span></div>
+              <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM &amp; AM Radio</span><span>32-Band EQ</span><span>AI Subtitles</span><span>Lossless &amp; Podcasts</span><span>Car &amp; Cast</span><span>32 Languages &amp; 13 Themes</span></div>
             </div>
           </div>
+        </div>
 
-          <dl class="spec-strip hero__specs">
+        <div class="hero__aside">
+          <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="assets/media/fm-radio-official-demo.mp4" data-poster-src="assets/media/hero-video-poster.webp" aria-label="Watch FM Radio Official Demo">
+            <img class="fm-hero-video__poster" src="assets/media/hero-video-poster.webp" alt="Watch FM Radio Official Demo" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+            <span class="fm-hero-video__scrim" aria-hidden="true"></span>
+            <span class="fm-hero-video__play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
+            <span class="fm-hero-video__bar">
+              <span class="fm-hero-video__label">Watch FM Radio Official Demo</span>
+              <span class="fm-hero-video__badge">1080p · Video</span>
+            </span>
+          </button>
+
+          <dl class="spec-strip">
             <div class="spec-card"><dt>AM · FM</dt><dd>Global Live Radio</dd></div>
             <div class="spec-card"><dt>32-Band</dt><dd>Studio Equalizer</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Offline Subtitles</dd></div>
             <div class="spec-card"><dt>32</dt><dd>Languages &amp; 13 Themes</dd></div>
           </dl>
         </div>
+      </div>
 
-        <div class="hero__right">
-        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="Live English Bilingual Subtitles">
-          <span class="hero-visual__phone"><img src="assets/gallery/en/03_ai_live_subtitles.webp" alt="Live English Bilingual Subtitles" width="540" height="960" fetchpriority="high" decoding="async"></span>
-          <span class="hero-visual__info">
-            <span class="hero-visual__eyebrow">OFFLINE AI · CC</span>
-            <span class="hero-visual__title">Live English Bilingual Subtitles</span>
-            <span class="hero-visual__meta">100% on-device speech captions &amp; tap-to-translate</span>
-            <span class="hero-visual__tag">REAL ANDROID SCREENSHOTS &#8599;</span>
-          </span>
-        </button>
-
+      <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -586,30 +588,39 @@
             </div>
           </div>
         </div>
-        </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--tinted" id="screenshots">
+  <section class="section section--tinted gp-section" id="screenshots">
     <div class="container">
-      <div class="sec-head">
-        <div class="sec-eyebrow">REAL ANDROID SCREENSHOTS</div>
-        <h2 class="sec-title">See FM Radio: HiFi Radio AM FM in Action</h2>
-        <p class="sec-lead">Swipe through authentic Android captures showcasing live AM/FM channels, the 32-band equalizer, offline AI English subtitles, lossless FLAC playback, and 13 studio themes.</p>
+      <div class="gp-head">
+        <div class="gp-head__left">
+          <div class="gp-eyebrow-live">REAL ANDROID SCREENSHOTS</div>
+          <h2 class="sec-title">See FM Radio: HiFi Radio AM FM in Action</h2>
+          <p class="sec-lead">Swipe through authentic Android captures showcasing live AM/FM channels, the 32-band equalizer, offline AI English subtitles, lossless FLAC playback, and 13 studio themes.</p>
+        </div>
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=en-US&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+          <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+          <span class="gp-store-bar__meta">
+            <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
+            <span class="gp-store-bar__dev">Phoenix Global Studios</span>
+          </span>
+          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+        </a>
       </div>
       <div class="gp-stage">
         <button type="button" class="gp-nav gp-nav--prev is-hidden" id="gpPrev" aria-label="Previous">&#8249;</button>
         <div class="gp-rail" id="gpRail">
-          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — Live Online AM/FM Radio, 32-Band EQ &amp; Offline AI Subtitles"><img src="assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — Live Online AM/FM Radio, 32-Band EQ &amp; Offline AI Subtitles" alt="FM Radio: HiFi Radio AM FM — Live Online AM/FM Radio, 32-Band EQ &amp; Offline AI Subtitles" width="1024" height="500" loading="eager" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Live English Bilingual Subtitles — 100% on-device speech captions &amp; tap-to-translate"><img src="assets/gallery/en/03_ai_live_subtitles.webp" data-cap="Live English Bilingual Subtitles — 100% on-device speech captions &amp; tap-to-translate" alt="Live English Bilingual Subtitles — 100% on-device speech captions &amp; tap-to-translate" width="540" height="960" loading="eager" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Global Live AM &amp; FM Radio — Curated channels, nearby stations &amp; live bitrate"><img src="assets/gallery/en/01_global_radio_hifi.webp" data-cap="Global Live AM &amp; FM Radio — Curated channels, nearby stations &amp; live bitrate" alt="Global Live AM &amp; FM Radio — Curated channels, nearby stations &amp; live bitrate" width="540" height="960" loading="eager" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Studio 32-Band Equalizer &amp; DSP — 12 studio presets, Mid/Side EQ &amp; Mastering Console"><img src="assets/gallery/en/02_32band_eq_dsp.webp" data-cap="Studio 32-Band Equalizer &amp; DSP — 12 studio presets, Mid/Side EQ &amp; Mastering Console" alt="Studio 32-Band Equalizer &amp; DSP — 12 studio presets, Mid/Side EQ &amp; Mastering Console" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Hi-Res Offline Music Player — FLAC, WAV, ALAC, APE folders &amp; custom playlists"><img src="assets/gallery/en/04_lossless_local_hub.webp" data-cap="Hi-Res Offline Music Player — FLAC, WAV, ALAC, APE folders &amp; custom playlists" alt="Hi-Res Offline Music Player — FLAC, WAV, ALAC, APE folders &amp; custom playlists" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Precision LRC Lyrics Stage — Tap timestamps to seek &amp; ±0.2s live sync"><img src="assets/gallery/en/05_synced_lrc_lyrics.webp" data-cap="Precision LRC Lyrics Stage — Tap timestamps to seek &amp; ±0.2s live sync" alt="Precision LRC Lyrics Stage — Tap timestamps to seek &amp; ±0.2s live sync" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Find Any Station By City or Genre — Instant global name, tag &amp; location discovery"><img src="assets/gallery/en/06_smart_geo_search.webp" data-cap="Find Any Station By City or Genre — Instant global name, tag &amp; location discovery" alt="Find Any Station By City or Genre — Instant global name, tag &amp; location discovery" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA, Google Cast &amp; Android Auto — Living-room casting &amp; seamless in-car listening"><img src="assets/gallery/en/07_cast_dlna_auto.webp" data-cap="DLNA, Google Cast &amp; Android Auto — Living-room casting &amp; seamless in-car listening" alt="DLNA, Google Cast &amp; Android Auto — Living-room casting &amp; seamless in-car listening" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Crafted Themes &amp; Sleep Timer — 13 dark/light themes, 32 languages &amp; 1–720 min timer"><img src="assets/gallery/en/08_13_studio_themes.webp" data-cap="Crafted Themes &amp; Sleep Timer — 13 dark/light themes, 32 languages &amp; 1–720 min timer" alt="Crafted Themes &amp; Sleep Timer — 13 dark/light themes, 32 languages &amp; 1–720 min timer" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — Live Online AM/FM Radio, 32-Band EQ &amp; Offline AI Subtitles"><img src="assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — Live Online AM/FM Radio, 32-Band EQ &amp; Offline AI Subtitles" alt="FM Radio: HiFi Radio AM FM — Live Online AM/FM Radio, 32-Band EQ &amp; Offline AI Subtitles" width="1024" height="500" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Live English Bilingual Subtitles — 100% on-device speech captions &amp; tap-to-translate"><img src="assets/gallery/en/03_ai_live_subtitles.webp" data-cap="Live English Bilingual Subtitles — 100% on-device speech captions &amp; tap-to-translate" alt="Live English Bilingual Subtitles — 100% on-device speech captions &amp; tap-to-translate" width="540" height="960" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Global Live AM &amp; FM Radio — Curated channels, nearby stations &amp; live bitrate"><img src="assets/gallery/en/01_global_radio_hifi.webp" data-cap="Global Live AM &amp; FM Radio — Curated channels, nearby stations &amp; live bitrate" alt="Global Live AM &amp; FM Radio — Curated channels, nearby stations &amp; live bitrate" width="540" height="960" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Studio 32-Band Equalizer &amp; DSP — 12 studio presets, Mid/Side EQ &amp; Mastering Console"><img src="assets/gallery/en/02_32band_eq_dsp.webp" data-cap="Studio 32-Band Equalizer &amp; DSP — 12 studio presets, Mid/Side EQ &amp; Mastering Console" alt="Studio 32-Band Equalizer &amp; DSP — 12 studio presets, Mid/Side EQ &amp; Mastering Console" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Hi-Res Offline Music Player — FLAC, WAV, ALAC, APE folders &amp; custom playlists"><img src="assets/gallery/en/04_lossless_local_hub.webp" data-cap="Hi-Res Offline Music Player — FLAC, WAV, ALAC, APE folders &amp; custom playlists" alt="Hi-Res Offline Music Player — FLAC, WAV, ALAC, APE folders &amp; custom playlists" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Precision LRC Lyrics Stage — Tap timestamps to seek &amp; ±0.2s live sync"><img src="assets/gallery/en/05_synced_lrc_lyrics.webp" data-cap="Precision LRC Lyrics Stage — Tap timestamps to seek &amp; ±0.2s live sync" alt="Precision LRC Lyrics Stage — Tap timestamps to seek &amp; ±0.2s live sync" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Find Any Station By City or Genre — Instant global name, tag &amp; location discovery"><img src="assets/gallery/en/06_smart_geo_search.webp" data-cap="Find Any Station By City or Genre — Instant global name, tag &amp; location discovery" alt="Find Any Station By City or Genre — Instant global name, tag &amp; location discovery" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA, Google Cast &amp; Android Auto — Living-room casting &amp; seamless in-car listening"><img src="assets/gallery/en/07_cast_dlna_auto.webp" data-cap="DLNA, Google Cast &amp; Android Auto — Living-room casting &amp; seamless in-car listening" alt="DLNA, Google Cast &amp; Android Auto — Living-room casting &amp; seamless in-car listening" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Crafted Themes &amp; Sleep Timer — 13 dark/light themes, 32 languages &amp; 1–720 min timer"><img src="assets/gallery/en/08_13_studio_themes.webp" data-cap="Crafted Themes &amp; Sleep Timer — 13 dark/light themes, 32 languages &amp; 1–720 min timer" alt="Crafted Themes &amp; Sleep Timer — 13 dark/light themes, 32 languages &amp; 1–720 min timer" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
         </div>
         <button type="button" class="gp-nav gp-nav--next" id="gpNext" aria-label="Next">&#8250;</button>
       </div>
@@ -811,15 +822,15 @@
     </div>
 
     <div class="footer-cols">
-      <div>
-        <a href="index.html" class="brand" style="margin-bottom:10px">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
           <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="brand__text">
             <span class="brand__name">FM Radio: HiFi Radio AM FM</span>
             <span class="brand__sub">Phoenix Global Studios</span>
           </span>
         </a>
-        <p style="font-size:0.88rem;color:var(--fg-3);max-width:34ch">Global online AM/FM radio, 32-band studio equalizer, offline lossless music player, open RSS podcasts, and on-device AI live subtitles crafted for Android.</p>
+        <p>Global online AM/FM radio, 32-band studio equalizer, offline lossless music player, open RSS podcasts, and on-device AI live subtitles crafted for Android.</p>
       </div>
       <div class="footer-col">
         <h4>FM &amp; AM Radio</h4>
@@ -856,26 +867,28 @@
       </div>
     </div>
 
-    <div class="studio-promo" aria-label="Code Editor: SuperCode IDE">
-      <a class="studio-promo__icon-link" href="https://supercode-ide.github.io/" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE">
-        <svg class="studio-promo__icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
-      </a>
-      <div class="studio-promo__head">
-        <span class="studio-promo__eyebrow">MORE FROM PHOENIX GLOBAL STUDIOS</span>
-        <a class="studio-promo__title" href="https://supercode-ide.github.io/" target="_blank" rel="noopener">Code Editor: SuperCode IDE</a>
-      </div>
-      <div class="studio-promo__sub">Offline Python, C17, C++20, Java 17, Web/PHP &amp; SQL mobile IDE for Android</div>
-      <div class="studio-promo__actions">
-        <a class="studio-promo__btn studio-promo__btn--web" href="https://supercode-ide.github.io/" target="_blank" rel="noopener">
-          <svg aria-hidden="true"><use href="#i-globe"/></svg>
-          <span>Official Site</span>
-          <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+    <div class="studio-ecosystem">
+      <div class="studio-promo-card" aria-label="Code Editor: SuperCode IDE">
+        <a class="studio-promo-main" href="https://supercode-ide.github.io/" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE">
+          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
+          <span class="studio-promo-meta">
+            <span class="studio-promo-eyebrow">MORE FROM PHOENIX GLOBAL STUDIOS</span>
+            <span class="studio-promo-title">Code Editor: SuperCode IDE</span>
+            <span class="studio-promo-sub">Offline Python, C17, C++20, Java 17, Web/PHP &amp; SQL mobile IDE for Android</span>
+          </span>
         </a>
-        <a class="studio-promo__btn studio-promo__btn--play" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en-US&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener">
-          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-          <span>Google Play</span>
-          <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-        </a>
+        <div class="studio-promo-actions">
+          <a class="studio-promo-web" href="https://supercode-ide.github.io/" target="_blank" rel="noopener" title="Official Site">
+            <svg class="promo-mico" aria-hidden="true"><use href="#i-globe"/></svg>
+            <span class="promo-lbl-full">Official Site</span>
+            <span class="promo-lbl-short">Site</span>
+          </a>
+          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=en-US&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener" title="Google Play">
+            <svg class="promo-mico" aria-hidden="true"><use href="#i-play-mono"/></svg>
+            <span class="promo-lbl-full">Google Play</span>
+            <span class="promo-lbl-short">Play</span>
+          </a>
+        </div>
       </div>
     </div>
 
@@ -898,14 +911,17 @@
       <span class="mobile-dock__live-dot" aria-hidden="true"></span>
     </div>
     <div class="mobile-dock__info">
-      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__title">FM Radio</div>
       <div class="mobile-dock__sub">AM/FM · 32-Band EQ · AI CC</div>
     </div>
   </div>
-  <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=en-US&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Denglish-radio-live-subtitles" data-open-href="open/?to=home&amp;lang=en" data-open-label="Open in App" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
-    <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-    <span id="dockActionLabel">Install</span>
-  </a>
+  <div class="mobile-dock__actions">
+    <a href="user-guide.html" class="mobile-dock__guide">Guide</a>
+    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=en-US&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Denglish-radio-live-subtitles" data-open-href="open/?to=home&amp;lang=en" data-open-label="Open App" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
+      <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+      <span id="dockActionLabel">Install</span>
+    </a>
+  </div>
 </aside>
 
 <div class="lb-modal" id="lbModal" role="dialog" aria-modal="true" aria-hidden="true">
@@ -966,6 +982,6 @@
   </div>
 </div>
 
-<script defer src="assets/app.js?v=6"></script>
+<script defer src="assets/app.js?v=7"></script>
 </body>
 </html>

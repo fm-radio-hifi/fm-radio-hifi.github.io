@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=9">
+  <link rel="stylesheet" href="../assets/site.css?v=10">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -172,6 +172,15 @@
           "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
           "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor"
         ]
+      },
+      "video": {
+        "@type": "VideoObject",
+        "name": "FM Radio: HiFi Radio AM FM — Official Android Studio Walkthrough",
+        "description": "Official walkthrough of FM Radio: HiFi Radio AM FM on Android: global online AM/FM channels, 32-band graphic equalizer, offline FLAC/WAV playback, 120Hz synced LRC lyrics, and 100% on-device AI English bilingual subtitles.",
+        "thumbnailUrl": "https://fm-radio-hifi.github.io/assets/media/hero-video-poster.webp",
+        "uploadDate": "2026-12-02T00:00:00Z",
+        "duration": "PT39S",
+        "contentUrl": "https://fm-radio-hifi.github.io/assets/media/fm-radio-official-demo.mp4"
       },
       "dateModified": "2026-12-02"
     },
@@ -318,6 +327,8 @@
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
+  <symbol id="i-play-mono" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.8c0-.8.9-1.3 1.6-.9l13.2 7.6c.7.4.7 1.4 0 1.8L6.6 19.9c-.7.4-1.6-.1-1.6-.9V3.8z"/><path d="M5.4 3.5l10.2 10.2" stroke-opacity="0.82"/><path d="M5.4 19.3l10.2-10.2" stroke-opacity="0.82"/></g></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></g></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -332,10 +343,8 @@
   <div class="container topbar__inner">
     <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
       <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-      <span class="brand__text">
-        <span class="brand__name">FM Radio</span>
-        <span class="brand__sub">HiFi Radio AM FM</span>
-      </span>
+      <span class="brand__name">FM Radio</span>
+      <span class="brand__tag">HiFi</span>
     </a>
 
     <nav class="nav" aria-label="Primary Navigation">
@@ -473,50 +482,43 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div class="hero__left">
-          <div class="hero__intro">
-            <div class="eyebrow-pill">
-              <span class="eyebrow-dot" aria-hidden="true"></span>
-              <span>NGUZO 02 · MANUKUU YA AI NJE YA MTANDAO</span>
-            </div>
-            <h1 class="hero-h1">Manukuu ya Kiingereza Moja kwa Moja kwa Redio ya FM—100% Kwenye Kifaa</h1>
-            <p class="hero-lead">Geuza matangazo yoyote ya habari, mijadala au utamaduni ya Kiingereza kuwa maandishi hai yanayosomeka. Manukuu hutokea papo hapo kwenye skrini bila kupakia sauti kwenye wingu wala kutumia data ya ziada.</p>
+        <div class="hero__copy">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>NGUZO 02 · MANUKUU YA AI NJE YA MTANDAO</span>
+          </div>
+          <h1 class="hero-h1">Manukuu ya Kiingereza Moja kwa Moja kwa Redio ya FM—100% Kwenye Kifaa</h1>
+          <p class="hero-lead">Geuza matangazo yoyote ya habari, mijadala au utamaduni ya Kiingereza kuwa maandishi hai yanayosomeka. Manukuu hutokea papo hapo kwenye skrini bila kupakia sauti kwenye wingu wala kutumia data ya ziada.</p>
 
-            <div class="hero__cta" id="heroCta">
-              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Pata kwenye Google Play">
-                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-                <span class="hero-key__text"><span class="hero-key__sm">Sakinisha</span><span class="hero-key__lg">Pata kwenye Google Play</span></span>
-              </a>
-              <a href="../open/?to=home&amp;lang=sw" rel="nofollow" class="hero-key hero-key--open" aria-label="Fungua kwenye App">
-                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-                <span class="hero-key__text"><span class="hero-key__sm">Fungua</span><span class="hero-key__lg">Fungua kwenye App</span></span>
-              </a>
-              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Mwongozo wa Matumizi">
-                <svg aria-hidden="true"><use href="#i-book"/></svg>
-                <span class="hero-key__text"><span class="hero-key__sm">Mwongozo</span><span class="hero-key__lg">Mwongozo wa Matumizi</span></span>
-              </a>
+          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
+            <div class="fm-hero-marquee__track">
+              <div class="fm-hero-marquee__group"><span>Redio FM na AM</span><span>EQ Bendi 32</span><span>Manukuu ya AI</span><span>Lossless na Podikasti</span><span>Gari na Cast</span><span>32 Lugha na Mandhari 13</span></div>
+              <div class="fm-hero-marquee__group" aria-hidden="true"><span>Redio FM na AM</span><span>EQ Bendi 32</span><span>Manukuu ya AI</span><span>Lossless na Podikasti</span><span>Gari na Cast</span><span>32 Lugha na Mandhari 13</span></div>
             </div>
           </div>
+        </div>
 
-          <dl class="spec-strip hero__specs">
+        <div class="hero__aside">
+          <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="Tazama Onyesho Rasmi la FM Radio">
+            <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="Tazama Onyesho Rasmi la FM Radio" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+            <span class="fm-hero-video__scrim" aria-hidden="true"></span>
+            <span class="fm-hero-video__play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
+            <span class="fm-hero-video__bar">
+              <span class="fm-hero-video__label">Tazama Onyesho Rasmi la FM Radio</span>
+              <span class="fm-hero-video__badge">1080p · Video</span>
+            </span>
+          </button>
+
+          <dl class="spec-strip">
             <div class="spec-card"><dt>AM · FM</dt><dd>Redio Mubashara Duniani</dd></div>
             <div class="spec-card"><dt>Bendi 32</dt><dd>Equalizer ya Studio</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Manukuu Nje ya Mtandao</dd></div>
             <div class="spec-card"><dt>32</dt><dd>Lugha na Mandhari 13</dd></div>
           </dl>
         </div>
+      </div>
 
-        <div class="hero__right">
-        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="Manukuu ya Kiingereza na Tafsiri Mubashara">
-          <span class="hero-visual__phone"><img src="../assets/gallery/sw/03_ai_live_subtitles.webp" alt="Manukuu ya Kiingereza na Tafsiri Mubashara" width="540" height="960" fetchpriority="high" decoding="async"></span>
-          <span class="hero-visual__info">
-            <span class="hero-visual__eyebrow">AI NJE YA MTANDAO</span>
-            <span class="hero-visual__title">Manukuu ya Kiingereza na Tafsiri Mubashara</span>
-            <span class="hero-visual__meta">100% kwenye kifaa · Gusa neno kutafsiri papo hapo</span>
-            <span class="hero-visual__tag">PICHA HALISI ZA ANDROID &#8599;</span>
-          </span>
-        </button>
-
+      <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -585,30 +587,39 @@
             </div>
           </div>
         </div>
-        </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--tinted" id="screenshots">
+  <section class="section section--tinted gp-section" id="screenshots">
     <div class="container">
-      <div class="sec-head">
-        <div class="sec-eyebrow">PICHA HALISI ZA ANDROID</div>
-        <h2 class="sec-title">Tazama FM Radio: HiFi Radio AM FM Kazini</h2>
-        <p class="sec-lead">Telezesha picha halisi za Android zinazoonyesha chaneli za AM/FM moja kwa moja, equalizer ya bendi 32, manukuu ya Kiingereza ya AI nje ya mtandao, uchezaji wa FLAC na mandhari 13 za studio.</p>
+      <div class="gp-head">
+        <div class="gp-head__left">
+          <div class="gp-eyebrow-live">PICHA HALISI ZA ANDROID</div>
+          <h2 class="sec-title">Tazama FM Radio: HiFi Radio AM FM Kazini</h2>
+          <p class="sec-lead">Telezesha picha halisi za Android zinazoonyesha chaneli za AM/FM moja kwa moja, equalizer ya bendi 32, manukuu ya Kiingereza ya AI nje ya mtandao, uchezaji wa FLAC na mandhari 13 za studio.</p>
+        </div>
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+          <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+          <span class="gp-store-bar__meta">
+            <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
+            <span class="gp-store-bar__dev">Phoenix Global Studios</span>
+          </span>
+          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+        </a>
       </div>
       <div class="gp-stage">
         <button type="button" class="gp-nav gp-nav--prev is-hidden" id="gpPrev" aria-label="Previous">&#8249;</button>
         <div class="gp-rail" id="gpRail">
-          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — Redio ya FM/AM Mtandaoni, EQ Bendi 32 na Manukuu ya AI Nje ya Mtandao"><img src="../assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — Redio ya FM/AM Mtandaoni, EQ Bendi 32 na Manukuu ya AI Nje ya Mtandao" alt="FM Radio: HiFi Radio AM FM — Redio ya FM/AM Mtandaoni, EQ Bendi 32 na Manukuu ya AI Nje ya Mtandao" width="1024" height="500" loading="eager" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Manukuu ya Kiingereza na Tafsiri Mubashara — 100% kwenye kifaa · Gusa neno kutafsiri papo hapo"><img src="../assets/gallery/sw/03_ai_live_subtitles.webp" data-cap="Manukuu ya Kiingereza na Tafsiri Mubashara — 100% kwenye kifaa · Gusa neno kutafsiri papo hapo" alt="Manukuu ya Kiingereza na Tafsiri Mubashara — 100% kwenye kifaa · Gusa neno kutafsiri papo hapo" width="540" height="960" loading="eager" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Redio ya AM &amp; FM Mubashara Duniani — Chaneli 8, vituo vya karibu na bitrate mubashara"><img src="../assets/gallery/sw/01_global_radio_hifi.webp" data-cap="Redio ya AM &amp; FM Mubashara Duniani — Chaneli 8, vituo vya karibu na bitrate mubashara" alt="Redio ya AM &amp; FM Mubashara Duniani — Chaneli 8, vituo vya karibu na bitrate mubashara" width="540" height="960" loading="eager" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Equalizer Bendi 32 na Konsoo ya DSP — Mipangilio 12, usawazisho Sauti/Muziki &amp; Mastering"><img src="../assets/gallery/sw/02_32band_eq_dsp.webp" data-cap="Equalizer Bendi 32 na Konsoo ya DSP — Mipangilio 12, usawazisho Sauti/Muziki &amp; Mastering" alt="Equalizer Bendi 32 na Konsoo ya DSP — Mipangilio 12, usawazisho Sauti/Muziki &amp; Mastering" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Kicheza Hi-Res Nje ya Mtandao — FLAC, WAV, ALAC, APE · Folda na orodha za nyimbo"><img src="../assets/gallery/sw/04_lossless_local_hub.webp" data-cap="Kicheza Hi-Res Nje ya Mtandao — FLAC, WAV, ALAC, APE · Folda na orodha za nyimbo" alt="Kicheza Hi-Res Nje ya Mtandao — FLAC, WAV, ALAC, APE · Folda na orodha za nyimbo" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Maneno ya Nyimbo LRC Yanayolingana — Faili za .lrc za ndani, gusa kuruka &amp; ±0.2s"><img src="../assets/gallery/sw/05_synced_lrc_lyrics.webp" data-cap="Maneno ya Nyimbo LRC Yanayolingana — Faili za .lrc za ndani, gusa kuruka &amp; ±0.2s" alt="Maneno ya Nyimbo LRC Yanayolingana — Faili za .lrc za ndani, gusa kuruka &amp; ±0.2s" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Tafuta Vituo kwa Mji au Aina ya Muziki — Utafutaji wa haraka duniani kwa jina na eneo"><img src="../assets/gallery/sw/06_smart_geo_search.webp" data-cap="Tafuta Vituo kwa Mji au Aina ya Muziki — Utafutaji wa haraka duniani kwa jina na eneo" alt="Tafuta Vituo kwa Mji au Aina ya Muziki — Utafutaji wa haraka duniani kwa jina na eneo" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA, Google Cast na Android Auto — Tuma kwenye spika za nyumbani na sikiliza garini"><img src="../assets/gallery/sw/07_cast_dlna_auto.webp" data-cap="DLNA, Google Cast na Android Auto — Tuma kwenye spika za nyumbani na sikiliza garini" alt="DLNA, Google Cast na Android Auto — Tuma kwenye spika za nyumbani na sikiliza garini" width="540" height="960" loading="lazy" decoding="async"></button>
-          <button type="button" class="gp-item gp-item--shot" aria-label="Mandhari 13 Maridadi na Kipima Muda — Lugha 32 za kiolesura · Zima kiotomatiki dk 1–720"><img src="../assets/gallery/sw/08_13_studio_themes.webp" data-cap="Mandhari 13 Maridadi na Kipima Muda — Lugha 32 za kiolesura · Zima kiotomatiki dk 1–720" alt="Mandhari 13 Maridadi na Kipima Muda — Lugha 32 za kiolesura · Zima kiotomatiki dk 1–720" width="540" height="960" loading="lazy" decoding="async"></button>
+          <button type="button" class="gp-item gp-item--feature" aria-label="FM Radio: HiFi Radio AM FM — Redio ya FM/AM Mtandaoni, EQ Bendi 32 na Manukuu ya AI Nje ya Mtandao"><img src="../assets/media/feature-graphic.webp" data-cap="FM Radio: HiFi Radio AM FM — Redio ya FM/AM Mtandaoni, EQ Bendi 32 na Manukuu ya AI Nje ya Mtandao" alt="FM Radio: HiFi Radio AM FM — Redio ya FM/AM Mtandaoni, EQ Bendi 32 na Manukuu ya AI Nje ya Mtandao" width="1024" height="500" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Manukuu ya Kiingereza na Tafsiri Mubashara — 100% kwenye kifaa · Gusa neno kutafsiri papo hapo"><img src="../assets/gallery/sw/03_ai_live_subtitles.webp" data-cap="Manukuu ya Kiingereza na Tafsiri Mubashara — 100% kwenye kifaa · Gusa neno kutafsiri papo hapo" alt="Manukuu ya Kiingereza na Tafsiri Mubashara — 100% kwenye kifaa · Gusa neno kutafsiri papo hapo" width="540" height="960" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Redio ya AM &amp; FM Mubashara Duniani — Chaneli 8, vituo vya karibu na bitrate mubashara"><img src="../assets/gallery/sw/01_global_radio_hifi.webp" data-cap="Redio ya AM &amp; FM Mubashara Duniani — Chaneli 8, vituo vya karibu na bitrate mubashara" alt="Redio ya AM &amp; FM Mubashara Duniani — Chaneli 8, vituo vya karibu na bitrate mubashara" width="540" height="960" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Equalizer Bendi 32 na Konsoo ya DSP — Mipangilio 12, usawazisho Sauti/Muziki &amp; Mastering"><img src="../assets/gallery/sw/02_32band_eq_dsp.webp" data-cap="Equalizer Bendi 32 na Konsoo ya DSP — Mipangilio 12, usawazisho Sauti/Muziki &amp; Mastering" alt="Equalizer Bendi 32 na Konsoo ya DSP — Mipangilio 12, usawazisho Sauti/Muziki &amp; Mastering" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Kicheza Hi-Res Nje ya Mtandao — FLAC, WAV, ALAC, APE · Folda na orodha za nyimbo"><img src="../assets/gallery/sw/04_lossless_local_hub.webp" data-cap="Kicheza Hi-Res Nje ya Mtandao — FLAC, WAV, ALAC, APE · Folda na orodha za nyimbo" alt="Kicheza Hi-Res Nje ya Mtandao — FLAC, WAV, ALAC, APE · Folda na orodha za nyimbo" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Maneno ya Nyimbo LRC Yanayolingana — Faili za .lrc za ndani, gusa kuruka &amp; ±0.2s"><img src="../assets/gallery/sw/05_synced_lrc_lyrics.webp" data-cap="Maneno ya Nyimbo LRC Yanayolingana — Faili za .lrc za ndani, gusa kuruka &amp; ±0.2s" alt="Maneno ya Nyimbo LRC Yanayolingana — Faili za .lrc za ndani, gusa kuruka &amp; ±0.2s" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Tafuta Vituo kwa Mji au Aina ya Muziki — Utafutaji wa haraka duniani kwa jina na eneo"><img src="../assets/gallery/sw/06_smart_geo_search.webp" data-cap="Tafuta Vituo kwa Mji au Aina ya Muziki — Utafutaji wa haraka duniani kwa jina na eneo" alt="Tafuta Vituo kwa Mji au Aina ya Muziki — Utafutaji wa haraka duniani kwa jina na eneo" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="DLNA, Google Cast na Android Auto — Tuma kwenye spika za nyumbani na sikiliza garini"><img src="../assets/gallery/sw/07_cast_dlna_auto.webp" data-cap="DLNA, Google Cast na Android Auto — Tuma kwenye spika za nyumbani na sikiliza garini" alt="DLNA, Google Cast na Android Auto — Tuma kwenye spika za nyumbani na sikiliza garini" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--shot" aria-label="Mandhari 13 Maridadi na Kipima Muda — Lugha 32 za kiolesura · Zima kiotomatiki dk 1–720"><img src="../assets/gallery/sw/08_13_studio_themes.webp" data-cap="Mandhari 13 Maridadi na Kipima Muda — Lugha 32 za kiolesura · Zima kiotomatiki dk 1–720" alt="Mandhari 13 Maridadi na Kipima Muda — Lugha 32 za kiolesura · Zima kiotomatiki dk 1–720" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
         </div>
         <button type="button" class="gp-nav gp-nav--next" id="gpNext" aria-label="Next">&#8250;</button>
       </div>
@@ -810,15 +821,15 @@
     </div>
 
     <div class="footer-cols">
-      <div>
-        <a href="index.html" class="brand" style="margin-bottom:10px">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
           <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="brand__text">
             <span class="brand__name">FM Radio: HiFi Radio AM FM</span>
             <span class="brand__sub">Phoenix Global Studios</span>
           </span>
         </a>
-        <p style="font-size:0.88rem;color:var(--fg-3);max-width:34ch">Redio ya AM/FM mtandaoni duniani, equalizer ya studio bendi 32, kicheza muziki cha lossless nje ya mtandao, podikasti za RSS wazi na manukuu ya AI moja kwa moja kwa Android.</p>
+        <p>Redio ya AM/FM mtandaoni duniani, equalizer ya studio bendi 32, kicheza muziki cha lossless nje ya mtandao, podikasti za RSS wazi na manukuu ya AI moja kwa moja kwa Android.</p>
       </div>
       <div class="footer-col">
         <h4>Redio FM na AM</h4>
@@ -855,26 +866,28 @@
       </div>
     </div>
 
-    <div class="studio-promo" aria-label="Code Editor: SuperCode IDE">
-      <a class="studio-promo__icon-link" href="https://supercode-ide.github.io/" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE">
-        <svg class="studio-promo__icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
-      </a>
-      <div class="studio-promo__head">
-        <span class="studio-promo__eyebrow">ZAIDI KUTOKA PHOENIX GLOBAL STUDIOS</span>
-        <a class="studio-promo__title" href="https://supercode-ide.github.io/" target="_blank" rel="noopener">Code Editor: SuperCode IDE</a>
-      </div>
-      <div class="studio-promo__sub">IDE ya simu nje ya mtandao ya Python, C17, C++20, Java 17, Web/PHP na SQL kwa Android</div>
-      <div class="studio-promo__actions">
-        <a class="studio-promo__btn studio-promo__btn--web" href="https://supercode-ide.github.io/" target="_blank" rel="noopener">
-          <svg aria-hidden="true"><use href="#i-globe"/></svg>
-          <span>Tovuti Rasmi</span>
-          <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+    <div class="studio-ecosystem">
+      <div class="studio-promo-card" aria-label="Code Editor: SuperCode IDE">
+        <a class="studio-promo-main" href="https://supercode-ide.github.io/" target="_blank" rel="noopener" aria-label="Code Editor: SuperCode IDE">
+          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
+          <span class="studio-promo-meta">
+            <span class="studio-promo-eyebrow">ZAIDI KUTOKA PHOENIX GLOBAL STUDIOS</span>
+            <span class="studio-promo-title">Code Editor: SuperCode IDE</span>
+            <span class="studio-promo-sub">IDE ya simu nje ya mtandao ya Python, C17, C++20, Java 17, Web/PHP na SQL kwa Android</span>
+          </span>
         </a>
-        <a class="studio-promo__btn studio-promo__btn--play" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener">
-          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-          <span>Google Play</span>
-          <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-        </a>
+        <div class="studio-promo-actions">
+          <a class="studio-promo-web" href="https://supercode-ide.github.io/" target="_blank" rel="noopener" title="Tovuti Rasmi">
+            <svg class="promo-mico" aria-hidden="true"><use href="#i-globe"/></svg>
+            <span class="promo-lbl-full">Tovuti Rasmi</span>
+            <span class="promo-lbl-short">Tovuti</span>
+          </a>
+          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener" title="Google Play">
+            <svg class="promo-mico" aria-hidden="true"><use href="#i-play-mono"/></svg>
+            <span class="promo-lbl-full">Google Play</span>
+            <span class="promo-lbl-short">Play</span>
+          </a>
+        </div>
       </div>
     </div>
 
@@ -897,14 +910,17 @@
       <span class="mobile-dock__live-dot" aria-hidden="true"></span>
     </div>
     <div class="mobile-dock__info">
-      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__title">FM Radio</div>
       <div class="mobile-dock__sub">AM/FM · EQ Bendi 32 · AI CC</div>
     </div>
   </div>
-  <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Denglish-radio-live-subtitles" data-open-href="../open/?to=home&amp;lang=sw" data-open-label="Fungua kwenye App" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
-    <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-    <span id="dockActionLabel">Sakinisha</span>
-  </a>
+  <div class="mobile-dock__actions">
+    <a href="user-guide.html" class="mobile-dock__guide">Mwongozo</a>
+    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Denglish-radio-live-subtitles" data-open-href="../open/?to=home&amp;lang=sw" data-open-label="Fungua" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
+      <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+      <span id="dockActionLabel">Sakinisha</span>
+    </a>
+  </div>
 </aside>
 
 <div class="lb-modal" id="lbModal" role="dialog" aria-modal="true" aria-hidden="true">
@@ -965,6 +981,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=6"></script>
+<script defer src="../assets/app.js?v=7"></script>
 </body>
 </html>

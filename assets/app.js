@@ -1,4 +1,4 @@
-/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Interactive Console, Gallery & Smart Dock */
+/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Video Facade, Console, Gallery & Smart Dock (v7) */
 (function () {
   var THEME_KEY = 'fmradio_theme';
   var THEME_COLORS = { sapphire: '#08090C', riviera: '#F8F7F4' };
@@ -35,8 +35,8 @@
     var toastTimer = null;
 
     var names = {
-      sapphire: (btn && btn.getAttribute('data-name-sapphire')) || 'Sapphire Gold',
-      riviera: (btn && btn.getAttribute('data-name-riviera')) || 'Riviera Pastel'
+      sapphire: (btn && btn.getAttribute('data-name-sapphire')) || 'Obsidian Gold',
+      riviera: (btn && btn.getAttribute('data-name-riviera')) || 'Studio Alabaster'
     };
 
     function applyTheme(theme, notify) {
@@ -76,6 +76,43 @@
     drawerOpts.forEach(function (opt) {
       opt.addEventListener('click', function () {
         applyTheme(opt.getAttribute('data-set-theme'), true);
+      });
+    });
+  }
+
+  function initHeroVideo() {
+    var cards = document.querySelectorAll('.fm-hero-video');
+    cards.forEach(function (card) {
+      card.addEventListener('click', function () {
+        if (card.classList.contains('is-playing')) { return; }
+        var ytId = card.getAttribute('data-yt-id') || '';
+        var videoSrc = card.getAttribute('data-video-src') || '';
+        var posterSrc = card.getAttribute('data-poster-src') || '';
+        if (!ytId && !videoSrc) { return; }
+        card.classList.add('is-playing');
+        card.innerHTML = '';
+        if (ytId) {
+          var frame = document.createElement('iframe');
+          frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0&modestbranding=1';
+          frame.title = card.getAttribute('aria-label') || 'FM Radio Official Demo';
+          frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          frame.allowFullscreen = true;
+          frame.className = 'fm-hero-video__media';
+          card.appendChild(frame);
+        } else {
+          var vid = document.createElement('video');
+          vid.className = 'fm-hero-video__media';
+          vid.src = videoSrc;
+          if (posterSrc) { vid.poster = posterSrc; }
+          vid.controls = true;
+          vid.autoplay = true;
+          vid.playsInline = true;
+          vid.setAttribute('playsinline', '');
+          vid.setAttribute('controlsList', 'nodownload');
+          card.appendChild(vid);
+          var p = vid.play();
+          if (p && typeof p.catch === 'function') { p.catch(function () {}); }
+        }
       });
     });
   }
@@ -243,12 +280,28 @@
       prev.classList.toggle('is-hidden', pos <= 8);
       next.classList.toggle('is-hidden', pos >= maxScroll - 8);
     }
-    var dirMult = document.documentElement.getAttribute('dir') === 'rtl' ? -1 : 1;
-    if (prev) { prev.addEventListener('click', function () { rail.scrollBy({ left: -dirMult * Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
-    if (next) { next.addEventListener('click', function () { rail.scrollBy({ left: dirMult * Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
+    if (prev) { prev.addEventListener('click', function () { rail.scrollBy({ left: -Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
+    if (next) { next.addEventListener('click', function () { rail.scrollBy({ left: Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
     rail.addEventListener('scroll', syncArrows, { passive: true });
     window.addEventListener('resize', syncArrows, { passive: true });
     syncArrows();
+
+    var isDown = false, dragX = 0, dragScroll = 0, moved = false;
+    rail.addEventListener('mousedown', function (e) {
+      if (e.button !== 0) { return; }
+      isDown = true; moved = false; dragX = e.pageX; dragScroll = rail.scrollLeft;
+      rail.classList.add('is-dragging');
+    });
+    window.addEventListener('mousemove', function (e) {
+      if (!isDown) { return; }
+      var dx = e.pageX - dragX;
+      if (Math.abs(dx) > 6) { moved = true; e.preventDefault(); rail.scrollLeft = dragScroll - dx; }
+    });
+    window.addEventListener('mouseup', function () {
+      if (!isDown) { return; }
+      isDown = false; rail.classList.remove('is-dragging');
+      setTimeout(function () { moved = false; }, 40);
+    });
 
     var cur = 0;
     function show(idx) {
@@ -276,18 +329,12 @@
     }
 
     rail.addEventListener('click', function (e) {
+      if (moved) { return; }
       var btn = e.target.closest ? e.target.closest('.gp-item') : null;
       if (!btn) { return; }
       var idx = items().indexOf(btn);
       if (idx >= 0) { open(idx); }
     });
-    var heroVisual = document.getElementById('heroVisualTrigger');
-    if (heroVisual) {
-      heroVisual.addEventListener('click', function () {
-        var idx = parseInt(heroVisual.getAttribute('data-shot-index') || '0', 10);
-        open(isNaN(idx) ? 0 : idx);
-      });
-    }
     if (lbClose) { lbClose.addEventListener('click', close); }
     if (lbPrev) { lbPrev.addEventListener('click', function (e) { e.stopPropagation(); show(cur - 1); }); }
     if (lbNext) { lbNext.addEventListener('click', function (e) { e.stopPropagation(); show(cur + 1); }); }
@@ -345,7 +392,9 @@
         var fr = footer.getBoundingClientRect();
         footerVisible = fr.top < vh + 24;
       }
-      dock.classList.toggle('is-visible', scrollY > 260 && !drawerOpen && !modalOpen && !heroVisible && !footerVisible);
+      var docH = Math.max(document.body ? document.body.scrollHeight : 0, document.documentElement ? document.documentElement.scrollHeight : 0);
+      var nearBottom = (vh + scrollY) >= (docH - 120);
+      dock.classList.toggle('is-visible', scrollY > 180 && !drawerOpen && !modalOpen && !heroVisible && !footerVisible && !nearBottom);
     }
 
     function setDrawer(open) {
@@ -355,8 +404,9 @@
         drawer.removeAttribute('hidden');
         var tEl = document.getElementById('themeToast');
         if (tEl) { tEl.classList.remove('is-shown'); }
+      } else {
+        drawer.setAttribute('hidden', '');
       }
-      else { drawer.setAttribute('hidden', ''); }
       syncDock();
     }
 
@@ -439,6 +489,7 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     initDualTheme();
+    initHeroVideo();
     initConsole();
     initGallery();
     initHubPillars();
