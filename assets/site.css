@@ -1184,16 +1184,20 @@ html.is-sbrowser .tuner-slider::-webkit-slider-thumb {
 /* Gallery Header + Sleek Store Identity Bar (Image 2, zero clutter) */
 .gp-section {
   --gp-h: clamp(148px, 41vw, 170px);
+  padding: 34px 0 38px;
 }
 
-@media (min-width: 641px) { .gp-section { --gp-h: 244px; } }
-@media (min-width: 1024px) { .gp-section { --gp-h: 304px; } }
+.gp-section .sec-title { font-size: clamp(1.24rem, 4.1vw, 1.88rem); margin-bottom: 6px; }
+.gp-section .sec-lead { font-size: 0.84rem; line-height: 1.52; }
+
+@media (min-width: 641px) { .gp-section { --gp-h: 244px; padding: 52px 0; } .gp-section .sec-lead { font-size: 0.92rem; } }
+@media (min-width: 1024px) { .gp-section { --gp-h: 304px; padding: 64px 0; } }
 
 .gp-head {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  margin-bottom: 18px;
+  gap: 12px;
+  margin-bottom: 14px;
 }
 
 @media (min-width: 820px) {
@@ -1650,25 +1654,35 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
 .footer-cta__btns { display: flex; flex-wrap: wrap; gap: 10px; flex: none; }
 @media (max-width: 519px) { .footer-cta__btns { flex-direction: column; } .footer-cta__btns .btn { width: 100%; } }
 
-/* Clean 2-Column Mobile Footer Links Grid (matches Image 1) */
+/* Clean 2-Column Mobile Footer Links Grid (matches Image 1, zero half-empty row) */
 .footer-cols {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px 20px;
-  margin-bottom: 32px;
+  gap: 24px 16px;
+  margin-bottom: 30px;
 }
 
 .footer-brand { grid-column: 1 / -1; }
-.footer-brand p { margin-top: 10px; font-size: 0.86rem; color: var(--fg-3); max-width: 38ch; line-height: 1.6; }
+.footer-brand p { margin-top: 10px; font-size: 0.85rem; color: var(--fg-3); max-width: 38ch; line-height: 1.6; }
+
+@media (max-width: 959px) {
+  .footer-cols > .footer-col:last-child { grid-column: 1 / -1; }
+  .footer-cols > .footer-col:last-child ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px 16px;
+  }
+}
 
 @media (min-width: 960px) {
   .footer-cols { grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
   .footer-brand { grid-column: auto; }
 }
 
-.footer-col h4 { font-size: 0.74rem; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
-.footer-col ul { display: flex; flex-direction: column; gap: 9px; }
-.footer-col a { font-size: 0.85rem; color: var(--fg-3); line-height: 1.42; transition: color 0.16s var(--ease); }
+.footer-col h4 { font-size: 0.74rem; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 11px; }
+.footer-col ul { display: flex; flex-direction: column; gap: 8px; }
+.footer-col a { font-size: 0.81rem; color: var(--fg-3); line-height: 1.42; transition: color 0.16s var(--ease); }
+@media (min-width: 640px) { .footer-col a { font-size: 0.85rem; } }
 .footer-col a:hover { color: var(--fg); }
 
 /* Image-1 Exact Compact Single-Row Bottom Sister Promo Card */
@@ -1792,12 +1806,14 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
 .promo-lbl-short { display: none; }
 
 @media (max-width: 640px) {
-  .studio-promo-card { padding: 11px 12px; gap: 10px; }
-  .studio-promo-icon { width: 42px; height: 42px; }
-  .studio-promo-title { font-size: 0.86rem; }
-  .studio-promo-sub { font-size: 0.71rem; }
-  .studio-promo-actions { padding-inline-start: 10px; gap: 2px; }
-  .studio-promo-web, .studio-promo-cta { height: 20px; font-size: 0.67rem; gap: 4.5px; }
+  .studio-promo-card { padding: 10px 11px; gap: 9px; }
+  .studio-promo-main { gap: 10px; }
+  .studio-promo-icon { width: 40px; height: 40px; border-radius: 10px; }
+  .studio-promo-eyebrow { font-size: 0.59rem; letter-spacing: 0.025em; }
+  .studio-promo-title { font-size: 0.79rem; letter-spacing: -0.02em; }
+  .studio-promo-sub { font-size: 0.67rem; }
+  .studio-promo-actions { padding-inline-start: 9px; gap: 2px; }
+  .studio-promo-web, .studio-promo-cta { height: 20px; font-size: 0.66rem; gap: 4px; }
   .promo-mico { width: 11px; height: 11px; }
   .promo-lbl-full { display: none; }
   .promo-lbl-short { display: inline; }
