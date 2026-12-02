@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>FM Radio: HiFi Radio AM FM — 실시간 FM 라디오, 32밴드 EQ &amp; 영어 실시간 자막</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="사파이어 골드" data-name-riviera="리비에라 파스텔" aria-label="사파이어 골드" title="사파이어 골드 / 리비에라 파스텔">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">사파이어 골드</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="언어 선택">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">사파이어 골드</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>공식 ANDROID 오디오 포털</span>
-          </div>
-          <h1 class="hero-h1">글로벌 실시간 FM/AM 라디오, 스튜디오급 HiFi 사운드를 만나다</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM은 전 세계 실시간 AM/FM 방송, 손맛이 살아 있는 아날로그 주파수 튜너, 32밴드 퀀텀 EQ, 오프라인 무손실 음악 재생, 개방형 RSS 팟캐스트, 100% 기기 내 영어 실시간 자막을 단 하나의 Android 앱에 완성했습니다.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM은 이어폰 안테나 없이 Wi-Fi나 모바일 데이터로 전 세계 수천 개의 실시간 AM/FM 라디오를 청취할 수 있는 Android 오디오 앱이며, 32밴드 EQ, 오프라인 FLAC/WAV 무손실 재생, 120Hz 싱크 LRC 가사, 개방형 RSS 팟캐스트 및 기기 내 오프라인 AI 한영 이중 자막을 지원합니다.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>공식 ANDROID 오디오 포털</span>
+            </div>
+            <h1 class="hero-h1">글로벌 실시간 FM/AM 라디오, 스튜디오급 HiFi 사운드를 만나다</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM은 전 세계 실시간 AM/FM 방송, 손맛이 살아 있는 아날로그 주파수 튜너, 32밴드 퀀텀 EQ, 오프라인 무손실 음악 재생, 개방형 RSS 팟캐스트, 100% 기기 내 영어 실시간 자막을 단 하나의 Android 앱에 완성했습니다.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ko-KR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dko%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play에서 받기">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">설치</span><span class="hero-key__lg">Google Play에서 받기</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=ko" rel="nofollow" class="hero-key hero-key--open" aria-label="앱에서 열기">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">앱 열기</span><span class="hero-key__lg">앱에서 열기</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="사용 가이드">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">가이드</span><span class="hero-key__lg">사용 가이드</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ko-KR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dko%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play에서 받기">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">설치</span><span class="hero-key__lg">Google Play에서 받기</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=ko" rel="nofollow" class="hero-key hero-key--open" aria-label="앱에서 열기">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">앱 열기</span><span class="hero-key__lg">앱에서 열기</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="사용 가이드">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">가이드</span><span class="hero-key__lg">사용 가이드</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>글로벌 실시간 라디오</dd></div>
             <div class="spec-card"><dt>32밴드</dt><dd>스튜디오 이퀄라이저</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>기기 내 오프라인 자막</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — 글로벌 실시간 AM/FM 라디오, 32밴드 EQ 및 오프라인 AI 영어 자막">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — 글로벌 실시간 AM/FM 라디오, 32밴드 EQ 및 오프라인 AI 영어 자막" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">FM Radio: HiFi Radio AM FM의 실제 화면을 만나보세요</span>
+            <span class="hero-visual__tag">실제 ANDROID 실행 화면 &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">사파이어 골드</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">인터랙티브</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · 온에어 &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · 온에어</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">다이얼을 밀어 주파수를 탐색해 보세요</span>
+              <span class="tuner-hint">다이얼을 밀어 주파수를 탐색해 보세요</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100% 기기 내 처리</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">핵심 기능</div>
-        <h2 class="sec-title">FM Radio 홈</h2>
+        <h2 class="sec-title">순수한 HiFi 사운드와 직관적인 청취 경험</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM은 이어폰 안테나 없이 Wi-Fi나 모바일 데이터로 전 세계 수천 개의 실시간 AM/FM 라디오를 청취할 수 있는 Android 오디오 앱이며, 32밴드 EQ, 오프라인 FLAC/WAV 무손실 재생, 120Hz 싱크 LRC 가사, 개방형 RSS 팟캐스트 및 기기 내 오프라인 AI 한영 이중 자막을 지원합니다.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · 실시간</span>
             <h3 style="margin-top:10px;margin-bottom:8px">글로벌 AM/FM &amp; 아날로그 다이얼</h3>
             <p>8개 큐레이션 채널에서 즉시 청취하거나 아날로그 FM·국가 AM 튜너로 전 세계 32×32 인기 도시를 탐색하고 실시간 비트레이트를 확인하세요.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">오프라인 AI · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">100% 기기 내 영어 실시간 자막</h3>
             <p>영어 뉴스 라디오와 팟캐스트를 들으며 실시간 영어 자막과 32개 언어 이중 번역을 동시에 확인하세요. 음성은 외부로 전혀 전송되지 않습니다.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">32밴드 EQ</span>
             <h3 style="margin-top:10px;margin-bottom:8px">32밴드 퀀텀 EQ &amp; 마스터링 콘솔</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">모든 기능, 활용 시나리오 및 사용 가이드를 한눈에</h2>
         <p class="sec-lead">글로벌 FM/AM 선국, 오프라인 AI 한영 이중 자막, 32밴드 스튜디오 EQ, 오프라인 FLAC 무손실, Android Auto, DLNA 캐스트 및 개인정보 보호 정책까지 모두 확인하세요.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">글로벌 실시간 FM/AM 라디오</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">실시간 FM 라디오</h3>
-            <p>Wi-Fi나 5G로 전 세계 실시간 FM 라디오를 안드로이드에서 깨끗하게 청취하세요. 8대 큐레이션 채널, 실시간 비트레이트 표시, 로그인 없는 원터치 즐겨찾기를 지원합니다.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">글로벌 실시간 FM/AM 라디오</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">실시간 FM 라디오</div>
+                <p class="hub-item__desc">Wi-Fi나 5G로 전 세계 실시간 FM 라디오를 안드로이드에서 깨끗하게 청취하세요. 8대 큐레이션 채널, 실시간 비트레이트 표시, 로그인 없는 원터치 즐겨찾기를 지원합니다.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">AM &amp; FM 듀얼 라디오</div>
+                <p class="hub-item__desc">지역 FM과 전용 국가 AM 밴드를 간편하게 전환하세요. 뉴스, 시사 토크, 경제 해설, 스포츠 중계를 잡음 없이 듣고 라디오 보컬 EQ로 아나운서 목소리를 선명하게 키워보세요.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">아날로그 FM 튜너</div>
+                <p class="hub-item__desc">클래식 하이파이 리시버의 아날로그 주파수 다이얼 감성을 안드로이드로 옮겼습니다. 120Hz 부드러운 슬라이드 선국, SEEK +/- 탐색, STEREO 온에어 표시 및 전 세계 32×32 인기 도시 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">이어폰 없이 FM 라디오</div>
+                <p class="hub-item__desc">이어폰 잭과 하드웨어 FM 칩이 없는 최신 안드로이드 스마트폰에서도 걱정 없이 청취하세요. Wi-Fi·4G/5G로 스마트폰 스피커와 블루투스 이어폰에서 선명하게 재생합니다.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">주변 방송 &amp; 세계 도시</div>
+                <p class="hub-item__desc">내 주변 지역 방송부터 해외 유학·출장 중 그리운 고향 도시 FM/AM 라디오까지 한 번에 찾으세요. 이름·장르 검색과 도시·지역 위치 듀얼 검색 및 글로벌 32×32 인기 도시 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">HiFi 마스터 고음질 라디오</div>
+                <p class="hub-item__desc">먹먹한 저음질 라디오는 이제 그만. 고비트레이트 방송만 모은 전용 &#x27;HiFi 마스터&#x27; 채널, 실시간 kbps 표시, 블루투스 코덱 인지 및 32밴드 스튜디오 EQ를 경험하세요.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">글로벌 실시간 FM/AM 라디오</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">AM &amp; FM 듀얼 라디오</h3>
-            <p>지역 FM과 전용 국가 AM 밴드를 간편하게 전환하세요. 뉴스, 시사 토크, 경제 해설, 스포츠 중계를 잡음 없이 듣고 라디오 보컬 EQ로 아나운서 목소리를 선명하게 키워보세요.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">오프라인 AI 실시간 자막</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">영어 실시간 자막</div>
+                <p class="hub-item__desc">실시간 영어 FM 라디오와 뉴스를 들으며 화면에 동기화되는 영어 자막을 바로 읽으세요. 최초 약 40MB 오프라인 모델 다운로드 후 100% 기기 내 처리, 데이터 소모 제로 &amp; 단어 탭 번역 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">한영 이중 자막 번역</div>
+                <p class="hub-item__desc">실시간 영어 FM 라디오를 들으며 영어 자막 바로 아래에 한국어 번역까지 동시에 확인하세요. 약 30MB 오프라인 번역 팩 설치 후 32개 언어 100% 기기 내 즉시 번역.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">영어 라디오 리스닝 학습</div>
+                <p class="hub-item__desc">딱딱한 교재 녹음에서 벗어나세요. 생생한 해외 영어 뉴스 라디오와 팟캐스트에 오프라인 한영 이중 자막, 단어 탭 사전, 영어 튜터 보컬 EQ를 더해 매일 출퇴근길을 영어 공부 시간으로 바꾸세요.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">팟캐스트 AI 실시간 자막</div>
+                <p class="hub-item__desc">제작자가 대본을 올리지 않아도 걱정 마세요. 개방형 RSS 영어 팟캐스트를 재생하며 기기 내 오프라인 AI 실시간 자막과 한국어 번역을 동시에 확인하세요. 14개 카테고리 &amp; English CC 특집 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">오프라인 AI &amp; 프라이버시</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM이 마이크 권한 없이, 단 1초의 음성도 외부 서버에 보내지 않고 100% 기기 내에서 실시간 음성 인식과 이중 번역을 처리하는 보안 구조를 확인하세요.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">글로벌 실시간 FM/AM 라디오</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">아날로그 FM 튜너</h3>
-            <p>클래식 하이파이 리시버의 아날로그 주파수 다이얼 감성을 안드로이드로 옮겼습니다. 120Hz 부드러운 슬라이드 선국, SEEK +/- 탐색, STEREO 온에어 표시 및 전 세계 32×32 인기 도시 지원.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">32밴드 EQ &amp; 마스터링</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">32밴드 퀀텀 EQ</div>
+                <p class="hub-item__desc">실시간 FM 라디오, 팟캐스트, 오프라인 FLAC 음원 모두에 진정한 32밴드 그래픽 이퀄라이저를 적용하세요. 12종 스튜디오 프리셋, 3개 사용자 슬롯, 왜곡 방지 튜닝 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">HiFi 마스터링 콘솔</div>
+                <p class="hub-item__desc">단순 저음 증폭을 넘어섰습니다. 보컬 EQ(Mid)와 반주 EQ(Side) 독립 조절, 스테레오 폭, 다이내믹 레인지, 마스터링 컴프레서, Smart HiFi Air로 입체 사운드를 완성하세요.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12종 프리셋 &amp; 기기별 음향 맵</div>
+                <p class="hub-item__desc">피닉스 마스터, 팝 스톰, 블루스 재즈, 라디오 보컬, 영어 튜터, 숙면 모드 등 12종 프리셋과 스마트폰·헤드폰·차량 오디오별 독립 하드웨어 음향 맵을 간편하게 전환하세요.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO &amp; 백그라운드 보호</div>
+                <p class="hub-item__desc">화면이 꺼지면 라디오가 멈추는 문제를 깔끔하게 해결하세요. PRO 고음질 모드와 ECO 절전·발열 감소 모드 전환, 그리고 HiFi 음향 전원 및 백그라운드 보호 가이드를 지원합니다.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">글로벌 실시간 FM/AM 라디오</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">이어폰 없이 FM 라디오</h3>
-            <p>이어폰 잭과 하드웨어 FM 칩이 없는 최신 안드로이드 스마트폰에서도 걱정 없이 청취하세요. Wi-Fi·4G/5G로 스마트폰 스피커와 블루투스 이어폰에서 선명하게 재생합니다.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">무손실 플레이어 &amp; 팟캐스트</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">오프라인 FLAC 무손실</div>
+                <p class="hub-item__desc">로컬 FLAC, WAV, ALAC, APE, M4A, OGG, MP3 음악을 데이터 없이 100% 오프라인으로 재생하세요. 안전한 시스템 폴더 가져오기, 32밴드 EQ, 싱크 LRC 가사, DLNA/Google Cast 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">싱크 LRC 가사 스테이지</div>
+                <p class="hub-item__desc">오프라인 로컬 음악을 위한 부드러운 120Hz 실시간 동기화 LRC 가사 스테이지. 로컬 .lrc 파일 불러오기, 가사 터치 구간 이동, 원터치 SYNC, ±0.2초 미세 조정 및 단어 탭 번역 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">재생목록 &amp; 로컬 라이브러리</div>
+                <p class="hub-item__desc">수천 곡의 로컬 FLAC·MP3 음원도 깔끔하게 관리하세요. 사용자 지정 오프라인 재생목록, 다중 선택 일괄 추가, A-Z 빠른 스크롤 및 셔플·순차·한 곡 반복 모드를 지원합니다.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">개방형 RSS 팟캐스트</div>
+                <p class="hub-item__desc">제작자의 공개 RSS 2.0 피드에서 직접 스트리밍하는 Android 팟캐스트 허브. 14개 카테고리, 지역별 차트, 팔로우 관리, RSS URL 직접 붙여넣기, 32밴드 EQ 및 영어 실시간 자막 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">글로벌 실시간 FM/AM 라디오</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">주변 방송 &amp; 세계 도시</h3>
-            <p>내 주변 지역 방송부터 해외 유학·출장 중 그리운 고향 도시 FM/AM 라디오까지 한 번에 찾으세요. 이름·장르 검색과 도시·지역 위치 듀얼 검색 및 글로벌 32×32 인기 도시 지원.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">차량용, 캐스트 &amp; 디자인 테마</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Android Auto 차량용 라디오</div>
+                <p class="hub-item__desc">차량 대시보드에서 실시간 AM/FM 라디오와 오프라인 FLAC 무손실 음악을 안전하게 즐기세요. Android Auto 완벽 호환, 음성 검색, 내비게이션 음량 조절 및 차량 화면 3단계 HiFi 전환 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA &amp; Google Cast 캐스트</div>
+                <p class="hub-item__desc">실시간 AM/FM 라디오와 오프라인 FLAC 무손실 앨범을 스마트 TV, 거실 AV 리시버, 크롬캐스트 스피커로 무선 전송하세요. DLNA/UPnP 및 Google Cast 듀얼 프로토콜과 휴대폰 볼륨 버튼 제어 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">취침 타이머 라디오</div>
+                <p class="hub-item__desc">잔잔한 카페 재즈, 심야 토크 라디오, 부드러운 로컬 음악과 함께 편안하게 잠드세요. 1분~720분 자유 설정 취침 타이머, 숙면 모드 EQ, 눈이 편안한 다크 스튜디오 테마를 지원합니다.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13종 테마 &amp; 태블릿 모드</div>
+                <p class="hub-item__desc">리비에라 파스텔과 오르페우스 티타늄을 포함한 다크·라이트 13종 스튜디오 테마로 나만의 라디오를 꾸미세요. 회전 LP 아트, 실시간 파형, 폴더블·태블릿 분할 레이아웃 지원.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8대 큐레이션 라디오 채널</div>
+                <p class="hub-item__desc">카페 재즈, 팝 히트곡, 하드록, 글로벌 뉴스, HiFi 마스터, 글로벌 인기, 주변 방송, 내 라디오까지 8대 실시간 채널을 안드로이드에서 즐기고 통합 장르 태그 검색으로 확장하세요.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">글로벌 실시간 FM/AM 라디오</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">HiFi 마스터 고음질 라디오</h3>
-            <p>먹먹한 저음질 라디오는 이제 그만. 고비트레이트 방송만 모은 전용 &#x27;HiFi 마스터&#x27; 채널, 실시간 kbps 표시, 블루투스 코덱 인지 및 32밴드 스튜디오 EQ를 경험하세요.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">사용 가이드 &amp; 법적 고지</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">전체 사용 가이드</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM의 모든 기능을 몇 분 만에 마스터하세요. 하단 5개 탭, 아날로그 FM/AM 튜너, 32밴드 EQ, 오프라인 AI 자막, FLAC, 팟캐스트 및 캐스트 완벽 안내.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">가이드: 튜너 &amp; 검색</div>
+                <p class="hub-item__desc">지역 FM 선국, 국가 AM 모드 전환, 전 세계 32×32 인기 도시 탐색, 그리고 통합 검색창 하나로 라디오·팟캐스트·로컬 음악·RSS 피드까지 찾는 단계별 가이드.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">가이드: 32밴드 EQ 튜닝</div>
+                <p class="hub-item__desc">32밴드 EQ로 저음, 보컬, 고음 공기감을 자연스럽게 다듬는 실전 노하우. 폰·헤드폰·차량 음향 맵 설정, 3개 커스텀 프리셋 저장, PRO/ECO 선택 기준을 쉽게 알려드립니다.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">가이드: 실시간 자막 &amp; LRC 가사</div>
+                <p class="hub-item__desc">100% 오프라인 AI 영어 라디오 실시간 자막, 한영 이중 번역, 단어 탭 조회, 로컬 .lrc 가사 파일 불러오기 및 ±0.2초 싱크 미세 조정을 2분 안에 완료하는 단계별 안내.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">가이드: 캐스트, Auto &amp; 전원</div>
+                <p class="hub-item__desc">스마트 TV와 스피커로 FM 라디오·FLAC 음악을 무선 전송하는 법, Android Auto 차량 연결, 그리고 Android 절전 정책으로 인한 화면 꺼짐 중단을 막는 실전 설정 안내.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">FAQ &amp; 고객 지원 센터</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM 핵심 질문 총정리: 이어폰 없는 스트리밍, 오프라인 음악 vs 인터넷 라디오 차이, VIP 구독 및 복원, 실시간 자막, 캐스트 및 개발팀 문의 방법.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">개인정보, 오픈소스 &amp; DMCA</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM의 공식 개인정보 보호 원칙, Google Play 정책 준수 고지, 독립 플레이어·개방형 RSS 비호스팅 면책, DMCA 삭제 요청 창구 및 상표 고지를 확인하세요.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">오프라인 AI 실시간 자막</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">영어 실시간 자막</h3>
-            <p>실시간 영어 FM 라디오와 뉴스를 들으며 화면에 동기화되는 영어 자막을 바로 읽으세요. 최초 약 40MB 오프라인 모델 다운로드 후 100% 기기 내 처리, 데이터 소모 제로 &amp; 단어 탭 번역 지원.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">오프라인 AI 실시간 자막</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">한영 이중 자막 번역</h3>
-            <p>실시간 영어 FM 라디오를 들으며 영어 자막 바로 아래에 한국어 번역까지 동시에 확인하세요. 약 30MB 오프라인 번역 팩 설치 후 32개 언어 100% 기기 내 즉시 번역.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">오프라인 AI 실시간 자막</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">영어 라디오 리스닝 학습</h3>
-            <p>딱딱한 교재 녹음에서 벗어나세요. 생생한 해외 영어 뉴스 라디오와 팟캐스트에 오프라인 한영 이중 자막, 단어 탭 사전, 영어 튜터 보컬 EQ를 더해 매일 출퇴근길을 영어 공부 시간으로 바꾸세요.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">오프라인 AI 실시간 자막</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">팟캐스트 AI 실시간 자막</h3>
-            <p>제작자가 대본을 올리지 않아도 걱정 마세요. 개방형 RSS 영어 팟캐스트를 재생하며 기기 내 오프라인 AI 실시간 자막과 한국어 번역을 동시에 확인하세요. 14개 카테고리 &amp; English CC 특집 지원.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">오프라인 AI 실시간 자막</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">오프라인 AI &amp; 프라이버시</h3>
-            <p>FM Radio: HiFi Radio AM FM이 마이크 권한 없이, 단 1초의 음성도 외부 서버에 보내지 않고 100% 기기 내에서 실시간 음성 인식과 이중 번역을 처리하는 보안 구조를 확인하세요.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">32밴드 EQ &amp; 마스터링</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">32밴드 퀀텀 EQ</h3>
-            <p>실시간 FM 라디오, 팟캐스트, 오프라인 FLAC 음원 모두에 진정한 32밴드 그래픽 이퀄라이저를 적용하세요. 12종 스튜디오 프리셋, 3개 사용자 슬롯, 왜곡 방지 튜닝 지원.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">32밴드 EQ &amp; 마스터링</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">HiFi 마스터링 콘솔</h3>
-            <p>단순 저음 증폭을 넘어섰습니다. 보컬 EQ(Mid)와 반주 EQ(Side) 독립 조절, 스테레오 폭, 다이내믹 레인지, 마스터링 컴프레서, Smart HiFi Air로 입체 사운드를 완성하세요.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">32밴드 EQ &amp; 마스터링</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12종 프리셋 &amp; 기기별 음향 맵</h3>
-            <p>피닉스 마스터, 팝 스톰, 블루스 재즈, 라디오 보컬, 영어 튜터, 숙면 모드 등 12종 프리셋과 스마트폰·헤드폰·차량 오디오별 독립 하드웨어 음향 맵을 간편하게 전환하세요.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">32밴드 EQ &amp; 마스터링</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO &amp; 백그라운드 보호</h3>
-            <p>화면이 꺼지면 라디오가 멈추는 문제를 깔끔하게 해결하세요. PRO 고음질 모드와 ECO 절전·발열 감소 모드 전환, 그리고 HiFi 음향 전원 및 백그라운드 보호 가이드를 지원합니다.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">무손실 플레이어 &amp; 팟캐스트</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">오프라인 FLAC 무손실</h3>
-            <p>로컬 FLAC, WAV, ALAC, APE, M4A, OGG, MP3 음악을 데이터 없이 100% 오프라인으로 재생하세요. 안전한 시스템 폴더 가져오기, 32밴드 EQ, 싱크 LRC 가사, DLNA/Google Cast 지원.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">무손실 플레이어 &amp; 팟캐스트</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">싱크 LRC 가사 스테이지</h3>
-            <p>오프라인 로컬 음악을 위한 부드러운 120Hz 실시간 동기화 LRC 가사 스테이지. 로컬 .lrc 파일 불러오기, 가사 터치 구간 이동, 원터치 SYNC, ±0.2초 미세 조정 및 단어 탭 번역 지원.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">무손실 플레이어 &amp; 팟캐스트</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">재생목록 &amp; 로컬 라이브러리</h3>
-            <p>수천 곡의 로컬 FLAC·MP3 음원도 깔끔하게 관리하세요. 사용자 지정 오프라인 재생목록, 다중 선택 일괄 추가, A-Z 빠른 스크롤 및 셔플·순차·한 곡 반복 모드를 지원합니다.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">무손실 플레이어 &amp; 팟캐스트</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">개방형 RSS 팟캐스트</h3>
-            <p>제작자의 공개 RSS 2.0 피드에서 직접 스트리밍하는 Android 팟캐스트 허브. 14개 카테고리, 지역별 차트, 팔로우 관리, RSS URL 직접 붙여넣기, 32밴드 EQ 및 영어 실시간 자막 지원.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">차량용, 캐스트 &amp; 디자인 테마</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Android Auto 차량용 라디오</h3>
-            <p>차량 대시보드에서 실시간 AM/FM 라디오와 오프라인 FLAC 무손실 음악을 안전하게 즐기세요. Android Auto 완벽 호환, 음성 검색, 내비게이션 음량 조절 및 차량 화면 3단계 HiFi 전환 지원.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">차량용, 캐스트 &amp; 디자인 테마</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA &amp; Google Cast 캐스트</h3>
-            <p>실시간 AM/FM 라디오와 오프라인 FLAC 무손실 앨범을 스마트 TV, 거실 AV 리시버, 크롬캐스트 스피커로 무선 전송하세요. DLNA/UPnP 및 Google Cast 듀얼 프로토콜과 휴대폰 볼륨 버튼 제어 지원.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">차량용, 캐스트 &amp; 디자인 테마</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">취침 타이머 라디오</h3>
-            <p>잔잔한 카페 재즈, 심야 토크 라디오, 부드러운 로컬 음악과 함께 편안하게 잠드세요. 1분~720분 자유 설정 취침 타이머, 숙면 모드 EQ, 눈이 편안한 다크 스튜디오 테마를 지원합니다.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">차량용, 캐스트 &amp; 디자인 테마</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13종 테마 &amp; 태블릿 모드</h3>
-            <p>리비에라 파스텔과 오르페우스 티타늄을 포함한 다크·라이트 13종 스튜디오 테마로 나만의 라디오를 꾸미세요. 회전 LP 아트, 실시간 파형, 폴더블·태블릿 분할 레이아웃 지원.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">차량용, 캐스트 &amp; 디자인 테마</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8대 큐레이션 라디오 채널</h3>
-            <p>카페 재즈, 팝 히트곡, 하드록, 글로벌 뉴스, HiFi 마스터, 글로벌 인기, 주변 방송, 내 라디오까지 8대 실시간 채널을 안드로이드에서 즐기고 통합 장르 태그 검색으로 확장하세요.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">사용 가이드 &amp; 법적 고지</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">전체 사용 가이드</h3>
-            <p>FM Radio: HiFi Radio AM FM의 모든 기능을 몇 분 만에 마스터하세요. 하단 5개 탭, 아날로그 FM/AM 튜너, 32밴드 EQ, 오프라인 AI 자막, FLAC, 팟캐스트 및 캐스트 완벽 안내.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">사용 가이드 &amp; 법적 고지</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">가이드: 튜너 &amp; 검색</h3>
-            <p>지역 FM 선국, 국가 AM 모드 전환, 전 세계 32×32 인기 도시 탐색, 그리고 통합 검색창 하나로 라디오·팟캐스트·로컬 음악·RSS 피드까지 찾는 단계별 가이드.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">사용 가이드 &amp; 법적 고지</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">가이드: 32밴드 EQ 튜닝</h3>
-            <p>32밴드 EQ로 저음, 보컬, 고음 공기감을 자연스럽게 다듬는 실전 노하우. 폰·헤드폰·차량 음향 맵 설정, 3개 커스텀 프리셋 저장, PRO/ECO 선택 기준을 쉽게 알려드립니다.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">사용 가이드 &amp; 법적 고지</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">가이드: 실시간 자막 &amp; LRC 가사</h3>
-            <p>100% 오프라인 AI 영어 라디오 실시간 자막, 한영 이중 번역, 단어 탭 조회, 로컬 .lrc 가사 파일 불러오기 및 ±0.2초 싱크 미세 조정을 2분 안에 완료하는 단계별 안내.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">사용 가이드 &amp; 법적 고지</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">가이드: 캐스트, Auto &amp; 전원</h3>
-            <p>스마트 TV와 스피커로 FM 라디오·FLAC 음악을 무선 전송하는 법, Android Auto 차량 연결, 그리고 Android 절전 정책으로 인한 화면 꺼짐 중단을 막는 실전 설정 안내.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">사용 가이드 &amp; 법적 고지</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">FAQ &amp; 고객 지원 센터</h3>
-            <p>FM Radio: HiFi Radio AM FM 핵심 질문 총정리: 이어폰 없는 스트리밍, 오프라인 음악 vs 인터넷 라디오 차이, VIP 구독 및 복원, 실시간 자막, 캐스트 및 개발팀 문의 방법.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">사용 가이드 &amp; 법적 고지</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">개인정보, 오픈소스 &amp; DMCA</h3>
-            <p>FM Radio: HiFi Radio AM FM의 공식 개인정보 보호 원칙, Google Play 정책 준수 고지, 독립 플레이어·개방형 RSS 비호스팅 면책, DMCA 삭제 요청 창구 및 상표 고지를 확인하세요.</p>
-          </div>
-          <div class="card__foot"><span>자세히 보기</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>글로벌 AM/FM + 아날로그 튜너</strong></td><td class="cmp-muted">단순 텍스트 목록만 제공</td><td class="cmp-yes">8대 큐레이션 채널 + 아날로그 FM 및 국가 AM 다이얼</td></tr>
-            <tr><td><strong>영어 실시간 자막 &amp; 이중 번역</strong></td><td class="cmp-muted">미지원</td><td class="cmp-yes">100% 기기 내 오프라인 AI 자막 + 32개 언어 실시간 번역</td></tr>
-            <tr><td><strong>정밀 오디오 이퀄라이저</strong></td><td class="cmp-muted">없음 또는 기본 5밴드</td><td class="cmp-yes">32밴드 퀀텀 EQ + Mid/Side 마스터링 콘솔 + 12종 프리셋</td></tr>
-            <tr><td><strong>오프라인 FLAC 무손실 &amp; 싱크 가사</strong></td><td class="cmp-muted">라디오 스트리밍만 지원</td><td class="cmp-yes">FLAC/WAV/ALAC/APE 오프라인 재생 + 120Hz 싱크 LRC 가사</td></tr>
-            <tr><td><strong>개방형 RSS 팟캐스트 허브</strong></td><td class="cmp-muted">별도 팟캐스트 앱 필요</td><td class="cmp-yes">14개 카테고리 개방형 RSS 팟캐스트 &amp; 실시간 자막 내장</td></tr>
-            <tr><td><strong>거실 캐스트 &amp; 차량용 연동</strong></td><td class="cmp-muted">제한적이거나 미지원</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto 대시보드 HiFi 전환</td></tr>
-            <tr><td><strong>비주얼 완성도 &amp; 다국어 지원</strong></td><td class="cmp-muted">1~2종 테마, 제한된 언어</td><td class="cmp-yes">다크·라이트 13종 스튜디오 테마 + 32개 네이티브 언어(RTL 포함)</td></tr>
+            <tr><td><strong>글로벌 AM/FM + 아날로그 튜너</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">단순 텍스트 목록만 제공</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8대 큐레이션 채널 + 아날로그 FM 및 국가 AM 다이얼</td></tr>
+            <tr><td><strong>영어 실시간 자막 &amp; 이중 번역</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">미지원</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100% 기기 내 오프라인 AI 자막 + 32개 언어 실시간 번역</td></tr>
+            <tr><td><strong>정밀 오디오 이퀄라이저</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">없음 또는 기본 5밴드</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32밴드 퀀텀 EQ + Mid/Side 마스터링 콘솔 + 12종 프리셋</td></tr>
+            <tr><td><strong>오프라인 FLAC 무손실 &amp; 싱크 가사</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">라디오 스트리밍만 지원</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC/WAV/ALAC/APE 오프라인 재생 + 120Hz 싱크 LRC 가사</td></tr>
+            <tr><td><strong>개방형 RSS 팟캐스트 허브</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">별도 팟캐스트 앱 필요</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">14개 카테고리 개방형 RSS 팟캐스트 &amp; 실시간 자막 내장</td></tr>
+            <tr><td><strong>거실 캐스트 &amp; 차량용 연동</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">제한적이거나 미지원</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto 대시보드 HiFi 전환</td></tr>
+            <tr><td><strong>비주얼 완성도 &amp; 다국어 지원</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">1~2종 테마, 제한된 언어</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">다크·라이트 13종 스튜디오 테마 + 32개 네이티브 언어(RTL 포함)</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32밴드 EQ · AI 자막</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32밴드 EQ · AI 자막</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ko-KR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dko%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=ko" data-open-label="앱에서 열기" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

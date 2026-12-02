@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Comment Activer Sous-titres Anglais en Direct &amp; Paroles LRC | Guide</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Saphir Or" data-name-riviera="Pastel Riviera" aria-label="Saphir Or" title="Saphir Or / Pastel Riviera">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Saphir Or</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Choisir la langue">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Saphir Or</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>PILIER 06 · PARCOURS CC &amp; LRC</span>
-          </div>
-          <h1 class="hero-h1">Guide Pratique : Configurer Sous-titres IA Hors Ligne &amp; Paroles LRC</h1>
-          <p class="hero-lead">Mettez en service sous-titres bilingues radio et paroles synchronisées 120 Hz en moins de deux minutes, avec nos astuces avancées : gel du texte, dictionnaire tactile et réglage ±0,2s.</p>
-          <p class="snippet-definition">Pour activer les sous-titres anglais en direct dans FM Radio: HiFi Radio AM FM, lancez une radio ou un podcast en anglais, touchez CC sur le lecteur, confirmez le téléchargement unique de ~40 Mo du modèle hors ligne et choisissez si souhaité Français dans l&#x27;en-tête.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>PILIER 06 · PARCOURS CC &amp; LRC</span>
+            </div>
+            <h1 class="hero-h1">Guide Pratique : Configurer Sous-titres IA Hors Ligne &amp; Paroles LRC</h1>
+            <p class="hero-lead">Mettez en service sous-titres bilingues radio et paroles synchronisées 120 Hz en moins de deux minutes, avec nos astuces avancées : gel du texte, dictionnaire tactile et réglage ±0,2s.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Dguide-subtitles-lyrics" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Télécharger sur Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Installer</span><span class="hero-key__lg">Télécharger sur Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=fr" rel="nofollow" class="hero-key hero-key--open" aria-label="Ouvrir dans l&#x27;app">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Ouvrir</span><span class="hero-key__lg">Ouvrir dans l&#x27;app</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Guide d&#x27;utilisation">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Guide</span><span class="hero-key__lg">Guide d&#x27;utilisation</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Dguide-subtitles-lyrics" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Télécharger sur Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Installer</span><span class="hero-key__lg">Télécharger sur Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=fr" rel="nofollow" class="hero-key hero-key--open" aria-label="Ouvrir dans l&#x27;app">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Ouvrir</span><span class="hero-key__lg">Ouvrir dans l&#x27;app</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Guide d&#x27;utilisation">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Guide</span><span class="hero-key__lg">Guide d&#x27;utilisation</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Webradio Mondiale</dd></div>
             <div class="spec-card"><dt>32 Bandes</dt><dd>Égaliseur Studio</dd></div>
             <div class="spec-card"><dt>IA · CC</dt><dd>Sous-titres Locaux</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="Sous-titres Anglais Bilingues en Direct">
+          <span class="hero-visual__phone"><img src="../assets/gallery/fr/03_ai_live_subtitles.webp" alt="Sous-titres Anglais Bilingues en Direct" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">IA HORS LIGNE · CC</span>
+            <span class="hero-visual__title">Sous-titres Anglais Bilingues en Direct</span>
+            <span class="hero-visual__meta">100 % sur l&#x27;appareil · Touchez un mot pour traduire</span>
+            <span class="hero-visual__tag">CAPTURES ANDROID AUTHENTIQUES &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Saphir Or</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">INTERACTIF</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STÉRÉO · EN DIRECT &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STÉRÉO · EN DIRECT</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Faites glisser le cadran pour explorer les fréquences</span>
+              <span class="tuner-hint">Faites glisser le cadran pour explorer les fréquences</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">100 % SUR L&#x27;APPAREIL</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">FONCTIONS ESSENTIELLES</div>
         <h2 class="sec-title">Guide : Sous-titres &amp; Paroles</h2>
       </div>
+      <p class="snippet-definition">Pour activer les sous-titres anglais en direct dans FM Radio: HiFi Radio AM FM, lancez une radio ou un podcast en anglais, touchez CC sur le lecteur, confirmez le téléchargement unique de ~40 Mo du modèle hors ligne et choisissez si souhaité Français dans l&#x27;en-tête.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-5">
+        <article class="card">
           <div>
             <span class="card__tag">CC RADIO</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Installation Unique du Modèle Hors Ligne</h3>
             <p>Touchez CC lors d&#x27;une émission anglophone, téléchargez une seule fois le pack de ~40 Mo en Wi-Fi et profitez ensuite de sous-titres locaux sans consommer de data.</p>
           </div>
         </article>
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">VOCABULAIRE</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Gel du Défilement &amp; Traduction Tactile</h3>
             <p>Glissez vers le haut sur les sous-titres pour figer la lecture, touchez n&#x27;importe quel mot pour le définir ou le copier, puis appuyez sur Reprendre le direct.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">LRC LOCAL</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Import .LRC &amp; Calage Temporel (±0,2s)</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Webradio AM/FM Mondiale + Cadran Analogique</strong></td><td class="cmp-muted">Simple liste basique</td><td class="cmp-yes">8 chaînes sélectionnées + cadran tactile FM &amp; Bande AM Nationale</td></tr>
-            <tr><td><strong>Sous-titres Anglais en Direct &amp; Traduction</strong></td><td class="cmp-muted">Indisponible</td><td class="cmp-yes">Sous-titres IA 100 % hors ligne sur l&#x27;appareil + traduction en 32 langues</td></tr>
-            <tr><td><strong>Égaliseur Audio de Précision</strong></td><td class="cmp-muted">Aucun ou 5 bandes basiques</td><td class="cmp-yes">Égaliseur graphique 32 bandes + Console de Mastering Mid/Side + 12 préréglages</td></tr>
-            <tr><td><strong>Musique Sans Perte Hors Ligne &amp; Paroles</strong></td><td class="cmp-muted">Streaming radio uniquement</td><td class="cmp-yes">Lecteur FLAC, WAV, ALAC &amp; APE + paroles LRC synchronisées à 120 Hz</td></tr>
-            <tr><td><strong>Podcasts RSS Ouverts</strong></td><td class="cmp-muted">Application séparée requise</td><td class="cmp-yes">Espace intégré de podcasts RSS ouverts en 14 catégories avec sous-titres live</td></tr>
-            <tr><td><strong>Écosystème Salon &amp; Voiture</strong></td><td class="cmp-muted">Limité ou verrouillé</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto avec contrôle HiFi au tableau de bord</td></tr>
-            <tr><td><strong>Design Visuel &amp; Langues</strong></td><td class="cmp-muted">1 à 2 thèmes, peu de langues</td><td class="cmp-yes">13 thèmes studio clairs et sombres + 32 langues natives (RTL inclus)</td></tr>
+            <tr><td><strong>Webradio AM/FM Mondiale + Cadran Analogique</strong></td><td class="cmp-muted" data-label="Appli Radio Classique">Simple liste basique</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 chaînes sélectionnées + cadran tactile FM &amp; Bande AM Nationale</td></tr>
+            <tr><td><strong>Sous-titres Anglais en Direct &amp; Traduction</strong></td><td class="cmp-muted" data-label="Appli Radio Classique">Indisponible</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Sous-titres IA 100 % hors ligne sur l&#x27;appareil + traduction en 32 langues</td></tr>
+            <tr><td><strong>Égaliseur Audio de Précision</strong></td><td class="cmp-muted" data-label="Appli Radio Classique">Aucun ou 5 bandes basiques</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Égaliseur graphique 32 bandes + Console de Mastering Mid/Side + 12 préréglages</td></tr>
+            <tr><td><strong>Musique Sans Perte Hors Ligne &amp; Paroles</strong></td><td class="cmp-muted" data-label="Appli Radio Classique">Streaming radio uniquement</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Lecteur FLAC, WAV, ALAC &amp; APE + paroles LRC synchronisées à 120 Hz</td></tr>
+            <tr><td><strong>Podcasts RSS Ouverts</strong></td><td class="cmp-muted" data-label="Appli Radio Classique">Application séparée requise</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Espace intégré de podcasts RSS ouverts en 14 catégories avec sous-titres live</td></tr>
+            <tr><td><strong>Écosystème Salon &amp; Voiture</strong></td><td class="cmp-muted" data-label="Appli Radio Classique">Limité ou verrouillé</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto avec contrôle HiFi au tableau de bord</td></tr>
+            <tr><td><strong>Design Visuel &amp; Langues</strong></td><td class="cmp-muted" data-label="Appli Radio Classique">1 à 2 thèmes, peu de langues</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 thèmes studio clairs et sombres + 32 langues natives (RTL inclus)</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · EQ 32 Bandes · IA CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · EQ 32 Bandes · IA CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Dguide-subtitles-lyrics" data-open-href="../open/?to=home&amp;lang=fr" data-open-label="Ouvrir dans l&#x27;app" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM — Redio ya FM Mtandaoni, EQ Bendi 32 na Manukuu AI</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Yakuti na Dhahabu" data-name-riviera="Riviera Pastel" aria-label="Yakuti na Dhahabu" title="Yakuti na Dhahabu / Riviera Pastel">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Yakuti na Dhahabu</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Chagua Lugha">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Yakuti na Dhahabu</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>LANGO RASMI LA SAUTI LA ANDROID</span>
-          </div>
-          <h1 class="hero-h1">Redio ya FM na AM Moja kwa Moja Duniani yenye Sauti ya HiFi ya Studio</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM inaunganisha vituo vya redio ya AM/FM mtandaoni duniani, piga ya analogi yenye mguso halisi, equalizer ya bendi 32, kicheza muziki cha lossless nje ya mtandao, podikasti za RSS wazi na manukuu ya Kiingereza 100% kwenye kifaa katika programu moja bora ya Android.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM ni programu ya sauti ya Android ya kusikiliza maelfu ya vituo vya redio ya AM na FM mtandaoni kupitia Wi-Fi au data ya simu bila vipokea sauti, ikiwa na equalizer bendi 32, uchezaji wa FLAC/WAV nje ya mtandao, mashairi ya LRC, podikasti za RSS na manukuu ya Kiingereza ya lugha mbili kwenye kifaa.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>LANGO RASMI LA SAUTI LA ANDROID</span>
+            </div>
+            <h1 class="hero-h1">Redio ya FM na AM Moja kwa Moja Duniani yenye Sauti ya HiFi ya Studio</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM inaunganisha vituo vya redio ya AM/FM mtandaoni duniani, piga ya analogi yenye mguso halisi, equalizer ya bendi 32, kicheza muziki cha lossless nje ya mtandao, podikasti za RSS wazi na manukuu ya Kiingereza 100% kwenye kifaa katika programu moja bora ya Android.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Pata kwenye Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Sakinisha</span><span class="hero-key__lg">Pata kwenye Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=sw" rel="nofollow" class="hero-key hero-key--open" aria-label="Fungua kwenye App">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Fungua</span><span class="hero-key__lg">Fungua kwenye App</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Mwongozo wa Matumizi">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Mwongozo</span><span class="hero-key__lg">Mwongozo wa Matumizi</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Pata kwenye Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Sakinisha</span><span class="hero-key__lg">Pata kwenye Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=sw" rel="nofollow" class="hero-key hero-key--open" aria-label="Fungua kwenye App">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Fungua</span><span class="hero-key__lg">Fungua kwenye App</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Mwongozo wa Matumizi">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Mwongozo</span><span class="hero-key__lg">Mwongozo wa Matumizi</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Redio Mubashara Duniani</dd></div>
             <div class="spec-card"><dt>Bendi 32</dt><dd>Equalizer ya Studio</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Manukuu Nje ya Mtandao</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — Redio ya FM/AM Mtandaoni, EQ Bendi 32 na Manukuu ya AI Nje ya Mtandao">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — Redio ya FM/AM Mtandaoni, EQ Bendi 32 na Manukuu ya AI Nje ya Mtandao" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">Tazama FM Radio: HiFi Radio AM FM Kazini</span>
+            <span class="hero-visual__tag">PICHA HALISI ZA ANDROID &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Yakuti na Dhahabu</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">SHIRIKISHI</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · HEWANI &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · HEWANI</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Telezesha piga ili kuchunguza masafa</span>
+              <span class="tuner-hint">Telezesha piga ili kuchunguza masafa</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100% KWENYE KIFAA</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">UWEZO MKUU</div>
-        <h2 class="sec-title">Mwanzo FM Radio</h2>
+        <h2 class="sec-title">Imeundwa kwa Sauti Safi na Uvumbuzi Rahisi</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM ni programu ya sauti ya Android ya kusikiliza maelfu ya vituo vya redio ya AM na FM mtandaoni kupitia Wi-Fi au data ya simu bila vipokea sauti, ikiwa na equalizer bendi 32, uchezaji wa FLAC/WAV nje ya mtandao, mashairi ya LRC, podikasti za RSS na manukuu ya Kiingereza ya lugha mbili kwenye kifaa.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · MUBASHARA</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Redio ya AM/FM Duniani na Piga ya Analogi</h3>
             <p>Vinjari chaneli 8 teule za moja kwa moja au telezesha piga ya FM ya Analogi na National AM katika Miji Maarufu 32x32 duniani huku ukiona kasi ya biti mubashara.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">AI NJE YA MTANDAO</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Manukuu ya Kiingereza Moja kwa Moja Kwenye Kifaa</h3>
             <p>Fuata redio na podikasti za Kiingereza moja kwa moja kwa manukuu yanayolingana papo hapo na tafsiri ya Kiswahili au lugha 31 nyingine—bila kupakia sauti mtandaoni.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">EQ BENDI 32</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Equalizer Bendi 32 na Dashibodi ya Mastering</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">Gundua Kila Kipengele, Matumizi na Mwongozo</h2>
         <p class="sec-lead">Soma miongozo maalum kuhusu utafutaji wa FM/AM duniani, manukuu ya lugha mbili ya AI nje ya mtandao, EQ ya studio bendi 32, muziki wa FLAC, Android Auto, DLNA na faragha.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Redio ya FM na AM Mubashara Duniani</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Redio ya FM Mtandaoni</h3>
-            <p>Sikiliza redio ya FM mtandaoni moja kwa moja kutoka Afrika Mashariki na kote duniani kwenye Android. Chaneli 8 teule, bitrate mubashara, vipendwa vya haraka na utafutaji mahiri.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">Redio ya FM na AM Mubashara Duniani</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Redio ya FM Mtandaoni</div>
+                <p class="hub-item__desc">Sikiliza redio ya FM mtandaoni moja kwa moja kutoka Afrika Mashariki na kote duniani kwenye Android. Chaneli 8 teule, bitrate mubashara, vipendwa vya haraka na utafutaji mahiri.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Programu ya Redio AM &amp; FM</div>
+                <p class="hub-item__desc">Sikiliza vituo vya redio ya AM na FM moja kwa moja kwenye Android ukiwa na hali maalum ya National AM, kiteuzi cha nchi na EQ ya Sauti ya Redio kwa habari, mijadala na michezo.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Redio ya FM ya Analogi</div>
+                <p class="hub-item__desc">Furahia piga ya masafa ya FM na AM ya analogi kwenye Android. Telezesha kutafuta mawimbi, gusa SEEK +/-, funga mawimbi ya STEREO HEWANI na chunguza Miji Maarufu 32x32.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Redio ya FM Bila Vipokea Sauti</div>
+                <p class="hub-item__desc">Sikiliza redio ya FM na AM moja kwa moja kwenye simu za Android bila vipokea sauti, tundu la 3.5mm wala chipu ya FM. Tiririsha stereo safi kwa Wi-Fi, 4G, 5G na spika za Bluetooth.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Redio za Karibu na Miji</div>
+                <p class="hub-item__desc">Pata vituo vya redio vya ndani karibu nawe au sikiliza redio ya nyumbani kutoka miji 32x32 duniani. Utafutaji wa njia mbili kwa Jina, Aina na Mji kwenye Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Redio ya HiFi Bora</div>
+                <p class="hub-item__desc">Sikiliza redio ya intaneti yenye bitrate ya juu kwa wapenzi wa sauti bora kwenye Android. Chaneli maalum ya HiFi Bora, kipimo cha kbps mubashara, Bluetooth Hi-Res na EQ bendi 32.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Redio ya FM na AM Mubashara Duniani</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Programu ya Redio AM &amp; FM</h3>
-            <p>Sikiliza vituo vya redio ya AM na FM moja kwa moja kwenye Android ukiwa na hali maalum ya National AM, kiteuzi cha nchi na EQ ya Sauti ya Redio kwa habari, mijadala na michezo.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">Manukuu ya AI Nje ya Mtandao</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Manukuu ya Kiingereza Mubashara</div>
+                <p class="hub-item__desc">Soma manukuu ya Kiingereza moja kwa moja yanayolingana unapoisikiliza redio ya FM ya Kiingereza kwenye Android. 100% kwenye kifaa bila kutumia data zaidi na gusa neno kutafsiri.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Tafsiri ya Lugha Mbili</div>
+                <p class="hub-item__desc">Sikiliza redio ya FM ya Kiingereza ikiwa na manukuu ya Kiingereza na tafsiri ya Kiswahili moja kwa moja kwenye Android. Tafsiri ya nje ya mtandao kwenye kifaa kwa lugha 32.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Jifunze Kiingereza kwa Redio</div>
+                <p class="hub-item__desc">Boresha uelewa wa kusikiliza Kiingereza halisi kwa redio ya habari, podikasti za Kiingereza, manukuu ya AI ya lugha mbili, kamusi ya kugusa na EQ ya Mwalimu Kiingereza.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Manukuu ya Podikasti</div>
+                <p class="hub-item__desc">Sikiliza podikasti za Kiingereza za RSS wazi ukiwa na manukuu ya AI nje ya mtandao na tafsiri ya Kiswahili kwenye Android. Njia maalum ya English · CC katika kategoria 14.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">AI Nje ya Mtandao na Faragha</div>
+                <p class="hub-item__desc">Jifunze jinsi FM Radio: HiFi Radio AM FM inavyoendesha utambuzi wa sauti na tafsiri 100% kwenye Android bila kupakia sauti kwenye seva na ikiwa na udhibiti rahisi wa hifadhi.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Redio ya FM na AM Mubashara Duniani</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Redio ya FM ya Analogi</h3>
-            <p>Furahia piga ya masafa ya FM na AM ya analogi kwenye Android. Telezesha kutafuta mawimbi, gusa SEEK +/-, funga mawimbi ya STEREO HEWANI na chunguza Miji Maarufu 32x32.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">EQ Bendi 32 na Mastering</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Equalizer ya Bendi 32</div>
+                <p class="hub-item__desc">Rekebisha redio ya FM mubashara, podikasti na muziki wa FLAC nje ya mtandao kwa equalizer halisi ya bendi 32 kwenye Android. Mipangilio 12 ya studio na nafasi 3 za mtumiaji.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Dashibodi ya Mastering HiFi</div>
+                <p class="hub-item__desc">Dhibiti Upana wa Stereo, Masafa ya Nguvu, Smart HiFi Air, Kibana Sauti cha Mastering na EQ huru ya Sauti (Mid) dhidi ya Ala (Side) kwenye Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Mipangilio 12 na Profaili</div>
+                <p class="hub-item__desc">Badilisha papo hapo kati ya mipangilio 12 ya sauti ya studio na Ramani ya Sauti ya Maunzi kwa spika ya simu, vipokea sauti na sauti ya gari kwenye Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO na Mlinzi wa Nishati</div>
+                <p class="hub-item__desc">Endelea kusikiliza redio ya FM na FLAC skrini ikiwa imezimwa kwenye Android. Chagua hali ya PRO au ECO na rekebisha sera ya betri ya chinichini kwa miguso miwili.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Redio ya FM na AM Mubashara Duniani</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Redio ya FM Bila Vipokea Sauti</h3>
-            <p>Sikiliza redio ya FM na AM moja kwa moja kwenye simu za Android bila vipokea sauti, tundu la 3.5mm wala chipu ya FM. Tiririsha stereo safi kwa Wi-Fi, 4G, 5G na spika za Bluetooth.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">Kicheza Lossless na Podikasti</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Kicheza FLAC Nje ya Mtandao</div>
+                <p class="hub-item__desc">Cheza faili za ndani za FLAC, WAV, ALAC, APE, M4A, OGG na MP3 100% nje ya mtandao kwenye Android. Uingizaji salama wa folda, EQ bendi 32, mashairi LRC na DLNA/Google Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Mashairi Yaliyosawazishwa LRC</div>
+                <p class="hub-item__desc">Furahia jukwaa laini la mashairi ya LRC 120Hz kwa muziki nje ya mtandao kwenye Android. Pakia faili za .lrc za ndani, gusa mstari kuruka, rekebisha ±0.2s na gusa neno kutafsiri.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Orodha za Kucheza na Maktaba</div>
+                <p class="hub-item__desc">Panga maelfu ya nyimbo za lossless za ndani kwenye Android ukiwa na orodha maalum, chaguo la pamoja, kitembezi haraka cha A-Z, kuchanganya/kurudia na EQ bendi 32.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Podikasti za RSS Wazi</div>
+                <p class="hub-item__desc">Tiririsha podikasti za umma za RSS 2.0 moja kwa moja kutoka kwa waundaji katika kategoria 14 kwenye Android. Chati za kikanda, Kufuata, bandika RSS, EQ bendi 32 na manukuu ya Kiingereza.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Redio ya FM na AM Mubashara Duniani</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Redio za Karibu na Miji</h3>
-            <p>Pata vituo vya redio vya ndani karibu nawe au sikiliza redio ya nyumbani kutoka miji 32x32 duniani. Utafutaji wa njia mbili kwa Jina, Aina na Mji kwenye Android.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">Gari, Cast na Mandhari 13</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Redio ya Gari Android Auto</div>
+                <p class="hub-item__desc">Sikiliza redio ya AM/FM mubashara na muziki wa FLAC nje ya mtandao kwenye dashibodi ya gari kwa Android Auto. Utafutaji wa sauti, kupunguza sauti kwa ramani na swichi 3 za HiFi.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA na Google Cast</div>
+                <p class="hub-item__desc">Tuma redio ya AM/FM mubashara na albamu za FLAC nje ya mtandao kwenye TV janja, vipokezi vya AV na spika za Chromecast kupitia DLNA/UPnP na Google Cast kwa vitufe vya sauti vya simu.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Kipima Muda cha Kulala</div>
+                <p class="hub-item__desc">Lala kwa utulivu na jazi tulivu, redio ya mazungumzo au muziki laini kwenye Android ukiwa na Kipima Muda cha dakika 1 hadi 720, mpangilio wa Usingizi Mzito na mandhari ya giza.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Mandhari 13 na Kompyuta Kibao</div>
+                <p class="hub-item__desc">Binafsisha kicheza redio chako cha Android kwa mandhari 13 za giza na mwanga zikiwemo Riviera Pastel Sky na Orpheus Titanium, santuri inayozunguka, wimbi la sauti na mpangilio wa kompyuta kibao.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Chaneli 8 Teule za Redio</div>
+                <p class="hub-item__desc">Sikiliza chaneli mubashara za Pop Maarufu, Jazi ya Kafe, Rock Kali, Habari za Dunia, HiFi Bora, Maarufu Duniani, Karibu na Redio Yangu kwenye Android pamoja na utafutaji wa aina.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Redio ya FM na AM Mubashara Duniani</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Redio ya HiFi Bora</h3>
-            <p>Sikiliza redio ya intaneti yenye bitrate ya juu kwa wapenzi wa sauti bora kwenye Android. Chaneli maalum ya HiFi Bora, kipimo cha kbps mubashara, Bluetooth Hi-Res na EQ bendi 32.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">Miongozo na Kituo cha Uaminifu</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Mwongozo Kamili wa Matumizi</div>
+                <p class="hub-item__desc">Elewa kila kipengele cha FM Radio: HiFi Radio AM FM kwenye Android. Mwongozo kamili wa vichupo 5, Piga ya FM/AM, EQ Bendi 32, Manukuu ya AI Nje ya Mtandao, FLAC, Podikasti na Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Mwongozo: Piga na Utafutaji</div>
+                <p class="hub-item__desc">Mafunzo hatua kwa hatua ya kutafuta bendi za FM za mikoa, kubadilisha kwenda National AM, kuchunguza Miji Maarufu 32x32 na kutafuta redio, podikasti, muziki wa ndani na RSS.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Mwongozo: Mpangilio wa EQ 32</div>
+                <p class="hub-item__desc">Mwongozo wa vitendo wa kurekebisha besi, sauti na uwazi kwa EQ bendi 32, kuweka ramani za Simu/Earphones/Gari, kuhifadhi mipangilio 3 maalum na kuchagua PRO dhidi ya ECO.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Mwongozo: Manukuu na Mashairi</div>
+                <p class="hub-item__desc">Hatua za kuwasha manukuu ya redio ya Kiingereza ya AI 100% nje ya mtandao, tafsiri ya Kiswahili, kamusi ya kugusa, kupakia faili za .lrc na kusawazisha muda kwa ±0.2s.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Mwongozo: Cast, Gari na Betri</div>
+                <p class="hub-item__desc">Mwongozo wa kutuma redio ya FM na FLAC kwenye TV janja na spika, kuunganisha Android Auto na kuzuia viokoa betri vya Android visisitishe sauti skrini ikizimika.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Maswali na Kituo cha Msaada</div>
+                <p class="hub-item__desc">Majibu ya maswali ya kawaida kuhusu FM Radio: HiFi Radio AM FM: kusikiliza bila vipokea sauti, muziki nje ya mtandao dhidi ya redio mtandaoni, usajili wa VIP, manukuu, Cast na msaada.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Faragha, Chanzo Huria &amp; DMCA</div>
+                <p class="hub-item__desc">Kanuni rasmi za faragha, utiifu wa sera za Google Play, kanusho la saraka huru na RSS wazi, mawasiliano ya kuondoa maudhui ya DMCA na alama za biashara.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Manukuu ya AI Nje ya Mtandao</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Manukuu ya Kiingereza Mubashara</h3>
-            <p>Soma manukuu ya Kiingereza moja kwa moja yanayolingana unapoisikiliza redio ya FM ya Kiingereza kwenye Android. 100% kwenye kifaa bila kutumia data zaidi na gusa neno kutafsiri.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Manukuu ya AI Nje ya Mtandao</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Tafsiri ya Lugha Mbili</h3>
-            <p>Sikiliza redio ya FM ya Kiingereza ikiwa na manukuu ya Kiingereza na tafsiri ya Kiswahili moja kwa moja kwenye Android. Tafsiri ya nje ya mtandao kwenye kifaa kwa lugha 32.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Manukuu ya AI Nje ya Mtandao</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Jifunze Kiingereza kwa Redio</h3>
-            <p>Boresha uelewa wa kusikiliza Kiingereza halisi kwa redio ya habari, podikasti za Kiingereza, manukuu ya AI ya lugha mbili, kamusi ya kugusa na EQ ya Mwalimu Kiingereza.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Manukuu ya AI Nje ya Mtandao</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Manukuu ya Podikasti</h3>
-            <p>Sikiliza podikasti za Kiingereza za RSS wazi ukiwa na manukuu ya AI nje ya mtandao na tafsiri ya Kiswahili kwenye Android. Njia maalum ya English · CC katika kategoria 14.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Manukuu ya AI Nje ya Mtandao</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">AI Nje ya Mtandao na Faragha</h3>
-            <p>Jifunze jinsi FM Radio: HiFi Radio AM FM inavyoendesha utambuzi wa sauti na tafsiri 100% kwenye Android bila kupakia sauti kwenye seva na ikiwa na udhibiti rahisi wa hifadhi.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">EQ Bendi 32 na Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Equalizer ya Bendi 32</h3>
-            <p>Rekebisha redio ya FM mubashara, podikasti na muziki wa FLAC nje ya mtandao kwa equalizer halisi ya bendi 32 kwenye Android. Mipangilio 12 ya studio na nafasi 3 za mtumiaji.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">EQ Bendi 32 na Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Dashibodi ya Mastering HiFi</h3>
-            <p>Dhibiti Upana wa Stereo, Masafa ya Nguvu, Smart HiFi Air, Kibana Sauti cha Mastering na EQ huru ya Sauti (Mid) dhidi ya Ala (Side) kwenye Android.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">EQ Bendi 32 na Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Mipangilio 12 na Profaili</h3>
-            <p>Badilisha papo hapo kati ya mipangilio 12 ya sauti ya studio na Ramani ya Sauti ya Maunzi kwa spika ya simu, vipokea sauti na sauti ya gari kwenye Android.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">EQ Bendi 32 na Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO na Mlinzi wa Nishati</h3>
-            <p>Endelea kusikiliza redio ya FM na FLAC skrini ikiwa imezimwa kwenye Android. Chagua hali ya PRO au ECO na rekebisha sera ya betri ya chinichini kwa miguso miwili.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Kicheza Lossless na Podikasti</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Kicheza FLAC Nje ya Mtandao</h3>
-            <p>Cheza faili za ndani za FLAC, WAV, ALAC, APE, M4A, OGG na MP3 100% nje ya mtandao kwenye Android. Uingizaji salama wa folda, EQ bendi 32, mashairi LRC na DLNA/Google Cast.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Kicheza Lossless na Podikasti</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Mashairi Yaliyosawazishwa LRC</h3>
-            <p>Furahia jukwaa laini la mashairi ya LRC 120Hz kwa muziki nje ya mtandao kwenye Android. Pakia faili za .lrc za ndani, gusa mstari kuruka, rekebisha ±0.2s na gusa neno kutafsiri.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Kicheza Lossless na Podikasti</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Orodha za Kucheza na Maktaba</h3>
-            <p>Panga maelfu ya nyimbo za lossless za ndani kwenye Android ukiwa na orodha maalum, chaguo la pamoja, kitembezi haraka cha A-Z, kuchanganya/kurudia na EQ bendi 32.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Kicheza Lossless na Podikasti</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Podikasti za RSS Wazi</h3>
-            <p>Tiririsha podikasti za umma za RSS 2.0 moja kwa moja kutoka kwa waundaji katika kategoria 14 kwenye Android. Chati za kikanda, Kufuata, bandika RSS, EQ bendi 32 na manukuu ya Kiingereza.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Gari, Cast na Mandhari 13</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Redio ya Gari Android Auto</h3>
-            <p>Sikiliza redio ya AM/FM mubashara na muziki wa FLAC nje ya mtandao kwenye dashibodi ya gari kwa Android Auto. Utafutaji wa sauti, kupunguza sauti kwa ramani na swichi 3 za HiFi.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Gari, Cast na Mandhari 13</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA na Google Cast</h3>
-            <p>Tuma redio ya AM/FM mubashara na albamu za FLAC nje ya mtandao kwenye TV janja, vipokezi vya AV na spika za Chromecast kupitia DLNA/UPnP na Google Cast kwa vitufe vya sauti vya simu.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Gari, Cast na Mandhari 13</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Kipima Muda cha Kulala</h3>
-            <p>Lala kwa utulivu na jazi tulivu, redio ya mazungumzo au muziki laini kwenye Android ukiwa na Kipima Muda cha dakika 1 hadi 720, mpangilio wa Usingizi Mzito na mandhari ya giza.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Gari, Cast na Mandhari 13</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Mandhari 13 na Kompyuta Kibao</h3>
-            <p>Binafsisha kicheza redio chako cha Android kwa mandhari 13 za giza na mwanga zikiwemo Riviera Pastel Sky na Orpheus Titanium, santuri inayozunguka, wimbi la sauti na mpangilio wa kompyuta kibao.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Gari, Cast na Mandhari 13</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Chaneli 8 Teule za Redio</h3>
-            <p>Sikiliza chaneli mubashara za Pop Maarufu, Jazi ya Kafe, Rock Kali, Habari za Dunia, HiFi Bora, Maarufu Duniani, Karibu na Redio Yangu kwenye Android pamoja na utafutaji wa aina.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Miongozo na Kituo cha Uaminifu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Mwongozo Kamili wa Matumizi</h3>
-            <p>Elewa kila kipengele cha FM Radio: HiFi Radio AM FM kwenye Android. Mwongozo kamili wa vichupo 5, Piga ya FM/AM, EQ Bendi 32, Manukuu ya AI Nje ya Mtandao, FLAC, Podikasti na Cast.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Miongozo na Kituo cha Uaminifu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Mwongozo: Piga na Utafutaji</h3>
-            <p>Mafunzo hatua kwa hatua ya kutafuta bendi za FM za mikoa, kubadilisha kwenda National AM, kuchunguza Miji Maarufu 32x32 na kutafuta redio, podikasti, muziki wa ndani na RSS.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Miongozo na Kituo cha Uaminifu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Mwongozo: Mpangilio wa EQ 32</h3>
-            <p>Mwongozo wa vitendo wa kurekebisha besi, sauti na uwazi kwa EQ bendi 32, kuweka ramani za Simu/Earphones/Gari, kuhifadhi mipangilio 3 maalum na kuchagua PRO dhidi ya ECO.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Miongozo na Kituo cha Uaminifu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Mwongozo: Manukuu na Mashairi</h3>
-            <p>Hatua za kuwasha manukuu ya redio ya Kiingereza ya AI 100% nje ya mtandao, tafsiri ya Kiswahili, kamusi ya kugusa, kupakia faili za .lrc na kusawazisha muda kwa ±0.2s.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Miongozo na Kituo cha Uaminifu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Mwongozo: Cast, Gari na Betri</h3>
-            <p>Mwongozo wa kutuma redio ya FM na FLAC kwenye TV janja na spika, kuunganisha Android Auto na kuzuia viokoa betri vya Android visisitishe sauti skrini ikizimika.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Miongozo na Kituo cha Uaminifu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Maswali na Kituo cha Msaada</h3>
-            <p>Majibu ya maswali ya kawaida kuhusu FM Radio: HiFi Radio AM FM: kusikiliza bila vipokea sauti, muziki nje ya mtandao dhidi ya redio mtandaoni, usajili wa VIP, manukuu, Cast na msaada.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Miongozo na Kituo cha Uaminifu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Faragha, Chanzo Huria &amp; DMCA</h3>
-            <p>Kanuni rasmi za faragha, utiifu wa sera za Google Play, kanusho la saraka huru na RSS wazi, mawasiliano ya kuondoa maudhui ya DMCA na alama za biashara.</p>
-          </div>
-          <div class="card__foot"><span>Soma Mwongozo</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Redio ya AM/FM Duniani + Piga ya Analogi</strong></td><td class="cmp-muted">Orodha fupi ya kawaida tu</td><td class="cmp-yes">Chaneli 8 teule + piga ya FM ya Analogi na National AM</td></tr>
-            <tr><td><strong>Manukuu ya Kiingereza na Tafsiri Mubashara</strong></td><td class="cmp-muted">Haipatikani</td><td class="cmp-yes">Manukuu ya AI 100% kwenye kifaa + tafsiri ya lugha 32</td></tr>
-            <tr><td><strong>Equalizer ya Sauti ya Usahihi</strong></td><td class="cmp-muted">Hakuna au bendi 5 za kawaida</td><td class="cmp-yes">EQ ya bendi 32 + Dashibodi ya Mastering Mid/Side + mipangilio 12</td></tr>
-            <tr><td><strong>Muziki wa Lossless Nje ya Mtandao na Mashairi</strong></td><td class="cmp-muted">Utiririshaji wa redio pekee</td><td class="cmp-yes">Kicheza FLAC, WAV, ALAC, APE + mashairi ya LRC 120Hz</td></tr>
-            <tr><td><strong>Podikasti za RSS Wazi</strong></td><td class="cmp-muted">Huhitaji programu nyingine</td><td class="cmp-yes">Kituo cha podikasti za RSS aina 14 ndani ya programu chenye manukuu</td></tr>
-            <tr><td><strong>Mfumo wa Sebule na Gari</strong></td><td class="cmp-muted">Mdogo au uliofungwa</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto yenye HiFi kwenye skrini ya gari</td></tr>
-            <tr><td><strong>Ubunifu wa Muonekano na Lugha</strong></td><td class="cmp-muted">Mandhari 1–2, lugha chache</td><td class="cmp-yes">Mandhari 13 za giza na mwanga + lugha 32 asili (ikiwemo RTL)</td></tr>
+            <tr><td><strong>Redio ya AM/FM Duniani + Piga ya Analogi</strong></td><td class="cmp-muted" data-label="Programu ya Redio ya Kawaida">Orodha fupi ya kawaida tu</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Chaneli 8 teule + piga ya FM ya Analogi na National AM</td></tr>
+            <tr><td><strong>Manukuu ya Kiingereza na Tafsiri Mubashara</strong></td><td class="cmp-muted" data-label="Programu ya Redio ya Kawaida">Haipatikani</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Manukuu ya AI 100% kwenye kifaa + tafsiri ya lugha 32</td></tr>
+            <tr><td><strong>Equalizer ya Sauti ya Usahihi</strong></td><td class="cmp-muted" data-label="Programu ya Redio ya Kawaida">Hakuna au bendi 5 za kawaida</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">EQ ya bendi 32 + Dashibodi ya Mastering Mid/Side + mipangilio 12</td></tr>
+            <tr><td><strong>Muziki wa Lossless Nje ya Mtandao na Mashairi</strong></td><td class="cmp-muted" data-label="Programu ya Redio ya Kawaida">Utiririshaji wa redio pekee</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Kicheza FLAC, WAV, ALAC, APE + mashairi ya LRC 120Hz</td></tr>
+            <tr><td><strong>Podikasti za RSS Wazi</strong></td><td class="cmp-muted" data-label="Programu ya Redio ya Kawaida">Huhitaji programu nyingine</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Kituo cha podikasti za RSS aina 14 ndani ya programu chenye manukuu</td></tr>
+            <tr><td><strong>Mfumo wa Sebule na Gari</strong></td><td class="cmp-muted" data-label="Programu ya Redio ya Kawaida">Mdogo au uliofungwa</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto yenye HiFi kwenye skrini ya gari</td></tr>
+            <tr><td><strong>Ubunifu wa Muonekano na Lugha</strong></td><td class="cmp-muted" data-label="Programu ya Redio ya Kawaida">Mandhari 1–2, lugha chache</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Mandhari 13 za giza na mwanga + lugha 32 asili (ikiwemo RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · EQ Bendi 32 · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · EQ Bendi 32 · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=sw" data-open-label="Fungua kwenye App" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

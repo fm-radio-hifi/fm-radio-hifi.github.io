@@ -1,7 +1,7 @@
-/* FM Radio: HiFi Radio AM FM — Dual Flagship Theme Switcher, Interactive Console, Gallery & Smart Dock */
+/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Interactive Console, Gallery & Smart Dock */
 (function () {
   var THEME_KEY = 'fmradio_theme';
-  var THEME_COLORS = { sapphire: '#05080D', riviera: '#E8F3FF' };
+  var THEME_COLORS = { sapphire: '#08090C', riviera: '#F8F7F4' };
 
   var FM_PRESETS = [
     { freq: 98.5, label: 'Skyline Acoustic FM', kbps: '320 kbps' },
@@ -48,8 +48,6 @@
       var metaScheme = document.querySelector('meta[name="color-scheme"]');
       if (metaScheme) { metaScheme.setAttribute('content', mode === 'riviera' ? 'light' : 'only dark'); }
       if (labelEl) { labelEl.textContent = names[mode]; }
-      var consoleTitle = document.getElementById('consoleThemeTitle');
-      if (consoleTitle) { consoleTitle.textContent = names[mode]; }
       if (btn) {
         var next = mode === 'sapphire' ? 'riviera' : 'sapphire';
         btn.setAttribute('title', names[mode] + ' -> ' + names[next]);
@@ -283,6 +281,13 @@
       var idx = items().indexOf(btn);
       if (idx >= 0) { open(idx); }
     });
+    var heroVisual = document.getElementById('heroVisualTrigger');
+    if (heroVisual) {
+      heroVisual.addEventListener('click', function () {
+        var idx = parseInt(heroVisual.getAttribute('data-shot-index') || '0', 10);
+        open(isNaN(idx) ? 0 : idx);
+      });
+    }
     if (lbClose) { lbClose.addEventListener('click', close); }
     if (lbPrev) { lbPrev.addEventListener('click', function (e) { e.stopPropagation(); show(cur - 1); }); }
     if (lbNext) { lbNext.addEventListener('click', function (e) { e.stopPropagation(); show(cur + 1); }); }
@@ -424,10 +429,19 @@
     }).catch(function () {});
   }
 
+  function initHubPillars() {
+    var groups = document.querySelectorAll('.hub-pillar');
+    if (!groups.length) { return; }
+    if ((window.innerWidth || 0) >= 860) {
+      groups.forEach(function (g) { g.setAttribute('open', ''); });
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initDualTheme();
     initConsole();
     initGallery();
+    initHubPillars();
     initNavigation();
     initRelatedAppDetection();
   });

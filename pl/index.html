@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM — Radio FM Online, Korektor 32-pasmowy i Napisy AI</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Szafir i Złoto" data-name-riviera="Pastelowa Riwiera" aria-label="Szafir i Złoto" title="Szafir i Złoto / Pastelowa Riwiera">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Szafir i Złoto</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Wybierz język">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Szafir i Złoto</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>OFICJALNY PORTAL AUDIO ANDROID</span>
-          </div>
-          <h1 class="hero-h1">Światowe radio FM i AM na żywo w parze ze studyjnym brzmieniem HiFi</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM łączy globalne stacje internetowe AM/FM, dotykowy analogowy tuner częstotliwości, 32-pasmowy korektor graficzny, odtwarzacz bezstratny offline, otwarte podcasty RSS oraz w 100 % lokalne angielskie napisy na żywo w jednej dopracowanej aplikacji na Androida.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM to aplikacja audio na Androida do słuchania tysięcy stacji radiowych AM i FM online przez Wi-Fi lub sieć komórkową bez słuchawek — wyposażona w 32-pasmowy korektor, odtwarzacz FLAC/WAV offline, teksty LRC, otwarte podcasty RSS i lokalne dwujęzyczne napisy angielskie AI.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>OFICJALNY PORTAL AUDIO ANDROID</span>
+            </div>
+            <h1 class="hero-h1">Światowe radio FM i AM na żywo w parze ze studyjnym brzmieniem HiFi</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM łączy globalne stacje internetowe AM/FM, dotykowy analogowy tuner częstotliwości, 32-pasmowy korektor graficzny, odtwarzacz bezstratny offline, otwarte podcasty RSS oraz w 100 % lokalne angielskie napisy na żywo w jednej dopracowanej aplikacji na Androida.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pl-PL&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dpl%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Pobierz z Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Pobierz</span><span class="hero-key__lg">Pobierz z Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=pl" rel="nofollow" class="hero-key hero-key--open" aria-label="Otwórz w aplikacji">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Otwórz</span><span class="hero-key__lg">Otwórz w aplikacji</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Poradnik">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Poradnik</span><span class="hero-key__lg">Poradnik</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pl-PL&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dpl%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Pobierz z Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Pobierz</span><span class="hero-key__lg">Pobierz z Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=pl" rel="nofollow" class="hero-key hero-key--open" aria-label="Otwórz w aplikacji">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Otwórz</span><span class="hero-key__lg">Otwórz w aplikacji</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Poradnik">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Poradnik</span><span class="hero-key__lg">Poradnik</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Światowe Radio Online</dd></div>
             <div class="spec-card"><dt>32 pasma</dt><dd>Korektor Studyjny</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Napisy Offline</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — Radio FM/AM online na żywo, 32-pasmowy EQ i napisy AI offline">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — Radio FM/AM online na żywo, 32-pasmowy EQ i napisy AI offline" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">Zobacz FM Radio: HiFi Radio AM FM w akcji</span>
+            <span class="hero-visual__tag">PRAWDZIWE ZRZUTY Z ANDROIDA &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Szafir i Złoto</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">INTERAKTYWNY</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · NA ANTENIE &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · NA ANTENIE</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Przesuwaj skalę, aby odkrywać częstotliwości</span>
+              <span class="tuner-hint">Przesuwaj skalę, aby odkrywać częstotliwości</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100 % NA URZĄDZENIU</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">KLUCZOWE MOŻLIWOŚCI</div>
-        <h2 class="sec-title">FM Radio Start</h2>
+        <h2 class="sec-title">Zaprojektowane dla czystego brzmienia i łatwego odkrywania stacji</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM to aplikacja audio na Androida do słuchania tysięcy stacji radiowych AM i FM online przez Wi-Fi lub sieć komórkową bez słuchawek — wyposażona w 32-pasmowy korektor, odtwarzacz FLAC/WAV offline, teksty LRC, otwarte podcasty RSS i lokalne dwujęzyczne napisy angielskie AI.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · LIVE</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Globalne radio AM/FM i Analogowa skala</h3>
             <p>Przełączaj się między 8 tematycznymi kanałami na żywo lub przesuwaj skalę Analogowego Tunera FM i pasma Krajowego AM w 32x32 Popularnych Miastach ze wskaźnikiem bitrate.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">AI OFFLINE · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Angielskie napisy na żywo na urządzeniu</h3>
             <p>Śledź anglojęzyczne audycje radiowe i podcasty dzięki zsynchronizowanym napisom w czasie rzeczywistym i tłumaczeniu na 32 języki — w 100 % lokalnie, bez wysyłania audio.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">32-PASMOWY EQ</span>
             <h3 style="margin-top:10px;margin-bottom:8px">32-pasmowy EQ i Konsola masteringowa</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">Poznaj każdą funkcję, scenariusz i instrukcję obsługi</h2>
         <p class="sec-lead">Zajrzyj do dedykowanych poradników o strojeniu FM/AM, dwujęzycznych napisach AI offline, korektorze 32-pasmowym, muzyce FLAC offline, Android Auto, przesyłaniu DLNA i prywatności.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Światowe Radio FM i AM na Żywo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio FM Online</h3>
-            <p>Słuchaj radia FM online z całego świata na Androidzie. Odkryj 8 starannie dobranych kanałów, podgląd bitrate na żywo, szybkie ulubione i sprawne wyszukiwanie przez Wi-Fi lub 5G.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">Światowe Radio FM i AM na Żywo</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio FM Online</div>
+                <p class="hub-item__desc">Słuchaj radia FM online z całego świata na Androidzie. Odkryj 8 starannie dobranych kanałów, podgląd bitrate na żywo, szybkie ulubione i sprawne wyszukiwanie przez Wi-Fi lub 5G.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Aplikacja Radio AM i FM</div>
+                <p class="hub-item__desc">Słuchaj stacji radiowych AM i FM na żywo na Androidzie z dedykowanym trybem pasma Krajowego AM, wyborem kraju, korektorem mowy oraz wyraźnymi wiadomościami i sportem.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Analogowy Tuner FM</div>
+                <p class="hub-item__desc">Poczuj precyzyjną analogową skalę częstotliwości FM i AM na Androidzie. Przesuwaj palcem, naciskaj SEEK +/-, obserwuj wskaźnik STEREO NA ANTENIE i poznaj 32x32 Popularne Miasta.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio FM bez słuchawek</div>
+                <p class="hub-item__desc">Słuchaj radia FM i AM na żywo na smartfonach z Androidem bez słuchawek, gniazda minijack 3,5 mm i chipu FM. Czysty odbiór stereo przez Wi-Fi, 4G, 5G i głośniki Bluetooth.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio Lokalne i Miejskie</div>
+                <p class="hub-item__desc">Znajdź lokalne stacje radiowe w swojej okolicy lub włącz rozgłośnie z rodzinnego miasta spośród 32x32 metropolii świata. Podwójne wyszukiwanie po nazwie, gatunku i lokalizacji.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio HiFi Master</div>
+                <p class="hub-item__desc">Słuchaj radia internetowego w wysokim bitrate na Androidzie. Dedykowany kanał HiFi Master, podgląd kbps w czasie rzeczywistym, obsługa słuchawek Bluetooth i 32-pasmowy EQ.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Światowe Radio FM i AM na Żywo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Aplikacja Radio AM i FM</h3>
-            <p>Słuchaj stacji radiowych AM i FM na żywo na Androidzie z dedykowanym trybem pasma Krajowego AM, wyborem kraju, korektorem mowy oraz wyraźnymi wiadomościami i sportem.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">Napisy AI na Żywo Offline</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Angielskie Napisy na Żywo</div>
+                <p class="hub-item__desc">Czytaj zsynchronizowane angielskie napisy w czasie rzeczywistym podczas słuchania anglojęzycznego radia FM na Androidzie. 100 % lokalne rozpoznawanie mowy AI z klikanym słownikiem.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Dwujęzyczne Tłumaczenie</div>
+                <p class="hub-item__desc">Słuchaj anglojęzycznego radia FM z jednoczesnym tłumaczeniem na język polski na Androidzie. 100 % lokalne tłumaczenie offline w 32 językach bez wysyłania audio na serwery.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Nauka Angielskiego z Radiem</div>
+                <p class="hub-item__desc">Szlifuj prawdziwy angielski ze słuchu dzięki radiu informacyjnemu, podcastom po angielsku, dwujęzycznym napisom AI offline, klikanemu słownikowi i korektorowi Trener Ang.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Napisy na Żywo w Podcastach</div>
+                <p class="hub-item__desc">Słuchaj otwartych anglojęzycznych podcastów RSS z napisami AI offline w czasie rzeczywistym i polskim tłumaczeniem na Androidzie. Dedykowany dział English · CC w 14 kategoriach.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Offline AI i Prywatność</div>
+                <p class="hub-item__desc">Dowiedz się, jak FM Radio: HiFi Radio AM FM wykonuje rozpoznawanie mowy i dwujęzyczne tłumaczenie w 100 % lokalnie na Androidzie — bez wysyłania audio i z łatwą kontrolą pamięci.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Światowe Radio FM i AM na Żywo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Analogowy Tuner FM</h3>
-            <p>Poczuj precyzyjną analogową skalę częstotliwości FM i AM na Androidzie. Przesuwaj palcem, naciskaj SEEK +/-, obserwuj wskaźnik STEREO NA ANTENIE i poznaj 32x32 Popularne Miasta.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">Korektor 32-pasmowy i Mastering</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">32-pasmowy Korektor EQ</div>
+                <p class="hub-item__desc">Dostrój radio FM na żywo, podcasty i muzykę FLAC offline za pomocą prawdziwego 32-pasmowego korektora graficznego na Androidzie. 12 presetów studyjnych i 3 własne sloty.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Konsola Masteringowa HiFi</div>
+                <p class="hub-item__desc">Modeluj szerokość stereo, zakres dynamiki, Smart HiFi Air, Kompresor master oraz niezależny balans EQ Wokal (Mid) i EQ Tło (Side) na Androidzie.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12 Presetów i Profile Sprzętu</div>
+                <p class="hub-item__desc">Przełączaj natychmiast 12 dopracowanych presetów akustycznych i osobne Mapy akustyki sprzętu dla głośnika telefonu, słuchawek oraz audio w samochodzie na Androidzie.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO i Strażnik Energii</div>
+                <p class="hub-item__desc">Utrzymaj stabilne odtwarzanie radia FM i muzyki FLAC przy zablokowanym ekranie. Wybieraj między jakością PRO a trybem ECO i łatwo skonfiguruj politykę baterii Androida.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Światowe Radio FM i AM na Żywo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio FM bez słuchawek</h3>
-            <p>Słuchaj radia FM i AM na żywo na smartfonach z Androidem bez słuchawek, gniazda minijack 3,5 mm i chipu FM. Czysty odbiór stereo przez Wi-Fi, 4G, 5G i głośniki Bluetooth.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">Odtwarzacz FLAC i Podcasty</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Odtwarzacz FLAC Offline</div>
+                <p class="hub-item__desc">Odtwarzaj lokalne pliki FLAC, WAV, ALAC, APE, M4A, OGG i MP3 w 100 % offline na Androidzie. Bezpieczny import folderów, korektor 32-pasmowy, teksty LRC i DLNA/Google Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Zsynchronizowane Teksty LRC</div>
+                <p class="hub-item__desc">Ciesz się płynną sceną zsynchronizowanych tekstów LRC 120 Hz dla muzyki offline na Androidzie. Ładuj lokalne pliki .lrc, klikaj wersy, by przewijać, i reguluj czas co ±0,2 s.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Playlisty i Lokalna Biblioteka</div>
+                <p class="hub-item__desc">Uporządkuj tysiące lokalnych utworów bezstratnych na Androidzie dzięki własnym playlistom, zbiorczemu dodawaniu, szybkiemu przewijaniu A-Z, trybom powtarzania i 32-pasmowemu EQ.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Otwarte Podcasty RSS</div>
+                <p class="hub-item__desc">Słuchaj publicznych podcastów RSS 2.0 bezpośrednio od twórców w 14 kategoriach na Androidzie. Listy regionalne, Obserwowane, bezpośredni link RSS, 32-pasmowy EQ i napisy Live CC.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Światowe Radio FM i AM na Żywo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio Lokalne i Miejskie</h3>
-            <p>Znajdź lokalne stacje radiowe w swojej okolicy lub włącz rozgłośnie z rodzinnego miasta spośród 32x32 metropolii świata. Podwójne wyszukiwanie po nazwie, gatunku i lokalizacji.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">Auto, Cast i Motywy Studyjne</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio Samochodowe Android Auto</div>
+                <p class="hub-item__desc">Słuchaj radia AM/FM na żywo i muzyki FLAC offline na ekranie samochodu z Android Auto. Wyszukiwanie głosowe, ściszanie dla nawigacji i 3-stopniowy przełącznik HiFi na desce.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA i Google Cast</div>
+                <p class="hub-item__desc">Przesyłaj radio AM/FM online i lokalne albumy FLAC bezstratnie na telewizory Smart TV, amplitunery AV i głośniki przez DLNA/UPnP oraz Google Cast z regulacją głośności przyciskami.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Timer Snu w Radiu</div>
+                <p class="hub-item__desc">Zasypiaj przy łagodnym jazzie, spokojnych audycjach lub miękkiej muzyce na Androidzie z wyłącznikiem czasowym od 1 do 720 minut, presetem Głęboki Sen i ciemnymi motywami.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13 Motywów i Tryb Tabletu</div>
+                <p class="hub-item__desc">Dopasuj wygląd odtwarzacza radiowego na Androidzie za pomocą 13 jasnych i ciemnych motywów (w tym Pastelowa Riwiera i Tytan Orpheus), obracającego się winylu i widoku tabletu.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8 Wyselekcjonowanych Kanałów</div>
+                <p class="hub-item__desc">Słuchaj na żywo Hity Pop, Cafe Jazz, Mocny Rock, Wiadomości, HiFi Master, Hity Świata, W pobliżu i Moje Radio na Androidzie ze zintegrowanym wyszukiwaniem gatunków.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Światowe Radio FM i AM na Żywo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio HiFi Master</h3>
-            <p>Słuchaj radia internetowego w wysokim bitrate na Androidzie. Dedykowany kanał HiFi Master, podgląd kbps w czasie rzeczywistym, obsługa słuchawek Bluetooth i 32-pasmowy EQ.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">Poradniki i Centrum Prawne</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Pełna Instrukcja Obsługi</div>
+                <p class="hub-item__desc">Opanuj każdą funkcję FM Radio: HiFi Radio AM FM na Androidzie. Przejrzysty przewodnik po wszystkich 5 zakładkach, Analogowym Tunerze FM/AM, 32-pasmowym EQ, Napisach AI, FLAC i Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Poradnik: Tuner i Szukaj</div>
+                <p class="hub-item__desc">Instrukcja krok po kroku: strojenie regionalnych pasm FM, przełączanie na Krajowe AM, 32x32 Popularne Miasta oraz wyszukiwanie stacji, podcastów, lokalnej muzyki i linków RSS.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Poradnik: Korektor 32-pasm.</div>
+                <p class="hub-item__desc">Praktyczny poradnik krok po kroku: kształtowanie basu, wokalu i góry w 32-pasmowym EQ, profile Telefon/Słuchawki/Auto, zapis 3 własnych presetów oraz wybór PRO i ECO.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Poradnik: Napisy i LRC</div>
+                <p class="hub-item__desc">Instrukcja krok po kroku: uruchamianie w 100 % lokalnych angielskich napisów AI, tłumaczenia na polski, klikanego słownika, wczytywania plików .lrc i korekty ±0,2 s.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Poradnik: Cast, Auto i Bateria</div>
+                <p class="hub-item__desc">Praktyczny poradnik przesyłania radia FM i FLAC na Smart TV i głośniki, podłączania Android Auto oraz ochrony przed wyłączaniem dźwięku przy zablokowanym ekranie.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">FAQ i Centrum Pomocy</div>
+                <p class="hub-item__desc">Odpowiedzi na najczęstsze pytania o FM Radio: HiFi Radio AM FM: odbiór bez słuchawek, radio online vs muzyka offline, subskrypcja VIP, napisy, Cast i kontakt ze wsparciem.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Prywatność, Open Source i DMCA</div>
+                <p class="hub-item__desc">Oficjalne zasady prywatności, zgodność z Google Play, nota niezależnego katalogu strumieni radiowych i otwartych RSS, kontakt DMCA oraz informacje o znakach towarowych.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Napisy AI na Żywo Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Angielskie Napisy na Żywo</h3>
-            <p>Czytaj zsynchronizowane angielskie napisy w czasie rzeczywistym podczas słuchania anglojęzycznego radia FM na Androidzie. 100 % lokalne rozpoznawanie mowy AI z klikanym słownikiem.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Napisy AI na Żywo Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Dwujęzyczne Tłumaczenie</h3>
-            <p>Słuchaj anglojęzycznego radia FM z jednoczesnym tłumaczeniem na język polski na Androidzie. 100 % lokalne tłumaczenie offline w 32 językach bez wysyłania audio na serwery.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Napisy AI na Żywo Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Nauka Angielskiego z Radiem</h3>
-            <p>Szlifuj prawdziwy angielski ze słuchu dzięki radiu informacyjnemu, podcastom po angielsku, dwujęzycznym napisom AI offline, klikanemu słownikowi i korektorowi Trener Ang.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Napisy AI na Żywo Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Napisy na Żywo w Podcastach</h3>
-            <p>Słuchaj otwartych anglojęzycznych podcastów RSS z napisami AI offline w czasie rzeczywistym i polskim tłumaczeniem na Androidzie. Dedykowany dział English · CC w 14 kategoriach.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Napisy AI na Żywo Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Offline AI i Prywatność</h3>
-            <p>Dowiedz się, jak FM Radio: HiFi Radio AM FM wykonuje rozpoznawanie mowy i dwujęzyczne tłumaczenie w 100 % lokalnie na Androidzie — bez wysyłania audio i z łatwą kontrolą pamięci.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Korektor 32-pasmowy i Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">32-pasmowy Korektor EQ</h3>
-            <p>Dostrój radio FM na żywo, podcasty i muzykę FLAC offline za pomocą prawdziwego 32-pasmowego korektora graficznego na Androidzie. 12 presetów studyjnych i 3 własne sloty.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Korektor 32-pasmowy i Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Konsola Masteringowa HiFi</h3>
-            <p>Modeluj szerokość stereo, zakres dynamiki, Smart HiFi Air, Kompresor master oraz niezależny balans EQ Wokal (Mid) i EQ Tło (Side) na Androidzie.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Korektor 32-pasmowy i Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12 Presetów i Profile Sprzętu</h3>
-            <p>Przełączaj natychmiast 12 dopracowanych presetów akustycznych i osobne Mapy akustyki sprzętu dla głośnika telefonu, słuchawek oraz audio w samochodzie na Androidzie.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Korektor 32-pasmowy i Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO i Strażnik Energii</h3>
-            <p>Utrzymaj stabilne odtwarzanie radia FM i muzyki FLAC przy zablokowanym ekranie. Wybieraj między jakością PRO a trybem ECO i łatwo skonfiguruj politykę baterii Androida.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Odtwarzacz FLAC i Podcasty</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Odtwarzacz FLAC Offline</h3>
-            <p>Odtwarzaj lokalne pliki FLAC, WAV, ALAC, APE, M4A, OGG i MP3 w 100 % offline na Androidzie. Bezpieczny import folderów, korektor 32-pasmowy, teksty LRC i DLNA/Google Cast.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Odtwarzacz FLAC i Podcasty</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Zsynchronizowane Teksty LRC</h3>
-            <p>Ciesz się płynną sceną zsynchronizowanych tekstów LRC 120 Hz dla muzyki offline na Androidzie. Ładuj lokalne pliki .lrc, klikaj wersy, by przewijać, i reguluj czas co ±0,2 s.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Odtwarzacz FLAC i Podcasty</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Playlisty i Lokalna Biblioteka</h3>
-            <p>Uporządkuj tysiące lokalnych utworów bezstratnych na Androidzie dzięki własnym playlistom, zbiorczemu dodawaniu, szybkiemu przewijaniu A-Z, trybom powtarzania i 32-pasmowemu EQ.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Odtwarzacz FLAC i Podcasty</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Otwarte Podcasty RSS</h3>
-            <p>Słuchaj publicznych podcastów RSS 2.0 bezpośrednio od twórców w 14 kategoriach na Androidzie. Listy regionalne, Obserwowane, bezpośredni link RSS, 32-pasmowy EQ i napisy Live CC.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Auto, Cast i Motywy Studyjne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio Samochodowe Android Auto</h3>
-            <p>Słuchaj radia AM/FM na żywo i muzyki FLAC offline na ekranie samochodu z Android Auto. Wyszukiwanie głosowe, ściszanie dla nawigacji i 3-stopniowy przełącznik HiFi na desce.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Auto, Cast i Motywy Studyjne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA i Google Cast</h3>
-            <p>Przesyłaj radio AM/FM online i lokalne albumy FLAC bezstratnie na telewizory Smart TV, amplitunery AV i głośniki przez DLNA/UPnP oraz Google Cast z regulacją głośności przyciskami.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Auto, Cast i Motywy Studyjne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Timer Snu w Radiu</h3>
-            <p>Zasypiaj przy łagodnym jazzie, spokojnych audycjach lub miękkiej muzyce na Androidzie z wyłącznikiem czasowym od 1 do 720 minut, presetem Głęboki Sen i ciemnymi motywami.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Auto, Cast i Motywy Studyjne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13 Motywów i Tryb Tabletu</h3>
-            <p>Dopasuj wygląd odtwarzacza radiowego na Androidzie za pomocą 13 jasnych i ciemnych motywów (w tym Pastelowa Riwiera i Tytan Orpheus), obracającego się winylu i widoku tabletu.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Auto, Cast i Motywy Studyjne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8 Wyselekcjonowanych Kanałów</h3>
-            <p>Słuchaj na żywo Hity Pop, Cafe Jazz, Mocny Rock, Wiadomości, HiFi Master, Hity Świata, W pobliżu i Moje Radio na Androidzie ze zintegrowanym wyszukiwaniem gatunków.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Poradniki i Centrum Prawne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Pełna Instrukcja Obsługi</h3>
-            <p>Opanuj każdą funkcję FM Radio: HiFi Radio AM FM na Androidzie. Przejrzysty przewodnik po wszystkich 5 zakładkach, Analogowym Tunerze FM/AM, 32-pasmowym EQ, Napisach AI, FLAC i Cast.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Poradniki i Centrum Prawne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Poradnik: Tuner i Szukaj</h3>
-            <p>Instrukcja krok po kroku: strojenie regionalnych pasm FM, przełączanie na Krajowe AM, 32x32 Popularne Miasta oraz wyszukiwanie stacji, podcastów, lokalnej muzyki i linków RSS.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Poradniki i Centrum Prawne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Poradnik: Korektor 32-pasm.</h3>
-            <p>Praktyczny poradnik krok po kroku: kształtowanie basu, wokalu i góry w 32-pasmowym EQ, profile Telefon/Słuchawki/Auto, zapis 3 własnych presetów oraz wybór PRO i ECO.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Poradniki i Centrum Prawne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Poradnik: Napisy i LRC</h3>
-            <p>Instrukcja krok po kroku: uruchamianie w 100 % lokalnych angielskich napisów AI, tłumaczenia na polski, klikanego słownika, wczytywania plików .lrc i korekty ±0,2 s.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Poradniki i Centrum Prawne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Poradnik: Cast, Auto i Bateria</h3>
-            <p>Praktyczny poradnik przesyłania radia FM i FLAC na Smart TV i głośniki, podłączania Android Auto oraz ochrony przed wyłączaniem dźwięku przy zablokowanym ekranie.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Poradniki i Centrum Prawne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">FAQ i Centrum Pomocy</h3>
-            <p>Odpowiedzi na najczęstsze pytania o FM Radio: HiFi Radio AM FM: odbiór bez słuchawek, radio online vs muzyka offline, subskrypcja VIP, napisy, Cast i kontakt ze wsparciem.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Poradniki i Centrum Prawne</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Prywatność, Open Source i DMCA</h3>
-            <p>Oficjalne zasady prywatności, zgodność z Google Play, nota niezależnego katalogu strumieni radiowych i otwartych RSS, kontakt DMCA oraz informacje o znakach towarowych.</p>
-          </div>
-          <div class="card__foot"><span>Czytaj poradnik</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Globalne AM/FM + Analogowa skala</strong></td><td class="cmp-muted">Tylko prosta lista stacji</td><td class="cmp-yes">8 wyselekcjonowanych kanałów + dotykowy tuner FM i Krajowe AM</td></tr>
-            <tr><td><strong>Angielskie napisy na żywo i tłumaczenie</strong></td><td class="cmp-muted">Niedostępne</td><td class="cmp-yes">100 % lokalne napisy AI offline + tłumaczenie na 32 języki</td></tr>
-            <tr><td><strong>Precyzyjny korektor dźwięku</strong></td><td class="cmp-muted">Brak lub prosty 5-pasmowy</td><td class="cmp-yes">32-pasmowy EQ graficzny + Konsola Mid/Side + 12 presetów</td></tr>
-            <tr><td><strong>Muzyka bezstratna offline i teksty</strong></td><td class="cmp-muted">Tylko strumień radiowy</td><td class="cmp-yes">Odtwarzacz FLAC, WAV, ALAC, APE + teksty LRC 120 Hz</td></tr>
-            <tr><td><strong>Otwarte podcasty RSS</strong></td><td class="cmp-muted">Wymagana osobna aplikacja</td><td class="cmp-yes">Wbudowany katalog RSS w 14 kategoriach z napisami Live CC</td></tr>
-            <tr><td><strong>Ekosystem domowy i samochodowy</strong></td><td class="cmp-muted">Ograniczony lub płatny</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto z HiFi na ekranie auta</td></tr>
-            <tr><td><strong>Estetyka interfejsu i języki</strong></td><td class="cmp-muted">1-2 motywy, kilka języków</td><td class="cmp-yes">13 jasnych i ciemnych motywów studyjnych + 32 języki (w tym RTL)</td></tr>
+            <tr><td><strong>Globalne AM/FM + Analogowa skala</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Tylko prosta lista stacji</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 wyselekcjonowanych kanałów + dotykowy tuner FM i Krajowe AM</td></tr>
+            <tr><td><strong>Angielskie napisy na żywo i tłumaczenie</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Niedostępne</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100 % lokalne napisy AI offline + tłumaczenie na 32 języki</td></tr>
+            <tr><td><strong>Precyzyjny korektor dźwięku</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Brak lub prosty 5-pasmowy</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32-pasmowy EQ graficzny + Konsola Mid/Side + 12 presetów</td></tr>
+            <tr><td><strong>Muzyka bezstratna offline i teksty</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Tylko strumień radiowy</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Odtwarzacz FLAC, WAV, ALAC, APE + teksty LRC 120 Hz</td></tr>
+            <tr><td><strong>Otwarte podcasty RSS</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Wymagana osobna aplikacja</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Wbudowany katalog RSS w 14 kategoriach z napisami Live CC</td></tr>
+            <tr><td><strong>Ekosystem domowy i samochodowy</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Ograniczony lub płatny</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto z HiFi na ekranie auta</td></tr>
+            <tr><td><strong>Estetyka interfejsu i języki</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">1-2 motywy, kilka języków</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 jasnych i ciemnych motywów studyjnych + 32 języki (w tym RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32-pasm. EQ · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32-pasm. EQ · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pl-PL&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dpl%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=pl" data-open-label="Otwórz w aplikacji" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

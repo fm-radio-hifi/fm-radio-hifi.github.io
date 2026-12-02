@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Dwujęzyczne Napisy Radiowe i Tłumaczenie na Polski (32 Języki)</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Szafir i Złoto" data-name-riviera="Pastelowa Riwiera" aria-label="Szafir i Złoto" title="Szafir i Złoto / Pastelowa Riwiera">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Szafir i Złoto</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Wybierz język">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Szafir i Złoto</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>FILAR 02 · TŁUMACZENIE NA ŻYWO (32 JĘZYKI)</span>
-          </div>
-          <h1 class="hero-h1">Angielskie radio na żywo z równoczesnymi napisami dwujęzycznymi</h1>
-          <p class="hero-lead">Nie musisz już zatrzymywać audycji, by domyślać się sensu wypowiedzi. Połącz angielskie napisy w czasie rzeczywistym z polskim tłumaczeniem bezpośrednio poniżej — w 100 % lokalnie na smartfonie.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM wyświetla angielskie napisy na żywo razem ze zsynchronizowanym polskim tłumaczeniem bezpośrednio na Androidzie. Po jednorazowym pobraniu pakietu tłumaczenia offline (~30 MB) każda linia tłumaczy się lokalnie z kopiowaniem jednym dotknięciem.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>FILAR 02 · TŁUMACZENIE NA ŻYWO (32 JĘZYKI)</span>
+            </div>
+            <h1 class="hero-h1">Angielskie radio na żywo z równoczesnymi napisami dwujęzycznymi</h1>
+            <p class="hero-lead">Nie musisz już zatrzymywać audycji, by domyślać się sensu wypowiedzi. Połącz angielskie napisy w czasie rzeczywistym z polskim tłumaczeniem bezpośrednio poniżej — w 100 % lokalnie na smartfonie.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=pl-PL&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dpl%26utm_campaign%3Dbilingual-radio-translation" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Pobierz z Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Pobierz</span><span class="hero-key__lg">Pobierz z Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=pl" rel="nofollow" class="hero-key hero-key--open" aria-label="Otwórz w aplikacji">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Otwórz</span><span class="hero-key__lg">Otwórz w aplikacji</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Poradnik">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Poradnik</span><span class="hero-key__lg">Poradnik</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=pl-PL&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dpl%26utm_campaign%3Dbilingual-radio-translation" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Pobierz z Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Pobierz</span><span class="hero-key__lg">Pobierz z Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=pl" rel="nofollow" class="hero-key hero-key--open" aria-label="Otwórz w aplikacji">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Otwórz</span><span class="hero-key__lg">Otwórz w aplikacji</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Poradnik">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Poradnik</span><span class="hero-key__lg">Poradnik</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Światowe Radio Online</dd></div>
             <div class="spec-card"><dt>32 pasma</dt><dd>Korektor Studyjny</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Napisy Offline</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="Angielskie Napisy Dwujęzyczne Live">
+          <span class="hero-visual__phone"><img src="../assets/gallery/pl/03_ai_live_subtitles.webp" alt="Angielskie Napisy Dwujęzyczne Live" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">AI OFFLINE · CC</span>
+            <span class="hero-visual__title">Angielskie Napisy Dwujęzyczne Live</span>
+            <span class="hero-visual__meta">100 % na urządzeniu · Dotknij słowa, by przetłumaczyć</span>
+            <span class="hero-visual__tag">PRAWDZIWE ZRZUTY Z ANDROIDA &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Szafir i Złoto</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">INTERAKTYWNY</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · NA ANTENIE &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · NA ANTENIE</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Przesuwaj skalę, aby odkrywać częstotliwości</span>
+              <span class="tuner-hint">Przesuwaj skalę, aby odkrywać częstotliwości</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">100 % NA URZĄDZENIU</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">KLUCZOWE MOŻLIWOŚCI</div>
         <h2 class="sec-title">Dwujęzyczne Tłumaczenie</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM wyświetla angielskie napisy na żywo razem ze zsynchronizowanym polskim tłumaczeniem bezpośrednio na Androidzie. Po jednorazowym pobraniu pakietu tłumaczenia offline (~30 MB) każda linia tłumaczy się lokalnie z kopiowaniem jednym dotknięciem.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">DWIE LINIE</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Angielski + Polski jedno pod drugim</h3>
             <p>Czytaj u góry oryginalne zdanie wypowiedziane po angielsku, a bezpośrednio pod nim zsynchronizowane polskie tłumaczenie dla pełnego zrozumienia.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">32 JĘZYKI</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Globalne pokrycie językowe w tym RTL</h3>
             <p>Tłumacz lokalnie na polski, niemiecki, niderlandzki, hiszpański, francuski, włoski, rosyjski, japoński, arabski i ponad dwadzieścia innych języków świata.</p>
           </div>
         </article>
-        <article class="card pastel-3">
+        <article class="card">
           <div>
             <span class="card__tag">NOTATKA DO NAUKI</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Kopiuj dwujęzyczne zdania jednym ruchem</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Globalne AM/FM + Analogowa skala</strong></td><td class="cmp-muted">Tylko prosta lista stacji</td><td class="cmp-yes">8 wyselekcjonowanych kanałów + dotykowy tuner FM i Krajowe AM</td></tr>
-            <tr><td><strong>Angielskie napisy na żywo i tłumaczenie</strong></td><td class="cmp-muted">Niedostępne</td><td class="cmp-yes">100 % lokalne napisy AI offline + tłumaczenie na 32 języki</td></tr>
-            <tr><td><strong>Precyzyjny korektor dźwięku</strong></td><td class="cmp-muted">Brak lub prosty 5-pasmowy</td><td class="cmp-yes">32-pasmowy EQ graficzny + Konsola Mid/Side + 12 presetów</td></tr>
-            <tr><td><strong>Muzyka bezstratna offline i teksty</strong></td><td class="cmp-muted">Tylko strumień radiowy</td><td class="cmp-yes">Odtwarzacz FLAC, WAV, ALAC, APE + teksty LRC 120 Hz</td></tr>
-            <tr><td><strong>Otwarte podcasty RSS</strong></td><td class="cmp-muted">Wymagana osobna aplikacja</td><td class="cmp-yes">Wbudowany katalog RSS w 14 kategoriach z napisami Live CC</td></tr>
-            <tr><td><strong>Ekosystem domowy i samochodowy</strong></td><td class="cmp-muted">Ograniczony lub płatny</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto z HiFi na ekranie auta</td></tr>
-            <tr><td><strong>Estetyka interfejsu i języki</strong></td><td class="cmp-muted">1-2 motywy, kilka języków</td><td class="cmp-yes">13 jasnych i ciemnych motywów studyjnych + 32 języki (w tym RTL)</td></tr>
+            <tr><td><strong>Globalne AM/FM + Analogowa skala</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Tylko prosta lista stacji</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 wyselekcjonowanych kanałów + dotykowy tuner FM i Krajowe AM</td></tr>
+            <tr><td><strong>Angielskie napisy na żywo i tłumaczenie</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Niedostępne</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100 % lokalne napisy AI offline + tłumaczenie na 32 języki</td></tr>
+            <tr><td><strong>Precyzyjny korektor dźwięku</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Brak lub prosty 5-pasmowy</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32-pasmowy EQ graficzny + Konsola Mid/Side + 12 presetów</td></tr>
+            <tr><td><strong>Muzyka bezstratna offline i teksty</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Tylko strumień radiowy</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Odtwarzacz FLAC, WAV, ALAC, APE + teksty LRC 120 Hz</td></tr>
+            <tr><td><strong>Otwarte podcasty RSS</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Wymagana osobna aplikacja</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Wbudowany katalog RSS w 14 kategoriach z napisami Live CC</td></tr>
+            <tr><td><strong>Ekosystem domowy i samochodowy</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">Ograniczony lub płatny</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto z HiFi na ekranie auta</td></tr>
+            <tr><td><strong>Estetyka interfejsu i języki</strong></td><td class="cmp-muted" data-label="Typowa aplikacja radiowa">1-2 motywy, kilka języków</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 jasnych i ciemnych motywów studyjnych + 32 języki (w tym RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32-pasm. EQ · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32-pasm. EQ · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=pl-PL&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dpl%26utm_campaign%3Dbilingual-radio-translation" data-open-href="../open/?to=home&amp;lang=pl" data-open-label="Otwórz w aplikacji" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

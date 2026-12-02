@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM — FM Радио Онлайн, 32-полосный EQ и ИИ-субтитры</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Сапфир и золото" data-name-riviera="Пастель Ривьеры" aria-label="Сапфир и золото" title="Сапфир и золото / Пастель Ривьеры">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Сапфир и золото</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Выберите язык">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Сапфир и золото</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>ОФИЦИАЛЬНЫЙ АУДИОПОРТАЛ ANDROID</span>
-          </div>
-          <h1 class="hero-h1">Мировое онлайн FM и AM радио в союзе со студийным HiFi-звуком</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM объединяет тысячи интернет-радиостанций AM/FM, тактильный аналоговый тюнер частот, 32-полосный графический эквалайзер, офлайн-плеер музыки без потерь, открытые RSS-подкасты и 100 % локальные английские субтитры в одном Android-приложении.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM — это Android-приложение для прослушивания мирового онлайн AM и FM радио через Wi-Fi или мобильную сеть без наушников, дополненное 32-полосным эквалайзером, офлайн-плеером FLAC/WAV, текстами LRC, открытыми RSS-подкастами и локальными двуязычными английскими субтитрами.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>ОФИЦИАЛЬНЫЙ АУДИОПОРТАЛ ANDROID</span>
+            </div>
+            <h1 class="hero-h1">Мировое онлайн FM и AM радио в союзе со студийным HiFi-звуком</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM объединяет тысячи интернет-радиостанций AM/FM, тактильный аналоговый тюнер частот, 32-полосный графический эквалайзер, офлайн-плеер музыки без потерь, открытые RSS-подкасты и 100 % локальные английские субтитры в одном Android-приложении.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ru-RU&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dru%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Скачать в Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Скачать</span><span class="hero-key__lg">Скачать в Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=ru" rel="nofollow" class="hero-key hero-key--open" aria-label="Открыть в приложении">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">В прилож.</span><span class="hero-key__lg">Открыть в приложении</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Руководство">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Гид</span><span class="hero-key__lg">Руководство</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ru-RU&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dru%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Скачать в Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Скачать</span><span class="hero-key__lg">Скачать в Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=ru" rel="nofollow" class="hero-key hero-key--open" aria-label="Открыть в приложении">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">В прилож.</span><span class="hero-key__lg">Открыть в приложении</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Руководство">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Гид</span><span class="hero-key__lg">Руководство</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Мировое онлайн-радио</dd></div>
             <div class="spec-card"><dt>32 полосы</dt><dd>Студийный эквалайзер</dd></div>
             <div class="spec-card"><dt>ИИ · CC</dt><dd>Офлайн-субтитры</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — Онлайн AM/FM радио, 32-полосный эквалайзер и офлайн ИИ-субтитры">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — Онлайн AM/FM радио, 32-полосный эквалайзер и офлайн ИИ-субтитры" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">Посмотрите FM Radio: HiFi Radio AM FM в действии</span>
+            <span class="hero-visual__tag">РЕАЛЬНЫЕ СКРИНШОТЫ ANDROID &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Сапфир и золото</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">ИНТЕРАКТИВ</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; СТЕРЕО · В ЭФИРЕ &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">СТЕРЕО · В ЭФИРЕ</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Двигайте шкалу для поиска частот</span>
+              <span class="tuner-hint">Двигайте шкалу для поиска частот</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100 % НА УСТРОЙСТВЕ</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">КЛЮЧЕВЫЕ ВОЗМОЖНОСТИ</div>
-        <h2 class="sec-title">FM Radio Главная</h2>
+        <h2 class="sec-title">Создано для чистого звучания и удобного поиска эфиров</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM — это Android-приложение для прослушивания мирового онлайн AM и FM радио через Wi-Fi или мобильную сеть без наушников, дополненное 32-полосным эквалайзером, офлайн-плеером FLAC/WAV, текстами LRC, открытыми RSS-подкастами и локальными двуязычными английскими субтитрами.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · LIVE</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Мировое онлайн AM/FM и Аналоговая шкала</h3>
             <p>Выбирайте из 8 тематических каналов или вращайте интерактивный Аналоговый FM-тюнер и национальный AM-диапазон по 32x32 Популярным городам с живым битрейтом.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">ОФЛАЙН ИИ · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Английские субтитры на устройстве</h3>
             <p>Следите за англоязычным радио и подкастами с синхронными субтитрами в реальном времени и переводом на 32 языка — 100 % локально, без загрузки аудио в облако.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">32-ПОЛОСНЫЙ EQ</span>
             <h3 style="margin-top:10px;margin-bottom:8px">32-полосный EQ и Консоль мастеринга</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">Изучите каждую функцию, сценарий и руководство</h2>
         <p class="sec-lead">Переходите к подробным руководствам по настройке FM/AM, офлайн ИИ-субтитрам с переводом, 32-полосному эквалайзеру, офлайн FLAC-плееру, Android Auto, DLNA Cast и конфиденциальности.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Мировое онлайн FM и AM радио</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">FM Радио Онлайн</h3>
-            <p>Слушайте FM радио онлайн в прямом эфире со всего мира на Android. 8 кураторских каналов, живой битрейт, быстрое избранное и умный поиск станций по Wi-Fi или 5G.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">Мировое онлайн FM и AM радио</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">FM Радио Онлайн</div>
+                <p class="hub-item__desc">Слушайте FM радио онлайн в прямом эфире со всего мира на Android. 8 кураторских каналов, живой битрейт, быстрое избранное и умный поиск станций по Wi-Fi или 5G.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Приложение AM и FM Радио</div>
+                <p class="hub-item__desc">Слушайте онлайн AM и FM радиостанции на Android со специальным национальным AM-режимом, выбором страны, вокальным EQ для разговорного радио, новостей и спорта.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Аналоговый FM-тюнер</div>
+                <p class="hub-item__desc">Испытайте точную аналоговую шкалу FM и AM частот на Android. Плавная прокрутка, кнопки SEEK +/-, индикатор СТЕРЕО В ЭФИРЕ и 32x32 Популярных города мира.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">FM Радио без наушников</div>
+                <p class="hub-item__desc">Слушайте живое FM и AM радио на смартфонах Android без наушников, разъёма 3,5 мм и аппаратного FM-чипа. Чистый стереозвук через Wi-Fi, 4G, 5G и Bluetooth.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Местное и Городское Радио</div>
+                <p class="hub-item__desc">Находите местные радиостанции рядом с вами или включайте эфиры родного города среди 32x32 мегаполисов мира. Двойной поиск по названию, жанру и городу на Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Радио HiFi Мастер</div>
+                <p class="hub-item__desc">Слушайте аудиофильское интернет-радио с высоким битрейтом на Android. Отдельный канал HiFi Мастер, живой битрейт кбит/с, профили Bluetooth и 32-полосный эквалайзер.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Мировое онлайн FM и AM радио</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Приложение AM и FM Радио</h3>
-            <p>Слушайте онлайн AM и FM радиостанции на Android со специальным национальным AM-режимом, выбором страны, вокальным EQ для разговорного радио, новостей и спорта.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">Офлайн ИИ-субтитры в реальном времени</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Живые Английские Субтитры</div>
+                <p class="hub-item__desc">Читайте синхронные английские субтитры в реальном времени во время прослушивания англоязычного FM-радио на Android. 100 % локальное ИИ-распознавание и перевод по клику.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Двуязычный Перевод Радио</div>
+                <p class="hub-item__desc">Слушайте английское FM-радио с одновременным переводом субтитров на русский язык на Android. 100 % локальный офлайн-перевод на 32 языка без отправки данных на серверы.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Английский по Радио</div>
+                <p class="hub-item__desc">Тренируйте живой английский на слух по новостному радио и подкастам с офлайн ИИ-субтитрами на русском, кликабельным словарём и вокальным EQ Репетитор английского.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Живые Субтитры Подкастов</div>
+                <p class="hub-item__desc">Слушайте открытые англоязычные RSS-подкасты с офлайн ИИ-субтитрами в реальном времени и переводом на русский на Android. Выделенный режим English · CC в 14 категориях.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Офлайн ИИ и Приватность</div>
+                <p class="hub-item__desc">Узнайте, как FM Radio: HiFi Radio AM FM выполняет распознавание речи и двуязычный перевод на 100 % локально на Android без отправки аудио на серверы и с полным контролем кэша.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Мировое онлайн FM и AM радио</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Аналоговый FM-тюнер</h3>
-            <p>Испытайте точную аналоговую шкалу FM и AM частот на Android. Плавная прокрутка, кнопки SEEK +/-, индикатор СТЕРЕО В ЭФИРЕ и 32x32 Популярных города мира.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">32-полосный EQ и мастеринг</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">32-полосный Эквалайзер</div>
+                <p class="hub-item__desc">Тонко настраивайте онлайн FM-радио, подкасты и офлайн-музыку FLAC настоящим 32-полосным графическим эквалайзером на Android. 12 студийных пресетов и 3 своих слота.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Консоль Мастеринга HiFi</div>
+                <p class="hub-item__desc">Управляйте стереопанорамой, динамическим диапазоном, Smart HiFi Air, мастер-компрессором и раздельным балансом голоса (Mid) и аккомпанемента (Side) на Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12 Пресетов и Профили Устройств</div>
+                <p class="hub-item__desc">Мгновенно переключайте 12 акустических пресетов и раздельные Аппаратные акустические карты для динамика телефона, наушников и автозвука на Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO и Защита Питания</div>
+                <p class="hub-item__desc">Обеспечьте стабильную работу FM-радио и FLAC-музыки при выключенном экране. Выбирайте качество PRO или экономию ECO и легко настройте политику батареи Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Мировое онлайн FM и AM радио</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">FM Радио без наушников</h3>
-            <p>Слушайте живое FM и AM радио на смартфонах Android без наушников, разъёма 3,5 мм и аппаратного FM-чипа. Чистый стереозвук через Wi-Fi, 4G, 5G и Bluetooth.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">Офлайн FLAC плеер и подкасты</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Офлайн FLAC Плеер</div>
+                <p class="hub-item__desc">Слушайте локальные файлы FLAC, WAV, ALAC, APE, M4A, OGG и MP3 на 100 % офлайн на Android. Безопасный импорт папок, 32-полосный EQ, тексты LRC и DLNA/Google Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Синхронные Тексты LRC</div>
+                <p class="hub-item__desc">Плавный экран синхронизированных текстов LRC 120 Гц для офлайн-музыки на Android. Подключайте локальные .lrc, нажимайте строки для перемотки и подстраивайте время ±0,2 с.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Плейлисты и Медиатека</div>
+                <p class="hub-item__desc">Упорядочивайте тысячи локальных lossless-треков на Android с личными плейлистами, пакетным добавлением, быстрой прокруткой A-Z, режимами повтора и 32-полосным EQ.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Открытые RSS-подкасты</div>
+                <p class="hub-item__desc">Слушайте открытые RSS 2.0-подкасты напрямую от авторов в 14 категориях на Android. Региональные чарты, подписки, вставка RSS-ссылки, 32-полосный EQ и живые субтитры.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Мировое онлайн FM и AM радио</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Местное и Городское Радио</h3>
-            <p>Находите местные радиостанции рядом с вами или включайте эфиры родного города среди 32x32 мегаполисов мира. Двойной поиск по названию, жанру и городу на Android.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">Авто, Cast и студийные темы</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Авторадио Android Auto</div>
+                <p class="hub-item__desc">Слушайте онлайн AM/FM-радио и офлайн-музыку FLAC на экране автомобиля с Android Auto. Голосовой поиск, приглушение для навигатора и 3-ступенчатый переключатель HiFi.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA и Google Cast</div>
+                <p class="hub-item__desc">Передавайте онлайн AM/FM-радио и локальные FLAC-альбомы на смарт-ТВ, AV-ресиверы и колонки по DLNA/UPnP и Google Cast с управлением громкостью кнопками телефона.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Таймер Сна в Радио</div>
+                <p class="hub-item__desc">Засыпайте под мягкий джаз, спокойное радио или локальную музыку на Android с настраиваемым таймером сна от 1 до 720 минут, пресетом Глубокий сон и тёмными темами.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13 Тем и Режим Планшета</div>
+                <p class="hub-item__desc">Настройте внешний вид радиоплеера на Android с помощью 13 светлых и тёмных студийных тем (Пастель Ривьеры, Титан Orpheus), вращающегося винила и планшетной раскладки.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8 Тематических Каналов</div>
+                <p class="hub-item__desc">Слушайте в прямом эфире Поп-хиты, Кафе-джаз, Хард-рок, Новости, HiFi Мастер, Мировые хиты, Рядом и Моё радио на Android с единым поиском по жанрам и тегам.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Мировое онлайн FM и AM радио</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Радио HiFi Мастер</h3>
-            <p>Слушайте аудиофильское интернет-радио с высоким битрейтом на Android. Отдельный канал HiFi Мастер, живой битрейт кбит/с, профили Bluetooth и 32-полосный эквалайзер.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">Руководства и правовой центр</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Полное Руководство</div>
+                <p class="hub-item__desc">Освойте все функции FM Radio: HiFi Radio AM FM на Android. Полный гид по 5 вкладкам, Аналоговому FM/AM-тюнеру, 32-полосному EQ, Офлайн ИИ-субтитрам, FLAC, Подкастам и Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Гид: Тюнер и Поиск</div>
+                <p class="hub-item__desc">Пошаговый гид по настройке региональных FM-диапазонов, национального AM-режима, 32x32 Популярных городов и поиску радиостанций, подкастов, локальной музыки и RSS-лент.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Гид: 32-полосный EQ</div>
+                <p class="hub-item__desc">Практическое руководство по настройке баса, голоса и верхов в 32-полосном EQ, выбору профилей Телефон/Наушники/Авто, сохранению 3 слотов и выбору между PRO и ECO.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Гид: Субтитры и LRC</div>
+                <p class="hub-item__desc">Пошаговая инструкция по запуску 100 % локальных английских ИИ-субтитров, русского перевода, словаря по клику, подключению файлов .lrc и коррекции ±0,2 с.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Гид: Cast, Авто и Питание</div>
+                <p class="hub-item__desc">Практическое руководство по передаче FM-радио и FLAC на смарт-ТВ и колонки, подключению Android Auto и защите фонового аудио от отключения при выключении экрана.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">FAQ и Центр Помощи</div>
+                <p class="hub-item__desc">Ответы на главные вопросы о FM Radio: HiFi Radio AM FM: работа без наушников, онлайн-радио и офлайн-музыка, VIP-подписка, субтитры, Cast и связь с поддержкой.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Приватность, Open Source и DMCA</div>
+                <p class="hub-item__desc">Официальные принципы приватности, соблюдение правил Google Play, отказ от хостинга сторонних потоков и RSS-подкастов, контакт DMCA и уведомления о товарных знаках.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Офлайн ИИ-субтитры в реальном времени</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Живые Английские Субтитры</h3>
-            <p>Читайте синхронные английские субтитры в реальном времени во время прослушивания англоязычного FM-радио на Android. 100 % локальное ИИ-распознавание и перевод по клику.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Офлайн ИИ-субтитры в реальном времени</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Двуязычный Перевод Радио</h3>
-            <p>Слушайте английское FM-радио с одновременным переводом субтитров на русский язык на Android. 100 % локальный офлайн-перевод на 32 языка без отправки данных на серверы.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Офлайн ИИ-субтитры в реальном времени</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Английский по Радио</h3>
-            <p>Тренируйте живой английский на слух по новостному радио и подкастам с офлайн ИИ-субтитрами на русском, кликабельным словарём и вокальным EQ Репетитор английского.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Офлайн ИИ-субтитры в реальном времени</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Живые Субтитры Подкастов</h3>
-            <p>Слушайте открытые англоязычные RSS-подкасты с офлайн ИИ-субтитрами в реальном времени и переводом на русский на Android. Выделенный режим English · CC в 14 категориях.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Офлайн ИИ-субтитры в реальном времени</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Офлайн ИИ и Приватность</h3>
-            <p>Узнайте, как FM Radio: HiFi Radio AM FM выполняет распознавание речи и двуязычный перевод на 100 % локально на Android без отправки аудио на серверы и с полным контролем кэша.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">32-полосный EQ и мастеринг</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">32-полосный Эквалайзер</h3>
-            <p>Тонко настраивайте онлайн FM-радио, подкасты и офлайн-музыку FLAC настоящим 32-полосным графическим эквалайзером на Android. 12 студийных пресетов и 3 своих слота.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">32-полосный EQ и мастеринг</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Консоль Мастеринга HiFi</h3>
-            <p>Управляйте стереопанорамой, динамическим диапазоном, Smart HiFi Air, мастер-компрессором и раздельным балансом голоса (Mid) и аккомпанемента (Side) на Android.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">32-полосный EQ и мастеринг</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12 Пресетов и Профили Устройств</h3>
-            <p>Мгновенно переключайте 12 акустических пресетов и раздельные Аппаратные акустические карты для динамика телефона, наушников и автозвука на Android.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">32-полосный EQ и мастеринг</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO и Защита Питания</h3>
-            <p>Обеспечьте стабильную работу FM-радио и FLAC-музыки при выключенном экране. Выбирайте качество PRO или экономию ECO и легко настройте политику батареи Android.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Офлайн FLAC плеер и подкасты</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Офлайн FLAC Плеер</h3>
-            <p>Слушайте локальные файлы FLAC, WAV, ALAC, APE, M4A, OGG и MP3 на 100 % офлайн на Android. Безопасный импорт папок, 32-полосный EQ, тексты LRC и DLNA/Google Cast.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Офлайн FLAC плеер и подкасты</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Синхронные Тексты LRC</h3>
-            <p>Плавный экран синхронизированных текстов LRC 120 Гц для офлайн-музыки на Android. Подключайте локальные .lrc, нажимайте строки для перемотки и подстраивайте время ±0,2 с.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Офлайн FLAC плеер и подкасты</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Плейлисты и Медиатека</h3>
-            <p>Упорядочивайте тысячи локальных lossless-треков на Android с личными плейлистами, пакетным добавлением, быстрой прокруткой A-Z, режимами повтора и 32-полосным EQ.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Офлайн FLAC плеер и подкасты</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Открытые RSS-подкасты</h3>
-            <p>Слушайте открытые RSS 2.0-подкасты напрямую от авторов в 14 категориях на Android. Региональные чарты, подписки, вставка RSS-ссылки, 32-полосный EQ и живые субтитры.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Авто, Cast и студийные темы</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Авторадио Android Auto</h3>
-            <p>Слушайте онлайн AM/FM-радио и офлайн-музыку FLAC на экране автомобиля с Android Auto. Голосовой поиск, приглушение для навигатора и 3-ступенчатый переключатель HiFi.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Авто, Cast и студийные темы</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA и Google Cast</h3>
-            <p>Передавайте онлайн AM/FM-радио и локальные FLAC-альбомы на смарт-ТВ, AV-ресиверы и колонки по DLNA/UPnP и Google Cast с управлением громкостью кнопками телефона.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Авто, Cast и студийные темы</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Таймер Сна в Радио</h3>
-            <p>Засыпайте под мягкий джаз, спокойное радио или локальную музыку на Android с настраиваемым таймером сна от 1 до 720 минут, пресетом Глубокий сон и тёмными темами.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Авто, Cast и студийные темы</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13 Тем и Режим Планшета</h3>
-            <p>Настройте внешний вид радиоплеера на Android с помощью 13 светлых и тёмных студийных тем (Пастель Ривьеры, Титан Orpheus), вращающегося винила и планшетной раскладки.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Авто, Cast и студийные темы</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8 Тематических Каналов</h3>
-            <p>Слушайте в прямом эфире Поп-хиты, Кафе-джаз, Хард-рок, Новости, HiFi Мастер, Мировые хиты, Рядом и Моё радио на Android с единым поиском по жанрам и тегам.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Руководства и правовой центр</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Полное Руководство</h3>
-            <p>Освойте все функции FM Radio: HiFi Radio AM FM на Android. Полный гид по 5 вкладкам, Аналоговому FM/AM-тюнеру, 32-полосному EQ, Офлайн ИИ-субтитрам, FLAC, Подкастам и Cast.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Руководства и правовой центр</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Гид: Тюнер и Поиск</h3>
-            <p>Пошаговый гид по настройке региональных FM-диапазонов, национального AM-режима, 32x32 Популярных городов и поиску радиостанций, подкастов, локальной музыки и RSS-лент.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Руководства и правовой центр</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Гид: 32-полосный EQ</h3>
-            <p>Практическое руководство по настройке баса, голоса и верхов в 32-полосном EQ, выбору профилей Телефон/Наушники/Авто, сохранению 3 слотов и выбору между PRO и ECO.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Руководства и правовой центр</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Гид: Субтитры и LRC</h3>
-            <p>Пошаговая инструкция по запуску 100 % локальных английских ИИ-субтитров, русского перевода, словаря по клику, подключению файлов .lrc и коррекции ±0,2 с.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Руководства и правовой центр</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Гид: Cast, Авто и Питание</h3>
-            <p>Практическое руководство по передаче FM-радио и FLAC на смарт-ТВ и колонки, подключению Android Auto и защите фонового аудио от отключения при выключении экрана.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Руководства и правовой центр</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">FAQ и Центр Помощи</h3>
-            <p>Ответы на главные вопросы о FM Radio: HiFi Radio AM FM: работа без наушников, онлайн-радио и офлайн-музыка, VIP-подписка, субтитры, Cast и связь с поддержкой.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Руководства и правовой центр</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Приватность, Open Source и DMCA</h3>
-            <p>Официальные принципы приватности, соблюдение правил Google Play, отказ от хостинга сторонних потоков и RSS-подкастов, контакт DMCA и уведомления о товарных знаках.</p>
-          </div>
-          <div class="card__foot"><span>Открыть гид</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Мировое AM/FM + Аналоговая шкала</strong></td><td class="cmp-muted">Только плоский список</td><td class="cmp-yes">8 тематических каналов + тактильный FM и национальный AM-тюнер</td></tr>
-            <tr><td><strong>Английские субтитры и перевод</strong></td><td class="cmp-muted">Отсутствуют</td><td class="cmp-yes">100 % локальные офлайн ИИ-субтитры + перевод на 32 языка</td></tr>
-            <tr><td><strong>Точный аудиоэквалайзер</strong></td><td class="cmp-muted">Нет или базовый 5-полосный</td><td class="cmp-yes">32-полосный графический EQ + Консоль Mid/Side + 12 пресетов</td></tr>
-            <tr><td><strong>Офлайн-музыка без потерь и тексты</strong></td><td class="cmp-muted">Только потоковое радио</td><td class="cmp-yes">Плеер FLAC, WAV, ALAC, APE + синхронные тексты LRC 120 Гц</td></tr>
-            <tr><td><strong>Открытые RSS-подкасты</strong></td><td class="cmp-muted">Нужно отдельное приложение</td><td class="cmp-yes">Встроенный хаб RSS-подкастов в 14 категориях с Live CC</td></tr>
-            <tr><td><strong>Дом и автомобиль</strong></td><td class="cmp-muted">Ограничено или закрыто</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto с HiFi на экране авто</td></tr>
-            <tr><td><strong>Дизайн и языки</strong></td><td class="cmp-muted">1-2 темы, мало языков</td><td class="cmp-yes">13 светлых и тёмных студийных тем + 32 языка (включая RTL)</td></tr>
+            <tr><td><strong>Мировое AM/FM + Аналоговая шкала</strong></td><td class="cmp-muted" data-label="Обычное радиоприложение">Только плоский список</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 тематических каналов + тактильный FM и национальный AM-тюнер</td></tr>
+            <tr><td><strong>Английские субтитры и перевод</strong></td><td class="cmp-muted" data-label="Обычное радиоприложение">Отсутствуют</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100 % локальные офлайн ИИ-субтитры + перевод на 32 языка</td></tr>
+            <tr><td><strong>Точный аудиоэквалайзер</strong></td><td class="cmp-muted" data-label="Обычное радиоприложение">Нет или базовый 5-полосный</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32-полосный графический EQ + Консоль Mid/Side + 12 пресетов</td></tr>
+            <tr><td><strong>Офлайн-музыка без потерь и тексты</strong></td><td class="cmp-muted" data-label="Обычное радиоприложение">Только потоковое радио</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Плеер FLAC, WAV, ALAC, APE + синхронные тексты LRC 120 Гц</td></tr>
+            <tr><td><strong>Открытые RSS-подкасты</strong></td><td class="cmp-muted" data-label="Обычное радиоприложение">Нужно отдельное приложение</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Встроенный хаб RSS-подкастов в 14 категориях с Live CC</td></tr>
+            <tr><td><strong>Дом и автомобиль</strong></td><td class="cmp-muted" data-label="Обычное радиоприложение">Ограничено или закрыто</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto с HiFi на экране авто</td></tr>
+            <tr><td><strong>Дизайн и языки</strong></td><td class="cmp-muted" data-label="Обычное радиоприложение">1-2 темы, мало языков</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 светлых и тёмных студийных тем + 32 языка (включая RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32-пол. EQ · ИИ CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32-пол. EQ · ИИ CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ru-RU&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dru%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=ru" data-open-label="Открыть в приложении" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

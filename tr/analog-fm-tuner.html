@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Android Analog FM Radyo Kadranı — Dokunsal Arama ve Seek</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Safir Altın" data-name-riviera="Riviera Pastel" aria-label="Safir Altın" title="Safir Altın / Riviera Pastel">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Safir Altın</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Dil Seçin">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Safir Altın</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>BÖLÜM 01 · HASSAS FREKANS KADRANI</span>
-          </div>
-          <h1 class="hero-h1">Modern Android İçin Tasarlanmış Dokunsal Analog FM ve AM Kadranı</h1>
-          <p class="hero-lead">Gerçek bir radyo kadranını çevirmenin eşsiz keyfini geri getirin—akıcı 120Hz dokunmatik fizik, anında SEEK düğmeleri, bölgesel bant taraması ve dünya şehirlerine tek dokunuşla geçişle yenilendi.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM içindeki Analog FM Radyo alıcısı, klasik bir stereo HiFi alıcı kadranını Android&#x27;de yeniden canlandırır; kaydırarak ayarlanan frekans ölçeği, SEEK -/+ adımlaması, STEREO/CANLI YAYIN kilit göstergesi ve küresel şehir geçişini tek ekranda sunar.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>BÖLÜM 01 · HASSAS FREKANS KADRANI</span>
+            </div>
+            <h1 class="hero-h1">Modern Android İçin Tasarlanmış Dokunsal Analog FM ve AM Kadranı</h1>
+            <p class="hero-lead">Gerçek bir radyo kadranını çevirmenin eşsiz keyfini geri getirin—akıcı 120Hz dokunmatik fizik, anında SEEK düğmeleri, bölgesel bant taraması ve dünya şehirlerine tek dokunuşla geçişle yenilendi.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=tr-TR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dtr%26utm_campaign%3Danalog-fm-tuner" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play&#x27;den İndir">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Yükle</span><span class="hero-key__lg">Google Play&#x27;den İndir</span></span>
-            </a>
-            <a href="../open/?to=tuner&amp;lang=tr" rel="nofollow" class="hero-key hero-key--open" aria-label="Uygulamada Aç">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Uygulama</span><span class="hero-key__lg">Uygulamada Aç</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Kullanım Rehberi">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Rehber</span><span class="hero-key__lg">Kullanım Rehberi</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=tr-TR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dtr%26utm_campaign%3Danalog-fm-tuner" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play&#x27;den İndir">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Yükle</span><span class="hero-key__lg">Google Play&#x27;den İndir</span></span>
+              </a>
+              <a href="../open/?to=tuner&amp;lang=tr" rel="nofollow" class="hero-key hero-key--open" aria-label="Uygulamada Aç">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Uygulama</span><span class="hero-key__lg">Uygulamada Aç</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Kullanım Rehberi">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Rehber</span><span class="hero-key__lg">Kullanım Rehberi</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Küresel Canlı Radyo</dd></div>
             <div class="spec-card"><dt>32 Bant</dt><dd>Stüdyo Ekolayzer</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Çevrimdışı Altyazı</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="Şehir veya Türe Göre Radyo Keşfet">
+          <span class="hero-visual__phone"><img src="../assets/gallery/tr/06_smart_geo_search.webp" alt="Şehir veya Türe Göre Radyo Keşfet" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">ŞEHİR VE TÜR</span>
+            <span class="hero-visual__title">Şehir veya Türe Göre Radyo Keşfet</span>
+            <span class="hero-visual__meta">Ad, etiket ve konumla hızlı küresel arama</span>
+            <span class="hero-visual__tag">GERÇEK ANDROID EKRAN GÖRÜNTÜLERİ &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Safir Altın</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">ETKİLEŞİMLİ</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · CANLI YAYIN &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · CANLI YAYIN</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Frekansları keşfetmek için kadranı kaydırın</span>
+              <span class="tuner-hint">Frekansları keşfetmek için kadranı kaydırın</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">%100 CİHAZ İÇİ</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">TEMEL ÖZELLİKLER</div>
         <h2 class="sec-title">Analog FM Alıcı</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM içindeki Analog FM Radyo alıcısı, klasik bir stereo HiFi alıcı kadranını Android&#x27;de yeniden canlandırır; kaydırarak ayarlanan frekans ölçeği, SEEK -/+ adımlaması, STEREO/CANLI YAYIN kilit göstergesi ve küresel şehir geçişini tek ekranda sunar.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">DOKUNSAL KADRAN</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Akıcı Kaydırmalı Frekans Ölçeği</h3>
             <p>Tepkisel dokunuş hissi ve net CANLI YAYIN kilit geri bildirimiyle parmağınızı bölgesel FM frekansları veya ulusal AM adımları üzerinde akıcı biçimde kaydırın.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">SEEK +/-</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Anında Bant Taraması ve Seek Kontrolleri</h3>
             <p>Boş parazitlere takılmadan doğrulanmış bir canlı istasyondan diğerine doğrudan atlamak için SEEK - veya SEEK + düğmesine dokunun.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">POPÜLER ŞEHİRLER</span>
             <h3 style="margin-top:10px;margin-bottom:8px">32x32 Küresel Şehir Arasında Geçiş</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Küresel AM/FM + Analog Kadran</strong></td><td class="cmp-muted">Yalnızca basit düz istasyon listesi</td><td class="cmp-yes">8 seçkin kanal + dokunsal Analog FM ve Ulusal AM kadranı</td></tr>
-            <tr><td><strong>Canlı İngilizce Altyazı ve Çeviri</strong></td><td class="cmp-muted">Bulunmuyor</td><td class="cmp-yes">%100 cihaz içi çevrimdışı yapay zeka altyazı + 32 dilde çeviri</td></tr>
-            <tr><td><strong>Hassas Ses Ekolayzeri</strong></td><td class="cmp-muted">Yok veya temel 5 bant</td><td class="cmp-yes">32 bant grafik EQ + Mid/Side Mastering Konsolu + 12 ön ayar</td></tr>
-            <tr><td><strong>Çevrimdışı Kayıpsız Müzik ve Sözler</strong></td><td class="cmp-muted">Yalnızca radyo akışı</td><td class="cmp-yes">FLAC, WAV, ALAC, APE oynatıcı + 120Hz senkronize LRC sözler</td></tr>
-            <tr><td><strong>Açık RSS Podcast Merkezi</strong></td><td class="cmp-muted">Ayrı uygulama gerektirir</td><td class="cmp-yes">Canlı altyazı destekli 14 kategorili dahili açık RSS podcast merkezi</td></tr>
-            <tr><td><strong>Oturma Odası ve Araç Ekosistemi</strong></td><td class="cmp-muted">Kısıtlı veya kilitli</td><td class="cmp-yes">DLNA/UPnP, Google Cast + araç içi HiFi kontrollü Android Auto</td></tr>
-            <tr><td><strong>Görsel Tasarım ve Dil Desteği</strong></td><td class="cmp-muted">1-2 tema, sınırlı dil</td><td class="cmp-yes">13 koyu ve açık stüdyo teması + 32 yerel dil (RTL dahil)</td></tr>
+            <tr><td><strong>Küresel AM/FM + Analog Kadran</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Yalnızca basit düz istasyon listesi</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 seçkin kanal + dokunsal Analog FM ve Ulusal AM kadranı</td></tr>
+            <tr><td><strong>Canlı İngilizce Altyazı ve Çeviri</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Bulunmuyor</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">%100 cihaz içi çevrimdışı yapay zeka altyazı + 32 dilde çeviri</td></tr>
+            <tr><td><strong>Hassas Ses Ekolayzeri</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Yok veya temel 5 bant</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32 bant grafik EQ + Mid/Side Mastering Konsolu + 12 ön ayar</td></tr>
+            <tr><td><strong>Çevrimdışı Kayıpsız Müzik ve Sözler</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Yalnızca radyo akışı</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC, WAV, ALAC, APE oynatıcı + 120Hz senkronize LRC sözler</td></tr>
+            <tr><td><strong>Açık RSS Podcast Merkezi</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Ayrı uygulama gerektirir</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Canlı altyazı destekli 14 kategorili dahili açık RSS podcast merkezi</td></tr>
+            <tr><td><strong>Oturma Odası ve Araç Ekosistemi</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Kısıtlı veya kilitli</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + araç içi HiFi kontrollü Android Auto</td></tr>
+            <tr><td><strong>Görsel Tasarım ve Dil Desteği</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">1-2 tema, sınırlı dil</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 koyu ve açık stüdyo teması + 32 yerel dil (RTL dahil)</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32 Bant EQ · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32 Bant EQ · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=tr-TR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dtr%26utm_campaign%3Danalog-fm-tuner" data-open-href="../open/?to=tuner&amp;lang=tr" data-open-label="Uygulamada Aç" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

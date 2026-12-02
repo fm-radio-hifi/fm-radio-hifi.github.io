@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM — Đài FM Trực tuyến, EQ 32 Dải &amp; Phụ đề AI</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Lam Ngọc Vàng" data-name-riviera="Pastel Riviera" aria-label="Lam Ngọc Vàng" title="Lam Ngọc Vàng / Pastel Riviera">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Lam Ngọc Vàng</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Chọn Ngôn ngữ">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Lam Ngọc Vàng</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>CỔNG THÔNG TIN ÂM THANH ANDROID CHÍNH THỨC</span>
-          </div>
-          <h1 class="hero-h1">Đài FM &amp; AM Trực tuyến Toàn cầu Kết hợp Chất âm HiFi Phòng thu</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM hội tụ hàng nghìn đài AM/FM trực tuyến toàn cầu, bộ dò tần số cổ điển chân thực, EQ đồ họa 32 dải tần, trình phát nhạc lossless ngoại tuyến, podcast RSS mở và phụ đề tiếng Anh trực tiếp 100% trên máy trong một ứng dụng Android tinh tế.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM là ứng dụng âm thanh Android cho phép nghe hàng nghìn đài AM và FM trực tuyến toàn cầu qua Wi-Fi hoặc dữ liệu di động không cần tai nghe, đi kèm bộ cân bằng EQ 32 dải tần, phát FLAC/WAV ngoại tuyến, lời bài hát LRC đồng bộ, podcast RSS mở và phụ đề song ngữ tiếng Anh AI riêng tư ngay trên thiết bị.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>CỔNG THÔNG TIN ÂM THANH ANDROID CHÍNH THỨC</span>
+            </div>
+            <h1 class="hero-h1">Đài FM &amp; AM Trực tuyến Toàn cầu Kết hợp Chất âm HiFi Phòng thu</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM hội tụ hàng nghìn đài AM/FM trực tuyến toàn cầu, bộ dò tần số cổ điển chân thực, EQ đồ họa 32 dải tần, trình phát nhạc lossless ngoại tuyến, podcast RSS mở và phụ đề tiếng Anh trực tiếp 100% trên máy trong một ứng dụng Android tinh tế.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=vi&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dvi%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Tải trên Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Cài đặt</span><span class="hero-key__lg">Tải trên Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=vi" rel="nofollow" class="hero-key hero-key--open" aria-label="Mở trong Ứng dụng">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Mở App</span><span class="hero-key__lg">Mở trong Ứng dụng</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Hướng dẫn Sử dụng">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Hướng dẫn</span><span class="hero-key__lg">Hướng dẫn Sử dụng</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=vi&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dvi%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Tải trên Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Cài đặt</span><span class="hero-key__lg">Tải trên Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=vi" rel="nofollow" class="hero-key hero-key--open" aria-label="Mở trong Ứng dụng">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Mở App</span><span class="hero-key__lg">Mở trong Ứng dụng</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Hướng dẫn Sử dụng">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Hướng dẫn</span><span class="hero-key__lg">Hướng dẫn Sử dụng</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Đài Trực tuyến Toàn cầu</dd></div>
             <div class="spec-card"><dt>32 Dải tần</dt><dd>Bộ Cân bằng Studio</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Phụ đề Ngoại tuyến</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — Nghe Đài AM/FM Trực tuyến, EQ 32 Dải tần &amp; Phụ đề AI Ngoại tuyến">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — Nghe Đài AM/FM Trực tuyến, EQ 32 Dải tần &amp; Phụ đề AI Ngoại tuyến" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">Khám phá FM Radio: HiFi Radio AM FM Thực tế</span>
+            <span class="hero-visual__tag">ẢNH CHỤP MÀN HÌNH ANDROID THỰC TẾ &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Lam Ngọc Vàng</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">TƯƠNG TÁC</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · ĐANG PHÁT SÓNG &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · ĐANG PHÁT SÓNG</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Trượt vòng xoay để khám phá tần số</span>
+              <span class="tuner-hint">Trượt vòng xoay để khám phá tần số</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100% TRÊN THIẾT BỊ</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">TÍNH NĂNG CỐT LÕI</div>
-        <h2 class="sec-title">Trang chủ FM Radio</h2>
+        <h2 class="sec-title">Chế tác cho Chất âm Tinh khiết &amp; Khám phá Mượt mà</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM là ứng dụng âm thanh Android cho phép nghe hàng nghìn đài AM và FM trực tuyến toàn cầu qua Wi-Fi hoặc dữ liệu di động không cần tai nghe, đi kèm bộ cân bằng EQ 32 dải tần, phát FLAC/WAV ngoại tuyến, lời bài hát LRC đồng bộ, podcast RSS mở và phụ đề song ngữ tiếng Anh AI riêng tư ngay trên thiết bị.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · LIVE</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Đài AM/FM Toàn cầu &amp; Dò sóng Cổ điển</h3>
             <p>Khám phá 8 kênh trực tiếp tuyển chọn hoặc xoay cần Dò đài FM Cổ điển và băng tần AM Quốc gia qua 32x32 Thành phố nổi bật kèm hiển thị tốc độ bit trực tiếp.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">AI OFFLINE · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Phụ đề Tiếng Anh Trực tiếp Trên máy</h3>
             <p>Theo dõi đài phát thanh và podcast tiếng Anh bằng phụ đề đồng bộ thời gian thực cùng bản dịch song ngữ sang 32 ngôn ngữ—xử lý cục bộ, không tải âm thanh lên mạng.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">EQ 32 DẢI TẦN</span>
             <h3 style="margin-top:10px;margin-bottom:8px">EQ 32 Dải tần &amp; Bàn điều khiển Mastering</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">Khám phá Mọi Tính năng, Tình huống &amp; Hướng dẫn</h2>
         <p class="sec-lead">Đọc hướng dẫn chuyên sâu về dò đài FM/AM toàn cầu, phụ đề song ngữ AI ngoại tuyến, EQ 32 dải tần, phát nhạc FLAC lossless, Android Auto, truyền phát DLNA và pháp lý.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Đài FM &amp; AM Trực tuyến Toàn cầu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Đài FM Trực tuyến</h3>
-            <p>Nghe đài FM trực tuyến từ khắp thế giới trên Android. Khám phá 8 kênh tuyển chọn, hiển thị tốc độ bit trực tiếp, lưu yêu thích nhanh và tìm đài thông minh qua Wi-Fi hay 5G.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">Đài FM &amp; AM Trực tuyến Toàn cầu</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Đài FM Trực tuyến</div>
+                <p class="hub-item__desc">Nghe đài FM trực tuyến từ khắp thế giới trên Android. Khám phá 8 kênh tuyển chọn, hiển thị tốc độ bit trực tiếp, lưu yêu thích nhanh và tìm đài thông minh qua Wi-Fi hay 5G.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Ứng dụng Radio AM &amp; FM</div>
+                <p class="hub-item__desc">Nghe radio AM FM online trên Android với chế độ Băng tần AM Quốc gia riêng, chọn quốc gia nhanh, EQ giọng đọc phát thanh và các kênh tin tức, thể thao, âm nhạc rõ nét.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Dò đài FM Cổ điển</div>
+                <p class="hub-item__desc">Trải nghiệm vòng xoay dò tần số FM và AM cổ điển chính xác trên Android. Trượt để dò sóng, bấm SEEK +/-, khóa tín hiệu STEREO và khám phá 32x32 Thành phố nổi bật.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio FM Không cần Tai nghe</div>
+                <p class="hub-item__desc">Nghe đài FM và AM trực tiếp trên điện thoại Android không cần tai nghe dây, jack 3.5mm hay chip FM phần cứng. Âm thanh stereo rõ nét qua Wi-Fi, 4G, 5G và loa Bluetooth.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Đài Địa phương &amp; Thành phố</div>
+                <p class="hub-item__desc">Tìm đài phát thanh địa phương gần bạn hoặc mở đài quê hương từ 32x32 thành phố toàn cầu. Tìm kiếm hai chế độ Tên, Thể loại và Thành phố/Địa điểm trên Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Đài HiFi Master</div>
+                <p class="hub-item__desc">Nghe radio internet audiophile tốc độ bit cao trên Android. Kênh chuyên biệt HiFi Master, thông số kbps trực tiếp, tối ưu tai nghe Bluetooth và EQ 32 dải tần chuẩn studio.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Đài FM &amp; AM Trực tuyến Toàn cầu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Ứng dụng Radio AM &amp; FM</h3>
-            <p>Nghe radio AM FM online trên Android với chế độ Băng tần AM Quốc gia riêng, chọn quốc gia nhanh, EQ giọng đọc phát thanh và các kênh tin tức, thể thao, âm nhạc rõ nét.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">Phụ đề AI Ngoại tuyến Trực tiếp</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Phụ đề Tiếng Anh Trực tiếp</div>
+                <p class="hub-item__desc">Đọc phụ đề tiếng Anh trực tiếp đồng bộ khi nghe đài FM tiếng Anh trên Android. Phụ đề AI ngoại tuyến 100% trên thiết bị kèm chạm từ để tra nghĩa nhanh.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Dịch Song ngữ Radio</div>
+                <p class="hub-item__desc">Nghe đài FM tiếng Anh kèm phụ đề song ngữ tiếng Việt đồng thời trên Android. Dịch thần kinh ngoại tuyến ngay trên máy sang tiếng Việt và 31 ngôn ngữ toàn cầu.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Học Tiếng Anh Qua Radio</div>
+                <p class="hub-item__desc">Làm chủ kỹ năng nghe tiếng Anh thực tế với đài tin tức trực tiếp, podcast tiếng Anh, phụ đề song ngữ AI ngoại tuyến, tra từ một chạm và EQ Gia sư Tiếng Anh.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Phụ đề Trực tiếp Podcast</div>
+                <p class="hub-item__desc">Nghe podcast RSS mở tiếng Anh kèm phụ đề AI ngoại tuyến thời gian thực và dịch song ngữ trên Android. Chuyên mục English CC chọn lọc qua 14 chủ đề.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">AI Ngoại tuyến &amp; Bảo mật</div>
+                <p class="hub-item__desc">Tìm hiểu cách FM Radio: HiFi Radio AM FM xử lý nhận dạng giọng nói và dịch song ngữ 100% cục bộ trên Android, không tải âm thanh lên máy chủ và dễ xóa bộ nhớ đệm.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Đài FM &amp; AM Trực tuyến Toàn cầu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Dò đài FM Cổ điển</h3>
-            <p>Trải nghiệm vòng xoay dò tần số FM và AM cổ điển chính xác trên Android. Trượt để dò sóng, bấm SEEK +/-, khóa tín hiệu STEREO và khám phá 32x32 Thành phố nổi bật.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">EQ 32 Dải tần &amp; Bàn Mastering</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">EQ Đồ họa 32 Dải tần</div>
+                <p class="hub-item__desc">Tinh chỉnh đài FM trực tuyến, podcast và nhạc FLAC ngoại tuyến bằng bộ cân bằng đồ họa 32 dải tần thực thụ trên Android. 12 cấu hình studio, 3 khe tùy chỉnh và âm thanh sạch.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Bàn điều khiển Mastering</div>
+                <p class="hub-item__desc">Định hình Độ rộng Stereo, Dải động, Smart HiFi Air, Nén Mastering và cân bằng độc lập EQ Giọng hát (Mid) với EQ Nhạc đệm (Side) ngay trên Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12 Cấu hình &amp; Hồ sơ Thiết bị</div>
+                <p class="hub-item__desc">Chuyển tức thì giữa 12 cấu hình âm học phòng thu và Bản đồ Âm học Phần cứng riêng cho Loa Điện thoại, Tai nghe và Âm thanh Ô tô trên Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO &amp; Bảo vệ Nguồn</div>
+                <p class="hub-item__desc">Giữ đài FM trực tiếp và nhạc lossless phát mượt khi tắt màn hình. Chọn chất âm PRO hoặc tiết kiệm pin ECO và tối ưu chính sách pin nền Android dễ dàng.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Đài FM &amp; AM Trực tuyến Toàn cầu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio FM Không cần Tai nghe</h3>
-            <p>Nghe đài FM và AM trực tiếp trên điện thoại Android không cần tai nghe dây, jack 3.5mm hay chip FM phần cứng. Âm thanh stereo rõ nét qua Wi-Fi, 4G, 5G và loa Bluetooth.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">Nghe nhạc Lossless &amp; Podcast</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Nghe nhạc FLAC Ngoại tuyến</div>
+                <p class="hub-item__desc">Nghe nhạc FLAC, WAV, ALAC, APE, M4A, OGG và MP3 cục bộ 100% ngoại tuyến trên Android. Nhập thư mục an toàn, EQ 32 dải tần, lời LRC đồng bộ và truyền phát DLNA/Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Lời bài hát LRC Đồng bộ</div>
+                <p class="hub-item__desc">Trải nghiệm sân khấu lời bài hát LRC đồng bộ 120Hz mượt mà cho nhạc ngoại tuyến trên Android. Nạp tệp .lrc cục bộ, chạm dòng để tua, căn chỉnh ±0,2 giây và dịch từ.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Playlist &amp; Thư viện Cục bộ</div>
+                <p class="hub-item__desc">Sắp xếp hàng nghìn bản nhạc lossless cục bộ trên Android với playlist riêng, chọn nhiều bài thêm hàng loạt, cuộn nhanh A-Z, chế độ ngẫu nhiên/lặp lại và EQ 32 dải tần.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Podcast RSS Mở</div>
+                <p class="hub-item__desc">Nghe podcast RSS 2.0 công khai trực tiếp từ nhà sáng tạo qua 14 chủ đề trên Android. Bảng xếp hạng vùng, mục Đang theo dõi, dán URL RSS trực tiếp, EQ 32 dải và phụ đề AI.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Đài FM &amp; AM Trực tuyến Toàn cầu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Đài Địa phương &amp; Thành phố</h3>
-            <p>Tìm đài phát thanh địa phương gần bạn hoặc mở đài quê hương từ 32x32 thành phố toàn cầu. Tìm kiếm hai chế độ Tên, Thể loại và Thành phố/Địa điểm trên Android.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">Ô tô, Cast &amp; Giao diện Studio</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio Ô tô Android Auto</div>
+                <p class="hub-item__desc">Nghe đài AM/FM trực tuyến và nhạc FLAC ngoại tuyến ngay trên màn hình ô tô với Android Auto. Tìm kiếm giọng nói, tự hạ tiếng khi dẫn đường và chuyển 3 nấc HiFi trên taplo.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA &amp; Google Cast</div>
+                <p class="hub-item__desc">Phát đài AM/FM trực tuyến và album FLAC lossless ngoại tuyến lên Smart TV, đầu thu AV và loa Chromecast qua DLNA/UPnP và Google Cast, chỉnh âm lượng bằng phím cứng.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio Hẹn giờ Ngủ</div>
+                <p class="hub-item__desc">Chìm vào giấc ngủ cùng nhạc jazz dịu nhẹ, đài trò chuyện hay nhạc lossless trên Android với Hẹn giờ ngủ 1–720 phút linh hoạt, cấu hình Giấc ngủ Sâu và giao diện tối dịu mắt.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13 Giao diện &amp; Chế độ Tablet</div>
+                <p class="hub-item__desc">Cá nhân hóa ứng dụng radio Android với 13 giao diện sáng tối gồm Pastel Riviera &amp; Titan Orpheus, đĩa than xoay, sóng âm trực tiếp và chế độ chia đôi màn hình tablet.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8 Kênh Radio Tuyển chọn</div>
+                <p class="hub-item__desc">Nghe trực tiếp Nhạc Pop, Cafe Jazz, Hard Rock, Tin Quốc tế, HiFi Master, Hot Toàn cầu, Gần đây và Đài của tôi trên Android kèm tìm kiếm thể loại hợp nhất.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Đài FM &amp; AM Trực tuyến Toàn cầu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Đài HiFi Master</h3>
-            <p>Nghe radio internet audiophile tốc độ bit cao trên Android. Kênh chuyên biệt HiFi Master, thông số kbps trực tiếp, tối ưu tai nghe Bluetooth và EQ 32 dải tần chuẩn studio.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">Hướng dẫn &amp; Trung tâm Tin cậy</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Hướng dẫn Sử dụng Đầy đủ</div>
+                <p class="hub-item__desc">Làm chủ mọi tính năng của FM Radio: HiFi Radio AM FM trên Android. Cẩm nang trực quan đủ 5 tab chính, Dò đài FM/AM Cổ điển, EQ 32 Dải, Phụ đề AI, FLAC, Podcast &amp; Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Hướng dẫn: Dò đài &amp; Tìm kiếm</div>
+                <p class="hub-item__desc">Hướng dẫn chi tiết cách dò dải FM khu vực, chuyển sang chế độ AM Quốc gia, khám phá 32x32 Thành phố nổi bật và tìm radio, podcast, nhạc cục bộ cùng nguồn RSS.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Hướng dẫn: Chỉnh EQ 32 Dải</div>
+                <p class="hub-item__desc">Hướng dẫn thực tế cách chỉnh bass, giọng hát và độ thoáng bằng EQ 32 dải tần, thiết lập hồ sơ Điện thoại/Tai nghe/Ô tô, lưu 3 cấu hình riêng và chọn PRO hay ECO.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Hướng dẫn: Phụ đề &amp; Lời LRC</div>
+                <p class="hub-item__desc">Hướng dẫn từng bước bật phụ đề đài tiếng Anh AI ngoại tuyến 100%, dịch song ngữ, tra từ một chạm, nạp tệp .lrc cục bộ và căn chỉnh thời gian lời bài hát ±0,2 giây.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Hướng dẫn: Cast, Auto &amp; Pin</div>
+                <p class="hub-item__desc">Hướng dẫn thực tế truyền đài FM và nhạc FLAC lên Smart TV, loa thông minh, kết nối Android Auto và ngăn tiết kiệm pin Android ngắt âm thanh khi tắt màn hình.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Hỏi đáp &amp; Trung tâm Hỗ trợ</div>
+                <p class="hub-item__desc">Giải đáp mọi thắc mắc phổ biến về FM Radio: HiFi Radio AM FM: nghe không cần tai nghe, nhạc ngoại tuyến vs đài online, gói VIP, phụ đề, truyền Cast và liên hệ hỗ trợ.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Bảo mật, Mã nguồn mở &amp; DMCA</div>
+                <p class="hub-item__desc">Nguyên tắc bảo mật chính thức, minh bạch tuân thủ Google Play, tuyên bố danh mục độc lập &amp; podcast RSS mở không lưu trữ, liên hệ gỡ bỏ DMCA và nhãn hiệu.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Phụ đề AI Ngoại tuyến Trực tiếp</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Phụ đề Tiếng Anh Trực tiếp</h3>
-            <p>Đọc phụ đề tiếng Anh trực tiếp đồng bộ khi nghe đài FM tiếng Anh trên Android. Phụ đề AI ngoại tuyến 100% trên thiết bị kèm chạm từ để tra nghĩa nhanh.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Phụ đề AI Ngoại tuyến Trực tiếp</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Dịch Song ngữ Radio</h3>
-            <p>Nghe đài FM tiếng Anh kèm phụ đề song ngữ tiếng Việt đồng thời trên Android. Dịch thần kinh ngoại tuyến ngay trên máy sang tiếng Việt và 31 ngôn ngữ toàn cầu.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Phụ đề AI Ngoại tuyến Trực tiếp</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Học Tiếng Anh Qua Radio</h3>
-            <p>Làm chủ kỹ năng nghe tiếng Anh thực tế với đài tin tức trực tiếp, podcast tiếng Anh, phụ đề song ngữ AI ngoại tuyến, tra từ một chạm và EQ Gia sư Tiếng Anh.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Phụ đề AI Ngoại tuyến Trực tiếp</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Phụ đề Trực tiếp Podcast</h3>
-            <p>Nghe podcast RSS mở tiếng Anh kèm phụ đề AI ngoại tuyến thời gian thực và dịch song ngữ trên Android. Chuyên mục English CC chọn lọc qua 14 chủ đề.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Phụ đề AI Ngoại tuyến Trực tiếp</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">AI Ngoại tuyến &amp; Bảo mật</h3>
-            <p>Tìm hiểu cách FM Radio: HiFi Radio AM FM xử lý nhận dạng giọng nói và dịch song ngữ 100% cục bộ trên Android, không tải âm thanh lên máy chủ và dễ xóa bộ nhớ đệm.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">EQ 32 Dải tần &amp; Bàn Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">EQ Đồ họa 32 Dải tần</h3>
-            <p>Tinh chỉnh đài FM trực tuyến, podcast và nhạc FLAC ngoại tuyến bằng bộ cân bằng đồ họa 32 dải tần thực thụ trên Android. 12 cấu hình studio, 3 khe tùy chỉnh và âm thanh sạch.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">EQ 32 Dải tần &amp; Bàn Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Bàn điều khiển Mastering</h3>
-            <p>Định hình Độ rộng Stereo, Dải động, Smart HiFi Air, Nén Mastering và cân bằng độc lập EQ Giọng hát (Mid) với EQ Nhạc đệm (Side) ngay trên Android.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">EQ 32 Dải tần &amp; Bàn Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12 Cấu hình &amp; Hồ sơ Thiết bị</h3>
-            <p>Chuyển tức thì giữa 12 cấu hình âm học phòng thu và Bản đồ Âm học Phần cứng riêng cho Loa Điện thoại, Tai nghe và Âm thanh Ô tô trên Android.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">EQ 32 Dải tần &amp; Bàn Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO &amp; Bảo vệ Nguồn</h3>
-            <p>Giữ đài FM trực tiếp và nhạc lossless phát mượt khi tắt màn hình. Chọn chất âm PRO hoặc tiết kiệm pin ECO và tối ưu chính sách pin nền Android dễ dàng.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Nghe nhạc Lossless &amp; Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Nghe nhạc FLAC Ngoại tuyến</h3>
-            <p>Nghe nhạc FLAC, WAV, ALAC, APE, M4A, OGG và MP3 cục bộ 100% ngoại tuyến trên Android. Nhập thư mục an toàn, EQ 32 dải tần, lời LRC đồng bộ và truyền phát DLNA/Cast.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Nghe nhạc Lossless &amp; Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Lời bài hát LRC Đồng bộ</h3>
-            <p>Trải nghiệm sân khấu lời bài hát LRC đồng bộ 120Hz mượt mà cho nhạc ngoại tuyến trên Android. Nạp tệp .lrc cục bộ, chạm dòng để tua, căn chỉnh ±0,2 giây và dịch từ.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Nghe nhạc Lossless &amp; Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Playlist &amp; Thư viện Cục bộ</h3>
-            <p>Sắp xếp hàng nghìn bản nhạc lossless cục bộ trên Android với playlist riêng, chọn nhiều bài thêm hàng loạt, cuộn nhanh A-Z, chế độ ngẫu nhiên/lặp lại và EQ 32 dải tần.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Nghe nhạc Lossless &amp; Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Podcast RSS Mở</h3>
-            <p>Nghe podcast RSS 2.0 công khai trực tiếp từ nhà sáng tạo qua 14 chủ đề trên Android. Bảng xếp hạng vùng, mục Đang theo dõi, dán URL RSS trực tiếp, EQ 32 dải và phụ đề AI.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Ô tô, Cast &amp; Giao diện Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio Ô tô Android Auto</h3>
-            <p>Nghe đài AM/FM trực tuyến và nhạc FLAC ngoại tuyến ngay trên màn hình ô tô với Android Auto. Tìm kiếm giọng nói, tự hạ tiếng khi dẫn đường và chuyển 3 nấc HiFi trên taplo.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Ô tô, Cast &amp; Giao diện Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA &amp; Google Cast</h3>
-            <p>Phát đài AM/FM trực tuyến và album FLAC lossless ngoại tuyến lên Smart TV, đầu thu AV và loa Chromecast qua DLNA/UPnP và Google Cast, chỉnh âm lượng bằng phím cứng.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Ô tô, Cast &amp; Giao diện Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio Hẹn giờ Ngủ</h3>
-            <p>Chìm vào giấc ngủ cùng nhạc jazz dịu nhẹ, đài trò chuyện hay nhạc lossless trên Android với Hẹn giờ ngủ 1–720 phút linh hoạt, cấu hình Giấc ngủ Sâu và giao diện tối dịu mắt.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Ô tô, Cast &amp; Giao diện Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13 Giao diện &amp; Chế độ Tablet</h3>
-            <p>Cá nhân hóa ứng dụng radio Android với 13 giao diện sáng tối gồm Pastel Riviera &amp; Titan Orpheus, đĩa than xoay, sóng âm trực tiếp và chế độ chia đôi màn hình tablet.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Ô tô, Cast &amp; Giao diện Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8 Kênh Radio Tuyển chọn</h3>
-            <p>Nghe trực tiếp Nhạc Pop, Cafe Jazz, Hard Rock, Tin Quốc tế, HiFi Master, Hot Toàn cầu, Gần đây và Đài của tôi trên Android kèm tìm kiếm thể loại hợp nhất.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Hướng dẫn &amp; Trung tâm Tin cậy</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Hướng dẫn Sử dụng Đầy đủ</h3>
-            <p>Làm chủ mọi tính năng của FM Radio: HiFi Radio AM FM trên Android. Cẩm nang trực quan đủ 5 tab chính, Dò đài FM/AM Cổ điển, EQ 32 Dải, Phụ đề AI, FLAC, Podcast &amp; Cast.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Hướng dẫn &amp; Trung tâm Tin cậy</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Hướng dẫn: Dò đài &amp; Tìm kiếm</h3>
-            <p>Hướng dẫn chi tiết cách dò dải FM khu vực, chuyển sang chế độ AM Quốc gia, khám phá 32x32 Thành phố nổi bật và tìm radio, podcast, nhạc cục bộ cùng nguồn RSS.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Hướng dẫn &amp; Trung tâm Tin cậy</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Hướng dẫn: Chỉnh EQ 32 Dải</h3>
-            <p>Hướng dẫn thực tế cách chỉnh bass, giọng hát và độ thoáng bằng EQ 32 dải tần, thiết lập hồ sơ Điện thoại/Tai nghe/Ô tô, lưu 3 cấu hình riêng và chọn PRO hay ECO.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Hướng dẫn &amp; Trung tâm Tin cậy</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Hướng dẫn: Phụ đề &amp; Lời LRC</h3>
-            <p>Hướng dẫn từng bước bật phụ đề đài tiếng Anh AI ngoại tuyến 100%, dịch song ngữ, tra từ một chạm, nạp tệp .lrc cục bộ và căn chỉnh thời gian lời bài hát ±0,2 giây.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Hướng dẫn &amp; Trung tâm Tin cậy</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Hướng dẫn: Cast, Auto &amp; Pin</h3>
-            <p>Hướng dẫn thực tế truyền đài FM và nhạc FLAC lên Smart TV, loa thông minh, kết nối Android Auto và ngăn tiết kiệm pin Android ngắt âm thanh khi tắt màn hình.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Hướng dẫn &amp; Trung tâm Tin cậy</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Hỏi đáp &amp; Trung tâm Hỗ trợ</h3>
-            <p>Giải đáp mọi thắc mắc phổ biến về FM Radio: HiFi Radio AM FM: nghe không cần tai nghe, nhạc ngoại tuyến vs đài online, gói VIP, phụ đề, truyền Cast và liên hệ hỗ trợ.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Hướng dẫn &amp; Trung tâm Tin cậy</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Bảo mật, Mã nguồn mở &amp; DMCA</h3>
-            <p>Nguyên tắc bảo mật chính thức, minh bạch tuân thủ Google Play, tuyên bố danh mục độc lập &amp; podcast RSS mở không lưu trữ, liên hệ gỡ bỏ DMCA và nhãn hiệu.</p>
-          </div>
-          <div class="card__foot"><span>Xem Hướng dẫn</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Đài AM/FM Toàn cầu + Dò sóng Cổ điển</strong></td><td class="cmp-muted">Chỉ có danh sách đơn điệu</td><td class="cmp-yes">8 kênh tuyển chọn + vòng xoay Dò đài FM &amp; băng tần AM Quốc gia</td></tr>
-            <tr><td><strong>Phụ đề Tiếng Anh Trực tiếp &amp; Dịch</strong></td><td class="cmp-muted">Không có</td><td class="cmp-yes">Phụ đề AI ngoại tuyến 100% trên máy + dịch song ngữ 32 ngôn ngữ</td></tr>
-            <tr><td><strong>Bộ Cân bằng Âm thanh Chuyên sâu</strong></td><td class="cmp-muted">Không có hoặc 5 dải cơ bản</td><td class="cmp-yes">EQ đồ họa 32 dải tần + Bàn Mastering Mid/Side + 12 cấu hình âm học</td></tr>
-            <tr><td><strong>Nhạc Lossless Ngoại tuyến &amp; Lời LRC</strong></td><td class="cmp-muted">Chỉ phát radio trực tuyến</td><td class="cmp-yes">Phát FLAC, WAV, ALAC, APE + sân khấu lời bài hát LRC 120Hz</td></tr>
-            <tr><td><strong>Podcast RSS Mở</strong></td><td class="cmp-muted">Cần cài ứng dụng riêng</td><td class="cmp-yes">Trung tâm podcast RSS mở 14 chủ đề tích hợp phụ đề trực tiếp</td></tr>
-            <tr><td><strong>Hệ sinh thái Phòng khách &amp; Ô tô</strong></td><td class="cmp-muted">Hạn chế hoặc khóa tính năng</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto chỉnh HiFi ngay trên màn hình xe</td></tr>
-            <tr><td><strong>Thiết kế Thẩm mỹ &amp; Ngôn ngữ</strong></td><td class="cmp-muted">1-2 giao diện, ít ngôn ngữ</td><td class="cmp-yes">13 chủ đề sáng &amp; tối chuẩn studio + 32 ngôn ngữ bản địa (gồm RTL)</td></tr>
+            <tr><td><strong>Đài AM/FM Toàn cầu + Dò sóng Cổ điển</strong></td><td class="cmp-muted" data-label="Ứng dụng Radio Thông thường">Chỉ có danh sách đơn điệu</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 kênh tuyển chọn + vòng xoay Dò đài FM &amp; băng tần AM Quốc gia</td></tr>
+            <tr><td><strong>Phụ đề Tiếng Anh Trực tiếp &amp; Dịch</strong></td><td class="cmp-muted" data-label="Ứng dụng Radio Thông thường">Không có</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Phụ đề AI ngoại tuyến 100% trên máy + dịch song ngữ 32 ngôn ngữ</td></tr>
+            <tr><td><strong>Bộ Cân bằng Âm thanh Chuyên sâu</strong></td><td class="cmp-muted" data-label="Ứng dụng Radio Thông thường">Không có hoặc 5 dải cơ bản</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">EQ đồ họa 32 dải tần + Bàn Mastering Mid/Side + 12 cấu hình âm học</td></tr>
+            <tr><td><strong>Nhạc Lossless Ngoại tuyến &amp; Lời LRC</strong></td><td class="cmp-muted" data-label="Ứng dụng Radio Thông thường">Chỉ phát radio trực tuyến</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Phát FLAC, WAV, ALAC, APE + sân khấu lời bài hát LRC 120Hz</td></tr>
+            <tr><td><strong>Podcast RSS Mở</strong></td><td class="cmp-muted" data-label="Ứng dụng Radio Thông thường">Cần cài ứng dụng riêng</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Trung tâm podcast RSS mở 14 chủ đề tích hợp phụ đề trực tiếp</td></tr>
+            <tr><td><strong>Hệ sinh thái Phòng khách &amp; Ô tô</strong></td><td class="cmp-muted" data-label="Ứng dụng Radio Thông thường">Hạn chế hoặc khóa tính năng</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto chỉnh HiFi ngay trên màn hình xe</td></tr>
+            <tr><td><strong>Thiết kế Thẩm mỹ &amp; Ngôn ngữ</strong></td><td class="cmp-muted" data-label="Ứng dụng Radio Thông thường">1-2 giao diện, ít ngôn ngữ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 chủ đề sáng &amp; tối chuẩn studio + 32 ngôn ngữ bản địa (gồm RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · EQ 32 Dải · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · EQ 32 Dải · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=vi&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dvi%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=vi" data-open-label="Mở trong Ứng dụng" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

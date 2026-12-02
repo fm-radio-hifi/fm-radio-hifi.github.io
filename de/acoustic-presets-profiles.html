@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>12 Studio-EQ-Presets &amp; Profile für Handy, Kopfhörer &amp; Auto</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Saphirgold" data-name-riviera="Riviera Pastell" aria-label="Saphirgold" title="Saphirgold / Riviera Pastell">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Saphirgold</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Sprache wählen">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Saphirgold</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>SÄULE 03 · MASSGESCHNEIDERTE AKUSTIK</span>
-          </div>
-          <h1 class="hero-h1">12 Studio-Klang-Presets &amp; getrennte Geräte-Akustikkarten</h1>
-          <p class="hero-lead">Handylautsprecher, Kopfhörer und Autoradio klingen völlig unterschiedlich. Nutzen Sie 12 professionell abgestimmte Klang-Presets und pflegen Sie eigene Profile für Smartphone, Kopfhörer und Auto.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM umfasst 12 Studio-Klang-Presets – darunter Phoenix Master, Pop-Sturm, Blues &amp; Jazz, Donner-Rock, Radio-Musik, Radio-Stimme, Tiefschlaf, Englisch-Tutor, HiFi Live, Super-Bass, Mastering Pro und Phoenix Schwarz – plus getrennte Hardware-Akustikkarten für Handy, Audio und Auto.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>SÄULE 03 · MASSGESCHNEIDERTE AKUSTIK</span>
+            </div>
+            <h1 class="hero-h1">12 Studio-Klang-Presets &amp; getrennte Geräte-Akustikkarten</h1>
+            <p class="hero-lead">Handylautsprecher, Kopfhörer und Autoradio klingen völlig unterschiedlich. Nutzen Sie 12 professionell abgestimmte Klang-Presets und pflegen Sie eigene Profile für Smartphone, Kopfhörer und Auto.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=equalizer&amp;hl=de-DE&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dde%26utm_campaign%3Dacoustic-presets-profiles" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Bei Google Play laden">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Laden</span><span class="hero-key__lg">Bei Google Play laden</span></span>
-            </a>
-            <a href="../open/?to=hifi&amp;lang=de" rel="nofollow" class="hero-key hero-key--open" aria-label="In App öffnen">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Öffnen</span><span class="hero-key__lg">In App öffnen</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Handbuch">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Guide</span><span class="hero-key__lg">Handbuch</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=equalizer&amp;hl=de-DE&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dde%26utm_campaign%3Dacoustic-presets-profiles" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Bei Google Play laden">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Laden</span><span class="hero-key__lg">Bei Google Play laden</span></span>
+              </a>
+              <a href="../open/?to=hifi&amp;lang=de" rel="nofollow" class="hero-key hero-key--open" aria-label="In App öffnen">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Öffnen</span><span class="hero-key__lg">In App öffnen</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Handbuch">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Guide</span><span class="hero-key__lg">Handbuch</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · UKW</dt><dd>Weltweites Webradio</dd></div>
             <div class="spec-card"><dt>32-Band</dt><dd>Studio-Equalizer</dd></div>
             <div class="spec-card"><dt>KI · CC</dt><dd>Offline-Untertitel</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="Studio 32-Band Equalizer &amp; DSP">
+          <span class="hero-visual__phone"><img src="../assets/gallery/de/02_32band_eq_dsp.webp" alt="Studio 32-Band Equalizer &amp; DSP" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">32-BAND-EQ</span>
+            <span class="hero-visual__title">Studio 32-Band Equalizer &amp; DSP</span>
+            <span class="hero-visual__meta">12 Presets, Mid/Side-EQ &amp; Mastering-Konsole</span>
+            <span class="hero-visual__tag">ECHTE ANDROID-SCREENSHOTS &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Saphirgold</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">INTERAKTIV</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · AUF SENDUNG &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · AUF SENDUNG</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Skala verschieben, um Frequenzen zu entdecken</span>
+              <span class="tuner-hint">Skala verschieben, um Frequenzen zu entdecken</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">100 % AUF DEM GERÄT</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">KERNFUNKTIONEN</div>
         <h2 class="sec-title">12 Presets &amp; Geräteprofile</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM umfasst 12 Studio-Klang-Presets – darunter Phoenix Master, Pop-Sturm, Blues &amp; Jazz, Donner-Rock, Radio-Musik, Radio-Stimme, Tiefschlaf, Englisch-Tutor, HiFi Live, Super-Bass, Mastering Pro und Phoenix Schwarz – plus getrennte Hardware-Akustikkarten für Handy, Audio und Auto.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">12 PRESETS</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Abgestimmt für Musik, Sprache &amp; Schlaf</h3>
             <p>Ein Tipp genügt: Super-Bass und Donner-Rock für Druck, Blues &amp; Jazz und HiFi Live für Wärme, Radio-Stimme und Englisch-Tutor für Sprache oder Tiefschlaf für die Nacht.</p>
           </div>
         </article>
-        <article class="card pastel-3">
+        <article class="card">
           <div>
             <span class="card__tag">HARDWARE-KARTE</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Handy · Kopfhörer · Auto getrennt</h3>
             <p>Behalten Sie klare Korrekturen für kleine Handylautsprecher, neutrale Kurven für Kopfhörer und fahrgeräuschfeste Abstimmungen fürs Auto ohne tägliches Umstellen.</p>
           </div>
         </article>
-        <article class="card pastel-4">
+        <article class="card">
           <div>
             <span class="card__tag">3 SPEICHERPLÄTZE</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Eigene Klangsignaturen sichern</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Weltweites AM/UKW + Analog-Skala</strong></td><td class="cmp-muted">Nur einfache Senderliste</td><td class="cmp-yes">8 kuratierte Kanäle + taktiler UKW- &amp; National-AM-Tuner</td></tr>
-            <tr><td><strong>Englische Live-Untertitel &amp; Übersetzung</strong></td><td class="cmp-muted">Nicht verfügbar</td><td class="cmp-yes">100 % lokale Offline-KI-Untertitel + Übersetzung in 32 Sprachen</td></tr>
-            <tr><td><strong>Präzisions-Audio-Equalizer</strong></td><td class="cmp-muted">Keiner oder einfacher 5-Band-EQ</td><td class="cmp-yes">32-Band-Grafik-EQ + Mid/Side-Mastering-Konsole + 12 Presets</td></tr>
-            <tr><td><strong>Offline-Lossless-Musik &amp; Songtexte</strong></td><td class="cmp-muted">Nur Radio-Streaming</td><td class="cmp-yes">FLAC-, WAV-, ALAC-, APE-Player + 120-Hz-LRC-Songtexte</td></tr>
-            <tr><td><strong>Offene RSS-Podcasts</strong></td><td class="cmp-muted">Separate App erforderlich</td><td class="cmp-yes">Integrierter RSS-Podcast-Hub mit 14 Kategorien &amp; Live-CC</td></tr>
-            <tr><td><strong>Wohnzimmer &amp; Auto-Ökosystem</strong></td><td class="cmp-muted">Eingeschränkt oder gesperrt</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto mit Cockpit-HiFi</td></tr>
-            <tr><td><strong>Design-Qualität &amp; Sprachen</strong></td><td class="cmp-muted">1–2 Designs, wenige Sprachen</td><td class="cmp-yes">13 helle &amp; dunkle Studio-Themes + 32 native Sprachen (inkl. RTL)</td></tr>
+            <tr><td><strong>Weltweites AM/UKW + Analog-Skala</strong></td><td class="cmp-muted" data-label="Übliche Radio-App">Nur einfache Senderliste</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 kuratierte Kanäle + taktiler UKW- &amp; National-AM-Tuner</td></tr>
+            <tr><td><strong>Englische Live-Untertitel &amp; Übersetzung</strong></td><td class="cmp-muted" data-label="Übliche Radio-App">Nicht verfügbar</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100 % lokale Offline-KI-Untertitel + Übersetzung in 32 Sprachen</td></tr>
+            <tr><td><strong>Präzisions-Audio-Equalizer</strong></td><td class="cmp-muted" data-label="Übliche Radio-App">Keiner oder einfacher 5-Band-EQ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32-Band-Grafik-EQ + Mid/Side-Mastering-Konsole + 12 Presets</td></tr>
+            <tr><td><strong>Offline-Lossless-Musik &amp; Songtexte</strong></td><td class="cmp-muted" data-label="Übliche Radio-App">Nur Radio-Streaming</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC-, WAV-, ALAC-, APE-Player + 120-Hz-LRC-Songtexte</td></tr>
+            <tr><td><strong>Offene RSS-Podcasts</strong></td><td class="cmp-muted" data-label="Übliche Radio-App">Separate App erforderlich</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Integrierter RSS-Podcast-Hub mit 14 Kategorien &amp; Live-CC</td></tr>
+            <tr><td><strong>Wohnzimmer &amp; Auto-Ökosystem</strong></td><td class="cmp-muted" data-label="Übliche Radio-App">Eingeschränkt oder gesperrt</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto mit Cockpit-HiFi</td></tr>
+            <tr><td><strong>Design-Qualität &amp; Sprachen</strong></td><td class="cmp-muted" data-label="Übliche Radio-App">1–2 Designs, wenige Sprachen</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 helle &amp; dunkle Studio-Themes + 32 native Sprachen (inkl. RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/UKW · 32-Band-EQ · KI-CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/UKW · 32-Band-EQ · KI-CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=equalizer&amp;hl=de-DE&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dde%26utm_campaign%3Dacoustic-presets-profiles" data-open-href="../open/?to=hifi&amp;lang=de" data-open-label="In App öffnen" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM — ਆਨਲਾਈਨ AM FM ਰੇਡੀਓ, 32-ਬੈਂਡ EQ ਤੇ AI ਸਬਟਾਈਟਲ</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="ਨੀਲਮ ਗੋਲਡ" data-name-riviera="ਰਿਵੀਏਰਾ ਪੇਸਟਲ" aria-label="ਨੀਲਮ ਗੋਲਡ" title="ਨੀਲਮ ਗੋਲਡ / ਰਿਵੀਏਰਾ ਪੇਸਟਲ">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">ਨੀਲਮ ਗੋਲਡ</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="ਭਾਸ਼ਾ ਚੁਣੋ">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">ਨੀਲਮ ਗੋਲਡ</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>ਅਧਿਕਾਰਤ ANDROID ਆਡੀਓ ਪੋਰਟਲ</span>
-          </div>
-          <h1 class="hero-h1">ਗਲੋਬਲ ਲਾਈਵ FM ਤੇ AM ਰੇਡੀਓ ਅਤੇ ਸਟੂਡੀਓ HiFi ਆਵਾਜ਼ ਦਾ ਸੰਗਮ</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM ਦੁਨੀਆ ਭਰ ਦੇ ਆਨਲਾਈਨ AM/FM ਸਟੇਸ਼ਨ, ਟੱਚ-ਅਨੁਭਵੀ ਐਨਾਲਾਗ ਟਿਊਨਰ, 32-ਬੈਂਡ ਗ੍ਰਾਫਿਕ ਇਕੁਅਲਾਈਜ਼ਰ, ਆਫਲਾਈਨ ਲਾਸਲੈੱਸ ਸੰਗੀਤ, ਓਪਨ RSS ਪੋਡਕਾਸਟ ਅਤੇ 100% ਡਿਵਾਈਸ &#x27;ਤੇ ਚੱਲਣ ਵਾਲੇ ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ ਸਬਟਾਈਟਲ ਇੱਕੋ ਸ਼ਾਨਦਾਰ Android ਐਪ ਵਿੱਚ ਜੋੜਦਾ ਹੈ।</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM ਬਿਨਾਂ ਹੈੱਡਫ਼ੋਨ ਦੇ Wi-Fi ਜਾਂ ਮੋਬਾਈਲ ਡਾਟਾ ਰਾਹੀਂ ਹਜ਼ਾਰਾਂ ਗਲੋਬਲ ਆਨਲਾਈਨ AM ਤੇ FM ਰੇਡੀਓ ਸਟੇਸ਼ਨ ਸਟ੍ਰੀਮ ਕਰਨ ਵਾਲੀ Android ਆਡੀਓ ਐਪ ਹੈ, ਜਿਸ ਵਿੱਚ 32-ਬੈਂਡ ਇਕੁਅਲਾਈਜ਼ਰ, ਆਫਲਾਈਨ FLAC/WAV ਪਲੇਬੈਕ, ਸਿੰਕ ਕੀਤੇ LRC ਲਿਰਿਕਸ, ਓਪਨ RSS ਪੋਡਕਾਸਟ ਅਤੇ ਡਿਵਾਈਸ &#x27;ਤੇ ਚੱਲਣ ਵਾਲੇ AI ਦੋ-ਭਾਸ਼ੀ ਸਬਟਾਈਟਲ ਸ਼ਾਮਲ ਹਨ।</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>ਅਧਿਕਾਰਤ ANDROID ਆਡੀਓ ਪੋਰਟਲ</span>
+            </div>
+            <h1 class="hero-h1">ਗਲੋਬਲ ਲਾਈਵ FM ਤੇ AM ਰੇਡੀਓ ਅਤੇ ਸਟੂਡੀਓ HiFi ਆਵਾਜ਼ ਦਾ ਸੰਗਮ</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM ਦੁਨੀਆ ਭਰ ਦੇ ਆਨਲਾਈਨ AM/FM ਸਟੇਸ਼ਨ, ਟੱਚ-ਅਨੁਭਵੀ ਐਨਾਲਾਗ ਟਿਊਨਰ, 32-ਬੈਂਡ ਗ੍ਰਾਫਿਕ ਇਕੁਅਲਾਈਜ਼ਰ, ਆਫਲਾਈਨ ਲਾਸਲੈੱਸ ਸੰਗੀਤ, ਓਪਨ RSS ਪੋਡਕਾਸਟ ਅਤੇ 100% ਡਿਵਾਈਸ &#x27;ਤੇ ਚੱਲਣ ਵਾਲੇ ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ ਸਬਟਾਈਟਲ ਇੱਕੋ ਸ਼ਾਨਦਾਰ Android ਐਪ ਵਿੱਚ ਜੋੜਦਾ ਹੈ।</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pa&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dpa%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play ਤੋਂ ਲਓ">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">ਇੰਸਟਾਲ</span><span class="hero-key__lg">Google Play ਤੋਂ ਲਓ</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=pa" rel="nofollow" class="hero-key hero-key--open" aria-label="ਐਪ ਵਿੱਚ ਖੋਲ੍ਹੋ">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">ਐਪ ਖੋਲ੍ਹੋ</span><span class="hero-key__lg">ਐਪ ਵਿੱਚ ਖੋਲ੍ਹੋ</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="ਵਰਤੋਂਕਾਰ ਗਾਈਡ">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">ਗਾਈਡ</span><span class="hero-key__lg">ਵਰਤੋਂਕਾਰ ਗਾਈਡ</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pa&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dpa%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play ਤੋਂ ਲਓ">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">ਇੰਸਟਾਲ</span><span class="hero-key__lg">Google Play ਤੋਂ ਲਓ</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=pa" rel="nofollow" class="hero-key hero-key--open" aria-label="ਐਪ ਵਿੱਚ ਖੋਲ੍ਹੋ">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">ਐਪ ਖੋਲ੍ਹੋ</span><span class="hero-key__lg">ਐਪ ਵਿੱਚ ਖੋਲ੍ਹੋ</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="ਵਰਤੋਂਕਾਰ ਗਾਈਡ">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">ਗਾਈਡ</span><span class="hero-key__lg">ਵਰਤੋਂਕਾਰ ਗਾਈਡ</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>ਗਲੋਬਲ ਲਾਈਵ ਰੇਡੀਓ</dd></div>
             <div class="spec-card"><dt>32-ਬੈਂਡ</dt><dd>ਸਟੂਡੀਓ ਇਕੁਅਲਾਈਜ਼ਰ</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>ਆਫਲਾਈਨ ਸਬਟਾਈਟਲ</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — ਲਾਈਵ ਆਨਲਾਈਨ AM/FM ਰੇਡੀਓ, 32-ਬੈਂਡ EQ ਤੇ ਆਫਲਾਈਨ AI ਸਬਟਾਈਟਲ">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — ਲਾਈਵ ਆਨਲਾਈਨ AM/FM ਰੇਡੀਓ, 32-ਬੈਂਡ EQ ਤੇ ਆਫਲਾਈਨ AI ਸਬਟਾਈਟਲ" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">FM Radio: HiFi Radio AM FM ਦੀ ਲਾਈਵ ਝਲਕ</span>
+            <span class="hero-visual__tag">ਅਸਲੀ ANDROID ਸਕ੍ਰੀਨਸ਼ਾਟ &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">ਨੀਲਮ ਗੋਲਡ</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">ਇੰਟਰਐਕਟਿਵ</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · ON AIR &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · ON AIR</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">ਫ੍ਰੀਕੁਐਂਸੀਆਂ ਖੋਜਣ ਲਈ ਡਾਇਲ ਨੂੰ ਸਲਾਈਡ ਕਰੋ</span>
+              <span class="tuner-hint">ਫ੍ਰੀਕੁਐਂਸੀਆਂ ਖੋਜਣ ਲਈ ਡਾਇਲ ਨੂੰ ਸਲਾਈਡ ਕਰੋ</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100% ਡਿਵਾਈਸ &#x27;ਤੇ</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">ਮੁੱਖ ਸਮਰੱਥਾਵਾਂ</div>
-        <h2 class="sec-title">FM ਰੇਡੀਓ ਹੋਮ</h2>
+        <h2 class="sec-title">ਸ਼ੁੱਧ ਆਵਾਜ਼ ਅਤੇ ਸੌਖੀ ਖੋਜ ਲਈ ਤਿਆਰ ਕੀਤਾ ਗਿਆ</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM ਬਿਨਾਂ ਹੈੱਡਫ਼ੋਨ ਦੇ Wi-Fi ਜਾਂ ਮੋਬਾਈਲ ਡਾਟਾ ਰਾਹੀਂ ਹਜ਼ਾਰਾਂ ਗਲੋਬਲ ਆਨਲਾਈਨ AM ਤੇ FM ਰੇਡੀਓ ਸਟੇਸ਼ਨ ਸਟ੍ਰੀਮ ਕਰਨ ਵਾਲੀ Android ਆਡੀਓ ਐਪ ਹੈ, ਜਿਸ ਵਿੱਚ 32-ਬੈਂਡ ਇਕੁਅਲਾਈਜ਼ਰ, ਆਫਲਾਈਨ FLAC/WAV ਪਲੇਬੈਕ, ਸਿੰਕ ਕੀਤੇ LRC ਲਿਰਿਕਸ, ਓਪਨ RSS ਪੋਡਕਾਸਟ ਅਤੇ ਡਿਵਾਈਸ &#x27;ਤੇ ਚੱਲਣ ਵਾਲੇ AI ਦੋ-ਭਾਸ਼ੀ ਸਬਟਾਈਟਲ ਸ਼ਾਮਲ ਹਨ।</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · ਲਾਈਵ</span>
             <h3 style="margin-top:10px;margin-bottom:8px">ਗਲੋਬਲ ਆਨਲਾਈਨ AM/FM ਤੇ ਐਨਾਲਾਗ ਡਾਇਲ</h3>
             <p>8 ਚੁਣੇ ਲਾਈਵ ਚੈਨਲ ਬ੍ਰਾਊਜ਼ ਕਰੋ ਜਾਂ ਲਾਈਵ ਬਿਟਰੇਟ ਪ੍ਰਦਰਸ਼ਨ ਨਾਲ 32x32 ਪ੍ਰਸਿੱਧ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਇੰਟਰਐਕਟਿਵ ਐਨਾਲਾਗ FM ਤੇ ਨੈਸ਼ਨਲ AM ਟਿਊਨਰ ਸਲਾਈਡ ਕਰੋ।</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">ਆਫਲਾਈਨ AI · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">ਡਿਵਾਈਸ &#x27;ਤੇ ਚੱਲਣ ਵਾਲੇ ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ ਸਬਟਾਈਟਲ</h3>
             <p>ਕੋਈ ਆਡੀਓ ਅਪਲੋਡ ਕੀਤੇ ਬਿਨਾਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸਥਾਨਕ ਪੱਧਰ &#x27;ਤੇ ਚੱਲਣ ਵਾਲੇ ਰੀਅਲ-ਟਾਈਮ ਕੈਪਸ਼ਨਾਂ ਅਤੇ 32 ਭਾਸ਼ਾਵਾਂ ਦੇ ਦੋ-ਭਾਸ਼ੀ ਅਨੁਵਾਦ ਨਾਲ ਅੰਗਰੇਜ਼ੀ ਰੇਡੀਓ ਤੇ ਪੋਡਕਾਸਟ ਸੁਣੋ।</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">32-ਬੈਂਡ EQ</span>
             <h3 style="margin-top:10px;margin-bottom:8px">32-ਬੈਂਡ ਸਟੂਡੀਓ EQ ਤੇ ਮਾਸਟਰਿੰਗ ਕੰਸੋਲ</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">ਹਰ ਫੀਚਰ, ਵਰਤੋਂ ਅਤੇ ਗਾਈਡ ਬਾਰੇ ਜਾਣੋ</h2>
         <p class="sec-lead">ਗਲੋਬਲ FM/AM ਟਿਊਨਿੰਗ, ਆਫਲਾਈਨ AI ਦੋ-ਭਾਸ਼ੀ ਸਬਟਾਈਟਲ, 32-ਬੈਂਡ ਸਟੂਡੀਓ EQ, FLAC ਲਾਸਲੈੱਸ ਆਡੀਓ, Android Auto, DLNA ਕਾਸਟਿੰਗ ਅਤੇ ਨਿਯਮਾਂ ਬਾਰੇ ਵਿਸਤ੍ਰਿਤ ਗਾਈਡਾਂ ਪੜ੍ਹੋ।</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">ਗਲੋਬਲ ਲਾਈਵ FM ਤੇ AM ਰੇਡੀਓ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਲਾਈਵ FM ਰੇਡੀਓ ਆਨਲਾਈਨ</h3>
-            <p>Android &#x27;ਤੇ ਦੁਨੀਆ ਭਰ ਤੋਂ ਲਾਈਵ ਐਫਐਮ ਰੇਡੀਓ ਆਨਲਾਈਨ ਸੁਣੋ। Wi-Fi ਜਾਂ 5G ਰਾਹੀਂ 8 ਚੁਣੇ ਚੈਨਲ, ਰੀਅਲ-ਟਾਈਮ ਬਿਟਰੇਟ, ਤੁਰੰਤ ਮਨਪਸੰਦ ਅਤੇ ਸਮਾਰਟ ਸਟੇਸ਼ਨ ਖੋਜ।</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">ਗਲੋਬਲ ਲਾਈਵ FM ਤੇ AM ਰੇਡੀਓ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਲਾਈਵ FM ਰੇਡੀਓ ਆਨਲਾਈਨ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ ਦੁਨੀਆ ਭਰ ਤੋਂ ਲਾਈਵ ਐਫਐਮ ਰੇਡੀਓ ਆਨਲਾਈਨ ਸੁਣੋ। Wi-Fi ਜਾਂ 5G ਰਾਹੀਂ 8 ਚੁਣੇ ਚੈਨਲ, ਰੀਅਲ-ਟਾਈਮ ਬਿਟਰੇਟ, ਤੁਰੰਤ ਮਨਪਸੰਦ ਅਤੇ ਸਮਾਰਟ ਸਟੇਸ਼ਨ ਖੋਜ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">AM ਤੇ FM ਰੇਡੀਓ ਐਪ</div>
+                <p class="hub-item__desc">ਵੱਖਰੇ ਨੈਸ਼ਨਲ AM ਬੈਂਡ ਮੋਡ, ਦੇਸ਼ ਚੋਣਕਾਰ, ਟਾਕ-ਰੇਡੀਓ ਵੋਕਲ EQ ਅਤੇ ਸਾਫ਼ ਖ਼ਬਰਾਂ, ਖੇਡਾਂ ਤੇ ਸੰਗੀਤ ਪ੍ਰਸਾਰਣਾਂ ਨਾਲ Android &#x27;ਤੇ ਆਨਲਾਈਨ AM FM ਰੇਡੀਓ ਸੁਣੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਐਨਾਲਾਗ FM ਟਿਊਨਰ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ ਸਟੀਕ ਐਨਾਲਾਗ FM ਅਤੇ AM ਫ੍ਰੀਕੁਐਂਸੀ ਡਾਇਲ ਦਾ ਅਨੁਭਵ ਕਰੋ। ਸਲਾਈਡ ਕਰਕੇ ਟਿਊਨ ਕਰੋ, SEEK +/- ਦਬਾਓ, STEREO ON AIR ਲੌਕ ਕਰੋ ਤੇ 32x32 ਪ੍ਰਸਿੱਧ ਸ਼ਹਿਰ ਖੋਜੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਬਿਨਾਂ ਹੈੱਡਫ਼ੋਨ FM ਰੇਡੀਓ</div>
+                <p class="hub-item__desc">ਹੈੱਡਫ਼ੋਨ, 3.5mm ਜੈਕ ਜਾਂ ਹਾਰਡਵੇਅਰ FM ਚਿੱਪ ਤੋਂ ਬਿਨਾਂ Android ਫ਼ੋਨਾਂ &#x27;ਤੇ ਲਾਈਵ ਐਫਐਮ ਰੇਡੀਓ ਅਤੇ AM ਰੇਡੀਓ ਸੁਣੋ। Wi-Fi, 4G, 5G ਅਤੇ ਬਲੂਟੁੱਥ ਸਪੀਕਰਾਂ &#x27;ਤੇ ਸਾਫ਼ ਸਟੀਰੀਓ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਸਥਾਨਕ ਤੇ ਸ਼ਹਿਰ ਰੇਡੀਓ</div>
+                <p class="hub-item__desc">ਆਪਣੇ ਨੇੜਲੇ ਸਥਾਨਕ ਰੇਡੀਓ ਸਟੇਸ਼ਨ ਲੱਭੋ ਜਾਂ 32x32 ਗਲੋਬਲ ਸ਼ਹਿਰਾਂ ਤੋਂ ਆਪਣੇ ਵਤਨ ਦੇ ਪ੍ਰਸਾਰਣ ਸੁਣੋ। ਯਾਤਰੀਆਂ ਅਤੇ ਪਰਵਾਸੀਆਂ ਲਈ ਨਾਮ, ਸ਼ੈਲੀ ਤੇ ਸ਼ਹਿਰ ਦੀ ਦੋਹਰੀ ਖੋਜ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">HiFi ਮਾਸਟਰ ਰੇਡੀਓ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ ਹਾਈ-ਬਿਟਰੇਟ ਆਡੀਓਫਾਈਲ ਇੰਟਰਨੈੱਟ ਰੇਡੀਓ ਸੁਣੋ। ਖ਼ਾਸ HiFi ਮਾਸਟਰ ਚੈਨਲ, ਰੀਅਲ-ਟਾਈਮ kbps ਟੈਲੀਮੈਟਰੀ, ਬਲੂਟੁੱਥ ਕੋਡੈਕ ਪਛਾਣ ਤੇ 32-ਬੈਂਡ ਸਟੂਡੀਓ EQ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">ਗਲੋਬਲ ਲਾਈਵ FM ਤੇ AM ਰੇਡੀਓ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">AM ਤੇ FM ਰੇਡੀਓ ਐਪ</h3>
-            <p>ਵੱਖਰੇ ਨੈਸ਼ਨਲ AM ਬੈਂਡ ਮੋਡ, ਦੇਸ਼ ਚੋਣਕਾਰ, ਟਾਕ-ਰੇਡੀਓ ਵੋਕਲ EQ ਅਤੇ ਸਾਫ਼ ਖ਼ਬਰਾਂ, ਖੇਡਾਂ ਤੇ ਸੰਗੀਤ ਪ੍ਰਸਾਰਣਾਂ ਨਾਲ Android &#x27;ਤੇ ਆਨਲਾਈਨ AM FM ਰੇਡੀਓ ਸੁਣੋ।</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">ਆਫਲਾਈਨ AI ਲਾਈਵ ਸਬਟਾਈਟਲ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ ਸਬਟਾਈਟਲ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ FM ਰੇਡੀਓ ਸੁਣਦਿਆਂ ਰੀਅਲ-ਟਾਈਮ ਸਿੰਕ ਕੀਤੇ ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ ਸਬਟਾਈਟਲ ਪੜ੍ਹੋ। ਸ਼ਬਦ ਟੈਪ-ਟੂ-ਟ੍ਰਾਂਸਲੇਟ ਸਮੇਤ 100% ਡਿਵਾਈਸ &#x27;ਤੇ ਆਫਲਾਈਨ AI।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਦੋ-ਭਾਸ਼ੀ ਰੇਡੀਓ ਅਨੁਵਾਦ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ FM ਰੇਡੀਓ ਸੁਣਦਿਆਂ ਪੰਜਾਬੀ ਅਤੇ 32 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਨਾਲੋ-ਨਾਲ ਦੋ-ਭਾਸ਼ੀ ਸਬਟਾਈਟਲ ਪੜ੍ਹੋ। ਡਿਵਾਈਸ &#x27;ਤੇ ਚੱਲਣ ਵਾਲਾ ਆਫਲਾਈਨ ਨਿਊਰਲ ਅਨੁਵਾਦ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਰੇਡੀਓ ਨਾਲ ਅੰਗਰੇਜ਼ੀ ਸਿੱਖੋ</div>
+                <p class="hub-item__desc">ਲਾਈਵ ਨਿਊਜ਼ ਰੇਡੀਓ, ਅੰਗਰੇਜ਼ੀ ਪੋਡਕਾਸਟ, ਆਫਲਾਈਨ AI ਦੋ-ਭਾਸ਼ੀ ਸਬਟਾਈਟਲ, ਸ਼ਬਦਕੋਸ਼ ਅਤੇ ਇੰਗਲਿਸ਼ ਟਿਊਟਰ EQ ਨਾਲ ਅਸਲੀ ਅੰਗਰੇਜ਼ੀ ਸੁਣਨ ਦਾ ਹੁਨਰ ਨਿਖਾਰੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਪੋਡਕਾਸਟ ਲਾਈਵ ਸਬਟਾਈਟਲ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ ਰੀਅਲ-ਟਾਈਮ ਆਫਲਾਈਨ AI ਕੈਪਸ਼ਨ ਅਤੇ ਦੋ-ਭਾਸ਼ੀ ਅਨੁਵਾਦ ਨਾਲ ਓਪਨ RSS ਅੰਗਰੇਜ਼ੀ ਪੋਡਕਾਸਟ ਸੁਣੋ। 14 ਸ਼੍ਰੇਣੀਆਂ ਵਿੱਚ ਖ਼ਾਸ ਅੰਗਰੇਜ਼ੀ CC ਸੈਕਸ਼ਨ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਆਫਲਾਈਨ AI ਤੇ ਪਰਦੇਦਾਰੀ</div>
+                <p class="hub-item__desc">ਜਾਣੋ ਕਿਵੇਂ FM Radio: HiFi Radio AM FM ਬਿਨਾਂ ਸਰਵਰ ਆਡੀਓ ਅਪਲੋਡ ਦੇ Android &#x27;ਤੇ 100% ਸਥਾਨਕ ਬੋਲ ਪਛਾਣ, ਦੋ-ਭਾਸ਼ੀ ਅਨੁਵਾਦ ਅਤੇ ਸੌਖਾ ਕੈਸ਼ ਕੰਟਰੋਲ ਚਲਾਉਂਦੀ ਹੈ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">ਗਲੋਬਲ ਲਾਈਵ FM ਤੇ AM ਰੇਡੀਓ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਐਨਾਲਾਗ FM ਟਿਊਨਰ</h3>
-            <p>Android &#x27;ਤੇ ਸਟੀਕ ਐਨਾਲਾਗ FM ਅਤੇ AM ਫ੍ਰੀਕੁਐਂਸੀ ਡਾਇਲ ਦਾ ਅਨੁਭਵ ਕਰੋ। ਸਲਾਈਡ ਕਰਕੇ ਟਿਊਨ ਕਰੋ, SEEK +/- ਦਬਾਓ, STEREO ON AIR ਲੌਕ ਕਰੋ ਤੇ 32x32 ਪ੍ਰਸਿੱਧ ਸ਼ਹਿਰ ਖੋਜੋ।</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">32-ਬੈਂਡ EQ ਤੇ ਮਾਸਟਰਿੰਗ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">32-ਬੈਂਡ ਗ੍ਰਾਫਿਕ EQ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ ਅਸਲੀ 32-ਬੈਂਡ ਇਕੁਅਲਾਈਜ਼ਰ ਨਾਲ ਲਾਈਵ FM ਰੇਡੀਓ, ਪੋਡਕਾਸਟ ਅਤੇ ਆਫਲਾਈਨ FLAC ਸੰਗੀਤ ਨੂੰ ਬਾਰੀਕੀ ਨਾਲ ਸੈੱਟ ਕਰੋ। 12 ਸਟੂਡੀਓ ਪ੍ਰੀਸੈੱਟ ਤੇ 3 ਕਸਟਮ ਸਲਾਟ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">HiFi ਮਾਸਟਰਿੰਗ ਕੰਸੋਲ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ ਸਾਊਂਡਸਟੇਜ ਚੌੜਾਈ, ਡਾਇਨਾਮਿਕ ਰੇਂਜ, Smart HiFi ਏਅਰ, ਮਾਸਟਰਿੰਗ ਕੰਪ੍ਰੈਸ਼ਨ ਅਤੇ ਸੁਤੰਤਰ ਵੌਇਸ (Mid) ਬਨਾਮ ਸੰਗੀਤ (Side) ਸੰਤੁਲਨ ਤਰਾਸ਼ੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12 ਪ੍ਰੀਸੈੱਟ ਤੇ ਡਿਵਾਈਸ ਪ੍ਰੋਫਾਈਲ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ 12 ਤਿਆਰ ਅਕੌਸਟਿਕ ਪ੍ਰੀਸੈੱਟਾਂ ਅਤੇ ਫ਼ੋਨ ਸਪੀਕਰ, ਹੈੱਡਫ਼ੋਨ ਤੇ ਕਾਰ ਆਡੀਓ ਲਈ ਹਾਰਡਵੇਅਰ ਅਕੌਸਟਿਕ ਮੈਪਾਂ ਵਿਚਕਾਰ ਤੁਰੰਤ ਬਦਲੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO ਤੇ ਪਾਵਰ ਗਾਰਡ</div>
+                <p class="hub-item__desc">ਸਕ੍ਰੀਨ ਬੰਦ ਹੋਣ &#x27;ਤੇ ਵੀ ਲਾਈਵ FM ਰੇਡੀਓ ਅਤੇ ਲਾਸਲੈੱਸ ਪਲੇਬੈਕ ਨਿਰੰਤਰ ਚੱਲਦਾ ਰੱਖੋ। PRO ਕੁਆਲਿਟੀ ਜਾਂ ECO ਪਾਵਰ ਸੇਵਿੰਗ ਚੁਣੋ ਅਤੇ Android ਬੈਟਰੀ ਨੀਤੀ ਸੌਖਿਆਂ ਸੈੱਟ ਕਰੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">ਗਲੋਬਲ ਲਾਈਵ FM ਤੇ AM ਰੇਡੀਓ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਬਿਨਾਂ ਹੈੱਡਫ਼ੋਨ FM ਰੇਡੀਓ</h3>
-            <p>ਹੈੱਡਫ਼ੋਨ, 3.5mm ਜੈਕ ਜਾਂ ਹਾਰਡਵੇਅਰ FM ਚਿੱਪ ਤੋਂ ਬਿਨਾਂ Android ਫ਼ੋਨਾਂ &#x27;ਤੇ ਲਾਈਵ ਐਫਐਮ ਰੇਡੀਓ ਅਤੇ AM ਰੇਡੀਓ ਸੁਣੋ। Wi-Fi, 4G, 5G ਅਤੇ ਬਲੂਟੁੱਥ ਸਪੀਕਰਾਂ &#x27;ਤੇ ਸਾਫ਼ ਸਟੀਰੀਓ।</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">ਲਾਸਲੈੱਸ ਪਲੇਅਰ ਤੇ ਪੋਡਕਾਸਟ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਆਫਲਾਈਨ FLAC ਪਲੇਅਰ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ ਸਥਾਨਕ FLAC, WAV, ALAC, APE, M4A, OGG ਅਤੇ MP3 ਸੰਗੀਤ 100% ਆਫਲਾਈਨ ਚਲਾਓ। ਸੁਰੱਖਿਅਤ ਫੋਲਡਰ ਇੰਪੋਰਟ, 32-ਬੈਂਡ EQ, LRC ਲਿਰਿਕਸ ਤੇ DLNA/Google Cast।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਸਿੰਕ ਕੀਤੇ LRC ਲਿਰਿਕਸ</div>
+                <p class="hub-item__desc">Android ਆਫਲਾਈਨ ਸੰਗੀਤ ਲਈ ਮੁਲਾਇਮ 120Hz ਸਿੰਕ ਕੀਤੇ LRC ਲਿਰਿਕਸ ਸਟੇਜ ਦਾ ਆਨੰਦ ਲਓ। ਲੋਕਲ .lrc ਫਾਈਲਾਂ ਲਗਾਓ, ਕਿਸੇ ਵੀ ਸਤਰ &#x27;ਤੇ ਟੈਪ ਕਰਕੇ ਸੀਕ ਕਰੋ ਤੇ ±0.2s ਸਮਾਂ ਸੈੱਟ ਕਰੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਪਲੇਲਿਸਟਾਂ ਤੇ ਲੋਕਲ ਲਾਇਬ੍ਰੇਰੀ</div>
+                <p class="hub-item__desc">ਕਸਟਮ ਪਲੇਲਿਸਟਾਂ, ਮਲਟੀ-ਸਿਲੈਕਟ ਬੈਚ ਐਡ, A-Z ਤੇਜ਼ ਸਕ੍ਰੋਲਰ, ਸ਼ਫਲ/ਰਿਪੀਟ ਮੋਡਾਂ ਅਤੇ 32-ਬੈਂਡ EQ ਨਾਲ Android &#x27;ਤੇ ਹਜ਼ਾਰਾਂ ਲੋਕਲ ਲਾਸਲੈੱਸ ਗੀਤਾਂ ਨੂੰ ਸੁਚੱਜੇ ਢੰਗ ਨਾਲ ਸਾਂਭੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਓਪਨ RSS ਪੋਡਕਾਸਟ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ 14 ਸ਼੍ਰੇਣੀਆਂ ਵਿੱਚ ਸਿਰਜਣਹਾਰਾਂ ਦੇ ਜਨਤਕ RSS 2.0 ਪੋਡਕਾਸਟ ਸਿੱਧੇ ਸਟ੍ਰੀਮ ਕਰੋ। ਖੇਤਰੀ ਚਾਰਟ, ਫਾਲੋਇੰਗ, ਸਿੱਧਾ RSS ਪੇਸਟ, 32-ਬੈਂਡ EQ ਤੇ ਲਾਈਵ AI ਸਬਟਾਈਟਲ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">ਗਲੋਬਲ ਲਾਈਵ FM ਤੇ AM ਰੇਡੀਓ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਸਥਾਨਕ ਤੇ ਸ਼ਹਿਰ ਰੇਡੀਓ</h3>
-            <p>ਆਪਣੇ ਨੇੜਲੇ ਸਥਾਨਕ ਰੇਡੀਓ ਸਟੇਸ਼ਨ ਲੱਭੋ ਜਾਂ 32x32 ਗਲੋਬਲ ਸ਼ਹਿਰਾਂ ਤੋਂ ਆਪਣੇ ਵਤਨ ਦੇ ਪ੍ਰਸਾਰਣ ਸੁਣੋ। ਯਾਤਰੀਆਂ ਅਤੇ ਪਰਵਾਸੀਆਂ ਲਈ ਨਾਮ, ਸ਼ੈਲੀ ਤੇ ਸ਼ਹਿਰ ਦੀ ਦੋਹਰੀ ਖੋਜ।</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">ਕਾਰ, ਕਾਸਟ ਤੇ ਸਟੂਡੀਓ ਥੀਮ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Android Auto ਕਾਰ ਰੇਡੀਓ</div>
+                <p class="hub-item__desc">Android Auto ਨਾਲ ਆਪਣੀ ਕਾਰ ਦੇ ਡੈਸ਼ਬੋਰਡ &#x27;ਤੇ ਲਾਈਵ AM/FM ਰੇਡੀਓ ਅਤੇ ਆਫਲਾਈਨ FLAC ਸੰਗੀਤ ਸੁਣੋ। ਵੌਇਸ ਖੋਜ, ਨੈਵੀਗੇਸ਼ਨ ਡਕਿੰਗ ਤੇ 3-ਪੱਧਰੀ ਇਨ-ਡੈਸ਼ HiFi ਸਵਿੱਚ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA ਤੇ Google Cast</div>
+                <p class="hub-item__desc">DLNA/UPnP ਅਤੇ Google Cast ਰਾਹੀਂ ਸਮਾਰਟ ਟੀਵੀ, AV ਰਿਸੀਵਰ ਅਤੇ ਸਪੀਕਰਾਂ &#x27;ਤੇ ਲਾਈਵ AM/FM ਰੇਡੀਓ ਤੇ ਆਫਲਾਈਨ FLAC ਐਲਬਮਾਂ ਹਾਰਡਵੇਅਰ ਵਾਲੀਅਮ ਕੰਟਰੋਲ ਨਾਲ ਕਾਸਟ ਕਰੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਸਲੀਪ ਟਾਈਮਰ ਰੇਡੀਓ</div>
+                <p class="hub-item__desc">1 ਤੋਂ 720 ਮਿੰਟ ਦੇ ਸਲੀਪ ਟਾਈਮਰ, ਡੀਪ ਸਲੀਪ ਅਕੌਸਟਿਕ ਪ੍ਰੀਸੈੱਟ ਅਤੇ ਅੱਖਾਂ ਨੂੰ ਸੁਖਾਵੇਂ ਡਾਰਕ ਥੀਮਾਂ ਨਾਲ ਸ਼ਾਂਤ ਜੈਜ਼, ਟਾਕ ਰੇਡੀਓ ਜਾਂ ਨਰਮ ਸੰਗੀਤ ਸੁਣਦਿਆਂ ਸੌਂਵੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13 ਥੀਮ ਤੇ ਟੈਬਲੇਟ ਮੋਡ</div>
+                <p class="hub-item__desc">ਰਿਵੀਏਰਾ ਪੇਸਟਲ ਸਕਾਈ ਅਤੇ ਔਰਫੀਅਸ ਟਾਈਟੇਨੀਅਮ ਸਮੇਤ 13 ਡਾਰਕ ਤੇ ਲਾਈਟ ਸਟੂਡੀਓ ਥੀਮ, ਘੁੰਮਦਾ ਵਿਨਾਇਲ, ਲਾਈਵ ਵੇਵਫਾਰਮ ਅਤੇ ਟੈਬਲੇਟ ਸਪਲਿਟ ਵਿਊ ਨਾਲ ਆਪਣਾ Android ਰੇਡੀਓ ਸਜਾਓ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8 ਚੁਣੇ ਰੇਡੀਓ ਚੈਨਲ</div>
+                <p class="hub-item__desc">ਏਕੀਕ੍ਰਿਤ ਸ਼ੈਲੀ ਅਤੇ ਟੈਗ ਖੋਜ ਨਾਲ Android &#x27;ਤੇ ਪੌਪ ਹਿੱਟਸ, ਕੈਫੇ ਜੈਜ਼, ਹਾਰਡਕੋਰ ਰੌਕ, ਗਲੋਬਲ ਨਿਊਜ਼, HiFi ਮਾਸਟਰ, ਗਲੋਬਲ ਹੌਟ, ਨੇੜਲੇ ਅਤੇ ਮੇਰਾ ਰੇਡੀਓ ਚੈਨਲ ਸੁਣੋ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">ਗਲੋਬਲ ਲਾਈਵ FM ਤੇ AM ਰੇਡੀਓ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">HiFi ਮਾਸਟਰ ਰੇਡੀਓ</h3>
-            <p>Android &#x27;ਤੇ ਹਾਈ-ਬਿਟਰੇਟ ਆਡੀਓਫਾਈਲ ਇੰਟਰਨੈੱਟ ਰੇਡੀਓ ਸੁਣੋ। ਖ਼ਾਸ HiFi ਮਾਸਟਰ ਚੈਨਲ, ਰੀਅਲ-ਟਾਈਮ kbps ਟੈਲੀਮੈਟਰੀ, ਬਲੂਟੁੱਥ ਕੋਡੈਕ ਪਛਾਣ ਤੇ 32-ਬੈਂਡ ਸਟੂਡੀਓ EQ।</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">ਵਰਤੋਂਕਾਰ ਗਾਈਡ ਤੇ ਭਰੋਸਾ ਕੇਂਦਰ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਪੂਰੀ ਵਰਤੋਂਕਾਰ ਗਾਈਡ</div>
+                <p class="hub-item__desc">Android &#x27;ਤੇ FM Radio: HiFi Radio AM FM ਦੇ ਹਰ ਫੀਚਰ ਵਿੱਚ ਮੁਹਾਰਤ ਹਾਸਲ ਕਰੋ। 5 ਟੈਬ, ਐਨਾਲਾਗ FM/AM ਟਿਊਨਰ, 32-ਬੈਂਡ EQ, ਆਫਲਾਈਨ AI ਸਬਟਾਈਟਲ, FLAC, ਪੋਡਕਾਸਟ ਤੇ ਕਾਸਟ ਗਾਈਡ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਗਾਈਡ: ਟਿਊਨਰ ਤੇ ਖੋਜ</div>
+                <p class="hub-item__desc">ਖੇਤਰੀ FM ਬੈਂਡ ਟਿਊਨਿੰਗ, ਨੈਸ਼ਨਲ AM ਮੋਡ ਸਵਿੱਚ, 32x32 ਪ੍ਰਸਿੱਧ ਸ਼ਹਿਰਾਂ ਦੀ ਖੋਜ ਅਤੇ ਰੇਡੀਓ, ਪੋਡਕਾਸਟ, ਲੋਕਲ ਸੰਗੀਤ ਤੇ RSS ਫੀਡਾਂ ਦੀ ਖੋਜ ਲਈ ਕਦਮ-ਦਰ-ਕਦਮ ਟਿਊਟੋਰਿਅਲ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਗਾਈਡ: 32-ਬੈਂਡ EQ ਸੈੱਟਅੱਪ</div>
+                <p class="hub-item__desc">32-ਬੈਂਡ EQ ਨਾਲ ਬੇਸ, ਬੋਲ ਅਤੇ ਏਅਰ ਤਰਾਸ਼ਣ, ਫ਼ੋਨ/ਹੈੱਡਫ਼ੋਨ/ਕਾਰ ਮੈਪ ਸੈੱਟ ਕਰਨ, 3 ਕਸਟਮ ਪ੍ਰੀਸੈੱਟ ਸੇਵ ਕਰਨ ਅਤੇ PRO ਬਨਾਮ ECO ਚੋਣ ਬਾਰੇ ਵਿਹਾਰਕ ਗਾਈਡ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਗਾਈਡ: ਸਬਟਾਈਟਲ ਤੇ ਲਿਰਿਕਸ</div>
+                <p class="hub-item__desc">100% ਆਫਲਾਈਨ AI ਅੰਗਰੇਜ਼ੀ ਰੇਡੀਓ ਸਬਟਾਈਟਲ, ਦੋ-ਭਾਸ਼ੀ ਅਨੁਵਾਦ, ਸ਼ਬਦਕੋਸ਼, .lrc ਫਾਈਲ ਮਾਊਂਟਿੰਗ ਅਤੇ ±0.2s ਲਿਰਿਕਸ ਸਿੰਕ ਸੈੱਟ ਕਰਨ ਦੀਆਂ ਕਦਮ-ਦਰ-ਕਦਮ ਹਦਾਇਤਾਂ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਗਾਈਡ: ਕਾਸਟ, ਆਟੋ ਤੇ ਪਾਵਰ</div>
+                <p class="hub-item__desc">ਸਮਾਰਟ ਟੀਵੀ ਅਤੇ ਸਪੀਕਰਾਂ &#x27;ਤੇ FM ਰੇਡੀਓ ਤੇ FLAC ਸੰਗੀਤ ਕਾਸਟ ਕਰਨ, Android Auto ਜੋੜਨ ਅਤੇ ਸਕ੍ਰੀਨ-ਆਫ ਪਲੇਬੈਕ ਨਾ ਰੁਕਣ ਲਈ Android ਬੈਟਰੀ ਸੈੱਟ ਕਰਨ ਦੀ ਵਿਹਾਰਕ ਗਾਈਡ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਸਵਾਲ ਤੇ ਸਹਾਇਤਾ ਕੇਂਦਰ</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM ਬਾਰੇ ਆਮ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ: ਬਿਨਾਂ ਹੈੱਡਫ਼ੋਨ ਸਟ੍ਰੀਮਿੰਗ, ਆਫਲਾਈਨ ਸੰਗੀਤ ਬਨਾਮ ਇੰਟਰਨੈੱਟ ਰੇਡੀਓ, VIP ਸਬਸਕ੍ਰਿਪਸ਼ਨ, ਸਬਟਾਈਟਲ, ਕਾਸਟਿੰਗ ਤੇ ਸਪੋਰਟ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ਪਰਦੇਦਾਰੀ, ਓਪਨ ਸੋਰਸ ਤੇ DMCA</div>
+                <p class="hub-item__desc">ਅਧਿਕਾਰਤ ਪਰਦੇਦਾਰੀ ਸਿਧਾਂਤ, Google Play ਪਾਲਣਾ ਵੇਰਵੇ, ਸੁਤੰਤਰ ਡਾਇਰੈਕਟਰੀ ਤੇ ਓਪਨ RSS ਗੈਰ-ਹੋਸਟਿੰਗ ਬੇਦਾਅਵਾ, DMCA ਹਟਾਉਣ ਸੰਪਰਕ ਅਤੇ ਟ੍ਰੇਡਮਾਰਕ ਸੂਚਨਾਵਾਂ।</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">ਆਫਲਾਈਨ AI ਲਾਈਵ ਸਬਟਾਈਟਲ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ ਸਬਟਾਈਟਲ</h3>
-            <p>Android &#x27;ਤੇ ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ FM ਰੇਡੀਓ ਸੁਣਦਿਆਂ ਰੀਅਲ-ਟਾਈਮ ਸਿੰਕ ਕੀਤੇ ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ ਸਬਟਾਈਟਲ ਪੜ੍ਹੋ। ਸ਼ਬਦ ਟੈਪ-ਟੂ-ਟ੍ਰਾਂਸਲੇਟ ਸਮੇਤ 100% ਡਿਵਾਈਸ &#x27;ਤੇ ਆਫਲਾਈਨ AI।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">ਆਫਲਾਈਨ AI ਲਾਈਵ ਸਬਟਾਈਟਲ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਦੋ-ਭਾਸ਼ੀ ਰੇਡੀਓ ਅਨੁਵਾਦ</h3>
-            <p>Android &#x27;ਤੇ ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ FM ਰੇਡੀਓ ਸੁਣਦਿਆਂ ਪੰਜਾਬੀ ਅਤੇ 32 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਨਾਲੋ-ਨਾਲ ਦੋ-ਭਾਸ਼ੀ ਸਬਟਾਈਟਲ ਪੜ੍ਹੋ। ਡਿਵਾਈਸ &#x27;ਤੇ ਚੱਲਣ ਵਾਲਾ ਆਫਲਾਈਨ ਨਿਊਰਲ ਅਨੁਵਾਦ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">ਆਫਲਾਈਨ AI ਲਾਈਵ ਸਬਟਾਈਟਲ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਰੇਡੀਓ ਨਾਲ ਅੰਗਰੇਜ਼ੀ ਸਿੱਖੋ</h3>
-            <p>ਲਾਈਵ ਨਿਊਜ਼ ਰੇਡੀਓ, ਅੰਗਰੇਜ਼ੀ ਪੋਡਕਾਸਟ, ਆਫਲਾਈਨ AI ਦੋ-ਭਾਸ਼ੀ ਸਬਟਾਈਟਲ, ਸ਼ਬਦਕੋਸ਼ ਅਤੇ ਇੰਗਲਿਸ਼ ਟਿਊਟਰ EQ ਨਾਲ ਅਸਲੀ ਅੰਗਰੇਜ਼ੀ ਸੁਣਨ ਦਾ ਹੁਨਰ ਨਿਖਾਰੋ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">ਆਫਲਾਈਨ AI ਲਾਈਵ ਸਬਟਾਈਟਲ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਪੋਡਕਾਸਟ ਲਾਈਵ ਸਬਟਾਈਟਲ</h3>
-            <p>Android &#x27;ਤੇ ਰੀਅਲ-ਟਾਈਮ ਆਫਲਾਈਨ AI ਕੈਪਸ਼ਨ ਅਤੇ ਦੋ-ਭਾਸ਼ੀ ਅਨੁਵਾਦ ਨਾਲ ਓਪਨ RSS ਅੰਗਰੇਜ਼ੀ ਪੋਡਕਾਸਟ ਸੁਣੋ। 14 ਸ਼੍ਰੇਣੀਆਂ ਵਿੱਚ ਖ਼ਾਸ ਅੰਗਰੇਜ਼ੀ CC ਸੈਕਸ਼ਨ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">ਆਫਲਾਈਨ AI ਲਾਈਵ ਸਬਟਾਈਟਲ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਆਫਲਾਈਨ AI ਤੇ ਪਰਦੇਦਾਰੀ</h3>
-            <p>ਜਾਣੋ ਕਿਵੇਂ FM Radio: HiFi Radio AM FM ਬਿਨਾਂ ਸਰਵਰ ਆਡੀਓ ਅਪਲੋਡ ਦੇ Android &#x27;ਤੇ 100% ਸਥਾਨਕ ਬੋਲ ਪਛਾਣ, ਦੋ-ਭਾਸ਼ੀ ਅਨੁਵਾਦ ਅਤੇ ਸੌਖਾ ਕੈਸ਼ ਕੰਟਰੋਲ ਚਲਾਉਂਦੀ ਹੈ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">32-ਬੈਂਡ EQ ਤੇ ਮਾਸਟਰਿੰਗ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">32-ਬੈਂਡ ਗ੍ਰਾਫਿਕ EQ</h3>
-            <p>Android &#x27;ਤੇ ਅਸਲੀ 32-ਬੈਂਡ ਇਕੁਅਲਾਈਜ਼ਰ ਨਾਲ ਲਾਈਵ FM ਰੇਡੀਓ, ਪੋਡਕਾਸਟ ਅਤੇ ਆਫਲਾਈਨ FLAC ਸੰਗੀਤ ਨੂੰ ਬਾਰੀਕੀ ਨਾਲ ਸੈੱਟ ਕਰੋ। 12 ਸਟੂਡੀਓ ਪ੍ਰੀਸੈੱਟ ਤੇ 3 ਕਸਟਮ ਸਲਾਟ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">32-ਬੈਂਡ EQ ਤੇ ਮਾਸਟਰਿੰਗ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">HiFi ਮਾਸਟਰਿੰਗ ਕੰਸੋਲ</h3>
-            <p>Android &#x27;ਤੇ ਸਾਊਂਡਸਟੇਜ ਚੌੜਾਈ, ਡਾਇਨਾਮਿਕ ਰੇਂਜ, Smart HiFi ਏਅਰ, ਮਾਸਟਰਿੰਗ ਕੰਪ੍ਰੈਸ਼ਨ ਅਤੇ ਸੁਤੰਤਰ ਵੌਇਸ (Mid) ਬਨਾਮ ਸੰਗੀਤ (Side) ਸੰਤੁਲਨ ਤਰਾਸ਼ੋ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">32-ਬੈਂਡ EQ ਤੇ ਮਾਸਟਰਿੰਗ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12 ਪ੍ਰੀਸੈੱਟ ਤੇ ਡਿਵਾਈਸ ਪ੍ਰੋਫਾਈਲ</h3>
-            <p>Android &#x27;ਤੇ 12 ਤਿਆਰ ਅਕੌਸਟਿਕ ਪ੍ਰੀਸੈੱਟਾਂ ਅਤੇ ਫ਼ੋਨ ਸਪੀਕਰ, ਹੈੱਡਫ਼ੋਨ ਤੇ ਕਾਰ ਆਡੀਓ ਲਈ ਹਾਰਡਵੇਅਰ ਅਕੌਸਟਿਕ ਮੈਪਾਂ ਵਿਚਕਾਰ ਤੁਰੰਤ ਬਦਲੋ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">32-ਬੈਂਡ EQ ਤੇ ਮਾਸਟਰਿੰਗ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO ਤੇ ਪਾਵਰ ਗਾਰਡ</h3>
-            <p>ਸਕ੍ਰੀਨ ਬੰਦ ਹੋਣ &#x27;ਤੇ ਵੀ ਲਾਈਵ FM ਰੇਡੀਓ ਅਤੇ ਲਾਸਲੈੱਸ ਪਲੇਬੈਕ ਨਿਰੰਤਰ ਚੱਲਦਾ ਰੱਖੋ। PRO ਕੁਆਲਿਟੀ ਜਾਂ ECO ਪਾਵਰ ਸੇਵਿੰਗ ਚੁਣੋ ਅਤੇ Android ਬੈਟਰੀ ਨੀਤੀ ਸੌਖਿਆਂ ਸੈੱਟ ਕਰੋ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">ਲਾਸਲੈੱਸ ਪਲੇਅਰ ਤੇ ਪੋਡਕਾਸਟ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਆਫਲਾਈਨ FLAC ਪਲੇਅਰ</h3>
-            <p>Android &#x27;ਤੇ ਸਥਾਨਕ FLAC, WAV, ALAC, APE, M4A, OGG ਅਤੇ MP3 ਸੰਗੀਤ 100% ਆਫਲਾਈਨ ਚਲਾਓ। ਸੁਰੱਖਿਅਤ ਫੋਲਡਰ ਇੰਪੋਰਟ, 32-ਬੈਂਡ EQ, LRC ਲਿਰਿਕਸ ਤੇ DLNA/Google Cast।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">ਲਾਸਲੈੱਸ ਪਲੇਅਰ ਤੇ ਪੋਡਕਾਸਟ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਸਿੰਕ ਕੀਤੇ LRC ਲਿਰਿਕਸ</h3>
-            <p>Android ਆਫਲਾਈਨ ਸੰਗੀਤ ਲਈ ਮੁਲਾਇਮ 120Hz ਸਿੰਕ ਕੀਤੇ LRC ਲਿਰਿਕਸ ਸਟੇਜ ਦਾ ਆਨੰਦ ਲਓ। ਲੋਕਲ .lrc ਫਾਈਲਾਂ ਲਗਾਓ, ਕਿਸੇ ਵੀ ਸਤਰ &#x27;ਤੇ ਟੈਪ ਕਰਕੇ ਸੀਕ ਕਰੋ ਤੇ ±0.2s ਸਮਾਂ ਸੈੱਟ ਕਰੋ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">ਲਾਸਲੈੱਸ ਪਲੇਅਰ ਤੇ ਪੋਡਕਾਸਟ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਪਲੇਲਿਸਟਾਂ ਤੇ ਲੋਕਲ ਲਾਇਬ੍ਰੇਰੀ</h3>
-            <p>ਕਸਟਮ ਪਲੇਲਿਸਟਾਂ, ਮਲਟੀ-ਸਿਲੈਕਟ ਬੈਚ ਐਡ, A-Z ਤੇਜ਼ ਸਕ੍ਰੋਲਰ, ਸ਼ਫਲ/ਰਿਪੀਟ ਮੋਡਾਂ ਅਤੇ 32-ਬੈਂਡ EQ ਨਾਲ Android &#x27;ਤੇ ਹਜ਼ਾਰਾਂ ਲੋਕਲ ਲਾਸਲੈੱਸ ਗੀਤਾਂ ਨੂੰ ਸੁਚੱਜੇ ਢੰਗ ਨਾਲ ਸਾਂਭੋ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">ਲਾਸਲੈੱਸ ਪਲੇਅਰ ਤੇ ਪੋਡਕਾਸਟ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਓਪਨ RSS ਪੋਡਕਾਸਟ</h3>
-            <p>Android &#x27;ਤੇ 14 ਸ਼੍ਰੇਣੀਆਂ ਵਿੱਚ ਸਿਰਜਣਹਾਰਾਂ ਦੇ ਜਨਤਕ RSS 2.0 ਪੋਡਕਾਸਟ ਸਿੱਧੇ ਸਟ੍ਰੀਮ ਕਰੋ। ਖੇਤਰੀ ਚਾਰਟ, ਫਾਲੋਇੰਗ, ਸਿੱਧਾ RSS ਪੇਸਟ, 32-ਬੈਂਡ EQ ਤੇ ਲਾਈਵ AI ਸਬਟਾਈਟਲ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">ਕਾਰ, ਕਾਸਟ ਤੇ ਸਟੂਡੀਓ ਥੀਮ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Android Auto ਕਾਰ ਰੇਡੀਓ</h3>
-            <p>Android Auto ਨਾਲ ਆਪਣੀ ਕਾਰ ਦੇ ਡੈਸ਼ਬੋਰਡ &#x27;ਤੇ ਲਾਈਵ AM/FM ਰੇਡੀਓ ਅਤੇ ਆਫਲਾਈਨ FLAC ਸੰਗੀਤ ਸੁਣੋ। ਵੌਇਸ ਖੋਜ, ਨੈਵੀਗੇਸ਼ਨ ਡਕਿੰਗ ਤੇ 3-ਪੱਧਰੀ ਇਨ-ਡੈਸ਼ HiFi ਸਵਿੱਚ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">ਕਾਰ, ਕਾਸਟ ਤੇ ਸਟੂਡੀਓ ਥੀਮ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA ਤੇ Google Cast</h3>
-            <p>DLNA/UPnP ਅਤੇ Google Cast ਰਾਹੀਂ ਸਮਾਰਟ ਟੀਵੀ, AV ਰਿਸੀਵਰ ਅਤੇ ਸਪੀਕਰਾਂ &#x27;ਤੇ ਲਾਈਵ AM/FM ਰੇਡੀਓ ਤੇ ਆਫਲਾਈਨ FLAC ਐਲਬਮਾਂ ਹਾਰਡਵੇਅਰ ਵਾਲੀਅਮ ਕੰਟਰੋਲ ਨਾਲ ਕਾਸਟ ਕਰੋ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">ਕਾਰ, ਕਾਸਟ ਤੇ ਸਟੂਡੀਓ ਥੀਮ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਸਲੀਪ ਟਾਈਮਰ ਰੇਡੀਓ</h3>
-            <p>1 ਤੋਂ 720 ਮਿੰਟ ਦੇ ਸਲੀਪ ਟਾਈਮਰ, ਡੀਪ ਸਲੀਪ ਅਕੌਸਟਿਕ ਪ੍ਰੀਸੈੱਟ ਅਤੇ ਅੱਖਾਂ ਨੂੰ ਸੁਖਾਵੇਂ ਡਾਰਕ ਥੀਮਾਂ ਨਾਲ ਸ਼ਾਂਤ ਜੈਜ਼, ਟਾਕ ਰੇਡੀਓ ਜਾਂ ਨਰਮ ਸੰਗੀਤ ਸੁਣਦਿਆਂ ਸੌਂਵੋ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">ਕਾਰ, ਕਾਸਟ ਤੇ ਸਟੂਡੀਓ ਥੀਮ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13 ਥੀਮ ਤੇ ਟੈਬਲੇਟ ਮੋਡ</h3>
-            <p>ਰਿਵੀਏਰਾ ਪੇਸਟਲ ਸਕਾਈ ਅਤੇ ਔਰਫੀਅਸ ਟਾਈਟੇਨੀਅਮ ਸਮੇਤ 13 ਡਾਰਕ ਤੇ ਲਾਈਟ ਸਟੂਡੀਓ ਥੀਮ, ਘੁੰਮਦਾ ਵਿਨਾਇਲ, ਲਾਈਵ ਵੇਵਫਾਰਮ ਅਤੇ ਟੈਬਲੇਟ ਸਪਲਿਟ ਵਿਊ ਨਾਲ ਆਪਣਾ Android ਰੇਡੀਓ ਸਜਾਓ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">ਕਾਰ, ਕਾਸਟ ਤੇ ਸਟੂਡੀਓ ਥੀਮ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8 ਚੁਣੇ ਰੇਡੀਓ ਚੈਨਲ</h3>
-            <p>ਏਕੀਕ੍ਰਿਤ ਸ਼ੈਲੀ ਅਤੇ ਟੈਗ ਖੋਜ ਨਾਲ Android &#x27;ਤੇ ਪੌਪ ਹਿੱਟਸ, ਕੈਫੇ ਜੈਜ਼, ਹਾਰਡਕੋਰ ਰੌਕ, ਗਲੋਬਲ ਨਿਊਜ਼, HiFi ਮਾਸਟਰ, ਗਲੋਬਲ ਹੌਟ, ਨੇੜਲੇ ਅਤੇ ਮੇਰਾ ਰੇਡੀਓ ਚੈਨਲ ਸੁਣੋ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">ਵਰਤੋਂਕਾਰ ਗਾਈਡ ਤੇ ਭਰੋਸਾ ਕੇਂਦਰ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਪੂਰੀ ਵਰਤੋਂਕਾਰ ਗਾਈਡ</h3>
-            <p>Android &#x27;ਤੇ FM Radio: HiFi Radio AM FM ਦੇ ਹਰ ਫੀਚਰ ਵਿੱਚ ਮੁਹਾਰਤ ਹਾਸਲ ਕਰੋ। 5 ਟੈਬ, ਐਨਾਲਾਗ FM/AM ਟਿਊਨਰ, 32-ਬੈਂਡ EQ, ਆਫਲਾਈਨ AI ਸਬਟਾਈਟਲ, FLAC, ਪੋਡਕਾਸਟ ਤੇ ਕਾਸਟ ਗਾਈਡ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">ਵਰਤੋਂਕਾਰ ਗਾਈਡ ਤੇ ਭਰੋਸਾ ਕੇਂਦਰ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਗਾਈਡ: ਟਿਊਨਰ ਤੇ ਖੋਜ</h3>
-            <p>ਖੇਤਰੀ FM ਬੈਂਡ ਟਿਊਨਿੰਗ, ਨੈਸ਼ਨਲ AM ਮੋਡ ਸਵਿੱਚ, 32x32 ਪ੍ਰਸਿੱਧ ਸ਼ਹਿਰਾਂ ਦੀ ਖੋਜ ਅਤੇ ਰੇਡੀਓ, ਪੋਡਕਾਸਟ, ਲੋਕਲ ਸੰਗੀਤ ਤੇ RSS ਫੀਡਾਂ ਦੀ ਖੋਜ ਲਈ ਕਦਮ-ਦਰ-ਕਦਮ ਟਿਊਟੋਰਿਅਲ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">ਵਰਤੋਂਕਾਰ ਗਾਈਡ ਤੇ ਭਰੋਸਾ ਕੇਂਦਰ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਗਾਈਡ: 32-ਬੈਂਡ EQ ਸੈੱਟਅੱਪ</h3>
-            <p>32-ਬੈਂਡ EQ ਨਾਲ ਬੇਸ, ਬੋਲ ਅਤੇ ਏਅਰ ਤਰਾਸ਼ਣ, ਫ਼ੋਨ/ਹੈੱਡਫ਼ੋਨ/ਕਾਰ ਮੈਪ ਸੈੱਟ ਕਰਨ, 3 ਕਸਟਮ ਪ੍ਰੀਸੈੱਟ ਸੇਵ ਕਰਨ ਅਤੇ PRO ਬਨਾਮ ECO ਚੋਣ ਬਾਰੇ ਵਿਹਾਰਕ ਗਾਈਡ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">ਵਰਤੋਂਕਾਰ ਗਾਈਡ ਤੇ ਭਰੋਸਾ ਕੇਂਦਰ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਗਾਈਡ: ਸਬਟਾਈਟਲ ਤੇ ਲਿਰਿਕਸ</h3>
-            <p>100% ਆਫਲਾਈਨ AI ਅੰਗਰੇਜ਼ੀ ਰੇਡੀਓ ਸਬਟਾਈਟਲ, ਦੋ-ਭਾਸ਼ੀ ਅਨੁਵਾਦ, ਸ਼ਬਦਕੋਸ਼, .lrc ਫਾਈਲ ਮਾਊਂਟਿੰਗ ਅਤੇ ±0.2s ਲਿਰਿਕਸ ਸਿੰਕ ਸੈੱਟ ਕਰਨ ਦੀਆਂ ਕਦਮ-ਦਰ-ਕਦਮ ਹਦਾਇਤਾਂ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">ਵਰਤੋਂਕਾਰ ਗਾਈਡ ਤੇ ਭਰੋਸਾ ਕੇਂਦਰ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਗਾਈਡ: ਕਾਸਟ, ਆਟੋ ਤੇ ਪਾਵਰ</h3>
-            <p>ਸਮਾਰਟ ਟੀਵੀ ਅਤੇ ਸਪੀਕਰਾਂ &#x27;ਤੇ FM ਰੇਡੀਓ ਤੇ FLAC ਸੰਗੀਤ ਕਾਸਟ ਕਰਨ, Android Auto ਜੋੜਨ ਅਤੇ ਸਕ੍ਰੀਨ-ਆਫ ਪਲੇਬੈਕ ਨਾ ਰੁਕਣ ਲਈ Android ਬੈਟਰੀ ਸੈੱਟ ਕਰਨ ਦੀ ਵਿਹਾਰਕ ਗਾਈਡ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">ਵਰਤੋਂਕਾਰ ਗਾਈਡ ਤੇ ਭਰੋਸਾ ਕੇਂਦਰ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਸਵਾਲ ਤੇ ਸਹਾਇਤਾ ਕੇਂਦਰ</h3>
-            <p>FM Radio: HiFi Radio AM FM ਬਾਰੇ ਆਮ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ: ਬਿਨਾਂ ਹੈੱਡਫ਼ੋਨ ਸਟ੍ਰੀਮਿੰਗ, ਆਫਲਾਈਨ ਸੰਗੀਤ ਬਨਾਮ ਇੰਟਰਨੈੱਟ ਰੇਡੀਓ, VIP ਸਬਸਕ੍ਰਿਪਸ਼ਨ, ਸਬਟਾਈਟਲ, ਕਾਸਟਿੰਗ ਤੇ ਸਪੋਰਟ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">ਵਰਤੋਂਕਾਰ ਗਾਈਡ ਤੇ ਭਰੋਸਾ ਕੇਂਦਰ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ਪਰਦੇਦਾਰੀ, ਓਪਨ ਸੋਰਸ ਤੇ DMCA</h3>
-            <p>ਅਧਿਕਾਰਤ ਪਰਦੇਦਾਰੀ ਸਿਧਾਂਤ, Google Play ਪਾਲਣਾ ਵੇਰਵੇ, ਸੁਤੰਤਰ ਡਾਇਰੈਕਟਰੀ ਤੇ ਓਪਨ RSS ਗੈਰ-ਹੋਸਟਿੰਗ ਬੇਦਾਅਵਾ, DMCA ਹਟਾਉਣ ਸੰਪਰਕ ਅਤੇ ਟ੍ਰੇਡਮਾਰਕ ਸੂਚਨਾਵਾਂ।</p>
-          </div>
-          <div class="card__foot"><span>ਗਾਈਡ ਪੜ੍ਹੋ</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>ਗਲੋਬਲ AM/FM + ਐਨਾਲਾਗ ਡਾਇਲ</strong></td><td class="cmp-muted">ਸਿਰਫ਼ ਸਾਦੀ ਸੂਚੀ</td><td class="cmp-yes">8 ਚੁਣੇ ਚੈਨਲ + ਟੱਚ-ਅਨੁਭਵੀ FM ਤੇ ਨੈਸ਼ਨਲ AM ਡਾਇਲ</td></tr>
-            <tr><td><strong>ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ ਸਬਟਾਈਟਲ ਤੇ ਅਨੁਵਾਦ</strong></td><td class="cmp-muted">ਉਪਲਬਧ ਨਹੀਂ</td><td class="cmp-yes">100% ਡਿਵਾਈਸ &#x27;ਤੇ ਚੱਲਣ ਵਾਲੇ ਆਫਲਾਈਨ AI ਕੈਪਸ਼ਨ + 32 ਭਾਸ਼ਾ ਅਨੁਵਾਦ</td></tr>
-            <tr><td><strong>ਸਟੀਕ ਆਡੀਓ ਇਕੁਅਲਾਈਜ਼ਰ</strong></td><td class="cmp-muted">ਨਹੀਂ ਜਾਂ 5-ਬੈਂਡ</td><td class="cmp-yes">32-ਬੈਂਡ ਗ੍ਰਾਫਿਕ EQ + Mid/Side ਮਾਸਟਰਿੰਗ ਕੰਸੋਲ + 12 ਪ੍ਰੀਸੈੱਟ</td></tr>
-            <tr><td><strong>ਆਫਲਾਈਨ ਲਾਸਲੈੱਸ ਸੰਗੀਤ ਤੇ ਲਿਰਿਕਸ</strong></td><td class="cmp-muted">ਸਿਰਫ਼ ਰੇਡੀਓ ਸਟ੍ਰੀਮਿੰਗ</td><td class="cmp-yes">FLAC, WAV, ALAC, APE ਪਲੇਅਰ + 120Hz ਸਿੰਕ ਕੀਤੇ LRC ਲਿਰਿਕਸ</td></tr>
-            <tr><td><strong>ਓਪਨ RSS ਪੋਡਕਾਸਟ</strong></td><td class="cmp-muted">ਵੱਖਰੀ ਐਪ ਚਾਹੀਦੀ</td><td class="cmp-yes">ਲਾਈਵ ਕੈਪਸ਼ਨਾਂ ਸਮੇਤ 14 ਸ਼੍ਰੇਣੀਆਂ ਦਾ ਓਪਨ RSS ਪੋਡਕਾਸਟ ਹੱਬ</td></tr>
-            <tr><td><strong>ਲਿਵਿੰਗ ਰੂਮ ਤੇ ਕਾਰ ਈਕੋਸਿਸਟਮ</strong></td><td class="cmp-muted">ਸੀਮਤ ਜਾਂ ਲੌਕ</td><td class="cmp-yes">DLNA/UPnP, Google Cast + ਡੈਸ਼ਬੋਰਡ HiFi ਸਮੇਤ Android Auto</td></tr>
-            <tr><td><strong>ਵਿਜ਼ੂਅਲ ਸ਼ਿਲਪਕਲਾ ਤੇ ਭਾਸ਼ਾਵਾਂ</strong></td><td class="cmp-muted">1-2 ਥੀਮ, ਘੱਟ ਭਾਸ਼ਾਵਾਂ</td><td class="cmp-yes">13 ਡਾਰਕ ਤੇ ਲਾਈਟ ਸਟੂਡੀਓ ਥੀਮ + 32 ਮੂਲ ਭਾਸ਼ਾਵਾਂ (RTL ਸਮੇਤ)</td></tr>
+            <tr><td><strong>ਗਲੋਬਲ AM/FM + ਐਨਾਲਾਗ ਡਾਇਲ</strong></td><td class="cmp-muted" data-label="ਆਮ ਰੇਡੀਓ ਐਪ">ਸਿਰਫ਼ ਸਾਦੀ ਸੂਚੀ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 ਚੁਣੇ ਚੈਨਲ + ਟੱਚ-ਅਨੁਭਵੀ FM ਤੇ ਨੈਸ਼ਨਲ AM ਡਾਇਲ</td></tr>
+            <tr><td><strong>ਲਾਈਵ ਅੰਗਰੇਜ਼ੀ ਸਬਟਾਈਟਲ ਤੇ ਅਨੁਵਾਦ</strong></td><td class="cmp-muted" data-label="ਆਮ ਰੇਡੀਓ ਐਪ">ਉਪਲਬਧ ਨਹੀਂ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100% ਡਿਵਾਈਸ &#x27;ਤੇ ਚੱਲਣ ਵਾਲੇ ਆਫਲਾਈਨ AI ਕੈਪਸ਼ਨ + 32 ਭਾਸ਼ਾ ਅਨੁਵਾਦ</td></tr>
+            <tr><td><strong>ਸਟੀਕ ਆਡੀਓ ਇਕੁਅਲਾਈਜ਼ਰ</strong></td><td class="cmp-muted" data-label="ਆਮ ਰੇਡੀਓ ਐਪ">ਨਹੀਂ ਜਾਂ 5-ਬੈਂਡ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32-ਬੈਂਡ ਗ੍ਰਾਫਿਕ EQ + Mid/Side ਮਾਸਟਰਿੰਗ ਕੰਸੋਲ + 12 ਪ੍ਰੀਸੈੱਟ</td></tr>
+            <tr><td><strong>ਆਫਲਾਈਨ ਲਾਸਲੈੱਸ ਸੰਗੀਤ ਤੇ ਲਿਰਿਕਸ</strong></td><td class="cmp-muted" data-label="ਆਮ ਰੇਡੀਓ ਐਪ">ਸਿਰਫ਼ ਰੇਡੀਓ ਸਟ੍ਰੀਮਿੰਗ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC, WAV, ALAC, APE ਪਲੇਅਰ + 120Hz ਸਿੰਕ ਕੀਤੇ LRC ਲਿਰਿਕਸ</td></tr>
+            <tr><td><strong>ਓਪਨ RSS ਪੋਡਕਾਸਟ</strong></td><td class="cmp-muted" data-label="ਆਮ ਰੇਡੀਓ ਐਪ">ਵੱਖਰੀ ਐਪ ਚਾਹੀਦੀ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">ਲਾਈਵ ਕੈਪਸ਼ਨਾਂ ਸਮੇਤ 14 ਸ਼੍ਰੇਣੀਆਂ ਦਾ ਓਪਨ RSS ਪੋਡਕਾਸਟ ਹੱਬ</td></tr>
+            <tr><td><strong>ਲਿਵਿੰਗ ਰੂਮ ਤੇ ਕਾਰ ਈਕੋਸਿਸਟਮ</strong></td><td class="cmp-muted" data-label="ਆਮ ਰੇਡੀਓ ਐਪ">ਸੀਮਤ ਜਾਂ ਲੌਕ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + ਡੈਸ਼ਬੋਰਡ HiFi ਸਮੇਤ Android Auto</td></tr>
+            <tr><td><strong>ਵਿਜ਼ੂਅਲ ਸ਼ਿਲਪਕਲਾ ਤੇ ਭਾਸ਼ਾਵਾਂ</strong></td><td class="cmp-muted" data-label="ਆਮ ਰੇਡੀਓ ਐਪ">1-2 ਥੀਮ, ਘੱਟ ਭਾਸ਼ਾਵਾਂ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 ਡਾਰਕ ਤੇ ਲਾਈਟ ਸਟੂਡੀਓ ਥੀਮ + 32 ਮੂਲ ਭਾਸ਼ਾਵਾਂ (RTL ਸਮੇਤ)</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32-ਬੈਂਡ EQ · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32-ਬੈਂਡ EQ · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=pa&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dpa%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=pa" data-open-label="ਐਪ ਵਿੱਚ ਖੋਲ੍ਹੋ" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

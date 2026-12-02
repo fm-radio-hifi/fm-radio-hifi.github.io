@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Subtítulos IA 100% en tu Dispositivo y Protección de Privacidad</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Zafiro Dorado" data-name-riviera="Pastel Riviera" aria-label="Zafiro Dorado" title="Zafiro Dorado / Pastel Riviera">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Zafiro Dorado</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Seleccionar Idioma">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Zafiro Dorado</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>PILAR 02 · ARQUITECTURA CERO SUBIDAS</span>
-          </div>
-          <h1 class="hero-h1">Subtítulos IA 100% Locales Diseñados con Privacidad Estricta</h1>
-          <p class="hero-lead">Lo que escuchas se queda en tu dispositivo. Tanto el reconocimiento de voz como la traducción bilingüe operan sin conexión dentro de tu Android, sin enviar jamás clips de audio ni grabaciones personales a la nube.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM procesa los subtítulos en inglés en vivo y la traducción bilingüe 100% en tu dispositivo Android tras una descarga única bajo demanda. Nunca sube audio a servidores externos y te permite revisar o vaciar la caché de modelos desde el Centro de Control.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>PILAR 02 · ARQUITECTURA CERO SUBIDAS</span>
+            </div>
+            <h1 class="hero-h1">Subtítulos IA 100% Locales Diseñados con Privacidad Estricta</h1>
+            <p class="hero-lead">Lo que escuchas se queda en tu dispositivo. Tanto el reconocimiento de voz como la traducción bilingüe operan sin conexión dentro de tu Android, sin enviar jamás clips de audio ni grabaciones personales a la nube.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=es-419&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Des%26utm_campaign%3Doffline-ai-speech-privacy" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Descargar en Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Instalar</span><span class="hero-key__lg">Descargar en Google Play</span></span>
-            </a>
-            <a href="../open/?to=profile&amp;lang=es" rel="nofollow" class="hero-key hero-key--open" aria-label="Abrir en la App">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Abrir App</span><span class="hero-key__lg">Abrir en la App</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Guía de Uso">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Guía</span><span class="hero-key__lg">Guía de Uso</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=es-419&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Des%26utm_campaign%3Doffline-ai-speech-privacy" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Descargar en Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Instalar</span><span class="hero-key__lg">Descargar en Google Play</span></span>
+              </a>
+              <a href="../open/?to=profile&amp;lang=es" rel="nofollow" class="hero-key hero-key--open" aria-label="Abrir en la App">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Abrir App</span><span class="hero-key__lg">Abrir en la App</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Guía de Uso">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Guía</span><span class="hero-key__lg">Guía de Uso</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Radio Global en Vivo</dd></div>
             <div class="spec-card"><dt>32 Bandas</dt><dd>Ecualizador de Estudio</dd></div>
             <div class="spec-card"><dt>IA · CC</dt><dd>Subtítulos Offline</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="Subtítulos en Inglés Bilingües en Vivo">
+          <span class="hero-visual__phone"><img src="../assets/gallery/es/03_ai_live_subtitles.webp" alt="Subtítulos en Inglés Bilingües en Vivo" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">IA OFFLINE · CC</span>
+            <span class="hero-visual__title">Subtítulos en Inglés Bilingües en Vivo</span>
+            <span class="hero-visual__meta">100 % en el dispositivo · Toca palabras para traducir</span>
+            <span class="hero-visual__tag">CAPTURAS REALES EN ANDROID &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Zafiro Dorado</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">INTERACTIVO</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; ESTÉREO · AL AIRE &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">ESTÉREO · AL AIRE</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Desliza el dial para explorar frecuencias</span>
+              <span class="tuner-hint">Desliza el dial para explorar frecuencias</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">100% EN TU DISPOSITIVO</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">CAPACIDADES PRINCIPALES</div>
         <h2 class="sec-title">IA Offline y Privacidad</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM procesa los subtítulos en inglés en vivo y la traducción bilingüe 100% en tu dispositivo Android tras una descarga única bajo demanda. Nunca sube audio a servidores externos y te permite revisar o vaciar la caché de modelos desde el Centro de Control.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">CÓMPUTO LOCAL</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Cero Subidas de Audio a la Nube</h3>
             <p>Una vez instalado el modelo compacto sin conexión (~40 MB) bajo demanda, cada sílaba se transcribe directamente en el procesador de tu teléfono.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">CONTROL TOTAL</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Almacenamiento Transparente y Limpieza</h3>
             <p>Consulta los megabytes exactos en Centro de Control -&gt; Motor de Subtítulos IA y Licencias y borra la caché del modelo en un toque cuando quieras liberar espacio.</p>
           </div>
         </article>
-        <article class="card pastel-3">
+        <article class="card">
           <div>
             <span class="card__tag">ESCUDO PII</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Protección para Grabaciones Personales</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Radio AM/FM Global + Dial Analógico</strong></td><td class="cmp-muted">Solo lista plana básica</td><td class="cmp-yes">8 canales curados + dial táctil FM y Banda AM Nacional</td></tr>
-            <tr><td><strong>Subtítulos en Inglés en Vivo y Traducción</strong></td><td class="cmp-muted">No disponible</td><td class="cmp-yes">Subtítulos IA 100% offline en tu equipo + traducción a 32 idiomas</td></tr>
-            <tr><td><strong>Ecualizador de Audio de Precisión</strong></td><td class="cmp-muted">Ninguno o básico de 5 bandas</td><td class="cmp-yes">EQ gráfico de 32 bandas + Consola de Masterización Mid/Side + 12 presets</td></tr>
-            <tr><td><strong>Música Sin Pérdida Offline y Letras</strong></td><td class="cmp-muted">Solo transmisión de radio</td><td class="cmp-yes">Reproductor FLAC, WAV, ALAC y APE + letras LRC sincronizadas a 120Hz</td></tr>
-            <tr><td><strong>Podcasts RSS Abiertos</strong></td><td class="cmp-muted">Requiere otra aplicación</td><td class="cmp-yes">Centro integrado de podcasts RSS abiertos en 14 categorías con subtítulos en vivo</td></tr>
-            <tr><td><strong>Ecosistema de Sala y Automóvil</strong></td><td class="cmp-muted">Limitado o bloqueado</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto con control HiFi en el tablero</td></tr>
-            <tr><td><strong>Diseño Visual e Idiomas</strong></td><td class="cmp-muted">1 o 2 temas, pocos idiomas</td><td class="cmp-yes">13 temas de estudio claros y oscuros + 32 idiomas nativos (incluye RTL)</td></tr>
+            <tr><td><strong>Radio AM/FM Global + Dial Analógico</strong></td><td class="cmp-muted" data-label="App de Radio Típica">Solo lista plana básica</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 canales curados + dial táctil FM y Banda AM Nacional</td></tr>
+            <tr><td><strong>Subtítulos en Inglés en Vivo y Traducción</strong></td><td class="cmp-muted" data-label="App de Radio Típica">No disponible</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Subtítulos IA 100% offline en tu equipo + traducción a 32 idiomas</td></tr>
+            <tr><td><strong>Ecualizador de Audio de Precisión</strong></td><td class="cmp-muted" data-label="App de Radio Típica">Ninguno o básico de 5 bandas</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">EQ gráfico de 32 bandas + Consola de Masterización Mid/Side + 12 presets</td></tr>
+            <tr><td><strong>Música Sin Pérdida Offline y Letras</strong></td><td class="cmp-muted" data-label="App de Radio Típica">Solo transmisión de radio</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Reproductor FLAC, WAV, ALAC y APE + letras LRC sincronizadas a 120Hz</td></tr>
+            <tr><td><strong>Podcasts RSS Abiertos</strong></td><td class="cmp-muted" data-label="App de Radio Típica">Requiere otra aplicación</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Centro integrado de podcasts RSS abiertos en 14 categorías con subtítulos en vivo</td></tr>
+            <tr><td><strong>Ecosistema de Sala y Automóvil</strong></td><td class="cmp-muted" data-label="App de Radio Típica">Limitado o bloqueado</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto con control HiFi en el tablero</td></tr>
+            <tr><td><strong>Diseño Visual e Idiomas</strong></td><td class="cmp-muted" data-label="App de Radio Típica">1 o 2 temas, pocos idiomas</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 temas de estudio claros y oscuros + 32 idiomas nativos (incluye RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · EQ 32 Bandas · IA CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · EQ 32 Bandas · IA CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=es-419&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Des%26utm_campaign%3Doffline-ai-speech-privacy" data-open-href="../open/?to=profile&amp;lang=es" data-open-label="Abrir en la App" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

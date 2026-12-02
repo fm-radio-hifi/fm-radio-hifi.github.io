@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Android 아날로그 FM 튜너 — 감성 다이얼 &amp; SEEK 자동 선국 | HiFi Radio</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="사파이어 골드" data-name-riviera="리비에라 파스텔" aria-label="사파이어 골드" title="사파이어 골드 / 리비에라 파스텔">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">사파이어 골드</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="언어 선택">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">사파이어 골드</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>필러 01 · 정밀 주파수 다이얼</span>
-          </div>
-          <h1 class="hero-h1">클래식 아날로그 FM/AM 튜너의 손맛, 최신 Android에서 완성</h1>
-          <p class="hero-lead">진짜 라디오 다이얼을 돌리던 설렘을 120Hz 부드러운 터치 감도, 즉각적인 SEEK 탐색 버튼, 지역 밴드 스캔, 전 세계 인기 도시 점프 기능으로 재탄생시켰습니다.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM의 아날로그 FM 튜너는 클래식 스테레오 리시버 다이얼을 Android에 구현해 부드러운 드래그 주파수 조절, SEEK -/+ 단계 이동, STEREO/ON AIR 신호 표시 및 글로벌 32×32 인기 도시 전환을 지원합니다.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>필러 01 · 정밀 주파수 다이얼</span>
+            </div>
+            <h1 class="hero-h1">클래식 아날로그 FM/AM 튜너의 손맛, 최신 Android에서 완성</h1>
+            <p class="hero-lead">진짜 라디오 다이얼을 돌리던 설렘을 120Hz 부드러운 터치 감도, 즉각적인 SEEK 탐색 버튼, 지역 밴드 스캔, 전 세계 인기 도시 점프 기능으로 재탄생시켰습니다.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ko-KR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dko%26utm_campaign%3Danalog-fm-tuner" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play에서 받기">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">설치</span><span class="hero-key__lg">Google Play에서 받기</span></span>
-            </a>
-            <a href="../open/?to=tuner&amp;lang=ko" rel="nofollow" class="hero-key hero-key--open" aria-label="앱에서 열기">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">앱 열기</span><span class="hero-key__lg">앱에서 열기</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="사용 가이드">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">가이드</span><span class="hero-key__lg">사용 가이드</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ko-KR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dko%26utm_campaign%3Danalog-fm-tuner" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play에서 받기">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">설치</span><span class="hero-key__lg">Google Play에서 받기</span></span>
+              </a>
+              <a href="../open/?to=tuner&amp;lang=ko" rel="nofollow" class="hero-key hero-key--open" aria-label="앱에서 열기">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">앱 열기</span><span class="hero-key__lg">앱에서 열기</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="사용 가이드">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">가이드</span><span class="hero-key__lg">사용 가이드</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>글로벌 실시간 라디오</dd></div>
             <div class="spec-card"><dt>32밴드</dt><dd>스튜디오 이퀄라이저</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>기기 내 오프라인 자막</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="도시와 장르로 해외 방송 검색">
+          <span class="hero-visual__phone"><img src="../assets/gallery/ko/06_smart_geo_search.webp" alt="도시와 장르로 해외 방송 검색" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">도시 · 장르 검색</span>
+            <span class="hero-visual__title">도시와 장르로 해외 방송 검색</span>
+            <span class="hero-visual__meta">이름 · 태그 · 지역 듀얼 스마트 검색</span>
+            <span class="hero-visual__tag">실제 ANDROID 실행 화면 &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">사파이어 골드</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">인터랙티브</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · 온에어 &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · 온에어</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">다이얼을 밀어 주파수를 탐색해 보세요</span>
+              <span class="tuner-hint">다이얼을 밀어 주파수를 탐색해 보세요</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">100% 기기 내 처리</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">핵심 기능</div>
         <h2 class="sec-title">아날로그 FM 튜너</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM의 아날로그 FM 튜너는 클래식 스테레오 리시버 다이얼을 Android에 구현해 부드러운 드래그 주파수 조절, SEEK -/+ 단계 이동, STEREO/ON AIR 신호 표시 및 글로벌 32×32 인기 도시 전환을 지원합니다.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">다이얼 손맛</span>
             <h3 style="margin-top:10px;margin-bottom:8px">부드러운 슬라이드 주파수 스케일</h3>
             <p>지역 FM 주파수나 국가 AM 눈금을 엄지로 매끄럽게 밀며 생생한 튜닝 감각과 선명한 STEREO 온에어 신호 고정을 느껴보세요.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">SEEK +/-</span>
             <h3 style="margin-top:10px;margin-bottom:8px">빈 잡음 구간을 건너뛰는 스마트 SEEK</h3>
             <p>SEEK - 또는 SEEK +를 탭하면 잡음만 나오는 빈 주파수를 건너뛰고 실제 송출 중인 다음 라이브 방송국으로 즉시 이동합니다.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">인기 도시</span>
             <h3 style="margin-top:10px;margin-bottom:8px">전 세계 32×32 글로벌 인기 도시 이동</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>글로벌 AM/FM + 아날로그 튜너</strong></td><td class="cmp-muted">단순 텍스트 목록만 제공</td><td class="cmp-yes">8대 큐레이션 채널 + 아날로그 FM 및 국가 AM 다이얼</td></tr>
-            <tr><td><strong>영어 실시간 자막 &amp; 이중 번역</strong></td><td class="cmp-muted">미지원</td><td class="cmp-yes">100% 기기 내 오프라인 AI 자막 + 32개 언어 실시간 번역</td></tr>
-            <tr><td><strong>정밀 오디오 이퀄라이저</strong></td><td class="cmp-muted">없음 또는 기본 5밴드</td><td class="cmp-yes">32밴드 퀀텀 EQ + Mid/Side 마스터링 콘솔 + 12종 프리셋</td></tr>
-            <tr><td><strong>오프라인 FLAC 무손실 &amp; 싱크 가사</strong></td><td class="cmp-muted">라디오 스트리밍만 지원</td><td class="cmp-yes">FLAC/WAV/ALAC/APE 오프라인 재생 + 120Hz 싱크 LRC 가사</td></tr>
-            <tr><td><strong>개방형 RSS 팟캐스트 허브</strong></td><td class="cmp-muted">별도 팟캐스트 앱 필요</td><td class="cmp-yes">14개 카테고리 개방형 RSS 팟캐스트 &amp; 실시간 자막 내장</td></tr>
-            <tr><td><strong>거실 캐스트 &amp; 차량용 연동</strong></td><td class="cmp-muted">제한적이거나 미지원</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto 대시보드 HiFi 전환</td></tr>
-            <tr><td><strong>비주얼 완성도 &amp; 다국어 지원</strong></td><td class="cmp-muted">1~2종 테마, 제한된 언어</td><td class="cmp-yes">다크·라이트 13종 스튜디오 테마 + 32개 네이티브 언어(RTL 포함)</td></tr>
+            <tr><td><strong>글로벌 AM/FM + 아날로그 튜너</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">단순 텍스트 목록만 제공</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8대 큐레이션 채널 + 아날로그 FM 및 국가 AM 다이얼</td></tr>
+            <tr><td><strong>영어 실시간 자막 &amp; 이중 번역</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">미지원</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100% 기기 내 오프라인 AI 자막 + 32개 언어 실시간 번역</td></tr>
+            <tr><td><strong>정밀 오디오 이퀄라이저</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">없음 또는 기본 5밴드</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32밴드 퀀텀 EQ + Mid/Side 마스터링 콘솔 + 12종 프리셋</td></tr>
+            <tr><td><strong>오프라인 FLAC 무손실 &amp; 싱크 가사</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">라디오 스트리밍만 지원</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC/WAV/ALAC/APE 오프라인 재생 + 120Hz 싱크 LRC 가사</td></tr>
+            <tr><td><strong>개방형 RSS 팟캐스트 허브</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">별도 팟캐스트 앱 필요</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">14개 카테고리 개방형 RSS 팟캐스트 &amp; 실시간 자막 내장</td></tr>
+            <tr><td><strong>거실 캐스트 &amp; 차량용 연동</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">제한적이거나 미지원</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto 대시보드 HiFi 전환</td></tr>
+            <tr><td><strong>비주얼 완성도 &amp; 다국어 지원</strong></td><td class="cmp-muted" data-label="일반 라디오 앱">1~2종 테마, 제한된 언어</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">다크·라이트 13종 스튜디오 테마 + 32개 네이티브 언어(RTL 포함)</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32밴드 EQ · AI 자막</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32밴드 EQ · AI 자막</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ko-KR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dko%26utm_campaign%3Danalog-fm-tuner" data-open-href="../open/?to=tuner&amp;lang=ko" data-open-label="앱에서 열기" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

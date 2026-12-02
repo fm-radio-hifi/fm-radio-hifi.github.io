@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM — Radio FM Online, EQ 32 Band &amp; Subtitle AI</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Safir Emas" data-name-riviera="Pastel Riviera" aria-label="Safir Emas" title="Safir Emas / Pastel Riviera">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Safir Emas</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Pilih Bahasa">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Safir Emas</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>PORTAL AUDIO ANDROID RESMI</span>
-          </div>
-          <h1 class="hero-h1">Radio FM &amp; AM Live Global Berpadu dengan Kualitas Suara HiFi Studio</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM menyatukan stasiun radio AM/FM online sedunia, tuner frekuensi analog yang responsif, equalizer grafis 32 band, pemutar musik lossless offline, podcast RSS terbuka, dan subtitle bahasa Inggris real-time 100% di perangkat dalam satu aplikasi Android.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM adalah aplikasi audio Android untuk streaming ribuan stasiun radio AM dan FM online global lewat Wi-Fi atau data seluler tanpa headset, dilengkapi equalizer 32 band, pemutar FLAC/WAV offline, lirik LRC sinkron, podcast RSS terbuka, serta subtitle dwibahasa Inggris AI privat di perangkat.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>PORTAL AUDIO ANDROID RESMI</span>
+            </div>
+            <h1 class="hero-h1">Radio FM &amp; AM Live Global Berpadu dengan Kualitas Suara HiFi Studio</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM menyatukan stasiun radio AM/FM online sedunia, tuner frekuensi analog yang responsif, equalizer grafis 32 band, pemutar musik lossless offline, podcast RSS terbuka, dan subtitle bahasa Inggris real-time 100% di perangkat dalam satu aplikasi Android.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=id&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Unduh di Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Instal</span><span class="hero-key__lg">Unduh di Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=id" rel="nofollow" class="hero-key hero-key--open" aria-label="Buka di Aplikasi">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Buka App</span><span class="hero-key__lg">Buka di Aplikasi</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Panduan Pengguna">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Panduan</span><span class="hero-key__lg">Panduan Pengguna</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=id&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Unduh di Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Instal</span><span class="hero-key__lg">Unduh di Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=id" rel="nofollow" class="hero-key hero-key--open" aria-label="Buka di Aplikasi">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Buka App</span><span class="hero-key__lg">Buka di Aplikasi</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Panduan Pengguna">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Panduan</span><span class="hero-key__lg">Panduan Pengguna</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Radio Live Global</dd></div>
             <div class="spec-card"><dt>32-Band</dt><dd>Equalizer Studio</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Subtitle Offline</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — Radio AM/FM Online Live, EQ 32-Band &amp; Subtitle AI Offline">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — Radio AM/FM Online Live, EQ 32-Band &amp; Subtitle AI Offline" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">Lihat FM Radio: HiFi Radio AM FM Beraksi</span>
+            <span class="hero-visual__tag">TANGKAPAN LAYAR ANDROID ASLI &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Safir Emas</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">INTERAKTIF</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · SIARAN LANGSUNG &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · SIARAN LANGSUNG</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Geser dial untuk menjelajahi frekuensi</span>
+              <span class="tuner-hint">Geser dial untuk menjelajahi frekuensi</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100% DI PERANGKAT</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">KEMAMPUAN UTAMA</div>
-        <h2 class="sec-title">Beranda FM Radio</h2>
+        <h2 class="sec-title">Dirancang untuk Suara Murni &amp; Penemuan Tanpa Ribet</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM adalah aplikasi audio Android untuk streaming ribuan stasiun radio AM dan FM online global lewat Wi-Fi atau data seluler tanpa headset, dilengkapi equalizer 32 band, pemutar FLAC/WAV offline, lirik LRC sinkron, podcast RSS terbuka, serta subtitle dwibahasa Inggris AI privat di perangkat.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · LIVE</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Radio AM/FM Online Global &amp; Dial Analog</h3>
             <p>Jelajahi 8 kanal langsung pilihan atau geser Tuner FM Analog dan pita AM Nasional di 32x32 Kota Populer lengkap dengan tampilan bitrate siaran secara real-time.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">AI OFFLINE · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Subtitle Bahasa Inggris Real-Time di Perangkat</h3>
             <p>Ikuti siaran radio dan podcast berbahasa Inggris dengan subtitle tersinkronisasi serta terjemahan dwibahasa ke 32 bahasa—diproses lokal tanpa mengunggah audio.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">EQ 32-BAND</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Equalizer 32 Band &amp; Konsol Mastering</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">Jelajahi Setiap Fitur, Skenario &amp; Panduan Pengguna</h2>
         <p class="sec-lead">Pelajari panduan lengkap untuk penyetelan FM/AM global, subtitle dwibahasa AI offline, equalizer studio 32 band, audio lossless FLAC, Android Auto, casting DLNA, dan kepatuhan hukum.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Radio FM &amp; AM Live Global</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio FM Online Live</h3>
-            <p>Dengarkan radio FM online langsung dari seluruh dunia di Android. Nikmati 8 kanal pilihan, info bitrate real-time, favorit instan, dan pencarian pintar via Wi-Fi atau 5G.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">Radio FM &amp; AM Live Global</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio FM Online Live</div>
+                <p class="hub-item__desc">Dengarkan radio FM online langsung dari seluruh dunia di Android. Nikmati 8 kanal pilihan, info bitrate real-time, favorit instan, dan pencarian pintar via Wi-Fi atau 5G.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Aplikasi Radio AM &amp; FM</div>
+                <p class="hub-item__desc">Streaming radio AM FM langsung di Android dengan mode Pita AM Nasional khusus, pemilih negara, EQ vokal siaran bicara, serta berita, olahraga, dan musik yang jernih.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Tuner FM Analog</div>
+                <p class="hub-item__desc">Rasakan dial frekuensi FM dan AM analog presisi di Android. Geser untuk menyetel, ketuk SEEK +/-, kunci sinyal STEREO ON AIR, dan jelajahi 32x32 Kota Populer dunia.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio FM Tanpa Headset</div>
+                <p class="hub-item__desc">Dengarkan radio FM dan AM live di HP Android tanpa headset, jack 3.5mm, atau chip FM fisik. Streaming stereo jernih lewat Wi-Fi, 4G, 5G, dan speaker Bluetooth.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio Lokal &amp; Kota</div>
+                <p class="hub-item__desc">Temukan stasiun radio lokal di sekitar Anda atau dengarkan siaran kampung halaman dari 32x32 kota dunia. Pencarian ganda Nama, Genre, dan Kota/Lokasi untuk Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio Master HiFi</div>
+                <p class="hub-item__desc">Streaming radio internet audiofil bitrate tinggi di Android. Kanal khusus Master HiFi, telemetri kbps real-time, profil headphone Bluetooth, dan equalizer studio 32 band.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Radio FM &amp; AM Live Global</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Aplikasi Radio AM &amp; FM</h3>
-            <p>Streaming radio AM FM langsung di Android dengan mode Pita AM Nasional khusus, pemilih negara, EQ vokal siaran bicara, serta berita, olahraga, dan musik yang jernih.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">Subtitle Live AI Offline</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Subtitle Inggris Live</div>
+                <p class="hub-item__desc">Baca subtitle bahasa Inggris real-time tersinkronisasi saat mendengar radio FM Inggris di Android. Subtitle AI offline 100% di perangkat dengan ketuk kata untuk kamus.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Terjemahan Radio Dwibahasa</div>
+                <p class="hub-item__desc">Simak radio FM bahasa Inggris dengan subtitle dwibahasa Indonesia secara bersamaan di Android. Terjemahan neural offline lokal untuk Bahasa Indonesia dan 31 bahasa lain.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Belajar Inggris Lewat Radio</div>
+                <p class="hub-item__desc">Asah kemampuan listening bahasa Inggris nyata melalui radio berita live, podcast Inggris, subtitle dwibahasa AI offline, kamus ketuk kata, dan EQ Tutor Bahasa Inggris.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Subtitle Live Podcast</div>
+                <p class="hub-item__desc">Streaming podcast RSS terbuka berbahasa Inggris dengan subtitle AI offline real-time dan terjemahan dwibahasa di Android. Kurasi khusus English CC di 14 kategori.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">AI Offline &amp; Privasi</div>
+                <p class="hub-item__desc">Pelajari cara FM Radio: HiFi Radio AM FM menjalankan pengenalan suara dan terjemahan dwibahasa 100% lokal di Android tanpa mengunggah audio serta kontrol cache transparan.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Radio FM &amp; AM Live Global</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Tuner FM Analog</h3>
-            <p>Rasakan dial frekuensi FM dan AM analog presisi di Android. Geser untuk menyetel, ketuk SEEK +/-, kunci sinyal STEREO ON AIR, dan jelajahi 32x32 Kota Populer dunia.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">EQ 32-Band &amp; Mastering</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Equalizer Grafis 32-Band</div>
+                <p class="hub-item__desc">Sempurnakan radio FM live, podcast, dan musik FLAC offline dengan equalizer grafis 32 band sejati di Android. Dilengkapi 12 preset studio, 3 slot kustom, dan kejernihan bebas distorsi.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Konsol Mastering HiFi</div>
+                <p class="hub-item__desc">Atur Lebar Stereo, Rentang Dinamis, Smart HiFi Air, Kompresor Mastering, serta keseimbangan independen EQ Vokal (Mid) vs EQ Iringan (Side) langsung di Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12 Preset &amp; Profil Perangkat</div>
+                <p class="hub-item__desc">Ganti cepat antara 12 preset akustik studio dan Peta Akustik Perangkat Keras khusus untuk Speaker Ponsel, Headphone, serta Audio Mobil di Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO &amp; Pelindung Daya</div>
+                <p class="hub-item__desc">Jaga radio FM live dan musik lossless tetap berjalan mulus saat layar mati. Pilih kualitas PRO atau hemat daya ECO serta optimalkan kebijakan baterai Android dengan mudah.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Radio FM &amp; AM Live Global</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio FM Tanpa Headset</h3>
-            <p>Dengarkan radio FM dan AM live di HP Android tanpa headset, jack 3.5mm, atau chip FM fisik. Streaming stereo jernih lewat Wi-Fi, 4G, 5G, dan speaker Bluetooth.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">Pemutar Lossless &amp; Podcast</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Pemutar FLAC Offline</div>
+                <p class="hub-item__desc">Putar musik FLAC, WAV, ALAC, APE, M4A, OGG, dan MP3 lokal 100% offline di Android. Impor folder aman, equalizer 32 band, lirik LRC sinkron, dan cast DLNA/Google Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Lirik LRC Tersinkronisasi</div>
+                <p class="hub-item__desc">Nikmati panggung lirik LRC sinkron 120Hz untuk musik offline di Android. Muat file .lrc lokal, ketuk baris untuk melompat, atur waktu ±0,2 detik, dan terjemahkan kata.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Playlist &amp; Pustaka Lokal</div>
+                <p class="hub-item__desc">Atur ribuan lagu lossless lokal di Android dengan playlist kustom, tambah massal multi-pilih, gulir cepat A-Z, mode acak/ulang, dan equalizer 32 band.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Podcast RSS Terbuka</div>
+                <p class="hub-item__desc">Streaming podcast RSS 2.0 publik langsung dari kreator di 14 kategori pada Android. Tangga regional, daftar Mengikuti, tempel tautan RSS, EQ 32 band, dan subtitle AI Inggris.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Radio FM &amp; AM Live Global</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio Lokal &amp; Kota</h3>
-            <p>Temukan stasiun radio lokal di sekitar Anda atau dengarkan siaran kampung halaman dari 32x32 kota dunia. Pencarian ganda Nama, Genre, dan Kota/Lokasi untuk Android.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">Mobil, Cast &amp; Tema Studio</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio Mobil Android Auto</div>
+                <p class="hub-item__desc">Streaming radio AM/FM live dan musik FLAC offline di layar dasbor mobil dengan Android Auto. Pencarian suara, peredaman navigasi otomatis, dan tombol HiFi 3 tahap di dasbor.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA &amp; Google Cast</div>
+                <p class="hub-item__desc">Kirim radio AM/FM online live dan album FLAC lossless offline ke Smart TV, receiver AV, dan speaker Chromecast via DLNA/UPnP serta Google Cast dengan kontrol tombol volume HP.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radio Pengatur Waktu Tidur</div>
+                <p class="hub-item__desc">Terlelap nyaman bersama jazz lembut, radio bincang, atau musik lossless di Android berkat Pengatur Waktu Tidur 1–720 menit, preset Tidur Nyenyak, dan tema gelap lembut.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13 Tema &amp; Mode Tablet</div>
+                <p class="hub-item__desc">Personalisasi pemutar radio Android Anda dengan 13 tema studio gelap dan terang termasuk Pastel Riviera &amp; Titanium Orpheus, vinil berputar, gelombang suara, dan mode tablet.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8 Kanal Radio Pilihan</div>
+                <p class="hub-item__desc">Dengarkan kanal live Hits Pop, Jazz Kafe, Rock Keras, Berita Global, Master HiFi, Populer Global, Terdekat, dan Radio Saya di Android dengan pencarian genre &amp; tag terpadu.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Radio FM &amp; AM Live Global</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio Master HiFi</h3>
-            <p>Streaming radio internet audiofil bitrate tinggi di Android. Kanal khusus Master HiFi, telemetri kbps real-time, profil headphone Bluetooth, dan equalizer studio 32 band.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">Panduan &amp; Pusat Kepercayaan</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Panduan Pengguna Lengkap</div>
+                <p class="hub-item__desc">Kuasai semua fitur FM Radio: HiFi Radio AM FM di Android. Panduan lengkap 5 tab navigasi, Tuner FM/AM Analog, EQ 32 Band, Subtitle AI Offline, FLAC, Podcast &amp; Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Panduan: Tuner &amp; Cari</div>
+                <p class="hub-item__desc">Tutorial lengkap menyetel pita FM regional, beralih ke mode AM Nasional, menjelajahi 32x32 Kota Populer, serta mencari radio, podcast, musik lokal, dan umpan RSS.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Panduan: Setelan EQ 32-Band</div>
+                <p class="hub-item__desc">Panduan praktis membentuk bass, vokal, dan udara atas dengan EQ 32 band, mengatur peta Ponsel/Headphone/Mobil, menyimpan 3 preset kustom, dan memilih PRO vs ECO.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Panduan: Subtitle &amp; Lirik</div>
+                <p class="hub-item__desc">Langkah praktis menyalakan subtitle radio Inggris AI offline 100%, terjemahan dwibahasa, kamus ketuk kata, memuat file .lrc, dan menyelaraskan waktu lirik ±0,2 detik.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Panduan: Cast, Auto &amp; Daya</div>
+                <p class="hub-item__desc">Panduan praktis cast radio FM dan musik FLAC ke Smart TV serta speaker, menghubungkan Android Auto, dan mencegah penghemat baterai Android memutus audio layar mati.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">FAQ &amp; Pusat Bantuan</div>
+                <p class="hub-item__desc">Jawaban pertanyaan paling umum soal FM Radio: HiFi Radio AM FM: streaming tanpa headset, musik offline vs radio online, langganan VIP, subtitle, cast, dan dukungan.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Privasi, Open Source &amp; DMCA</div>
+                <p class="hub-item__desc">Prinsip privasi resmi, keterbukaan kepatuhan Google Play, penafian direktori independen &amp; RSS terbuka non-hosting, kontak penghapusan DMCA, dan merek dagang.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Subtitle Live AI Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Subtitle Inggris Live</h3>
-            <p>Baca subtitle bahasa Inggris real-time tersinkronisasi saat mendengar radio FM Inggris di Android. Subtitle AI offline 100% di perangkat dengan ketuk kata untuk kamus.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Subtitle Live AI Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Terjemahan Radio Dwibahasa</h3>
-            <p>Simak radio FM bahasa Inggris dengan subtitle dwibahasa Indonesia secara bersamaan di Android. Terjemahan neural offline lokal untuk Bahasa Indonesia dan 31 bahasa lain.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Subtitle Live AI Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Belajar Inggris Lewat Radio</h3>
-            <p>Asah kemampuan listening bahasa Inggris nyata melalui radio berita live, podcast Inggris, subtitle dwibahasa AI offline, kamus ketuk kata, dan EQ Tutor Bahasa Inggris.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Subtitle Live AI Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Subtitle Live Podcast</h3>
-            <p>Streaming podcast RSS terbuka berbahasa Inggris dengan subtitle AI offline real-time dan terjemahan dwibahasa di Android. Kurasi khusus English CC di 14 kategori.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Subtitle Live AI Offline</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">AI Offline &amp; Privasi</h3>
-            <p>Pelajari cara FM Radio: HiFi Radio AM FM menjalankan pengenalan suara dan terjemahan dwibahasa 100% lokal di Android tanpa mengunggah audio serta kontrol cache transparan.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">EQ 32-Band &amp; Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Equalizer Grafis 32-Band</h3>
-            <p>Sempurnakan radio FM live, podcast, dan musik FLAC offline dengan equalizer grafis 32 band sejati di Android. Dilengkapi 12 preset studio, 3 slot kustom, dan kejernihan bebas distorsi.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">EQ 32-Band &amp; Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Konsol Mastering HiFi</h3>
-            <p>Atur Lebar Stereo, Rentang Dinamis, Smart HiFi Air, Kompresor Mastering, serta keseimbangan independen EQ Vokal (Mid) vs EQ Iringan (Side) langsung di Android.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">EQ 32-Band &amp; Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12 Preset &amp; Profil Perangkat</h3>
-            <p>Ganti cepat antara 12 preset akustik studio dan Peta Akustik Perangkat Keras khusus untuk Speaker Ponsel, Headphone, serta Audio Mobil di Android.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">EQ 32-Band &amp; Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO &amp; Pelindung Daya</h3>
-            <p>Jaga radio FM live dan musik lossless tetap berjalan mulus saat layar mati. Pilih kualitas PRO atau hemat daya ECO serta optimalkan kebijakan baterai Android dengan mudah.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Pemutar Lossless &amp; Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Pemutar FLAC Offline</h3>
-            <p>Putar musik FLAC, WAV, ALAC, APE, M4A, OGG, dan MP3 lokal 100% offline di Android. Impor folder aman, equalizer 32 band, lirik LRC sinkron, dan cast DLNA/Google Cast.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Pemutar Lossless &amp; Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Lirik LRC Tersinkronisasi</h3>
-            <p>Nikmati panggung lirik LRC sinkron 120Hz untuk musik offline di Android. Muat file .lrc lokal, ketuk baris untuk melompat, atur waktu ±0,2 detik, dan terjemahkan kata.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Pemutar Lossless &amp; Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Playlist &amp; Pustaka Lokal</h3>
-            <p>Atur ribuan lagu lossless lokal di Android dengan playlist kustom, tambah massal multi-pilih, gulir cepat A-Z, mode acak/ulang, dan equalizer 32 band.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Pemutar Lossless &amp; Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Podcast RSS Terbuka</h3>
-            <p>Streaming podcast RSS 2.0 publik langsung dari kreator di 14 kategori pada Android. Tangga regional, daftar Mengikuti, tempel tautan RSS, EQ 32 band, dan subtitle AI Inggris.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Mobil, Cast &amp; Tema Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio Mobil Android Auto</h3>
-            <p>Streaming radio AM/FM live dan musik FLAC offline di layar dasbor mobil dengan Android Auto. Pencarian suara, peredaman navigasi otomatis, dan tombol HiFi 3 tahap di dasbor.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Mobil, Cast &amp; Tema Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA &amp; Google Cast</h3>
-            <p>Kirim radio AM/FM online live dan album FLAC lossless offline ke Smart TV, receiver AV, dan speaker Chromecast via DLNA/UPnP serta Google Cast dengan kontrol tombol volume HP.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Mobil, Cast &amp; Tema Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radio Pengatur Waktu Tidur</h3>
-            <p>Terlelap nyaman bersama jazz lembut, radio bincang, atau musik lossless di Android berkat Pengatur Waktu Tidur 1–720 menit, preset Tidur Nyenyak, dan tema gelap lembut.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Mobil, Cast &amp; Tema Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13 Tema &amp; Mode Tablet</h3>
-            <p>Personalisasi pemutar radio Android Anda dengan 13 tema studio gelap dan terang termasuk Pastel Riviera &amp; Titanium Orpheus, vinil berputar, gelombang suara, dan mode tablet.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Mobil, Cast &amp; Tema Studio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8 Kanal Radio Pilihan</h3>
-            <p>Dengarkan kanal live Hits Pop, Jazz Kafe, Rock Keras, Berita Global, Master HiFi, Populer Global, Terdekat, dan Radio Saya di Android dengan pencarian genre &amp; tag terpadu.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Panduan &amp; Pusat Kepercayaan</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Panduan Pengguna Lengkap</h3>
-            <p>Kuasai semua fitur FM Radio: HiFi Radio AM FM di Android. Panduan lengkap 5 tab navigasi, Tuner FM/AM Analog, EQ 32 Band, Subtitle AI Offline, FLAC, Podcast &amp; Cast.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Panduan &amp; Pusat Kepercayaan</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Panduan: Tuner &amp; Cari</h3>
-            <p>Tutorial lengkap menyetel pita FM regional, beralih ke mode AM Nasional, menjelajahi 32x32 Kota Populer, serta mencari radio, podcast, musik lokal, dan umpan RSS.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Panduan &amp; Pusat Kepercayaan</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Panduan: Setelan EQ 32-Band</h3>
-            <p>Panduan praktis membentuk bass, vokal, dan udara atas dengan EQ 32 band, mengatur peta Ponsel/Headphone/Mobil, menyimpan 3 preset kustom, dan memilih PRO vs ECO.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Panduan &amp; Pusat Kepercayaan</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Panduan: Subtitle &amp; Lirik</h3>
-            <p>Langkah praktis menyalakan subtitle radio Inggris AI offline 100%, terjemahan dwibahasa, kamus ketuk kata, memuat file .lrc, dan menyelaraskan waktu lirik ±0,2 detik.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Panduan &amp; Pusat Kepercayaan</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Panduan: Cast, Auto &amp; Daya</h3>
-            <p>Panduan praktis cast radio FM dan musik FLAC ke Smart TV serta speaker, menghubungkan Android Auto, dan mencegah penghemat baterai Android memutus audio layar mati.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Panduan &amp; Pusat Kepercayaan</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">FAQ &amp; Pusat Bantuan</h3>
-            <p>Jawaban pertanyaan paling umum soal FM Radio: HiFi Radio AM FM: streaming tanpa headset, musik offline vs radio online, langganan VIP, subtitle, cast, dan dukungan.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Panduan &amp; Pusat Kepercayaan</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Privasi, Open Source &amp; DMCA</h3>
-            <p>Prinsip privasi resmi, keterbukaan kepatuhan Google Play, penafian direktori independen &amp; RSS terbuka non-hosting, kontak penghapusan DMCA, dan merek dagang.</p>
-          </div>
-          <div class="card__foot"><span>Baca Panduan</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>AM/FM Global + Dial Analog</strong></td><td class="cmp-muted">Hanya daftar datar sederhana</td><td class="cmp-yes">8 kanal pilihan + dial FM Analog &amp; AM Nasional taktil</td></tr>
-            <tr><td><strong>Subtitle Inggris Live &amp; Terjemahan</strong></td><td class="cmp-muted">Tidak tersedia</td><td class="cmp-yes">Subtitle AI offline 100% di perangkat + terjemahan 32 bahasa</td></tr>
-            <tr><td><strong>Equalizer Audio Presisi</strong></td><td class="cmp-muted">Tidak ada atau 5-band dasar</td><td class="cmp-yes">Equalizer grafis 32 band + Konsol Mastering Mid/Side + 12 preset</td></tr>
-            <tr><td><strong>Musik Lossless Offline &amp; Lirik</strong></td><td class="cmp-muted">Hanya streaming radio</td><td class="cmp-yes">Pemutar FLAC, WAV, ALAC, APE + lirik LRC sinkron 120Hz</td></tr>
-            <tr><td><strong>Podcast RSS Terbuka</strong></td><td class="cmp-muted">Perlu aplikasi terpisah</td><td class="cmp-yes">Pusat podcast RSS terbuka 14 kategori terpadu dengan subtitle live</td></tr>
-            <tr><td><strong>Ekosistem Ruang Tamu &amp; Mobil</strong></td><td class="cmp-muted">Terbatas atau terkunci</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto dengan kontrol HiFi di dasbor</td></tr>
-            <tr><td><strong>Estetika Visual &amp; Bahasa</strong></td><td class="cmp-muted">1-2 tema, sedikit bahasa</td><td class="cmp-yes">13 tema studio gelap &amp; terang + 32 bahasa asli (termasuk RTL)</td></tr>
+            <tr><td><strong>AM/FM Global + Dial Analog</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Standar">Hanya daftar datar sederhana</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 kanal pilihan + dial FM Analog &amp; AM Nasional taktil</td></tr>
+            <tr><td><strong>Subtitle Inggris Live &amp; Terjemahan</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Standar">Tidak tersedia</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Subtitle AI offline 100% di perangkat + terjemahan 32 bahasa</td></tr>
+            <tr><td><strong>Equalizer Audio Presisi</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Standar">Tidak ada atau 5-band dasar</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Equalizer grafis 32 band + Konsol Mastering Mid/Side + 12 preset</td></tr>
+            <tr><td><strong>Musik Lossless Offline &amp; Lirik</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Standar">Hanya streaming radio</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Pemutar FLAC, WAV, ALAC, APE + lirik LRC sinkron 120Hz</td></tr>
+            <tr><td><strong>Podcast RSS Terbuka</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Standar">Perlu aplikasi terpisah</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Pusat podcast RSS terbuka 14 kategori terpadu dengan subtitle live</td></tr>
+            <tr><td><strong>Ekosistem Ruang Tamu &amp; Mobil</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Standar">Terbatas atau terkunci</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto dengan kontrol HiFi di dasbor</td></tr>
+            <tr><td><strong>Estetika Visual &amp; Bahasa</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Standar">1-2 tema, sedikit bahasa</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 tema studio gelap &amp; terang + 32 bahasa asli (termasuk RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · EQ 32-Band · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · EQ 32-Band · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=id&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Did%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=id" data-open-label="Buka di Aplikasi" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

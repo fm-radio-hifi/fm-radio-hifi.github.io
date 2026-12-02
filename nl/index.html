@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio — Live FM Radio Online, 32-Bands EQ &amp; AI Ondertitels</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Saffier Goud" data-name-riviera="Rivièra Pastel" aria-label="Saffier Goud" title="Saffier Goud / Rivièra Pastel">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Saffier Goud</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Kies taal">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Saffier Goud</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>OFFICIEEL ANDROID AUDIOPORTAAL</span>
-          </div>
-          <h1 class="hero-h1">Wereldwijde live FM &amp; AM radio ontmoet studiokwaliteit HiFi-geluid</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM brengt internationale online AM/FM-radiozenders, een tactiele analoge FM-tuner, een 32-bands grafische equalizer, offline lossless muziekweergave, open RSS-podcasts en 100% lokale Engelse live ondertitels samen in één verfijnde Android-app.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM is een Android-audioapp waarmee je duizenden wereldwijde online AM- en FM-radiozenders streamt via wifi of mobiele data zonder koptelefoon, gecombineerd met een 32-bands equalizer, offline FLAC/WAV-muziekspeler, LRC-songteksten, open RSS-podcasts en lokale Engelse AI-ondertitels.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>OFFICIEEL ANDROID AUDIOPORTAAL</span>
+            </div>
+            <h1 class="hero-h1">Wereldwijde live FM &amp; AM radio ontmoet studiokwaliteit HiFi-geluid</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM brengt internationale online AM/FM-radiozenders, een tactiele analoge FM-tuner, een 32-bands grafische equalizer, offline lossless muziekweergave, open RSS-podcasts en 100% lokale Engelse live ondertitels samen in één verfijnde Android-app.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=nl-NL&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dnl%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Download op Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Laden</span><span class="hero-key__lg">Download op Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=nl" rel="nofollow" class="hero-key hero-key--open" aria-label="Open in app">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Open App</span><span class="hero-key__lg">Open in app</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Handleiding">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Gids</span><span class="hero-key__lg">Handleiding</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=nl-NL&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dnl%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Download op Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Laden</span><span class="hero-key__lg">Download op Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=nl" rel="nofollow" class="hero-key hero-key--open" aria-label="Open in app">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Open App</span><span class="hero-key__lg">Open in app</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Handleiding">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Gids</span><span class="hero-key__lg">Handleiding</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Wereldwijde Live Radio</dd></div>
             <div class="spec-card"><dt>32-Bands</dt><dd>Studio-Equalizer</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Offline Ondertitels</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — Live online AM/FM radio, 32-bands EQ &amp; offline AI ondertitels">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — Live online AM/FM radio, 32-bands EQ &amp; offline AI ondertitels" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">Bekijk FM Radio: HiFi Radio AM FM in actie</span>
+            <span class="hero-visual__tag">ECHTE ANDROID-SCHERMAFBEELDINGEN &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Saffier Goud</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">INTERACTIEF</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · IN DE ETHER &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · IN DE ETHER</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Verschuif de schaal om frequenties te verkennen</span>
+              <span class="tuner-hint">Verschuif de schaal om frequenties te verkennen</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100% OP JE TOESTEL</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">KERNMOGELIJKHEDEN</div>
-        <h2 class="sec-title">FM Radio Home</h2>
+        <h2 class="sec-title">Ontworpen voor zuiver geluid &amp; moeiteloos zenders ontdekken</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM is een Android-audioapp waarmee je duizenden wereldwijde online AM- en FM-radiozenders streamt via wifi of mobiele data zonder koptelefoon, gecombineerd met een 32-bands equalizer, offline FLAC/WAV-muziekspeler, LRC-songteksten, open RSS-podcasts en lokale Engelse AI-ondertitels.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · LIVE</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Wereldwijde online AM/FM &amp; Analoge schaal</h3>
             <p>Blader door 8 gecureerde live kanalen of schuif over de interactieve Analoge FM- en Nationale AM-tuner langs 32x32 Populaire Steden met live bitrate-weergave.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">OFFLINE AI · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Engelse live ondertitels op je toestel</h3>
             <p>Volg Engelstalige live radio en podcasts met gesynchroniseerde realtime ondertitels en directe tweetalige vertaling naar 32 talen — 100% lokaal zonder audio te uploaden.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">32-BANDS EQ</span>
             <h3 style="margin-top:10px;margin-bottom:8px">32-Bands Studio-EQ &amp; Masteringconsole</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">Ontdek elke functie, elk scenario &amp; elke handleiding</h2>
         <p class="sec-lead">Duik in speciale gidsen voor wereldwijde FM/AM-afstemming, tweetalige offline AI-ondertitels, 32-bands studio-EQ, offline FLAC-muziek, Android Auto, DLNA-casting en privacy.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Wereldwijde Live FM &amp; AM Radio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Live FM Radio Online</h3>
-            <p>Luister live naar FM radio online van over de hele wereld op Android. Ontdek 8 gecureerde kanalen, realtime bitrates, snelle favorieten en slim zoeken via wifi of 5G.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">Wereldwijde Live FM &amp; AM Radio</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Live FM Radio Online</div>
+                <p class="hub-item__desc">Luister live naar FM radio online van over de hele wereld op Android. Ontdek 8 gecureerde kanalen, realtime bitrates, snelle favorieten en slim zoeken via wifi of 5G.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">AM &amp; FM Radio App</div>
+                <p class="hub-item__desc">Stream live AM- en FM-radiozenders op Android met een speciale Nationale AM-bandmodus, landenkeuze, spraak-EQ voor praatradio en helder nieuws, sport en muziek.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Analoge FM-tuner</div>
+                <p class="hub-item__desc">Ervaar een nauwkeurige analoge FM- en AM-frequentieschaal op Android. Schuif om af te stemmen, tik op SEEK +/-, zie STEREO IN DE ETHER en verken 32x32 Populaire Steden.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">FM Radio zonder koptelefoon</div>
+                <p class="hub-item__desc">Luister live naar FM- en AM-radio op Android-telefoons zonder koptelefoon, 3,5mm-aansluiting of hardware FM-chip. Helder stereogeluid via wifi, 4G, 5G en Bluetooth.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Lokale &amp; Stadsradio</div>
+                <p class="hub-item__desc">Vind lokale radiozenders bij jou in de buurt of stem af op je thuisstad uit 32x32 wereldsteden. Dubbel zoeken op naam, genre en stad/locatie op Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">HiFi Master Radio</div>
+                <p class="hub-item__desc">Stream hoogwaardige audiofiele internetradio op Android. Speciaal HiFi Master-kanaal, live kbps-telemetrie, Bluetooth-profielondersteuning en 32-bands studio-equalizer.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Wereldwijde Live FM &amp; AM Radio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">AM &amp; FM Radio App</h3>
-            <p>Stream live AM- en FM-radiozenders op Android met een speciale Nationale AM-bandmodus, landenkeuze, spraak-EQ voor praatradio en helder nieuws, sport en muziek.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">Offline AI Live Ondertitels</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Engelse Live Ondertitels</div>
+                <p class="hub-item__desc">Lees realtime gesynchroniseerde Engelse ondertitels tijdens het luisteren naar Engelstalige FM-radio op Android. 100% lokale offline AI-spraakherkenning met tik-om-te-vertalen.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Tweetalige Vertaling</div>
+                <p class="hub-item__desc">Volg Engelstalige live FM-radio met directe Nederlandse ondertiteling eronder op Android. 100% lokale offline neurale vertaling naar 32 talen zonder server-uploads.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Engels Leren met Radio</div>
+                <p class="hub-item__desc">Verbeter je Engelse luistervaardigheid met echt nieuwsradio, Engelse podcasts, offline AI tweetalige ondertitels, tik-om-te-vertalen woordenschat en Engels Tutor spraak-EQ.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Podcast Live Ondertitels</div>
+                <p class="hub-item__desc">Stream open Engelstalige RSS-podcasts met realtime offline AI-ondertitels en Nederlandse vertaling op Android. Speciale Engels · CC-sectie over 14 categorieën.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Offline AI &amp; Privacy</div>
+                <p class="hub-item__desc">Ontdek hoe FM Radio: HiFi Radio AM FM realtime spraakherkenning en tweetalige vertaling 100% lokaal op Android draait zonder audio-uploads en met heldere cachecontrole.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Wereldwijde Live FM &amp; AM Radio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Analoge FM-tuner</h3>
-            <p>Ervaar een nauwkeurige analoge FM- en AM-frequentieschaal op Android. Schuif om af te stemmen, tik op SEEK +/-, zie STEREO IN DE ETHER en verken 32x32 Populaire Steden.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">32-Bands EQ &amp; Mastering</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">32-Bands Grafische EQ</div>
+                <p class="hub-item__desc">Stel live FM-radio, podcasts en offline FLAC-muziek nauwkeurig af met een echte 32-bands grafische equalizer op Android. Inclusief 12 studiopresets en 3 eigen profielen.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">HiFi Masteringconsole</div>
+                <p class="hub-item__desc">Regel stereobreedte, dynamisch bereik, Smart HiFi Air, Mastering-comp en aparte balans voor Stem-EQ (Mid) en Begeleidings-EQ (Side) op Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12 Presets &amp; Apparaatprofielen</div>
+                <p class="hub-item__desc">Schakel direct tussen 12 akoestische presets en aparte Hardware-akoestiekkaarten voor Telefoonspeaker, Koptelefoon en Auto-audio op Android.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO &amp; Energiebewaker</div>
+                <p class="hub-item__desc">Houd live FM-radio en FLAC-muziek stabiel spelend met uitgeschakeld scherm. Kies PRO-kwaliteit of ECO-energiebesparing en stel Android-batterijbeheer eenvoudig optimaal in.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Wereldwijde Live FM &amp; AM Radio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">FM Radio zonder koptelefoon</h3>
-            <p>Luister live naar FM- en AM-radio op Android-telefoons zonder koptelefoon, 3,5mm-aansluiting of hardware FM-chip. Helder stereogeluid via wifi, 4G, 5G en Bluetooth.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">Lossless Speler &amp; Podcasts</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Offline FLAC Speler</div>
+                <p class="hub-item__desc">Speel lokale FLAC-, WAV-, ALAC-, APE-, M4A-, OGG- en MP3-muziek 100% offline af op Android. Veilige mapimport, 32-bands EQ, LRC-songteksten en DLNA/Google Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Gesynchroniseerde LRC-teksten</div>
+                <p class="hub-item__desc">Geniet van een vloeiend 120Hz gesynchroniseerd LRC-songtekstpodium voor offline muziek op Android. Laad lokale .lrc-bestanden, tik op regels om te springen en stel ±0,2s timing bij.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Playlists &amp; Lokale Bibliotheek</div>
+                <p class="hub-item__desc">Organiseer duizenden lokale lossless nummers op Android met eigen afspeellijsten, meervoudige selectie, snelle A-Z-index, shuffle/herhaalmodi en 32-bands equalizer.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Open RSS Podcasts</div>
+                <p class="hub-item__desc">Stream openbare RSS 2.0-podcasts rechtstreeks van makers in 14 categorieën op Android. Regionale hitlijsten, Volgend-lijst, directe RSS-URL, 32-bands EQ en Live CC.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Wereldwijde Live FM &amp; AM Radio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Lokale &amp; Stadsradio</h3>
-            <p>Vind lokale radiozenders bij jou in de buurt of stem af op je thuisstad uit 32x32 wereldsteden. Dubbel zoeken op naam, genre en stad/locatie op Android.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">Auto, Cast &amp; Studiothema&#x27;s</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Android Auto Autoradio</div>
+                <p class="hub-item__desc">Stream live AM/FM-radio en offline FLAC-muziek op je autodashboard met Android Auto. Spraakzoeken, slimme navigatie-demping en 3-staps HiFi-knop op het autoscherm.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA &amp; Google Cast</div>
+                <p class="hub-item__desc">Cast live online AM/FM-radio en offline FLAC-albums naar smart-tv&#x27;s, AV-receivers en speakers via DLNA/UPnP en Google Cast met volumebediening via je telefoonknoppen.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Slaaptimer Radio</div>
+                <p class="hub-item__desc">Val rustig in slaap met zachte jazz, praatradio of lokale muziek op Android dankzij een flexibele slaaptimer van 1 tot 720 minuten, Diepe Slaap-preset en donkere thema&#x27;s.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13 Thema&#x27;s &amp; Tabletmodus</div>
+                <p class="hub-item__desc">Personaliseer je Android-radiospeler met 13 lichte en donkere studiothema&#x27;s zoals Rivièra Pastel en Orpheus Titanium, draaiend vinyl, live geluidsgolf en tabletindeling.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8 Gecureerde Radiokanalen</div>
+                <p class="hub-item__desc">Stream live Pophits, Café Jazz, Hardrock, Wereldnieuws, HiFi Master, Wereldhits, Dichtbij en Mijn Radio op Android met slimme genre- en tagzoekfunctie.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Wereldwijde Live FM &amp; AM Radio</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">HiFi Master Radio</h3>
-            <p>Stream hoogwaardige audiofiele internetradio op Android. Speciaal HiFi Master-kanaal, live kbps-telemetrie, Bluetooth-profielondersteuning en 32-bands studio-equalizer.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">Handleidingen &amp; Juridisch</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Volledige Handleiding</div>
+                <p class="hub-item__desc">Haal alles uit FM Radio: HiFi Radio AM FM op Android. Overzichtelijke gids voor alle 5 tabbladen, Analoge FM/AM-tuner, 32-bands EQ, Offline AI-ondertitels, FLAC, Podcasts &amp; Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Gids: Tuner &amp; Zoeken</div>
+                <p class="hub-item__desc">Stap-voor-stap handleiding voor regionale FM-banden, Nationale AM-modus, 32x32 Populaire Steden en het zoeken naar zenders, podcasts, lokale muziek en directe RSS-feeds.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Gids: 32-Bands EQ</div>
+                <p class="hub-item__desc">Praktische stap-voor-stap gids voor bas, stemmen en helderheid met de 32-bands EQ, profielen voor Telefoon/Koptelefoon/Auto, 3 eigen presets en de keuze tussen PRO en ECO.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Gids: Ondertitels &amp; LRC</div>
+                <p class="hub-item__desc">Stap-voor-stap uitleg voor 100% lokale AI Engelse radio-ondertitels, Nederlandse vertaling, tikken op woorden, lokale .lrc-bestanden laden en ±0,2s timing bijstellen.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Gids: Cast, Auto &amp; Batterij</div>
+                <p class="hub-item__desc">Praktische gids voor het casten van FM-radio en FLAC naar smart-tv&#x27;s en speakers, koppelen met Android Auto en voorkomen dat batterijbesparing audio pauzeert.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">FAQ &amp; Helpcentrum</div>
+                <p class="hub-item__desc">Heldere antwoorden op veelgestelde vragen over FM Radio: HiFi Radio AM FM: luisteren zonder koptelefoon, online radio vs. offline muziek, VIP-abonnement, ondertitels, casten en support.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Privacy, Open Source &amp; DMCA</div>
+                <p class="hub-item__desc">Officiële privacyprincipes, Google Play-transparantie, disclaimer voor onafhankelijke radiostreams &amp; open RSS-podcasts, DMCA-contact en handelsmerkvermeldingen.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Offline AI Live Ondertitels</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Engelse Live Ondertitels</h3>
-            <p>Lees realtime gesynchroniseerde Engelse ondertitels tijdens het luisteren naar Engelstalige FM-radio op Android. 100% lokale offline AI-spraakherkenning met tik-om-te-vertalen.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Offline AI Live Ondertitels</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Tweetalige Vertaling</h3>
-            <p>Volg Engelstalige live FM-radio met directe Nederlandse ondertiteling eronder op Android. 100% lokale offline neurale vertaling naar 32 talen zonder server-uploads.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Offline AI Live Ondertitels</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Engels Leren met Radio</h3>
-            <p>Verbeter je Engelse luistervaardigheid met echt nieuwsradio, Engelse podcasts, offline AI tweetalige ondertitels, tik-om-te-vertalen woordenschat en Engels Tutor spraak-EQ.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Offline AI Live Ondertitels</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Podcast Live Ondertitels</h3>
-            <p>Stream open Engelstalige RSS-podcasts met realtime offline AI-ondertitels en Nederlandse vertaling op Android. Speciale Engels · CC-sectie over 14 categorieën.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Offline AI Live Ondertitels</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Offline AI &amp; Privacy</h3>
-            <p>Ontdek hoe FM Radio: HiFi Radio AM FM realtime spraakherkenning en tweetalige vertaling 100% lokaal op Android draait zonder audio-uploads en met heldere cachecontrole.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">32-Bands EQ &amp; Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">32-Bands Grafische EQ</h3>
-            <p>Stel live FM-radio, podcasts en offline FLAC-muziek nauwkeurig af met een echte 32-bands grafische equalizer op Android. Inclusief 12 studiopresets en 3 eigen profielen.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">32-Bands EQ &amp; Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">HiFi Masteringconsole</h3>
-            <p>Regel stereobreedte, dynamisch bereik, Smart HiFi Air, Mastering-comp en aparte balans voor Stem-EQ (Mid) en Begeleidings-EQ (Side) op Android.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">32-Bands EQ &amp; Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12 Presets &amp; Apparaatprofielen</h3>
-            <p>Schakel direct tussen 12 akoestische presets en aparte Hardware-akoestiekkaarten voor Telefoonspeaker, Koptelefoon en Auto-audio op Android.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">32-Bands EQ &amp; Mastering</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO &amp; Energiebewaker</h3>
-            <p>Houd live FM-radio en FLAC-muziek stabiel spelend met uitgeschakeld scherm. Kies PRO-kwaliteit of ECO-energiebesparing en stel Android-batterijbeheer eenvoudig optimaal in.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Lossless Speler &amp; Podcasts</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Offline FLAC Speler</h3>
-            <p>Speel lokale FLAC-, WAV-, ALAC-, APE-, M4A-, OGG- en MP3-muziek 100% offline af op Android. Veilige mapimport, 32-bands EQ, LRC-songteksten en DLNA/Google Cast.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Lossless Speler &amp; Podcasts</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Gesynchroniseerde LRC-teksten</h3>
-            <p>Geniet van een vloeiend 120Hz gesynchroniseerd LRC-songtekstpodium voor offline muziek op Android. Laad lokale .lrc-bestanden, tik op regels om te springen en stel ±0,2s timing bij.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Lossless Speler &amp; Podcasts</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Playlists &amp; Lokale Bibliotheek</h3>
-            <p>Organiseer duizenden lokale lossless nummers op Android met eigen afspeellijsten, meervoudige selectie, snelle A-Z-index, shuffle/herhaalmodi en 32-bands equalizer.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Lossless Speler &amp; Podcasts</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Open RSS Podcasts</h3>
-            <p>Stream openbare RSS 2.0-podcasts rechtstreeks van makers in 14 categorieën op Android. Regionale hitlijsten, Volgend-lijst, directe RSS-URL, 32-bands EQ en Live CC.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Auto, Cast &amp; Studiothema&#x27;s</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Android Auto Autoradio</h3>
-            <p>Stream live AM/FM-radio en offline FLAC-muziek op je autodashboard met Android Auto. Spraakzoeken, slimme navigatie-demping en 3-staps HiFi-knop op het autoscherm.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Auto, Cast &amp; Studiothema&#x27;s</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA &amp; Google Cast</h3>
-            <p>Cast live online AM/FM-radio en offline FLAC-albums naar smart-tv&#x27;s, AV-receivers en speakers via DLNA/UPnP en Google Cast met volumebediening via je telefoonknoppen.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Auto, Cast &amp; Studiothema&#x27;s</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Slaaptimer Radio</h3>
-            <p>Val rustig in slaap met zachte jazz, praatradio of lokale muziek op Android dankzij een flexibele slaaptimer van 1 tot 720 minuten, Diepe Slaap-preset en donkere thema&#x27;s.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Auto, Cast &amp; Studiothema&#x27;s</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13 Thema&#x27;s &amp; Tabletmodus</h3>
-            <p>Personaliseer je Android-radiospeler met 13 lichte en donkere studiothema&#x27;s zoals Rivièra Pastel en Orpheus Titanium, draaiend vinyl, live geluidsgolf en tabletindeling.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Auto, Cast &amp; Studiothema&#x27;s</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8 Gecureerde Radiokanalen</h3>
-            <p>Stream live Pophits, Café Jazz, Hardrock, Wereldnieuws, HiFi Master, Wereldhits, Dichtbij en Mijn Radio op Android met slimme genre- en tagzoekfunctie.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Handleidingen &amp; Juridisch</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Volledige Handleiding</h3>
-            <p>Haal alles uit FM Radio: HiFi Radio AM FM op Android. Overzichtelijke gids voor alle 5 tabbladen, Analoge FM/AM-tuner, 32-bands EQ, Offline AI-ondertitels, FLAC, Podcasts &amp; Cast.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Handleidingen &amp; Juridisch</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Gids: Tuner &amp; Zoeken</h3>
-            <p>Stap-voor-stap handleiding voor regionale FM-banden, Nationale AM-modus, 32x32 Populaire Steden en het zoeken naar zenders, podcasts, lokale muziek en directe RSS-feeds.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Handleidingen &amp; Juridisch</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Gids: 32-Bands EQ</h3>
-            <p>Praktische stap-voor-stap gids voor bas, stemmen en helderheid met de 32-bands EQ, profielen voor Telefoon/Koptelefoon/Auto, 3 eigen presets en de keuze tussen PRO en ECO.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Handleidingen &amp; Juridisch</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Gids: Ondertitels &amp; LRC</h3>
-            <p>Stap-voor-stap uitleg voor 100% lokale AI Engelse radio-ondertitels, Nederlandse vertaling, tikken op woorden, lokale .lrc-bestanden laden en ±0,2s timing bijstellen.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Handleidingen &amp; Juridisch</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Gids: Cast, Auto &amp; Batterij</h3>
-            <p>Praktische gids voor het casten van FM-radio en FLAC naar smart-tv&#x27;s en speakers, koppelen met Android Auto en voorkomen dat batterijbesparing audio pauzeert.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Handleidingen &amp; Juridisch</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">FAQ &amp; Helpcentrum</h3>
-            <p>Heldere antwoorden op veelgestelde vragen over FM Radio: HiFi Radio AM FM: luisteren zonder koptelefoon, online radio vs. offline muziek, VIP-abonnement, ondertitels, casten en support.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Handleidingen &amp; Juridisch</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Privacy, Open Source &amp; DMCA</h3>
-            <p>Officiële privacyprincipes, Google Play-transparantie, disclaimer voor onafhankelijke radiostreams &amp; open RSS-podcasts, DMCA-contact en handelsmerkvermeldingen.</p>
-          </div>
-          <div class="card__foot"><span>Bekijk gids</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Wereldwijde AM/FM + Analoge schaal</strong></td><td class="cmp-muted">Alleen simpele zenderlijst</td><td class="cmp-yes">8 gecureerde kanalen + tactiele FM- &amp; Nationale AM-tuner</td></tr>
-            <tr><td><strong>Engelse live ondertitels &amp; vertaling</strong></td><td class="cmp-muted">Niet beschikbaar</td><td class="cmp-yes">100% lokale offline AI-ondertitels + vertaling in 32 talen</td></tr>
-            <tr><td><strong>Precisie-equalizer voor audio</strong></td><td class="cmp-muted">Geen of eenvoudige 5-bands</td><td class="cmp-yes">32-bands grafische EQ + Mid/Side Masteringconsole + 12 presets</td></tr>
-            <tr><td><strong>Offline lossless muziek &amp; songteksten</strong></td><td class="cmp-muted">Alleen radiostreams</td><td class="cmp-yes">FLAC, WAV, ALAC, APE-speler + 120Hz gesynchroniseerde LRC-teksten</td></tr>
-            <tr><td><strong>Open RSS-podcasts</strong></td><td class="cmp-muted">Losse app nodig</td><td class="cmp-yes">Ingebouwde open RSS-podcasthub met 14 categorieën &amp; Live CC</td></tr>
-            <tr><td><strong>Woonkamer &amp; auto-ecosysteem</strong></td><td class="cmp-muted">Beperkt of afgeschermd</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto met HiFi op het dashboard</td></tr>
-            <tr><td><strong>Visuele afwerking &amp; talen</strong></td><td class="cmp-muted">1-2 thema&#x27;s, weinig talen</td><td class="cmp-yes">13 lichte &amp; donkere studiothema&#x27;s + 32 eigen talen (incl. RTL)</td></tr>
+            <tr><td><strong>Wereldwijde AM/FM + Analoge schaal</strong></td><td class="cmp-muted" data-label="Standaard radio-app">Alleen simpele zenderlijst</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 gecureerde kanalen + tactiele FM- &amp; Nationale AM-tuner</td></tr>
+            <tr><td><strong>Engelse live ondertitels &amp; vertaling</strong></td><td class="cmp-muted" data-label="Standaard radio-app">Niet beschikbaar</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100% lokale offline AI-ondertitels + vertaling in 32 talen</td></tr>
+            <tr><td><strong>Precisie-equalizer voor audio</strong></td><td class="cmp-muted" data-label="Standaard radio-app">Geen of eenvoudige 5-bands</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32-bands grafische EQ + Mid/Side Masteringconsole + 12 presets</td></tr>
+            <tr><td><strong>Offline lossless muziek &amp; songteksten</strong></td><td class="cmp-muted" data-label="Standaard radio-app">Alleen radiostreams</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC, WAV, ALAC, APE-speler + 120Hz gesynchroniseerde LRC-teksten</td></tr>
+            <tr><td><strong>Open RSS-podcasts</strong></td><td class="cmp-muted" data-label="Standaard radio-app">Losse app nodig</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Ingebouwde open RSS-podcasthub met 14 categorieën &amp; Live CC</td></tr>
+            <tr><td><strong>Woonkamer &amp; auto-ecosysteem</strong></td><td class="cmp-muted" data-label="Standaard radio-app">Beperkt of afgeschermd</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto met HiFi op het dashboard</td></tr>
+            <tr><td><strong>Visuele afwerking &amp; talen</strong></td><td class="cmp-muted" data-label="Standaard radio-app">1-2 thema&#x27;s, weinig talen</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 lichte &amp; donkere studiothema&#x27;s + 32 eigen talen (incl. RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32-Bands EQ · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32-Bands EQ · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=nl-NL&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dnl%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=nl" data-open-label="Open in app" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

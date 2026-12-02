@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>英语广播双语实时字幕翻译 — 支持 32 种语言端侧离线翻译 | HiFi Radio</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="湖蓝流金黑曜" data-name-riviera="天际流光" aria-label="湖蓝流金黑曜" title="湖蓝流金黑曜 / 天际流光">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">湖蓝流金黑曜</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="选择语言">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">湖蓝流金黑曜</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>模块 02 · 32 国语言同步双语对照</span>
-          </div>
-          <h1 class="hero-h1">英语直播电台实时英中对照双语字幕，边听边懂无卡顿</h1>
-          <p class="hero-lead">不必为了一个陌生词句暂停直播或手忙脚乱切词典。原文英文字幕与同步中文双语翻译上下紧贴呈现，全部运算在手机本地极速完成。</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM 支持在安卓端为实时英语广播同步呈现英文字幕与母语双语对照翻译。首次准备约 30MB 离线翻译语言包后，每句双语对照都在端侧本地即时生成，并支持一键复制双语学习句段。</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>模块 02 · 32 国语言同步双语对照</span>
+            </div>
+            <h1 class="hero-h1">英语直播电台实时英中对照双语字幕，边听边懂无卡顿</h1>
+            <p class="hero-lead">不必为了一个陌生词句暂停直播或手忙脚乱切词典。原文英文字幕与同步中文双语翻译上下紧贴呈现，全部运算在手机本地极速完成。</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=zh-CN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh%26utm_campaign%3Dbilingual-radio-translation" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="前往 Google Play 获取">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">立即安装</span><span class="hero-key__lg">前往 Google Play 获取</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=zh" rel="nofollow" class="hero-key hero-key--open" aria-label="在应用内打开">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">打开应用</span><span class="hero-key__lg">在应用内打开</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="使用指南">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">使用指南</span><span class="hero-key__lg">使用指南</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=zh-CN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh%26utm_campaign%3Dbilingual-radio-translation" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="前往 Google Play 获取">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">立即安装</span><span class="hero-key__lg">前往 Google Play 获取</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=zh" rel="nofollow" class="hero-key hero-key--open" aria-label="在应用内打开">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">打开应用</span><span class="hero-key__lg">在应用内打开</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="使用指南">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">使用指南</span><span class="hero-key__lg">使用指南</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>全球在线电台</dd></div>
             <div class="spec-card"><dt>32 段</dt><dd>专业均衡器</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>端侧离线字幕</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="英语广播实时 双语同步字幕">
+          <span class="hero-visual__phone"><img src="../assets/gallery/zh/03_ai_live_subtitles.webp" alt="英语广播实时 双语同步字幕" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">离线AI字幕</span>
+            <span class="hero-visual__title">英语广播实时 双语同步字幕</span>
+            <span class="hero-visual__meta">100%端侧离线识别 · 点词即查即译</span>
+            <span class="hero-visual__tag">安卓真机实拍截图 &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">湖蓝流金黑曜</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">实时交互</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; 立体声 · 正在直播 &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">立体声 · 正在直播</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">滑动刻度盘探索全球频率</span>
+              <span class="tuner-hint">滑动刻度盘探索全球频率</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">100% 端侧离线</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">核心亮点</div>
         <h2 class="sec-title">英语双语实时翻译</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM 支持在安卓端为实时英语广播同步呈现英文字幕与母语双语对照翻译。首次准备约 30MB 离线翻译语言包后，每句双语对照都在端侧本地即时生成，并支持一键复制双语学习句段。</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">双语对照</span>
             <h3 style="margin-top:10px;margin-bottom:8px">上方英文原句 · 下方实时译文</h3>
             <p>听懂的句子直接跟听英文，拿不准的长难句余光轻扫下方中文译文即可瞬间领会，沉浸体验不中断。</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">32 语种</span>
             <h3 style="margin-top:10px;margin-bottom:8px">覆盖 32 种全球主流语言（含 RTL）</h3>
             <p>支持实时离线译为简体中文、繁体中文、日语、韩语、西班牙语、法语、德语、俄语、阿拉伯语、印地语等 32 种语言。</p>
           </div>
         </article>
-        <article class="card pastel-3">
+        <article class="card">
           <div>
             <span class="card__tag">摘抄复盘</span>
             <h3 style="margin-top:10px;margin-bottom:8px">一键复制双语句段与生词</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>全球 AM/FM + 复古模拟调频</strong></td><td class="cmp-muted">仅提供扁平文字列表</td><td class="cmp-yes">8 大精选频道 + 复古模拟 FM 与国家 AM 刻度盘</td></tr>
-            <tr><td><strong>英语实时字幕与双语翻译</strong></td><td class="cmp-muted">不支持</td><td class="cmp-yes">100% 端侧离线 AI 实时字幕 + 32 种语言双语翻译</td></tr>
-            <tr><td><strong>专业音频均衡器</strong></td><td class="cmp-muted">无均衡器或仅 5 段调节</td><td class="cmp-yes">32段量子均衡器 + 中置/侧边母带调音台 + 12 套预设</td></tr>
-            <tr><td><strong>离线无损音乐与同步歌词</strong></td><td class="cmp-muted">仅能听在线广播</td><td class="cmp-yes">FLAC/WAV/ALAC/APE 离线无损播放 + 120Hz 同步 LRC 歌词</td></tr>
-            <tr><td><strong>开放式 RSS 播客中心</strong></td><td class="cmp-muted">需另装独立播客软件</td><td class="cmp-yes">内置 14 大分类开放式 RSS 播客，支持实时字幕</td></tr>
-            <tr><td><strong>客厅投屏与车载互联</strong></td><td class="cmp-muted">受限或功能缺失</td><td class="cmp-yes">支持 DLNA/UPnP、Google Cast 投屏与 Android Auto 车载</td></tr>
-            <tr><td><strong>美学工艺与多语言支持</strong></td><td class="cmp-muted">仅 1–2 套外观，语种少</td><td class="cmp-yes">13 套深浅高定主题 + 32 种原生界面语言（含 RTL）</td></tr>
+            <tr><td><strong>全球 AM/FM + 复古模拟调频</strong></td><td class="cmp-muted" data-label="普通收音机应用">仅提供扁平文字列表</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 大精选频道 + 复古模拟 FM 与国家 AM 刻度盘</td></tr>
+            <tr><td><strong>英语实时字幕与双语翻译</strong></td><td class="cmp-muted" data-label="普通收音机应用">不支持</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100% 端侧离线 AI 实时字幕 + 32 种语言双语翻译</td></tr>
+            <tr><td><strong>专业音频均衡器</strong></td><td class="cmp-muted" data-label="普通收音机应用">无均衡器或仅 5 段调节</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32段量子均衡器 + 中置/侧边母带调音台 + 12 套预设</td></tr>
+            <tr><td><strong>离线无损音乐与同步歌词</strong></td><td class="cmp-muted" data-label="普通收音机应用">仅能听在线广播</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC/WAV/ALAC/APE 离线无损播放 + 120Hz 同步 LRC 歌词</td></tr>
+            <tr><td><strong>开放式 RSS 播客中心</strong></td><td class="cmp-muted" data-label="普通收音机应用">需另装独立播客软件</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">内置 14 大分类开放式 RSS 播客，支持实时字幕</td></tr>
+            <tr><td><strong>客厅投屏与车载互联</strong></td><td class="cmp-muted" data-label="普通收音机应用">受限或功能缺失</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">支持 DLNA/UPnP、Google Cast 投屏与 Android Auto 车载</td></tr>
+            <tr><td><strong>美学工艺与多语言支持</strong></td><td class="cmp-muted" data-label="普通收音机应用">仅 1–2 套外观，语种少</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 套深浅高定主题 + 32 种原生界面语言（含 RTL）</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32段均衡器 · AI 字幕</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32段均衡器 · AI 字幕</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=zh-CN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh%26utm_campaign%3Dbilingual-radio-translation" data-open-href="../open/?to=home&amp;lang=zh" data-open-label="在应用内打开" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

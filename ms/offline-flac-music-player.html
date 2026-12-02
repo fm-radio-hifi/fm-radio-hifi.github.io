@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Pemain Muzik FLAC &amp; Lossless Hi-Res Luar Talian Android | HiFi Radio</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Nilam Emas" data-name-riviera="Riviera Pastel" aria-label="Nilam Emas" title="Nilam Emas / Riviera Pastel">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Nilam Emas</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Pilih Bahasa">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Nilam Emas</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>TERAS 04 · HAB MUZIK LOSSLESS HI-RES</span>
-          </div>
-          <h1 class="hero-h1">Pemain Muzik Lossless Luar Talian bagi FLAC, WAV, ALAC &amp; APE</h1>
-          <p class="hero-lead">Koleksi muzik Hi-Res peribadi anda layak mendapat enjin audio bertaraf perdana yang sama seperti radio langsung. Import folder atau trek tempatan secara selamat dan dengar 100% luar talian tanpa penggunaan data.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM turut bertindak sebagai pemain muzik Hi-Res lossless luar talian lengkap bagi Android, menyokong mainan asli fail FLAC, WAV, ALAC, APE, M4A, OGG dan MP3 yang diimport selamat melalui pemilih folder Android—lengkap dengan penyamaan 32 jalur, senarai main dan lirik LRC terselaras.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>TERAS 04 · HAB MUZIK LOSSLESS HI-RES</span>
+            </div>
+            <h1 class="hero-h1">Pemain Muzik Lossless Luar Talian bagi FLAC, WAV, ALAC &amp; APE</h1>
+            <p class="hero-lead">Koleksi muzik Hi-Res peribadi anda layak mendapat enjin audio bertaraf perdana yang sama seperti radio langsung. Import folder atau trek tempatan secara selamat dan dengar 100% luar talian tanpa penggunaan data.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=lossless&amp;hl=ms&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dms%26utm_campaign%3Doffline-flac-music-player" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Muat Turun di Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Pasang</span><span class="hero-key__lg">Muat Turun di Google Play</span></span>
-            </a>
-            <a href="../open/?to=local&amp;lang=ms" rel="nofollow" class="hero-key hero-key--open" aria-label="Buka dalam Aplikasi">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Buka App</span><span class="hero-key__lg">Buka dalam Aplikasi</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Panduan Pengguna">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Panduan</span><span class="hero-key__lg">Panduan Pengguna</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=lossless&amp;hl=ms&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dms%26utm_campaign%3Doffline-flac-music-player" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Muat Turun di Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Pasang</span><span class="hero-key__lg">Muat Turun di Google Play</span></span>
+              </a>
+              <a href="../open/?to=local&amp;lang=ms" rel="nofollow" class="hero-key hero-key--open" aria-label="Buka dalam Aplikasi">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Buka App</span><span class="hero-key__lg">Buka dalam Aplikasi</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Panduan Pengguna">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Panduan</span><span class="hero-key__lg">Panduan Pengguna</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Radio Langsung Global</dd></div>
             <div class="spec-card"><dt>32-Jalur</dt><dd>Penyamaan Studio</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Sarikata Luar Talian</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="Pemain Hi-Res Luar Talian">
+          <span class="hero-visual__phone"><img src="../assets/gallery/ms/04_lossless_local_hub.webp" alt="Pemain Hi-Res Luar Talian" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">MUZIK LOSSLESS</span>
+            <span class="hero-visual__title">Pemain Hi-Res Luar Talian</span>
+            <span class="hero-visual__meta">FLAC, WAV, ALAC, APE · Folder &amp; senarai main</span>
+            <span class="hero-visual__tag">TANGKAPAN SKRIN ANDROID SEBENAR &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Nilam Emas</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">INTERAKTIF</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · KE UDARA &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · KE UDARA</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Leret dail untuk meneroka frekuensi</span>
+              <span class="tuner-hint">Leret dail untuk meneroka frekuensi</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">100% PADA PERANTI</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">KEUPAYAAN TERAS</div>
         <h2 class="sec-title">Pemain FLAC Luar Talian</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM turut bertindak sebagai pemain muzik Hi-Res lossless luar talian lengkap bagi Android, menyokong mainan asli fail FLAC, WAV, ALAC, APE, M4A, OGG dan MP3 yang diimport selamat melalui pemilih folder Android—lengkap dengan penyamaan 32 jalur, senarai main dan lirik LRC terselaras.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-3">
+        <article class="card">
           <div>
             <span class="card__tag">FORMAT HI-RES</span>
             <h3 style="margin-top:10px;margin-bottom:8px">FLAC, WAV, ALAC, APE &amp; Lagi</h3>
             <p>Nikmati album studio lossless serta pustaka MP3, M4A atau OGG harian sepenuhnya luar talian dengan lencana HI-RES LOSSLESS dan metadata lengkap.</p>
           </div>
         </article>
-        <article class="card pastel-4">
+        <article class="card">
           <div>
             <span class="card__tag">IMPORT SELAMAT</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Pemilih Folder Android Mesra Privasi</h3>
             <p>Import folder muzik pilihan atau trek tunggal secara kemas melalui pemilih fail sistem Android—tanpa permintaan kebenaran storan luas yang mengganggu.</p>
           </div>
         </article>
-        <article class="card pastel-5">
+        <article class="card">
           <div>
             <span class="card__tag">RANTAI STUDIO PENUH</span>
             <h3 style="margin-top:10px;margin-bottom:8px">EQ 32 Jalur, Lirik &amp; Cast Tanpa Wayar</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>AM/FM Global + Dail Analog</strong></td><td class="cmp-muted">Sekadar senarai ringkas</td><td class="cmp-yes">8 saluran pilihan + dail Penala FM Analog &amp; AM Kebangsaan</td></tr>
-            <tr><td><strong>Sarikata Inggeris Langsung &amp; Terjemahan</strong></td><td class="cmp-muted">Tiada</td><td class="cmp-yes">Sarikata AI luar talian 100% pada peranti + terjemahan 32 bahasa</td></tr>
-            <tr><td><strong>Penyamaan Audio Berketepatan Tinggi</strong></td><td class="cmp-muted">Tiada atau 5-jalur asas</td><td class="cmp-yes">Penyamaan grafik 32 jalur + Konsol Mastering Mid/Side + 12 pratetap</td></tr>
-            <tr><td><strong>Muzik Lossless Luar Talian &amp; Lirik</strong></td><td class="cmp-muted">Strim radio sahaja</td><td class="cmp-yes">Pemain FLAC, WAV, ALAC, APE + lirik LRC terselaras 120Hz</td></tr>
-            <tr><td><strong>Podcast RSS Terbuka</strong></td><td class="cmp-muted">Perlukan aplikasi berasingan</td><td class="cmp-yes">Hab podcast RSS terbuka 14 kategori terbina dengan sarikata langsung</td></tr>
-            <tr><td><strong>Ekosistem Ruang Tamu &amp; Kereta</strong></td><td class="cmp-muted">Terhad atau terkunci</td><td class="cmp-yes">DLNA/UPnP, Google Cast + Android Auto dengan kawalan HiFi papan pemuka</td></tr>
-            <tr><td><strong>Seni Visual &amp; Bahasa</strong></td><td class="cmp-muted">1-2 tema, sedikit bahasa</td><td class="cmp-yes">13 tema studio gelap &amp; cerah + 32 bahasa asli (termasuk RTL)</td></tr>
+            <tr><td><strong>AM/FM Global + Dail Analog</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Biasa">Sekadar senarai ringkas</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 saluran pilihan + dail Penala FM Analog &amp; AM Kebangsaan</td></tr>
+            <tr><td><strong>Sarikata Inggeris Langsung &amp; Terjemahan</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Biasa">Tiada</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Sarikata AI luar talian 100% pada peranti + terjemahan 32 bahasa</td></tr>
+            <tr><td><strong>Penyamaan Audio Berketepatan Tinggi</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Biasa">Tiada atau 5-jalur asas</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Penyamaan grafik 32 jalur + Konsol Mastering Mid/Side + 12 pratetap</td></tr>
+            <tr><td><strong>Muzik Lossless Luar Talian &amp; Lirik</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Biasa">Strim radio sahaja</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Pemain FLAC, WAV, ALAC, APE + lirik LRC terselaras 120Hz</td></tr>
+            <tr><td><strong>Podcast RSS Terbuka</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Biasa">Perlukan aplikasi berasingan</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Hab podcast RSS terbuka 14 kategori terbina dengan sarikata langsung</td></tr>
+            <tr><td><strong>Ekosistem Ruang Tamu &amp; Kereta</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Biasa">Terhad atau terkunci</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + Android Auto dengan kawalan HiFi papan pemuka</td></tr>
+            <tr><td><strong>Seni Visual &amp; Bahasa</strong></td><td class="cmp-muted" data-label="Aplikasi Radio Biasa">1-2 tema, sedikit bahasa</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 tema studio gelap &amp; cerah + 32 bahasa asli (termasuk RTL)</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · EQ 32-Jalur · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · EQ 32-Jalur · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=lossless&amp;hl=ms&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dms%26utm_campaign%3Doffline-flac-music-player" data-open-href="../open/?to=local&amp;lang=ms" data-open-label="Buka dalam Aplikasi" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM — راديو FM مباشر، معادل 32 نطاقاً وترجمة إنجليزية</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="ياقوت ذهبي" data-name-riviera="باستيل الريفييرا" aria-label="ياقوت ذهبي" title="ياقوت ذهبي / باستيل الريفييرا">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">ياقوت ذهبي</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="اختر اللغة">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">ياقوت ذهبي</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>البوابة الرسمية لصوتيات أندرويد</span>
-          </div>
-          <h1 class="hero-h1">راديو FM و AM العالمي المباشر يلتقي بصوت HiFi الاستوديوي</h1>
-          <p class="hero-lead">يجمع FM Radio: HiFi Radio AM FM بين إذاعات AM/FM العالمية عبر الإنترنت، وموالف التردد التناظري السلس، ومعادل 32 نطاقاً الرسومي، وتشغيل الموسيقى دون فقدان أوفلاين، وبودكاست RSS المفتوح، والترجمة الإنجليزية الفورية 100% على الجهاز داخل تطبيق أندرويد متكامل.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM هو تطبيق صوتي لنظام أندرويد لبث آلاف محطات راديو AM و FM العالمية عبر Wi-Fi أو بيانات الجوال دون الحاجة لسماعات سلكية، مدعوماً بمعادل 32 نطاقاً ومشغل FLAC/WAV أوفلاين وكلمات LRC متزامنة وبودكاست RSS مفتوح وترجمة إنجليزية ثنائية اللغة تعمل محلياً على جهازك.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>البوابة الرسمية لصوتيات أندرويد</span>
+            </div>
+            <h1 class="hero-h1">راديو FM و AM العالمي المباشر يلتقي بصوت HiFi الاستوديوي</h1>
+            <p class="hero-lead">يجمع FM Radio: HiFi Radio AM FM بين إذاعات AM/FM العالمية عبر الإنترنت، وموالف التردد التناظري السلس، ومعادل 32 نطاقاً الرسومي، وتشغيل الموسيقى دون فقدان أوفلاين، وبودكاست RSS المفتوح، والترجمة الإنجليزية الفورية 100% على الجهاز داخل تطبيق أندرويد متكامل.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ar&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dar%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="احصل عليه من Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">تثبيت</span><span class="hero-key__lg">احصل عليه من Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=ar" rel="nofollow" class="hero-key hero-key--open" aria-label="فتح في التطبيق">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">التطبيق</span><span class="hero-key__lg">فتح في التطبيق</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="دليل الاستخدام">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">الدليل</span><span class="hero-key__lg">دليل الاستخدام</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ar&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dar%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="احصل عليه من Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">تثبيت</span><span class="hero-key__lg">احصل عليه من Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=ar" rel="nofollow" class="hero-key hero-key--open" aria-label="فتح في التطبيق">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">التطبيق</span><span class="hero-key__lg">فتح في التطبيق</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="دليل الاستخدام">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">الدليل</span><span class="hero-key__lg">دليل الاستخدام</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>راديو عالمي مباشر</dd></div>
             <div class="spec-card"><dt>32 نطاقاً</dt><dd>معادل استوديو دقيق</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>ترجمة أوفلاين فورية</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — راديو AM/FM مباشر أونلاين، معادل 32 نطاقاً وترجمة إنجليزية فورية أوفلاين">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — راديو AM/FM مباشر أونلاين، معادل 32 نطاقاً وترجمة إنجليزية فورية أوفلاين" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">شاهد FM Radio: HiFi Radio AM FM أثناء العمل</span>
+            <span class="hero-visual__tag">لقطات حقيقية من تطبيق أندرويد &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">ياقوت ذهبي</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">تفاعلي</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · على الهواء &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · على الهواء</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">اسحب قرص التردد لاستكشاف المحطات</span>
+              <span class="tuner-hint">اسحب قرص التردد لاستكشاف المحطات</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100% على الجهاز</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">القدرات الأساسية</div>
-        <h2 class="sec-title">رئيسية راديو FM</h2>
+        <h2 class="sec-title">مصمم لنقاء الصوت وسهولة اكتشاف الإذاعات</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM هو تطبيق صوتي لنظام أندرويد لبث آلاف محطات راديو AM و FM العالمية عبر Wi-Fi أو بيانات الجوال دون الحاجة لسماعات سلكية، مدعوماً بمعادل 32 نطاقاً ومشغل FLAC/WAV أوفلاين وكلمات LRC متزامنة وبودكاست RSS مفتوح وترجمة إنجليزية ثنائية اللغة تعمل محلياً على جهازك.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · مباشر</span>
             <h3 style="margin-top:10px;margin-bottom:8px">راديو AM/FM عالمي وموالف تناظري</h3>
             <p>تصفح 8 قنوات بث مباشر مختارة أو حرّك موالف FM التناظري ونطاق AM الوطني عبر 32x32 مدينة شائعة حول العالم مع عرض مباشر لمعدل البت.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">ذكاء أوفلاين · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">ترجمة إنجليزية فورية على الجهاز</h3>
             <p>تابع الإذاعات والبودكاست الإنجليزية بنص فوري متزامن مع ترجمة ثنائية اللغة اختيارية إلى العربية و31 لغة أخرى—بمعالجة محلية دون رفع أي صوت للسحابة.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">معادل 32 نطاقاً</span>
             <h3 style="margin-top:10px;margin-bottom:8px">معادل 32 نطاقاً ووحدة ماسترينغ</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">استكشف كل ميزة وسيناريو ودليل استخدام</h2>
         <p class="sec-lead">تصفح أدلة متخصصة لموالفة FM/AM العالمية، والترجمة الثنائية أوفلاين، ومعادل 32 نطاقاً، وتشغيل FLAC دون إنترنت، و Android Auto، وبث DLNA، والامتثال القانوني.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">راديو FM و AM عالمي مباشر</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">راديو FM مباشر أونلاين</h3>
-            <p>استمع إلى راديو FM مباشر أونلاين من جميع أنحاء العالم على أندرويد. 8 قنوات مختارة ومعدل بت مباشر ومفضلات فورية وبحث ذكي عبر Wi-Fi أو 5G.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">راديو FM و AM عالمي مباشر</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">راديو FM مباشر أونلاين</div>
+                <p class="hub-item__desc">استمع إلى راديو FM مباشر أونلاين من جميع أنحاء العالم على أندرويد. 8 قنوات مختارة ومعدل بت مباشر ومفضلات فورية وبحث ذكي عبر Wi-Fi أو 5G.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">تطبيق راديو AM و FM</div>
+                <p class="hub-item__desc">استمع إلى محطات راديو AM و FM المباشرة على أندرويد مع وضع نطاق AM الوطني المخصص ومحدد الدول ومعادل وضوح الكلام للأخبار والرياضة والحوارات.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">موالف FM التناظري</div>
+                <p class="hub-item__desc">استمتع بقرص تردد FM و AM تناظري دقيق على أندرويد. اسحب للموالفة، استخدم SEEK +/-، راقب مؤشر STEREO على الهواء، وتنقّل بين 32x32 مدينة عالمية.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">راديو FM بدون سماعات</div>
+                <p class="hub-item__desc">استمع إلى راديو FM و AM مباشر على هواتف أندرويد بدون سماعات سلكية أو منفذ 3.5mm أو شريحة FM مدمجة. بث ستيريو نقي عبر Wi-Fi و 4G و 5G وسماعات البلوتوث.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">الإذاعات المحلية والمدن</div>
+                <p class="hub-item__desc">اعثر على محطات الراديو القريبة منك أو استمع لإذاعات مدينتك الأم عبر 32x32 مدينة عالمية. بحث ثنائي الوضع بالاسم والنوع والمدينة على أندرويد.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">راديو ماستر HiFi</div>
+                <p class="hub-item__desc">استمع إلى راديو إنترنت بمعدل بت مرتفع لعشاق الصوت النقي على أندرويد. قناة ماستر HiFi مخصصة، عرض مباشر لـ kbps، دعم سماعات البلوتوث و DAC ومعادل 32 نطاقاً.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">راديو FM و AM عالمي مباشر</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">تطبيق راديو AM و FM</h3>
-            <p>استمع إلى محطات راديو AM و FM المباشرة على أندرويد مع وضع نطاق AM الوطني المخصص ومحدد الدول ومعادل وضوح الكلام للأخبار والرياضة والحوارات.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">ترجمة إنجليزية أوفلاين بالذكاء الاصطناعي</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ترجمة إنجليزية مباشرة</div>
+                <p class="hub-item__desc">اقرأ ترجمة نصية إنجليزية متزامنة لحظة بلحظة أثناء الاستماع لراديو FM الإنجليزي المباشر على أندرويد. معالجة 100% على الجهاز مع النقر على أي كلمة لترجمتها.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ترجمة ثنائية اللغة للراديو</div>
+                <p class="hub-item__desc">تابع راديو FM الإنجليزي المباشر مع ترجمة فورية متزامنة إلى العربية على أندرويد. ترجمة عصبية أوفلاين على الجهاز إلى 32 لغة مع دعم مثالي لاتجاه RTL.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">تعلّم الإنجليزية عبر الراديو</div>
+                <p class="hub-item__desc">أتقن الاستماع الواقعي للإنجليزية عبر إذاعات الأخبار والبودكاست والترجمة الثنائية الأوفلاين والقاموس اللمسي وإعداد الصوت معلم الإنجليزية على أندرويد.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ترجمة البودكاست المباشرة</div>
+                <p class="hub-item__desc">استمع إلى بودكاست RSS المفتوح باللغة الإنجليزية مع ترجمة نصية أوفلاين متزامنة وترجمة ثنائية اللغة على أندرويد عبر 14 فئة متنوعة.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">الذكاء الأوفلاين والخصوصية</div>
+                <p class="hub-item__desc">تعرّف كيف يشغّل FM Radio: HiFi Radio AM FM التعرف على الكلام والترجمة الثنائية محلياً بنسبة 100% على أندرويد دون رفع أي صوت ومع تحكم كامل بذاكرة التخزين.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">راديو FM و AM عالمي مباشر</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">موالف FM التناظري</h3>
-            <p>استمتع بقرص تردد FM و AM تناظري دقيق على أندرويد. اسحب للموالفة، استخدم SEEK +/-، راقب مؤشر STEREO على الهواء، وتنقّل بين 32x32 مدينة عالمية.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">معادل 32 نطاقاً ووحدة ماسترينغ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">معادل رسومي 32 نطاقاً</div>
+                <p class="hub-item__desc">اضبط صوت راديو FM المباشر والبودكاست وملفات FLAC أوفلاين بمعادل رسومي حقيقي من 32 نطاقاً على أندرويد. 12 إعداداً استوديوياً و3 ملفات مخصصة ونقاء بلا تشويه.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">وحدة تحكم الماسترينغ</div>
+                <p class="hub-item__desc">تحكم في اتساع الاستريو والنطاق الديناميكي و Smart HiFi Air وضاغط الماسترينغ وموازنة الصوت البشري (Mid) والموسيقى (Side) باستقلالية على أندرويد.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12 إعداداً وملفات الأجهزة</div>
+                <p class="hub-item__desc">بدّل فوراً بين 12 إعداداً صوتياً استوديوياً وخريطة صوتية منفصلة لسماعة الهاتف وسماعات الرأس ونظام السيارة على أندرويد.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">وضع PRO/ECO وحارس الطاقة</div>
+                <p class="hub-item__desc">حافظ على استمرار راديو FM والموسيقى المحلية بسلاسة مع إطفاء الشاشة. اختر بين جودة PRO وتوفير ECO واضبط سياسة بطارية أندرويد بخطوتين.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">راديو FM و AM عالمي مباشر</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">راديو FM بدون سماعات</h3>
-            <p>استمع إلى راديو FM و AM مباشر على هواتف أندرويد بدون سماعات سلكية أو منفذ 3.5mm أو شريحة FM مدمجة. بث ستيريو نقي عبر Wi-Fi و 4G و 5G وسماعات البلوتوث.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">مشغل FLAC والبودكاست المفتوح</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">مشغل FLAC أوفلاين</div>
+                <p class="hub-item__desc">شغّل ملفات FLAC و WAV و ALAC و APE و M4A و OGG و MP3 المحلية بنسبة 100% دون إنترنت على أندرويد مع استيراد آمن ومعادل 32 نطاقاً وكلمات LRC وبث DLNA.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">كلمات أغاني LRC متزامنة</div>
+                <p class="hub-item__desc">استمتع بمنصة كلمات LRC متزامنة بسلاسة 120Hz للموسيقى المحلية على أندرويد. تحميل ملفات .lrc محلية، انتقال بالنقر على أي سطر، ضبط ±0.2 ثانية وترجمة الكلمات.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">قوائم التشغيل والمكتبة المحلية</div>
+                <p class="hub-item__desc">رتّب آلاف المقاطع المحلية عالية الدقة على أندرويد بقوائم تشغيل مخصصة، تحديد متعدد دفعة واحدة، تمرير سريع A-Z، أوضاع الخلط والتكرار ومعادل 32 نطاقاً.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">بودكاست RSS المفتوح</div>
+                <p class="hub-item__desc">استمع إلى بودكاست RSS 2.0 العام مباشرة من صانعي المحتوى عبر 14 فئة على أندرويد. قوائم إقليمية، متابعة البرامج، لصق روابط RSS، معادل 32 نطاقاً وترجمة فورية.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">راديو FM و AM عالمي مباشر</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">الإذاعات المحلية والمدن</h3>
-            <p>اعثر على محطات الراديو القريبة منك أو استمع لإذاعات مدينتك الأم عبر 32x32 مدينة عالمية. بحث ثنائي الوضع بالاسم والنوع والمدينة على أندرويد.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">السيارة والبث وسمات الاستوديو</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">راديو السيارة Android Auto</div>
+                <p class="hub-item__desc">استمع إلى راديو AM/FM المباشر وموسيقى FLAC الأوفلاين على شاشة سيارتك عبر Android Auto. بحث صوتي، خفض صوت الملاحة وتبديل HiFi ثلاثي المراحل من الشاشة.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">بث DLNA و Google Cast</div>
+                <p class="hub-item__desc">بث راديو AM/FM المباشر وألبومات FLAC الأوفلاين إلى التلفاز الذكي وأجهزة الاستقبال الصوتية ومكبرات الصوت عبر DLNA/UPnP و Google Cast مع تحكم بأزرار الصوت.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">مؤقت النوم للراديو</div>
+                <p class="hub-item__desc">اخلد إلى النوم مع الجاز الهادئ أو الراديو الحواري أو الموسيقى اللطيفة على أندرويد مع مؤقت نوم مرن من 1 إلى 720 دقيقة وإعداد نوم عميق وسمات ليلية داكنة.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13 سمة ووضع التابلت</div>
+                <p class="hub-item__desc">خصّص مشغل الراديو على أندرويد بـ 13 سمة داكنة وفاتحة مثل باستيل الريفييرا وتيتانيوم Orpheus، وأسطوانة فينيل دوارة، وموجة حية، وعرض منقسم للأجهزة اللوحية.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8 قنوات إذاعية مختارة</div>
+                <p class="hub-item__desc">استمع مباشرة إلى قنوات أغاني البوب، كافيه جاز، روك قوي، أخبار عالمية، ماستر HiFi، الأشهر عالمياً، بالقرب مني وإذاعتي على أندرويد مع بحث موحد بالأنواع والوسوم.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">راديو FM و AM عالمي مباشر</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">راديو ماستر HiFi</h3>
-            <p>استمع إلى راديو إنترنت بمعدل بت مرتفع لعشاق الصوت النقي على أندرويد. قناة ماستر HiFi مخصصة، عرض مباشر لـ kbps، دعم سماعات البلوتوث و DAC ومعادل 32 نطاقاً.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">أدلة الاستخدام ومركز الثقة</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">دليل الاستخدام الكامل</div>
+                <p class="hub-item__desc">أتقن جميع ميزات FM Radio: HiFi Radio AM FM على أندرويد. شرح شامل للتبويبات الخمسة، موالف FM/AM التناظري، معادل 32 نطاقاً، الترجمة الأوفلاين، FLAC، البودكاست والبث.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">دليل الموالف والبحث</div>
+                <p class="hub-item__desc">شرح عملي لموالفة نطاقات FM الإقليمية والتبديل لوضع AM الوطني واستكشاف 32x32 مدينة شائعة والبحث في الراديو والبودكاست والموسيقى المحلية وروابط RSS.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">دليل ضبط معادل 32 نطاقاً</div>
+                <p class="hub-item__desc">دليل عملي خطوة بخطوة لضبط الباص والصوت البشري والهواء عبر معادل 32 نطاقاً، وتعيين خرائط الهاتف والسماعات والسيارة وحفظ 3 إعدادات مخصصة والاختيار بين PRO و ECO.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">دليل الترجمة وكلمات LRC</div>
+                <p class="hub-item__desc">تعليمات خطوة بخطوة لتفعيل ترجمة الراديو الإنجليزية أوفلاين والترجمة الثنائية والقاموس اللمسي وتحميل ملفات .lrc وضبط المزامنة ±0.2 ثانية.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">دليل البث و Auto والطاقة</div>
+                <p class="hub-item__desc">دليل إعداد عملي لبث راديو FM وملفات FLAC إلى التلفاز الذكي والسماعات، وربط Android Auto، ومنع موفرات بطارية أندرويد من قطع الصوت عند قفل الشاشة.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">الأسئلة الشائعة ومركز المساعدة</div>
+                <p class="hub-item__desc">إجابات لأكثر الأسئلة شيوعاً حول FM Radio: HiFi Radio AM FM: البث بدون سماعات، الفرق بين الأوفلاين والأونلاين، اشتراك VIP، الترجمة، البث اللاسلكي والدعم.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">الخصوصية والمصادر المفتوحة و DMCA</div>
+                <p class="hub-item__desc">مبادئ الخصوصية الرسمية، إفصاحات امتثال Google Play، إخلاء مسؤولية عدم الاستضافة للدليل المستقل وخلاصات RSS، بريد إزالة DMCA وإشعارات العلامات التجارية.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">ترجمة إنجليزية أوفلاين بالذكاء الاصطناعي</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ترجمة إنجليزية مباشرة</h3>
-            <p>اقرأ ترجمة نصية إنجليزية متزامنة لحظة بلحظة أثناء الاستماع لراديو FM الإنجليزي المباشر على أندرويد. معالجة 100% على الجهاز مع النقر على أي كلمة لترجمتها.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">ترجمة إنجليزية أوفلاين بالذكاء الاصطناعي</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ترجمة ثنائية اللغة للراديو</h3>
-            <p>تابع راديو FM الإنجليزي المباشر مع ترجمة فورية متزامنة إلى العربية على أندرويد. ترجمة عصبية أوفلاين على الجهاز إلى 32 لغة مع دعم مثالي لاتجاه RTL.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">ترجمة إنجليزية أوفلاين بالذكاء الاصطناعي</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">تعلّم الإنجليزية عبر الراديو</h3>
-            <p>أتقن الاستماع الواقعي للإنجليزية عبر إذاعات الأخبار والبودكاست والترجمة الثنائية الأوفلاين والقاموس اللمسي وإعداد الصوت معلم الإنجليزية على أندرويد.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">ترجمة إنجليزية أوفلاين بالذكاء الاصطناعي</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ترجمة البودكاست المباشرة</h3>
-            <p>استمع إلى بودكاست RSS المفتوح باللغة الإنجليزية مع ترجمة نصية أوفلاين متزامنة وترجمة ثنائية اللغة على أندرويد عبر 14 فئة متنوعة.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">ترجمة إنجليزية أوفلاين بالذكاء الاصطناعي</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">الذكاء الأوفلاين والخصوصية</h3>
-            <p>تعرّف كيف يشغّل FM Radio: HiFi Radio AM FM التعرف على الكلام والترجمة الثنائية محلياً بنسبة 100% على أندرويد دون رفع أي صوت ومع تحكم كامل بذاكرة التخزين.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">معادل 32 نطاقاً ووحدة ماسترينغ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">معادل رسومي 32 نطاقاً</h3>
-            <p>اضبط صوت راديو FM المباشر والبودكاست وملفات FLAC أوفلاين بمعادل رسومي حقيقي من 32 نطاقاً على أندرويد. 12 إعداداً استوديوياً و3 ملفات مخصصة ونقاء بلا تشويه.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">معادل 32 نطاقاً ووحدة ماسترينغ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">وحدة تحكم الماسترينغ</h3>
-            <p>تحكم في اتساع الاستريو والنطاق الديناميكي و Smart HiFi Air وضاغط الماسترينغ وموازنة الصوت البشري (Mid) والموسيقى (Side) باستقلالية على أندرويد.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">معادل 32 نطاقاً ووحدة ماسترينغ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12 إعداداً وملفات الأجهزة</h3>
-            <p>بدّل فوراً بين 12 إعداداً صوتياً استوديوياً وخريطة صوتية منفصلة لسماعة الهاتف وسماعات الرأس ونظام السيارة على أندرويد.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">معادل 32 نطاقاً ووحدة ماسترينغ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">وضع PRO/ECO وحارس الطاقة</h3>
-            <p>حافظ على استمرار راديو FM والموسيقى المحلية بسلاسة مع إطفاء الشاشة. اختر بين جودة PRO وتوفير ECO واضبط سياسة بطارية أندرويد بخطوتين.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">مشغل FLAC والبودكاست المفتوح</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">مشغل FLAC أوفلاين</h3>
-            <p>شغّل ملفات FLAC و WAV و ALAC و APE و M4A و OGG و MP3 المحلية بنسبة 100% دون إنترنت على أندرويد مع استيراد آمن ومعادل 32 نطاقاً وكلمات LRC وبث DLNA.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">مشغل FLAC والبودكاست المفتوح</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">كلمات أغاني LRC متزامنة</h3>
-            <p>استمتع بمنصة كلمات LRC متزامنة بسلاسة 120Hz للموسيقى المحلية على أندرويد. تحميل ملفات .lrc محلية، انتقال بالنقر على أي سطر، ضبط ±0.2 ثانية وترجمة الكلمات.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">مشغل FLAC والبودكاست المفتوح</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">قوائم التشغيل والمكتبة المحلية</h3>
-            <p>رتّب آلاف المقاطع المحلية عالية الدقة على أندرويد بقوائم تشغيل مخصصة، تحديد متعدد دفعة واحدة، تمرير سريع A-Z، أوضاع الخلط والتكرار ومعادل 32 نطاقاً.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">مشغل FLAC والبودكاست المفتوح</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">بودكاست RSS المفتوح</h3>
-            <p>استمع إلى بودكاست RSS 2.0 العام مباشرة من صانعي المحتوى عبر 14 فئة على أندرويد. قوائم إقليمية، متابعة البرامج، لصق روابط RSS، معادل 32 نطاقاً وترجمة فورية.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">السيارة والبث وسمات الاستوديو</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">راديو السيارة Android Auto</h3>
-            <p>استمع إلى راديو AM/FM المباشر وموسيقى FLAC الأوفلاين على شاشة سيارتك عبر Android Auto. بحث صوتي، خفض صوت الملاحة وتبديل HiFi ثلاثي المراحل من الشاشة.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">السيارة والبث وسمات الاستوديو</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">بث DLNA و Google Cast</h3>
-            <p>بث راديو AM/FM المباشر وألبومات FLAC الأوفلاين إلى التلفاز الذكي وأجهزة الاستقبال الصوتية ومكبرات الصوت عبر DLNA/UPnP و Google Cast مع تحكم بأزرار الصوت.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">السيارة والبث وسمات الاستوديو</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">مؤقت النوم للراديو</h3>
-            <p>اخلد إلى النوم مع الجاز الهادئ أو الراديو الحواري أو الموسيقى اللطيفة على أندرويد مع مؤقت نوم مرن من 1 إلى 720 دقيقة وإعداد نوم عميق وسمات ليلية داكنة.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">السيارة والبث وسمات الاستوديو</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13 سمة ووضع التابلت</h3>
-            <p>خصّص مشغل الراديو على أندرويد بـ 13 سمة داكنة وفاتحة مثل باستيل الريفييرا وتيتانيوم Orpheus، وأسطوانة فينيل دوارة، وموجة حية، وعرض منقسم للأجهزة اللوحية.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">السيارة والبث وسمات الاستوديو</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8 قنوات إذاعية مختارة</h3>
-            <p>استمع مباشرة إلى قنوات أغاني البوب، كافيه جاز، روك قوي، أخبار عالمية، ماستر HiFi، الأشهر عالمياً، بالقرب مني وإذاعتي على أندرويد مع بحث موحد بالأنواع والوسوم.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">أدلة الاستخدام ومركز الثقة</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">دليل الاستخدام الكامل</h3>
-            <p>أتقن جميع ميزات FM Radio: HiFi Radio AM FM على أندرويد. شرح شامل للتبويبات الخمسة، موالف FM/AM التناظري، معادل 32 نطاقاً، الترجمة الأوفلاين، FLAC، البودكاست والبث.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">أدلة الاستخدام ومركز الثقة</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">دليل الموالف والبحث</h3>
-            <p>شرح عملي لموالفة نطاقات FM الإقليمية والتبديل لوضع AM الوطني واستكشاف 32x32 مدينة شائعة والبحث في الراديو والبودكاست والموسيقى المحلية وروابط RSS.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">أدلة الاستخدام ومركز الثقة</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">دليل ضبط معادل 32 نطاقاً</h3>
-            <p>دليل عملي خطوة بخطوة لضبط الباص والصوت البشري والهواء عبر معادل 32 نطاقاً، وتعيين خرائط الهاتف والسماعات والسيارة وحفظ 3 إعدادات مخصصة والاختيار بين PRO و ECO.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">أدلة الاستخدام ومركز الثقة</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">دليل الترجمة وكلمات LRC</h3>
-            <p>تعليمات خطوة بخطوة لتفعيل ترجمة الراديو الإنجليزية أوفلاين والترجمة الثنائية والقاموس اللمسي وتحميل ملفات .lrc وضبط المزامنة ±0.2 ثانية.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">أدلة الاستخدام ومركز الثقة</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">دليل البث و Auto والطاقة</h3>
-            <p>دليل إعداد عملي لبث راديو FM وملفات FLAC إلى التلفاز الذكي والسماعات، وربط Android Auto، ومنع موفرات بطارية أندرويد من قطع الصوت عند قفل الشاشة.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">أدلة الاستخدام ومركز الثقة</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">الأسئلة الشائعة ومركز المساعدة</h3>
-            <p>إجابات لأكثر الأسئلة شيوعاً حول FM Radio: HiFi Radio AM FM: البث بدون سماعات، الفرق بين الأوفلاين والأونلاين، اشتراك VIP، الترجمة، البث اللاسلكي والدعم.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">أدلة الاستخدام ومركز الثقة</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">الخصوصية والمصادر المفتوحة و DMCA</h3>
-            <p>مبادئ الخصوصية الرسمية، إفصاحات امتثال Google Play، إخلاء مسؤولية عدم الاستضافة للدليل المستقل وخلاصات RSS، بريد إزالة DMCA وإشعارات العلامات التجارية.</p>
-          </div>
-          <div class="card__foot"><span>استكشف الدليل</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>راديو AM/FM عالمي + موالف تناظري</strong></td><td class="cmp-muted">قائمة مسطحة بسيطة فقط</td><td class="cmp-yes">8 قنوات مختارة + موالف FM التناظري ونطاق AM الوطني</td></tr>
-            <tr><td><strong>ترجمة إنجليزية فورية ثنائية اللغة</strong></td><td class="cmp-muted">غير متوفرة</td><td class="cmp-yes">ترجمة أوفلاين 100% على الجهاز + ترجمة إلى 32 لغة</td></tr>
-            <tr><td><strong>معادل صوت احترافي دقيق</strong></td><td class="cmp-muted">بدون معادل أو 5 نطاقات فقط</td><td class="cmp-yes">معادل رسومي 32 نطاقاً + وحدة ماسترينغ Mid/Side + 12 إعداداً</td></tr>
-            <tr><td><strong>موسيقى أوفلاين بدون فقدان وكلمات LRC</strong></td><td class="cmp-muted">بث راديو فقط</td><td class="cmp-yes">مشغل FLAC و WAV و ALAC و APE + كلمات LRC متزامنة 120Hz</td></tr>
-            <tr><td><strong>بودكاست RSS المفتوح</strong></td><td class="cmp-muted">يتطلب تطبيقاً منفصلاً</td><td class="cmp-yes">منصة بودكاست RSS مدمجة بـ 14 فئة مع ترجمة مباشرة</td></tr>
-            <tr><td><strong>منظومة المنزل والسيارة</strong></td><td class="cmp-muted">محدودة أو مقيدة</td><td class="cmp-yes">DLNA/UPnP و Google Cast + Android Auto مع HiFi للوحة القيادة</td></tr>
-            <tr><td><strong>جمالية الواجهة واللغات</strong></td><td class="cmp-muted">سمة أو سمتان ولغات قليلة</td><td class="cmp-yes">13 سمة داكنة وفاتحة + 32 لغة أصلية بدعم كامل لـ RTL</td></tr>
+            <tr><td><strong>راديو AM/FM عالمي + موالف تناظري</strong></td><td class="cmp-muted" data-label="تطبيق راديو تقليدي">قائمة مسطحة بسيطة فقط</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 قنوات مختارة + موالف FM التناظري ونطاق AM الوطني</td></tr>
+            <tr><td><strong>ترجمة إنجليزية فورية ثنائية اللغة</strong></td><td class="cmp-muted" data-label="تطبيق راديو تقليدي">غير متوفرة</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">ترجمة أوفلاين 100% على الجهاز + ترجمة إلى 32 لغة</td></tr>
+            <tr><td><strong>معادل صوت احترافي دقيق</strong></td><td class="cmp-muted" data-label="تطبيق راديو تقليدي">بدون معادل أو 5 نطاقات فقط</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">معادل رسومي 32 نطاقاً + وحدة ماسترينغ Mid/Side + 12 إعداداً</td></tr>
+            <tr><td><strong>موسيقى أوفلاين بدون فقدان وكلمات LRC</strong></td><td class="cmp-muted" data-label="تطبيق راديو تقليدي">بث راديو فقط</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">مشغل FLAC و WAV و ALAC و APE + كلمات LRC متزامنة 120Hz</td></tr>
+            <tr><td><strong>بودكاست RSS المفتوح</strong></td><td class="cmp-muted" data-label="تطبيق راديو تقليدي">يتطلب تطبيقاً منفصلاً</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">منصة بودكاست RSS مدمجة بـ 14 فئة مع ترجمة مباشرة</td></tr>
+            <tr><td><strong>منظومة المنزل والسيارة</strong></td><td class="cmp-muted" data-label="تطبيق راديو تقليدي">محدودة أو مقيدة</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP و Google Cast + Android Auto مع HiFi للوحة القيادة</td></tr>
+            <tr><td><strong>جمالية الواجهة واللغات</strong></td><td class="cmp-muted" data-label="تطبيق راديو تقليدي">سمة أو سمتان ولغات قليلة</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 سمة داكنة وفاتحة + 32 لغة أصلية بدعم كامل لـ RTL</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · معادل 32 نطاقاً · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · معادل 32 نطاقاً · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ar&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dar%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=ar" data-open-label="فتح في التطبيق" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

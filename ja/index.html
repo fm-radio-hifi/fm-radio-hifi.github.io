@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>FM Radio: HiFi Radio AM FM — 世界のネットラジオ・32バンドEQ・英語ライブ字幕</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="サファイアゴールド" data-name-riviera="リヴィエラ・パステル" aria-label="サファイアゴールド" title="サファイアゴールド / リヴィエラ・パステル">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">サファイアゴールド</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="言語を選択">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">サファイアゴールド</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>公式 ANDROID オーディオポータル</span>
-          </div>
-          <h1 class="hero-h1">世界のオンラインFM・AMラジオに、スタジオ級のHiFiサウンドを</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM は、世界中のネットラジオ、手触りのよいアナログ周波数ダイヤル、32バンドEQ、オフラインFLAC再生、オープンRSSポッドキャスト、100%端末内処理の英語ライブ字幕を洗練された1つのAndroidアプリに結集しました。</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM は、有線イヤホンなしでWi-Fi・モバイル通信から世界中のAM/FMネットラジオを聴取できるAndroidオーディオアプリです。32バンドEQ、オフラインFLAC/WAV再生、120Hz同期LRC歌詞、オープンRSSポッドキャスト、端末内AI英語バイリンガル字幕を備えています。</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>公式 ANDROID オーディオポータル</span>
+            </div>
+            <h1 class="hero-h1">世界のオンラインFM・AMラジオに、スタジオ級のHiFiサウンドを</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM は、世界中のネットラジオ、手触りのよいアナログ周波数ダイヤル、32バンドEQ、オフラインFLAC再生、オープンRSSポッドキャスト、100%端末内処理の英語ライブ字幕を洗練された1つのAndroidアプリに結集しました。</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play で入手">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">入手</span><span class="hero-key__lg">Google Play で入手</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=ja" rel="nofollow" class="hero-key hero-key--open" aria-label="アプリで開く">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">アプリ</span><span class="hero-key__lg">アプリで開く</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="使い方ガイド">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">ガイド</span><span class="hero-key__lg">使い方ガイド</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play で入手">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">入手</span><span class="hero-key__lg">Google Play で入手</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=ja" rel="nofollow" class="hero-key hero-key--open" aria-label="アプリで開く">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">アプリ</span><span class="hero-key__lg">アプリで開く</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="使い方ガイド">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">ガイド</span><span class="hero-key__lg">使い方ガイド</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>世界のライブ放送</dd></div>
             <div class="spec-card"><dt>32バンド</dt><dd>スタジオEQ搭載</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>端末内オフライン字幕</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — 世界のFM/AMネットラジオ、32バンドEQ＆オフラインAI英語ライブ字幕">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — 世界のFM/AMネットラジオ、32バンドEQ＆オフラインAI英語ライブ字幕" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">FM Radio: HiFi Radio AM FM の洗練された操作画面</span>
+            <span class="hero-visual__tag">ANDROID 実機スクリーンショット &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">サファイアゴールド</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">インタラクティブ</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · オンエア中 &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · オンエア中</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">ダイヤルをスライドして周波数を探索</span>
+              <span class="tuner-hint">ダイヤルをスライドして周波数を探索</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">100% 端末内処理</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">コア機能</div>
-        <h2 class="sec-title">FM Radio ホーム</h2>
+        <h2 class="sec-title">原音の透明感と、直感的な選局体験を両立</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM は、有線イヤホンなしでWi-Fi・モバイル通信から世界中のAM/FMネットラジオを聴取できるAndroidオーディオアプリです。32バンドEQ、オフラインFLAC/WAV再生、120Hz同期LRC歌詞、オープンRSSポッドキャスト、端末内AI英語バイリンガル字幕を備えています。</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · ライブ</span>
             <h3 style="margin-top:10px;margin-bottom:8px">世界のネットラジオ＆アナログ選局</h3>
             <p>8つの厳選チャンネルで素早く聴き始められるほか、アナログFM・国別AMダイヤルで世界32×32の人気都市を直感的に探索。ビットレートもリアルタイム表示。</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">オフラインAI · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">100%端末内処理の英語ライブ字幕</h3>
             <p>英語ニュースやポッドキャストを聴きながらリアルタイム字幕と32言語バイリンガル翻訳を表示。音声データは外部送信せず端末内で完結します。</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">32バンドEQ</span>
             <h3 style="margin-top:10px;margin-bottom:8px">32バンドEQ＆マスタリング・コンソール</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">すべての機能・活用シーン・操作ガイドを網羅</h2>
         <p class="sec-lead">世界のFM/AM選局、オフラインAIバイリンガル字幕、32バンドEQ調整、オフラインFLAC再生、Android Auto対応、DLNAキャスト、プライバシー方針まで徹底解説します。</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">世界のオンラインFM・AMラジオ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">オンラインFMラジオ</h3>
-            <p>Wi-Fiや5G回線で世界中のオンラインFMラジオをAndroid端末でクリアに聴取。8つの厳選チャンネル、リアルタイムのビットレート表示、ワンタップお気に入り登録に対応。</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">世界のオンラインFM・AMラジオ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">オンラインFMラジオ</div>
+                <p class="hub-item__desc">Wi-Fiや5G回線で世界中のオンラインFMラジオをAndroid端末でクリアに聴取。8つの厳選チャンネル、リアルタイムのビットレート表示、ワンタップお気に入り登録に対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">AM・FMラジオアプリ</div>
+                <p class="hub-item__desc">地域別FM放送と専用の国別AMバンドをワンタップで切替。ニュース、トーク番組、経済解説、スポーツ中継をノイズなしで聴取でき、ラジオ・ボーカルEQで声もくっきり。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">アナログFMチューナー</div>
+                <p class="hub-item__desc">本格的なステレオレシーバーの選局体験をAndroidで再現。120Hz滑らかスライド操作、SEEK +/- 自動選局、STEREOオンエア表示、世界32×32人気都市へのジャンプに対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">イヤホン不要FMラジオ</div>
+                <p class="hub-item__desc">3.5mmイヤホンジャックやハードウェアFMチップがない最新Androidスマホでも快適聴取。Wi-Fi・4G/5G経由で本体スピーカーやBluetoothイヤホンから高音質再生。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">周辺エリア＆世界の都市</div>
+                <p class="hub-item__desc">現在地周辺の放送局から海外の懐かしい地元ラジオまで自在に探索。局名・ジャンル検索と都市・地域ロケーション検索のデュアルモード、さらに世界32×32人気都市に対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">HiFiマスター高音質ラジオ</div>
+                <p class="hub-item__desc">こもった低音質配信を卒業。高ビットレート放送を集めた専用「HiFiマスター」チャンネル、リアルタイムkbps表示、USB-C DAC＆Bluetoothヘッドホン対応の32バンドEQを搭載。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">世界のオンラインFM・AMラジオ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">AM・FMラジオアプリ</h3>
-            <p>地域別FM放送と専用の国別AMバンドをワンタップで切替。ニュース、トーク番組、経済解説、スポーツ中継をノイズなしで聴取でき、ラジオ・ボーカルEQで声もくっきり。</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">オフラインAIライブ字幕</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">英語ライブ字幕</div>
+                <p class="hub-item__desc">海外の英語FMラジオやニュース放送を聴きながら、リアルタイム同期英語字幕を表示。初回約40MBのオフラインモデル取得後は100%端末内処理、通信量ゼロ＆単語タップ翻訳対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">日英バイリンガル字幕</div>
+                <p class="hub-item__desc">海外英語FMラジオのリアルタイム英語字幕の下に、日本語などのネイティブ翻訳を同時表示。約30MBのオフライン翻訳パック導入後は100%端末内で即時翻訳、フレーズコピー対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">英語ラジオでリスニング学習</div>
+                <p class="hub-item__desc">教材のゆっくり音声を卒業。海外のリアルな英語ニュースラジオとポッドキャストに、オフライン日英バイリンガル字幕、英単語タップ辞書、英語チューターEQを組み合わせて毎日の通勤を学習時間へ。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ポッドキャストAI字幕</div>
+                <p class="hub-item__desc">配信元が台本を用意していなくても大丈夫。オープンRSS対応の英語ポッドキャストを再生しながら端末内AIリアルタイム字幕＆日本語翻訳を表示。14カテゴリ＆English CC特集搭載。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">オフラインAI＆プライバシー</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM がどのように音声データを一切外部送信せず、マイク権限も不要でリアルタイム英語字幕と翻訳を100%端末内処理しているか詳しく解説します。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">世界のオンラインFM・AMラジオ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">アナログFMチューナー</h3>
-            <p>本格的なステレオレシーバーの選局体験をAndroidで再現。120Hz滑らかスライド操作、SEEK +/- 自動選局、STEREOオンエア表示、世界32×32人気都市へのジャンプに対応。</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">32バンドEQ＆マスタリング</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">32バンド量子EQ</div>
+                <p class="hub-item__desc">ラジオもポッドキャストもオフラインFLACも、本格的な32バンド・グラフィックイコライザーで自在にチューニング。12種プリセット、3つのカスタム保存枠、歪み防止設計。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">マスタリング・コンソール</div>
+                <p class="hub-item__desc">単なる低音ブーストを超えた本格調整。ボーカルEQ(Mid)と伴奏EQ(Side)の独立制御、ステレオ幅、ダイナミックレンジ、マスタリング・コンプ、Smart HiFi Airで立体的な音場へ。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12種プリセット＆機材別マップ</div>
+                <p class="hub-item__desc">フェニックス・マスター、ブルース・ジャズ、英語チューター、ディープ・スリープなど12種のプリセットに加え、スマホ・ヘッドホン・車載別のハードウェア音響マップを個別記憶。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO＆バックグラウンド保護</div>
+                <p class="hub-item__desc">画面オフ時のラジオ停止を防止！PRO（音質優先）とECO（省電力・低発熱）の切替、自動温度保護、さらにHiFi音響電源・バックグラウンド保護ガイドで長時間でも安定再生。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">世界のオンラインFM・AMラジオ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">イヤホン不要FMラジオ</h3>
-            <p>3.5mmイヤホンジャックやハードウェアFMチップがない最新Androidスマホでも快適聴取。Wi-Fi・4G/5G経由で本体スピーカーやBluetoothイヤホンから高音質再生。</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">ロスレス再生＆ポッドキャスト</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">オフラインFLAC再生</div>
+                <p class="hub-item__desc">FLAC、WAV、ALAC、APE、M4A、OGG、MP3のローカル音源を通信量ゼロで100%オフライン再生。安全なシステムフォルダ読込、32バンドEQ、同期LRC歌詞、DLNA・Google Cast対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">同期LRC歌詞ステージ</div>
+                <p class="hub-item__desc">ローカル音楽の歌詞を滑らかな120Hz表示で楽しむ同期LRCステージ。ローカル.lrc読込、歌詞行タップでシーク再生、ワンタップSYNC合わせ、±0.2秒微調整、単語タップ翻訳に対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">プレイリスト＆ライブラリ管理</div>
+                <p class="hub-item__desc">数千曲規模のローカルFLAC・MP3もすっきり整理。カスタムプレイリスト作成、複数選択一括追加、A-Zクイック索引スクロール、シャッフル・連続・1曲リピートに軽快対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">オープンRSSポッドキャスト</div>
+                <p class="hub-item__desc">配信元の公開RSS 2.0フィードから直接再生できるAndroidポッドキャスト機能。14カテゴリ＆地域チャート、フォロー管理、RSS URL直接貼付、32バンドEQ＆英語ライブ字幕対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">世界のオンラインFM・AMラジオ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">周辺エリア＆世界の都市</h3>
-            <p>現在地周辺の放送局から海外の懐かしい地元ラジオまで自在に探索。局名・ジャンル検索と都市・地域ロケーション検索のデュアルモード、さらに世界32×32人気都市に対応。</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">車載・キャスト＆デザインテーマ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Android Auto 車載ラジオ</div>
+                <p class="hub-item__desc">車のディスプレイで世界のオンラインAM/FMラジオとオフラインFLAC無損音楽を安全操作。Android Auto対応、音声検索、ナビ案内時の自動音量調整、車載画面3段階HiFi切替を搭載。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA＆Google Cast</div>
+                <p class="hub-item__desc">オンラインAM/FMラジオやオフラインFLAC無損音楽を、スマートテレビ・AVアンプ・Chromecastスピーカーへワイヤレス送信。DLNA/UPnPとGoogle Cast両対応、本体音量ボタン操作可能。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">スリープタイマー</div>
+                <p class="hub-item__desc">心地よいカフェジャズ、深夜トークラジオ、穏やかなローカル音楽を聴きながら安心入眠。1〜720分の自由なスリープタイマー、ディープ・スリープEQ、目に優しいダークテーマを搭載。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13デザインテーマ＆タブレット</div>
+                <p class="hub-item__desc">リヴィエラ・パステルやオルフェウス・チタニウムなどダーク・ライト全13種類のデザインテーマを搭載。回転レコード演出、波形表示、折りたたみ端末・タブレット横画面に美しく対応。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8つの厳選ライブチャンネル</div>
+                <p class="hub-item__desc">カフェジャズ、ポップヒット、ハードロック、国際ニュース、HiFiマスター、世界の人気局、周辺エリア、マイラジオの8厳選チャンネルをAndroidで快適聴取。ジャンル・タグ検索も充実。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">世界のオンラインFM・AMラジオ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">HiFiマスター高音質ラジオ</h3>
-            <p>こもった低音質配信を卒業。高ビットレート放送を集めた専用「HiFiマスター」チャンネル、リアルタイムkbps表示、USB-C DAC＆Bluetoothヘッドホン対応の32バンドEQを搭載。</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">使い方ガイド＆プライバシー</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">総合使い方ガイド</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM の全機能を数分でマスター。5つの下部タブ、アナログFM/AMチューナー、32バンドEQ、オフラインAI英語字幕、FLAC再生、ポッドキャスト、キャストを徹底解説。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ガイド：チューナー＆検索</div>
+                <p class="hub-item__desc">地域FM選局、国別AMモード切替、世界32×32人気都市の巡り方、さらにラジオ・ポッドキャスト・ローカル音楽・RSS URLを一括検索するコツをわかりやすく解説します。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ガイド：32バンドEQ設定</div>
+                <p class="hub-item__desc">32バンドEQで低音・ボーカル・高域空気感を自在に整える実践ステップ。スマホ・ヘッドホン・車載別マップ設定、3カスタム保存、PRO/ECOの使い分けをわかりやすく解説。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ガイド：AI字幕＆LRC歌詞</div>
+                <p class="hub-item__desc">100%端末内オフラインAI英語ラジオ字幕、日英バイリンガル翻訳、英単語タップ検索、さらにローカル楽曲の.lrc読込と±0.2秒タイミング補正を2分で完了する手順書。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ガイド：キャスト・車載・電源</div>
+                <p class="hub-item__desc">スマートテレビやAVアンプへのキャスト手順、Android Auto車載操作、そしてAndroid省電力機能による画面オフ再生停止を防ぐ設定方法を実践的に解説します。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">FAQ＆ヘルプセンター</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM のよくある質問を総まとめ：イヤホン不要ストリーミング、オフライン音楽とネットラジオの違い、VIP購読・復元、字幕、キャスト、お問い合わせ窓口。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">プライバシー・OSS・DMCA</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM の公式プライバシー原則、Google Play準拠事項、独立プレイヤー＆オープンRSS非ホスト免責、DMCA削除窓口、商標帰属表記を掲載しています。</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">オフラインAIライブ字幕</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">英語ライブ字幕</h3>
-            <p>海外の英語FMラジオやニュース放送を聴きながら、リアルタイム同期英語字幕を表示。初回約40MBのオフラインモデル取得後は100%端末内処理、通信量ゼロ＆単語タップ翻訳対応。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">オフラインAIライブ字幕</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">日英バイリンガル字幕</h3>
-            <p>海外英語FMラジオのリアルタイム英語字幕の下に、日本語などのネイティブ翻訳を同時表示。約30MBのオフライン翻訳パック導入後は100%端末内で即時翻訳、フレーズコピー対応。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">オフラインAIライブ字幕</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">英語ラジオでリスニング学習</h3>
-            <p>教材のゆっくり音声を卒業。海外のリアルな英語ニュースラジオとポッドキャストに、オフライン日英バイリンガル字幕、英単語タップ辞書、英語チューターEQを組み合わせて毎日の通勤を学習時間へ。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">オフラインAIライブ字幕</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ポッドキャストAI字幕</h3>
-            <p>配信元が台本を用意していなくても大丈夫。オープンRSS対応の英語ポッドキャストを再生しながら端末内AIリアルタイム字幕＆日本語翻訳を表示。14カテゴリ＆English CC特集搭載。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">オフラインAIライブ字幕</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">オフラインAI＆プライバシー</h3>
-            <p>FM Radio: HiFi Radio AM FM がどのように音声データを一切外部送信せず、マイク権限も不要でリアルタイム英語字幕と翻訳を100%端末内処理しているか詳しく解説します。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">32バンドEQ＆マスタリング</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">32バンド量子EQ</h3>
-            <p>ラジオもポッドキャストもオフラインFLACも、本格的な32バンド・グラフィックイコライザーで自在にチューニング。12種プリセット、3つのカスタム保存枠、歪み防止設計。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">32バンドEQ＆マスタリング</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">マスタリング・コンソール</h3>
-            <p>単なる低音ブーストを超えた本格調整。ボーカルEQ(Mid)と伴奏EQ(Side)の独立制御、ステレオ幅、ダイナミックレンジ、マスタリング・コンプ、Smart HiFi Airで立体的な音場へ。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">32バンドEQ＆マスタリング</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12種プリセット＆機材別マップ</h3>
-            <p>フェニックス・マスター、ブルース・ジャズ、英語チューター、ディープ・スリープなど12種のプリセットに加え、スマホ・ヘッドホン・車載別のハードウェア音響マップを個別記憶。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">32バンドEQ＆マスタリング</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO＆バックグラウンド保護</h3>
-            <p>画面オフ時のラジオ停止を防止！PRO（音質優先）とECO（省電力・低発熱）の切替、自動温度保護、さらにHiFi音響電源・バックグラウンド保護ガイドで長時間でも安定再生。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">ロスレス再生＆ポッドキャスト</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">オフラインFLAC再生</h3>
-            <p>FLAC、WAV、ALAC、APE、M4A、OGG、MP3のローカル音源を通信量ゼロで100%オフライン再生。安全なシステムフォルダ読込、32バンドEQ、同期LRC歌詞、DLNA・Google Cast対応。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">ロスレス再生＆ポッドキャスト</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">同期LRC歌詞ステージ</h3>
-            <p>ローカル音楽の歌詞を滑らかな120Hz表示で楽しむ同期LRCステージ。ローカル.lrc読込、歌詞行タップでシーク再生、ワンタップSYNC合わせ、±0.2秒微調整、単語タップ翻訳に対応。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">ロスレス再生＆ポッドキャスト</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">プレイリスト＆ライブラリ管理</h3>
-            <p>数千曲規模のローカルFLAC・MP3もすっきり整理。カスタムプレイリスト作成、複数選択一括追加、A-Zクイック索引スクロール、シャッフル・連続・1曲リピートに軽快対応。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">ロスレス再生＆ポッドキャスト</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">オープンRSSポッドキャスト</h3>
-            <p>配信元の公開RSS 2.0フィードから直接再生できるAndroidポッドキャスト機能。14カテゴリ＆地域チャート、フォロー管理、RSS URL直接貼付、32バンドEQ＆英語ライブ字幕対応。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">車載・キャスト＆デザインテーマ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Android Auto 車載ラジオ</h3>
-            <p>車のディスプレイで世界のオンラインAM/FMラジオとオフラインFLAC無損音楽を安全操作。Android Auto対応、音声検索、ナビ案内時の自動音量調整、車載画面3段階HiFi切替を搭載。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">車載・キャスト＆デザインテーマ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA＆Google Cast</h3>
-            <p>オンラインAM/FMラジオやオフラインFLAC無損音楽を、スマートテレビ・AVアンプ・Chromecastスピーカーへワイヤレス送信。DLNA/UPnPとGoogle Cast両対応、本体音量ボタン操作可能。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">車載・キャスト＆デザインテーマ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">スリープタイマー</h3>
-            <p>心地よいカフェジャズ、深夜トークラジオ、穏やかなローカル音楽を聴きながら安心入眠。1〜720分の自由なスリープタイマー、ディープ・スリープEQ、目に優しいダークテーマを搭載。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">車載・キャスト＆デザインテーマ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13デザインテーマ＆タブレット</h3>
-            <p>リヴィエラ・パステルやオルフェウス・チタニウムなどダーク・ライト全13種類のデザインテーマを搭載。回転レコード演出、波形表示、折りたたみ端末・タブレット横画面に美しく対応。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">車載・キャスト＆デザインテーマ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8つの厳選ライブチャンネル</h3>
-            <p>カフェジャズ、ポップヒット、ハードロック、国際ニュース、HiFiマスター、世界の人気局、周辺エリア、マイラジオの8厳選チャンネルをAndroidで快適聴取。ジャンル・タグ検索も充実。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">使い方ガイド＆プライバシー</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">総合使い方ガイド</h3>
-            <p>FM Radio: HiFi Radio AM FM の全機能を数分でマスター。5つの下部タブ、アナログFM/AMチューナー、32バンドEQ、オフラインAI英語字幕、FLAC再生、ポッドキャスト、キャストを徹底解説。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">使い方ガイド＆プライバシー</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ガイド：チューナー＆検索</h3>
-            <p>地域FM選局、国別AMモード切替、世界32×32人気都市の巡り方、さらにラジオ・ポッドキャスト・ローカル音楽・RSS URLを一括検索するコツをわかりやすく解説します。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">使い方ガイド＆プライバシー</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ガイド：32バンドEQ設定</h3>
-            <p>32バンドEQで低音・ボーカル・高域空気感を自在に整える実践ステップ。スマホ・ヘッドホン・車載別マップ設定、3カスタム保存、PRO/ECOの使い分けをわかりやすく解説。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">使い方ガイド＆プライバシー</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ガイド：AI字幕＆LRC歌詞</h3>
-            <p>100%端末内オフラインAI英語ラジオ字幕、日英バイリンガル翻訳、英単語タップ検索、さらにローカル楽曲の.lrc読込と±0.2秒タイミング補正を2分で完了する手順書。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">使い方ガイド＆プライバシー</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ガイド：キャスト・車載・電源</h3>
-            <p>スマートテレビやAVアンプへのキャスト手順、Android Auto車載操作、そしてAndroid省電力機能による画面オフ再生停止を防ぐ設定方法を実践的に解説します。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">使い方ガイド＆プライバシー</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">FAQ＆ヘルプセンター</h3>
-            <p>FM Radio: HiFi Radio AM FM のよくある質問を総まとめ：イヤホン不要ストリーミング、オフライン音楽とネットラジオの違い、VIP購読・復元、字幕、キャスト、お問い合わせ窓口。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">使い方ガイド＆プライバシー</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">プライバシー・OSS・DMCA</h3>
-            <p>FM Radio: HiFi Radio AM FM の公式プライバシー原則、Google Play準拠事項、独立プレイヤー＆オープンRSS非ホスト免責、DMCA削除窓口、商標帰属表記を掲載しています。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>世界のAM/FM＋アナログチューナー</strong></td><td class="cmp-muted">単純な局名リストのみ</td><td class="cmp-yes">8つの厳選チャンネル＋アナログFM＆国別AMダイヤル</td></tr>
-            <tr><td><strong>英語ライブ字幕＆バイリンガル翻訳</strong></td><td class="cmp-muted">非対応</td><td class="cmp-yes">100%端末内オフラインAI字幕＋32言語リアルタイム翻訳</td></tr>
-            <tr><td><strong>精密イコライザー＆音響補正</strong></td><td class="cmp-muted">非搭載または簡易5バンド</td><td class="cmp-yes">32バンドEQ＋Mid/Sideマスタリング・コンソール＋12種プリセット</td></tr>
-            <tr><td><strong>オフラインFLAC再生＆同期歌詞</strong></td><td class="cmp-muted">ネットラジオ聴取のみ</td><td class="cmp-yes">FLAC/WAV/ALAC/APEオフライン再生＋120Hz同期LRC歌詞</td></tr>
-            <tr><td><strong>オープンRSSポッドキャスト</strong></td><td class="cmp-muted">別アプリのインストールが必要</td><td class="cmp-yes">14カテゴリ対応オープンRSSポッドキャスト＆ライブ字幕対応</td></tr>
-            <tr><td><strong>リビング再生＆車載エコシステム</strong></td><td class="cmp-muted">非対応または制限あり</td><td class="cmp-yes">DLNA/UPnP・Google Cast＋Android Auto車載HiFi切替対応</td></tr>
-            <tr><td><strong>ビジュアル品質＆多言語対応</strong></td><td class="cmp-muted">1〜2テーマ、対応言語が少ない</td><td class="cmp-yes">ダーク・ライト全13スタジオテーマ＋32言語UI（RTL対応）</td></tr>
+            <tr><td><strong>世界のAM/FM＋アナログチューナー</strong></td><td class="cmp-muted" data-label="一般的なラジオアプリ">単純な局名リストのみ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8つの厳選チャンネル＋アナログFM＆国別AMダイヤル</td></tr>
+            <tr><td><strong>英語ライブ字幕＆バイリンガル翻訳</strong></td><td class="cmp-muted" data-label="一般的なラジオアプリ">非対応</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100%端末内オフラインAI字幕＋32言語リアルタイム翻訳</td></tr>
+            <tr><td><strong>精密イコライザー＆音響補正</strong></td><td class="cmp-muted" data-label="一般的なラジオアプリ">非搭載または簡易5バンド</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32バンドEQ＋Mid/Sideマスタリング・コンソール＋12種プリセット</td></tr>
+            <tr><td><strong>オフラインFLAC再生＆同期歌詞</strong></td><td class="cmp-muted" data-label="一般的なラジオアプリ">ネットラジオ聴取のみ</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC/WAV/ALAC/APEオフライン再生＋120Hz同期LRC歌詞</td></tr>
+            <tr><td><strong>オープンRSSポッドキャスト</strong></td><td class="cmp-muted" data-label="一般的なラジオアプリ">別アプリのインストールが必要</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">14カテゴリ対応オープンRSSポッドキャスト＆ライブ字幕対応</td></tr>
+            <tr><td><strong>リビング再生＆車載エコシステム</strong></td><td class="cmp-muted" data-label="一般的なラジオアプリ">非対応または制限あり</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP・Google Cast＋Android Auto車載HiFi切替対応</td></tr>
+            <tr><td><strong>ビジュアル品質＆多言語対応</strong></td><td class="cmp-muted" data-label="一般的なラジオアプリ">1〜2テーマ、対応言語が少ない</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">ダーク・ライト全13スタジオテーマ＋32言語UI（RTL対応）</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32バンドEQ · AI字幕</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32バンドEQ · AI字幕</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=ja" data-open-label="アプリで開く" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM वापर मार्गदर्शक — संपूर्ण Android मॅन्युअल</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="नीलमणी गोल्ड" data-name-riviera="रिव्हिएरा पेस्टल" aria-label="नीलमणी गोल्ड" title="नीलमणी गोल्ड / रिव्हिएरा पेस्टल">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">नीलमणी गोल्ड</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="भाषा निवडा">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">नीलमणी गोल्ड</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>स्तंभ ०६ · अधिकृत मॅन्युअल व मार्गदर्शन</span>
-          </div>
-          <h1 class="hero-h1">FM Radio: HiFi Radio AM FM साठी संपूर्ण वापर मार्गदर्शक</h1>
-          <p class="hero-lead">काही मिनिटांत स्टुडिओ-दर्जाचा अनुभव घेण्यासाठी आवश्यक सर्व माहिती. सर्व ५ तळाचे नेव्हिगेशन टॅब्स, पॉडकास्ट, लाइव्ह सबटायटल्स आणि कंट्रोल सेंटर यांचा स्पष्ट टप्प्याटप्प्याचा आढावा वाचा.</p>
-          <p class="snippet-definition">या अधिकृत वापर मार्गदर्शकामध्ये Android वरील FM Radio: HiFi Radio AM FM चे सर्व ५ मुख्य टॅब्स समजावले आहेत—होम (८ लाइव्ह चॅनेल्स + पॉडकास्ट), शोध (एकत्रित शोध + अॅनालॉग FM/AM ट्यूनर), लोकल (ऑफलाइन FLAC/WAV व LRC लिरिक्स), HiFi (३२-बँड EQ व मास्टरिंग कन्सोल) आणि माझे (१३ थीम्स, ३२ भाषा, स्लीप टायमर व पॉवर गार्ड).</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>स्तंभ ०६ · अधिकृत मॅन्युअल व मार्गदर्शन</span>
+            </div>
+            <h1 class="hero-h1">FM Radio: HiFi Radio AM FM साठी संपूर्ण वापर मार्गदर्शक</h1>
+            <p class="hero-lead">काही मिनिटांत स्टुडिओ-दर्जाचा अनुभव घेण्यासाठी आवश्यक सर्व माहिती. सर्व ५ तळाचे नेव्हिगेशन टॅब्स, पॉडकास्ट, लाइव्ह सबटायटल्स आणि कंट्रोल सेंटर यांचा स्पष्ट टप्प्याटप्प्याचा आढावा वाचा.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=mr-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dmr%26utm_campaign%3Duser-guide" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play वर मिळवा">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">इंस्टॉल</span><span class="hero-key__lg">Google Play वर मिळवा</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=mr" rel="nofollow" class="hero-key hero-key--open" aria-label="अ‍ॅपमध्ये उघडा">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">अॅप उघडा</span><span class="hero-key__lg">अ‍ॅपमध्ये उघडा</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="वापर मार्गदर्शक">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">मार्गदर्शक</span><span class="hero-key__lg">वापर मार्गदर्शक</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=mr-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dmr%26utm_campaign%3Duser-guide" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play वर मिळवा">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">इंस्टॉल</span><span class="hero-key__lg">Google Play वर मिळवा</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=mr" rel="nofollow" class="hero-key hero-key--open" aria-label="अ‍ॅपमध्ये उघडा">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">अॅप उघडा</span><span class="hero-key__lg">अ‍ॅपमध्ये उघडा</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="वापर मार्गदर्शक">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">मार्गदर्शक</span><span class="hero-key__lg">वापर मार्गदर्शक</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>जागतिक लाइव्ह रेडिओ</dd></div>
             <div class="spec-card"><dt>३२-बँड</dt><dd>स्टुडिओ इक्वलायझर</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>ऑफलाइन सबटायटल्स</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="जागतिक लाइव्ह AM आणि FM रेडिओ">
+          <span class="hero-visual__phone"><img src="../assets/gallery/mr/01_global_radio_hifi.webp" alt="जागतिक लाइव्ह AM आणि FM रेडिओ" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">AM · FM · HIFI</span>
+            <span class="hero-visual__title">जागतिक लाइव्ह AM आणि FM रेडिओ</span>
+            <span class="hero-visual__meta">८ चॅनेल्स, जवळपासचे स्टेशन्स आणि लाइव्ह बिटरेट</span>
+            <span class="hero-visual__tag">खरे ANDROID स्क्रीनशॉट्स &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">नीलमणी गोल्ड</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">इंटरअ‍ॅक्टिव्ह</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; स्टिरीओ · ऑन एअर &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">स्टिरीओ · ऑन एअर</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">फ्रिक्वेन्सी शोधण्यासाठी डायल स्लाइड करा</span>
+              <span class="tuner-hint">फ्रिक्वेन्सी शोधण्यासाठी डायल स्लाइड करा</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">१००% डिव्हाइसवर</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">मुख्य क्षमता</div>
         <h2 class="sec-title">संपूर्ण वापर मार्गदर्शक</h2>
       </div>
+      <p class="snippet-definition">या अधिकृत वापर मार्गदर्शकामध्ये Android वरील FM Radio: HiFi Radio AM FM चे सर्व ५ मुख्य टॅब्स समजावले आहेत—होम (८ लाइव्ह चॅनेल्स + पॉडकास्ट), शोध (एकत्रित शोध + अॅनालॉग FM/AM ट्यूनर), लोकल (ऑफलाइन FLAC/WAV व LRC लिरिक्स), HiFi (३२-बँड EQ व मास्टरिंग कन्सोल) आणि माझे (१३ थीम्स, ३२ भाषा, स्लीप टायमर व पॉवर गार्ड).</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-5">
+        <article class="card">
           <div>
             <span class="card__tag">होम व शोध</span>
             <h3 style="margin-top:10px;margin-bottom:8px">टॅब १–२: लाइव्ह रेडिओ, पॉडकास्ट व ट्यूनर</h3>
             <p>होममध्ये ८ निवडक चॅनेल्स व पॉडकास्ट हब तात्काळ मिळतो. शोध रेडिओ, पॉडकास्ट, लोकल ऑडिओ, शहर लोकेशन, RSS फीड्स आणि अॅनालॉग FM/AM ट्यूनर एकत्र आणतो.</p>
           </div>
         </article>
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">लोकल व HiFi</span>
             <h3 style="margin-top:10px;margin-bottom:8px">टॅब ३–४: लॉसलेस लायब्ररी व ३२-बँड EQ</h3>
             <p>लोकल तुमचे ऑफलाइन FLAC/WAV/MP3 फोल्डर्स व १२०Hz सिंक केलेले LRC लिरिक्स हाताळतो. HiFi मध्ये ३२-बँड EQ, १२ प्रीसेट्स, ३ कस्टम स्लॉट्स व मास्टरिंग कन्सोल मिळतो.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">माझे कंट्रोल</span>
             <h3 style="margin-top:10px;margin-bottom:8px">टॅब ५: थीम्स, भाषा, टायमर व पॉवर गार्ड</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>जागतिक AM/FM + अ‍ॅनालॉग डायल</strong></td><td class="cmp-muted">फक्त साधी यादी</td><td class="cmp-yes">८ निवडक चॅनेल्स + स्पर्शक्षम अॅनालॉग FM व नॅशनल AM डायल</td></tr>
-            <tr><td><strong>लाइव्ह इंग्रजी सबटायटल्स व भाषांतर</strong></td><td class="cmp-muted">उपलब्ध नाही</td><td class="cmp-yes">१००% डिव्हाइसवर ऑफलाइन AI कॅप्शन्स + ३२ भाषांत द्विभाषिक भाषांतर</td></tr>
-            <tr><td><strong>अचूक ऑडिओ इक्वलायझर</strong></td><td class="cmp-muted">नाही किंवा साधा ५-बँड</td><td class="cmp-yes">३२-बँड ग्राफिक EQ + Mid/Side मास्टरिंग कन्सोल + १२ प्रीसेट्स</td></tr>
-            <tr><td><strong>ऑफलाइन लॉसलेस संगीत व लिरिक्स</strong></td><td class="cmp-muted">फक्त रेडिओ स्ट्रीमिंग</td><td class="cmp-yes">FLAC, WAV, ALAC, APE प्लेअर + १२०Hz सिंक केलेले LRC लिरिक्स</td></tr>
-            <tr><td><strong>ओपन RSS पॉडकास्ट</strong></td><td class="cmp-muted">वेगळ्या अ‍ॅपची गरज</td><td class="cmp-yes">लाइव्ह कॅप्शन्ससह १४ श्रेणींचा बिल्ट-इन ओपन RSS पॉडकास्ट हब</td></tr>
-            <tr><td><strong>लिव्हिंग रूम व कार इकोसिस्टम</strong></td><td class="cmp-muted">मर्यादित किंवा लॉक</td><td class="cmp-yes">DLNA/UPnP, Google Cast + डॅशबोर्ड HiFi सह Android Auto</td></tr>
-            <tr><td><strong>व्हिज्युअल कला व भाषा</strong></td><td class="cmp-muted">१-२ थीम्स, कमी भाषा</td><td class="cmp-yes">१३ डार्क व लाइट स्टुडिओ थीम्स + ३२ मूळ भाषा (RTL सह)</td></tr>
+            <tr><td><strong>जागतिक AM/FM + अ‍ॅनालॉग डायल</strong></td><td class="cmp-muted" data-label="सामान्य रेडिओ अ‍ॅप">फक्त साधी यादी</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">८ निवडक चॅनेल्स + स्पर्शक्षम अॅनालॉग FM व नॅशनल AM डायल</td></tr>
+            <tr><td><strong>लाइव्ह इंग्रजी सबटायटल्स व भाषांतर</strong></td><td class="cmp-muted" data-label="सामान्य रेडिओ अ‍ॅप">उपलब्ध नाही</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">१००% डिव्हाइसवर ऑफलाइन AI कॅप्शन्स + ३२ भाषांत द्विभाषिक भाषांतर</td></tr>
+            <tr><td><strong>अचूक ऑडिओ इक्वलायझर</strong></td><td class="cmp-muted" data-label="सामान्य रेडिओ अ‍ॅप">नाही किंवा साधा ५-बँड</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">३२-बँड ग्राफिक EQ + Mid/Side मास्टरिंग कन्सोल + १२ प्रीसेट्स</td></tr>
+            <tr><td><strong>ऑफलाइन लॉसलेस संगीत व लिरिक्स</strong></td><td class="cmp-muted" data-label="सामान्य रेडिओ अ‍ॅप">फक्त रेडिओ स्ट्रीमिंग</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC, WAV, ALAC, APE प्लेअर + १२०Hz सिंक केलेले LRC लिरिक्स</td></tr>
+            <tr><td><strong>ओपन RSS पॉडकास्ट</strong></td><td class="cmp-muted" data-label="सामान्य रेडिओ अ‍ॅप">वेगळ्या अ‍ॅपची गरज</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">लाइव्ह कॅप्शन्ससह १४ श्रेणींचा बिल्ट-इन ओपन RSS पॉडकास्ट हब</td></tr>
+            <tr><td><strong>लिव्हिंग रूम व कार इकोसिस्टम</strong></td><td class="cmp-muted" data-label="सामान्य रेडिओ अ‍ॅप">मर्यादित किंवा लॉक</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + डॅशबोर्ड HiFi सह Android Auto</td></tr>
+            <tr><td><strong>व्हिज्युअल कला व भाषा</strong></td><td class="cmp-muted" data-label="सामान्य रेडिओ अ‍ॅप">१-२ थीम्स, कमी भाषा</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">१३ डार्क व लाइट स्टुडिओ थीम्स + ३२ मूळ भाषा (RTL सह)</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · ३२-बँड EQ · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · ३२-बँड EQ · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=mr-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dmr%26utm_campaign%3Duser-guide" data-open-href="../open/?to=home&amp;lang=mr" data-open-label="अ‍ॅपमध्ये उघडा" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Android కోసం అనలాగ్ FM రేడియో ట్యూనర్ — టచ్ డయల్ &amp; సీక్ | HiFi Radio</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -316,6 +316,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -347,7 +349,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="నీలమణి గోల్డ్" data-name-riviera="రివియేరా పాస్టెల్" aria-label="నీలమణి గోల్డ్" title="నీలమణి గోల్డ్ / రివియేరా పాస్టెల్">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">నీలమణి గోల్డ్</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="భాషను ఎంచుకోండి">
@@ -367,7 +370,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">నీలమణి గోల్డ్</span>
 </div>
 
@@ -470,31 +473,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>స్తంభం 01 · ఖచ్చితమైన ఫ్రీక్వెన్సీ డయల్</span>
-          </div>
-          <h1 class="hero-h1">ఆధునిక Android కోసం రూపొందించిన స్పర్శానుభూతి అనలాగ్ FM &amp; AM ట్యూనర్ డయల్</h1>
-          <p class="hero-lead">నిజమైన రేడియో డయల్ తిప్పే మధురమైన అనుభూతిని మళ్ళీ పొందండి—స్మూత్ 120Hz టచ్ ఫిజిక్స్, తక్షణ SEEK బటన్లు, ప్రాంతీయ బ్యాండ్ స్కానింగ్ మరియు గ్లోబల్ నగరాల మార్పిడితో అప్‌గ్రేడ్ చేయబడింది.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM లోని అనలాగ్ FM ట్యూనర్ Android లో క్లాసిక్ హార్డ్‌వేర్ స్టీరియో రిసీవర్ డయల్‌ను పునఃసృష్టిస్తుంది. ఇది డ్రాగ్-టు-ట్యూన్ ఫ్రీక్వెన్సీ స్కేల్, SEEK -/+ స్టెప్పింగ్, STEREO/ON AIR సూచికలు మరియు గ్లోబల్ నగరాల తక్షణ మార్పిడిని కలిగి ఉంటుంది.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>స్తంభం 01 · ఖచ్చితమైన ఫ్రీక్వెన్సీ డయల్</span>
+            </div>
+            <h1 class="hero-h1">ఆధునిక Android కోసం రూపొందించిన స్పర్శానుభూతి అనలాగ్ FM &amp; AM ట్యూనర్ డయల్</h1>
+            <p class="hero-lead">నిజమైన రేడియో డయల్ తిప్పే మధురమైన అనుభూతిని మళ్ళీ పొందండి—స్మూత్ 120Hz టచ్ ఫిజిక్స్, తక్షణ SEEK బటన్లు, ప్రాంతీయ బ్యాండ్ స్కానింగ్ మరియు గ్లోబల్ నగరాల మార్పిడితో అప్‌గ్రేడ్ చేయబడింది.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=te-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dte%26utm_campaign%3Danalog-fm-tuner" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play లో పొందండి">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">ఇన్‌స్టాల్</span><span class="hero-key__lg">Google Play లో పొందండి</span></span>
-            </a>
-            <a href="../open/?to=tuner&amp;lang=te" rel="nofollow" class="hero-key hero-key--open" aria-label="యాప్‌లో తెరవండి">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">యాప్</span><span class="hero-key__lg">యాప్‌లో తెరవండి</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="వినియోగదారు గైడ్">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">గైడ్</span><span class="hero-key__lg">వినియోగదారు గైడ్</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=te-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dte%26utm_campaign%3Danalog-fm-tuner" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play లో పొందండి">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">ఇన్‌స్టాల్</span><span class="hero-key__lg">Google Play లో పొందండి</span></span>
+              </a>
+              <a href="../open/?to=tuner&amp;lang=te" rel="nofollow" class="hero-key hero-key--open" aria-label="యాప్‌లో తెరవండి">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">యాప్</span><span class="hero-key__lg">యాప్‌లో తెరవండి</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="వినియోగదారు గైడ్">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">గైడ్</span><span class="hero-key__lg">వినియోగదారు గైడ్</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>గ్లోబల్ లైవ్ రేడియో</dd></div>
             <div class="spec-card"><dt>32-బ్యాండ్</dt><dd>స్టూడియో ఈక్వలైజర్</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>ఆఫ్‌లైన్ సబ్‌టైటిల్స్</dd></div>
@@ -502,11 +506,22 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--sub" id="heroVisualTrigger" data-shot-index="1" aria-label="నగరం లేదా శైలితో స్టేషన్లు కనుగొనండి">
+          <span class="hero-visual__phone"><img src="../assets/gallery/te/06_smart_geo_search.webp" alt="నగరం లేదా శైలితో స్టేషన్లు కనుగొనండి" width="540" height="960" fetchpriority="high" decoding="async"></span>
+          <span class="hero-visual__info">
+            <span class="hero-visual__eyebrow">నగరం &amp; శైలి</span>
+            <span class="hero-visual__title">నగరం లేదా శైలితో స్టేషన్లు కనుగొనండి</span>
+            <span class="hero-visual__meta">పేరు, ట్యాగ్ &amp; లొకేషన్ ద్వారా వేగవంతమైన శోధన</span>
+            <span class="hero-visual__tag">నిజమైన ANDROID స్క్రీన్‌షాట్లు &#8599;</span>
+          </span>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">నీలమణి గోల్డ్</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">ఇంటరాక్టివ్</span>
           </div>
@@ -519,10 +534,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · ON AIR &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · ON AIR</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -530,9 +548,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">ఫ్రీక్వెన్సీలను అన్వేషించడానికి డయల్‌ను స్లైడ్ చేయండి</span>
+              <span class="tuner-hint">ఫ్రీక్వెన్సీలను అన్వేషించడానికి డయల్‌ను స్లైడ్ చేయండి</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -564,6 +584,7 @@
               <span class="console-badge">100% పరికరంలోనే</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -600,22 +621,23 @@
         <div class="sec-eyebrow">ప్రధాన సామర్థ్యాలు</div>
         <h2 class="sec-title">అనలాగ్ FM ట్యూనర్</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM లోని అనలాగ్ FM ట్యూనర్ Android లో క్లాసిక్ హార్డ్‌వేర్ స్టీరియో రిసీవర్ డయల్‌ను పునఃసృష్టిస్తుంది. ఇది డ్రాగ్-టు-ట్యూన్ ఫ్రీక్వెన్సీ స్కేల్, SEEK -/+ స్టెప్పింగ్, STEREO/ON AIR సూచికలు మరియు గ్లోబల్ నగరాల తక్షణ మార్పిడిని కలిగి ఉంటుంది.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">టచ్ డయల్</span>
             <h3 style="margin-top:10px;margin-bottom:8px">స్మూత్ స్లైడ్-టు-ట్యూన్ ఫ్రీక్వెన్సీ స్కేల్</h3>
             <p>స్పష్టమైన హాప్టిక్ అనుభూతి మరియు ON AIR లాక్ ఫీడ్‌బ్యాక్‌తో ప్రాంతీయ FM ఫ్రీక్వెన్సీలు లేదా నేషనల్ AM దశలపై మీ బొటనవేలిని సున్నితంగా జారవిడవండి.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">SEEK +/-</span>
             <h3 style="margin-top:10px;margin-bottom:8px">తక్షణ బ్యాండ్ స్కాన్ &amp; సీక్ నియంత్రణలు</h3>
             <p>ఖాళీ స్టాటిక్ దగ్గర ఆగిపోకుండా ఒక ధృవీకరించిన లైవ్ స్టేషన్ నుండి తదుపరి స్టేషన్‌కు నేరుగా వెళ్ళడానికి SEEK - లేదా SEEK + ట్యాప్ చేయండి.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">ప్రముఖ నగరాలు</span>
             <h3 style="margin-top:10px;margin-bottom:8px">32x32 గ్లోబల్ నగరాల మధ్య ప్రయాణం</h3>
@@ -643,13 +665,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>గ్లోబల్ AM/FM + అనలాగ్ డయల్</strong></td><td class="cmp-muted">సాధారణ జాబితా మాత్రమే</td><td class="cmp-yes">8 ప్రత్యేక ఛానెల్స్ + స్పర్శానుభూతి FM &amp; నేషనల్ AM డయల్</td></tr>
-            <tr><td><strong>లైవ్ ఇంగ్లీష్ సబ్‌టైటిల్స్ &amp; అనువాదం</strong></td><td class="cmp-muted">అందుబాటులో లేదు</td><td class="cmp-yes">100% పరికరంలో పనిచేసే ఆఫ్‌లైన్ AI క్యాప్షన్లు + 32 భాషల అనువాదం</td></tr>
-            <tr><td><strong>ఖచ్చితమైన ఆడియో ఈక్వలైజర్</strong></td><td class="cmp-muted">లేదు లేదా సాధారణ 5-బ్యాండ్</td><td class="cmp-yes">32-బ్యాండ్ గ్రాఫిక్ EQ + Mid/Side మాస్టరింగ్ కన్సోల్ + 12 ప్రీసెట్లు</td></tr>
-            <tr><td><strong>ఆఫ్‌లైన్ లాస్‌లెస్ సంగీతం &amp; లిరిక్స్</strong></td><td class="cmp-muted">రేడియో స్ట్రీమింగ్ మాత్రమే</td><td class="cmp-yes">FLAC, WAV, ALAC, APE ప్లేయర్ + 120Hz సింక్ చేసిన LRC లిరిక్స్</td></tr>
-            <tr><td><strong>ఓపెన్ RSS పాడ్‌కాస్ట్‌లు</strong></td><td class="cmp-muted">వేరే యాప్ అవసరం</td><td class="cmp-yes">లైవ్ క్యాప్షన్లతో 14 వర్గాల ఓపెన్ RSS పాడ్‌కాస్ట్ హబ్</td></tr>
-            <tr><td><strong>లివింగ్ రూమ్ &amp; కార్ ఎకోసిస్టమ్</strong></td><td class="cmp-muted">పరిమితం లేదా లాక్ చేయబడింది</td><td class="cmp-yes">DLNA/UPnP, Google Cast + డాష్‌బోర్డ్ HiFi తో Android Auto</td></tr>
-            <tr><td><strong>విజువల్ శిల్పకళ &amp; భాషలు</strong></td><td class="cmp-muted">1-2 థీమ్స్, కొద్ది భాషలు</td><td class="cmp-yes">13 డార్క్ &amp; లైట్ స్టూడియో థీమ్స్ + 32 స్థానిక భాషలు (RTL సహా)</td></tr>
+            <tr><td><strong>గ్లోబల్ AM/FM + అనలాగ్ డయల్</strong></td><td class="cmp-muted" data-label="సాధారణ రేడియో యాప్">సాధారణ జాబితా మాత్రమే</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 ప్రత్యేక ఛానెల్స్ + స్పర్శానుభూతి FM &amp; నేషనల్ AM డయల్</td></tr>
+            <tr><td><strong>లైవ్ ఇంగ్లీష్ సబ్‌టైటిల్స్ &amp; అనువాదం</strong></td><td class="cmp-muted" data-label="సాధారణ రేడియో యాప్">అందుబాటులో లేదు</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">100% పరికరంలో పనిచేసే ఆఫ్‌లైన్ AI క్యాప్షన్లు + 32 భాషల అనువాదం</td></tr>
+            <tr><td><strong>ఖచ్చితమైన ఆడియో ఈక్వలైజర్</strong></td><td class="cmp-muted" data-label="సాధారణ రేడియో యాప్">లేదు లేదా సాధారణ 5-బ్యాండ్</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32-బ్యాండ్ గ్రాఫిక్ EQ + Mid/Side మాస్టరింగ్ కన్సోల్ + 12 ప్రీసెట్లు</td></tr>
+            <tr><td><strong>ఆఫ్‌లైన్ లాస్‌లెస్ సంగీతం &amp; లిరిక్స్</strong></td><td class="cmp-muted" data-label="సాధారణ రేడియో యాప్">రేడియో స్ట్రీమింగ్ మాత్రమే</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC, WAV, ALAC, APE ప్లేయర్ + 120Hz సింక్ చేసిన LRC లిరిక్స్</td></tr>
+            <tr><td><strong>ఓపెన్ RSS పాడ్‌కాస్ట్‌లు</strong></td><td class="cmp-muted" data-label="సాధారణ రేడియో యాప్">వేరే యాప్ అవసరం</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">లైవ్ క్యాప్షన్లతో 14 వర్గాల ఓపెన్ RSS పాడ్‌కాస్ట్ హబ్</td></tr>
+            <tr><td><strong>లివింగ్ రూమ్ &amp; కార్ ఎకోసిస్టమ్</strong></td><td class="cmp-muted" data-label="సాధారణ రేడియో యాప్">పరిమితం లేదా లాక్ చేయబడింది</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + డాష్‌బోర్డ్ HiFi తో Android Auto</td></tr>
+            <tr><td><strong>విజువల్ శిల్పకళ &amp; భాషలు</strong></td><td class="cmp-muted" data-label="సాధారణ రేడియో యాప్">1-2 థీమ్స్, కొద్ది భాషలు</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 డార్క్ &amp; లైట్ స్టూడియో థీమ్స్ + 32 స్థానిక భాషలు (RTL సహా)</td></tr>
           </tbody>
         </table>
       </div>
@@ -869,13 +891,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32-బ్యాండ్ EQ · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32-బ్యాండ్ EQ · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=te-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dte%26utm_campaign%3Danalog-fm-tuner" data-open-href="../open/?to=tuner&amp;lang=te" data-open-label="యాప్‌లో తెరవండి" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -941,6 +965,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

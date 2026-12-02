@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM — رادیو FM آنلاین، اکولایزر ۳۲ بانده و زیرنویس زنده</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="یاقوت طلایی" data-name-riviera="پاستل ریویرا" aria-label="یاقوت طلایی" title="یاقوت طلایی / پاستل ریویرا">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">یاقوت طلایی</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="انتخاب زبان">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">یاقوت طلایی</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>درگاه رسمی صدای اندروید</span>
-          </div>
-          <h1 class="hero-h1">رادیو FM و AM زنده جهانی در کنار صدای استودیویی HiFi</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM ایستگاه‌های رادیو آنلاین AM/FM از سراسر جهان، تیونر آنالوگ لمسی، اکولایزر گرافیکی ۳۲ بانده، پخش آفلاین موسیقی بدون افت کیفیت، پادکست‌های باز RSS و زیرنویس زنده انگلیسی ۱۰۰٪ روی دستگاه را در یک اپلیکیشن اندروید گرد هم می‌آورد.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM یک اپلیکیشن صوتی اندروید برای پخش زنده هزاران ایستگاه رادیو آنلاین AM و FM از طریق Wi-Fi یا اینترنت همراه بدون نیاز به هدفون سیمی است که با اکولایزر ۳۲ بانده، پخش آفلاین FLAC/WAV، متن ترانه LRC، پادکست RSS و زیرنویس زنده دوزبانه روی دستگاه همراه شده است.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>درگاه رسمی صدای اندروید</span>
+            </div>
+            <h1 class="hero-h1">رادیو FM و AM زنده جهانی در کنار صدای استودیویی HiFi</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM ایستگاه‌های رادیو آنلاین AM/FM از سراسر جهان، تیونر آنالوگ لمسی، اکولایزر گرافیکی ۳۲ بانده، پخش آفلاین موسیقی بدون افت کیفیت، پادکست‌های باز RSS و زیرنویس زنده انگلیسی ۱۰۰٪ روی دستگاه را در یک اپلیکیشن اندروید گرد هم می‌آورد.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=fa&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfa%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="دریافت از Google Play">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">نصب</span><span class="hero-key__lg">دریافت از Google Play</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=fa" rel="nofollow" class="hero-key hero-key--open" aria-label="باز کردن در برنامه">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">باز کردن</span><span class="hero-key__lg">باز کردن در برنامه</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="راهنمای کاربری">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">راهنما</span><span class="hero-key__lg">راهنمای کاربری</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=fa&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfa%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="دریافت از Google Play">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">نصب</span><span class="hero-key__lg">دریافت از Google Play</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=fa" rel="nofollow" class="hero-key hero-key--open" aria-label="باز کردن در برنامه">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">باز کردن</span><span class="hero-key__lg">باز کردن در برنامه</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="راهنمای کاربری">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">راهنما</span><span class="hero-key__lg">راهنمای کاربری</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>رادیو زنده جهانی</dd></div>
             <div class="spec-card"><dt>۳۲ بانده</dt><dd>اکولایزر استودیویی</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>زیرنویس آفلاین</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — رادیو آنلاین AM/FM زنده، اکولایزر ۳۲ بانده و زیرنویس زنده انگلیسی آفلاین">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — رادیو آنلاین AM/FM زنده، اکولایزر ۳۲ بانده و زیرنویس زنده انگلیسی آفلاین" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">FM Radio: HiFi Radio AM FM را در عمل ببینید</span>
+            <span class="hero-visual__tag">اسکرین‌شات‌های واقعی اندروید &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">یاقوت طلایی</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">تعاملی</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · پخش زنده &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · پخش زنده</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">صفحه فرکانس را بکشید و ایستگاه‌ها را کاوش کنید</span>
+              <span class="tuner-hint">صفحه فرکانس را بکشید و ایستگاه‌ها را کاوش کنید</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">۱۰۰٪ روی دستگاه</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">قابلیت‌های کلیدی</div>
-        <h2 class="sec-title">صفحه اصلی رادیو FM</h2>
+        <h2 class="sec-title">مهندسی‌شده برای صدای خالص و کشف بی‌دردسر ایستگاه‌ها</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM یک اپلیکیشن صوتی اندروید برای پخش زنده هزاران ایستگاه رادیو آنلاین AM و FM از طریق Wi-Fi یا اینترنت همراه بدون نیاز به هدفون سیمی است که با اکولایزر ۳۲ بانده، پخش آفلاین FLAC/WAV، متن ترانه LRC، پادکست RSS و زیرنویس زنده دوزبانه روی دستگاه همراه شده است.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · زنده</span>
             <h3 style="margin-top:10px;margin-bottom:8px">رادیو AM/FM آنلاین و تیونر آنالوگ</h3>
             <p>۸ کانال زنده دست‌چین‌شده را مرور کنید یا تیونر آنالوگ FM و باند ملی AM را در ۳۲×۳۲ شهر محبوب جهان با نمایش زنده بیت‌ریت حرکت دهید.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">هوش مصنوعی آفلاین · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">زیرنویس زنده انگلیسی روی دستگاه</h3>
             <p>رادیو و پادکست‌های انگلیسی‌زبان را با زیرنویس هم‌زمان و ترجمه دوزبانه فوری به فارسی و ۳۱ زبان دیگر دنبال کنید—بدون آپلود هیچ صدایی در سرور.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">اکولایزر ۳۲ بانده</span>
             <h3 style="margin-top:10px;margin-bottom:8px">اکولایزر ۳۲ بانده و کنسول مسترینگ</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">تمامی قابلیت‌ها، سناریوها و راهنماها را کاوش کنید</h2>
         <p class="sec-lead">راهنماهای تخصصی تیونر FM/AM، زیرنویس دوزبانه آفلاین، اکولایزر ۳۲ بانده، پخش آفلاین FLAC، Android Auto، کست DLNA و شفافیت حقوقی را مطالعه کنید.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">رادیو زنده FM و AM جهانی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">رادیو FM آنلاین زنده</h3>
-            <p>رادیو FM آنلاین زنده از سراسر جهان را در اندروید بشنوید. ۸ کانال دست‌چین‌شده، نمایش زنده بیت‌ریت، علاقه‌مندی فوری و جستجوی هوشمند با Wi-Fi یا 5G.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">رادیو زنده FM و AM جهانی</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">رادیو FM آنلاین زنده</div>
+                <p class="hub-item__desc">رادیو FM آنلاین زنده از سراسر جهان را در اندروید بشنوید. ۸ کانال دست‌چین‌شده، نمایش زنده بیت‌ریت، علاقه‌مندی فوری و جستجوی هوشمند با Wi-Fi یا 5G.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">اپلیکیشن رادیو AM و FM</div>
+                <p class="hub-item__desc">ایستگاه‌های زنده رادیو AM و FM را در اندروید با حالت اختصاصی باند ملی AM، انتخاب کشور و اکولایزر صدای گوینده برای اخبار، ورزش و برنامه‌های گفت‌وگومحور بشنوید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">تیونر آنالوگ FM</div>
+                <p class="hub-item__desc">تجربه تیونر آنالوگ FM و AM دقیق روی اندروید. برای موج‌یابی بکشید، SEEK +/- را لمس کنید، نشانگر STEREO را ببینید و ۳۲×۳۲ شهر محبوب دنیا را بگردید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">رادیو FM بدون هدفون</div>
+                <p class="hub-item__desc">بدون هدفون سیمی، جک 3.5mm یا تراشه سخت‌افزاری FM روی گوشی‌های جدید اندروید رادیو FM و AM زنده بشنوید. پخش استریوی شفاف با Wi-Fi، 4G، 5G و بلوتوث.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">رادیوی محلی و شهرها</div>
+                <p class="hub-item__desc">ایستگاه‌های محلی نزدیک خود را بیابید یا صدای زادگاهتان را از ۳۲×۳۲ شهر جهانی بشنوید. جستجوی دوحالته نام، سبک و شهر/موقعیت برای مسافران و مهاجران در اندروید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">رادیو HiFi مستر</div>
+                <p class="hub-item__desc">رادیو اینترنتی با بیت‌ریت بالا را در اندروید بشنوید. کانال اختصاصی HiFi مستر، نمایش زنده kbps، سازگاری با هدفون بلوتوث و DAC و اکولایزر ۳۲ بانده.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">رادیو زنده FM و AM جهانی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">اپلیکیشن رادیو AM و FM</h3>
-            <p>ایستگاه‌های زنده رادیو AM و FM را در اندروید با حالت اختصاصی باند ملی AM، انتخاب کشور و اکولایزر صدای گوینده برای اخبار، ورزش و برنامه‌های گفت‌وگومحور بشنوید.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">زیرنویس زنده آفلاین هوش مصنوعی</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">زیرنویس زنده انگلیسی</div>
+                <p class="hub-item__desc">هنگام گوش دادن به رادیو FM انگلیسی زنده در اندروید، زیرنویس هم‌زمان انگلیسی را بخوانید. پردازش ۱۰۰٪ روی دستگاه با لمس هر کلمه برای ترجمه و فرهنگ لغت.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">ترجمه دوزبانه رادیو</div>
+                <p class="hub-item__desc">رادیو FM انگلیسی زنده را همراه با ترجمه هم‌زمان فارسی در اندروید بخوانید. ترجمه عصبی آفلاین روی دستگاه به فارسی، عربی، اردو، چینی، اسپانیایی و ۲۷ زبان دیگر.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">یادگیری انگلیسی با رادیو</div>
+                <p class="hub-item__desc">مهارت لیسنینگ واقعی انگلیسی را با رادیو خبری، پادکست انگلیسی، زیرنویس دوزبانه آفلاین، فرهنگ لغت لمسی و EQ مدرس زبان در اندروید تقویت کنید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">زیرنویس زنده پادکست</div>
+                <p class="hub-item__desc">پادکست‌های باز RSS انگلیسی را با زیرنویس زنده آفلاین و ترجمه دوزبانه در اندروید بشنوید. بخش ویژه English · CC در ۱۴ دسته‌بندی متنوع.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">هوش مصنوعی آفلاین و حریم خصوصی</div>
+                <p class="hub-item__desc">ببینید FM Radio: HiFi Radio AM FM چگونه تشخیص گفتار زنده و ترجمه دوزبانه را ۱۰۰٪ محلی روی اندروید بدون آپلود صدا در سرور و با کنترل کامل حافظه اجرا می‌کند.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">رادیو زنده FM و AM جهانی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">تیونر آنالوگ FM</h3>
-            <p>تجربه تیونر آنالوگ FM و AM دقیق روی اندروید. برای موج‌یابی بکشید، SEEK +/- را لمس کنید، نشانگر STEREO را ببینید و ۳۲×۳۲ شهر محبوب دنیا را بگردید.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">اکولایزر ۳۲ بانده و مسترینگ</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">اکولایزر گرافیکی ۳۲ بانده</div>
+                <p class="hub-item__desc">صدای رادیو FM زنده، پادکست و پخش آفلاین FLAC را با اکولایزر گرافیکی واقعی ۳۲ بانده در اندروید دقیق تنظیم کنید. ۱۲ پریست استودیویی، ۳ اسلات سفارشی و شفافیت بدون دیستورشن.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">کنسول مسترینگ HiFi</div>
+                <p class="hub-item__desc">پهنای استریو، گستره دینامیکی، Smart HiFi Air، کمپرسور مسترینگ و توازن مستقل اکولایزر وکال (Mid) و اکولایزر ساز (Side) را در اندروید کنترل کنید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">۱۲ پریست و پروفایل دستگاه</div>
+                <p class="hub-item__desc">با یک ضربه میان ۱۲ پریست آکوستیک و نقشه آکوستیک سخت‌افزار مجزا برای بلندگوی گوشی، هدفون و سیستم صوتی خودرو در اندروید جابه‌جا شوید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">حالت PRO/ECO و محافظ توان</div>
+                <p class="hub-item__desc">رادیو FM زنده و موسیقی آفلاین را حتی با صفحه خاموش بی‌وقفه بشنوید. بین کیفیت PRO و کم‌مصرف ECO انتخاب کنید و سیاست باتری اندروید را آسان بهینه نمایید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">رادیو زنده FM و AM جهانی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">رادیو FM بدون هدفون</h3>
-            <p>بدون هدفون سیمی، جک 3.5mm یا تراشه سخت‌افزاری FM روی گوشی‌های جدید اندروید رادیو FM و AM زنده بشنوید. پخش استریوی شفاف با Wi-Fi، 4G، 5G و بلوتوث.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">پخش‌کننده FLAC و پادکست باز</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">پخش‌کننده آفلاین FLAC</div>
+                <p class="hub-item__desc">فایل‌های محلی FLAC، WAV، ALAC، APE، M4A، OGG و MP3 را ۱۰۰٪ آفلاین در اندروید پخش کنید. وارد کردن امن پوشه‌ها، اکولایزر ۳۲ بانده، متن LRC و پخش DLNA/Google Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">متن ترانه هم‌زمان LRC</div>
+                <p class="hub-item__desc">از نمایشگر روان 120Hz متن هم‌زمان LRC برای موسیقی آفلاین اندروید لذت ببرید. بارگذاری فایل‌های محلی .lrc، لمس هر خط برای پرش زمانی و تنظیم ±۰.۲ ثانیه.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">لیست پخش و کتابخانه محلی</div>
+                <p class="hub-item__desc">هزاران آهنگ محلی بدون افت کیفیت را در اندروید با لیست‌های پخش سفارشی، افزودن گروهی چندتایی، پیمایش سریع A-Z، حالت‌های تکرار/تصادفی و اکولایزر ۳۲ بانده مرتب کنید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">پادکست‌های باز RSS</div>
+                <p class="hub-item__desc">پادکست‌های عمومی RSS 2.0 را مستقیم از سازندگان در ۱۴ دسته‌بندی روی اندروید بشنوید. چارت‌های منطقه‌ای، فهرست دنبال‌شدگان، جای‌گذاری مستقیم RSS، اکولایزر ۳۲ بانده و زیرنویس زنده.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">رادیو زنده FM و AM جهانی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">رادیوی محلی و شهرها</h3>
-            <p>ایستگاه‌های محلی نزدیک خود را بیابید یا صدای زادگاهتان را از ۳۲×۳۲ شهر جهانی بشنوید. جستجوی دوحالته نام، سبک و شهر/موقعیت برای مسافران و مهاجران در اندروید.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">خودرو، کست و تم‌های استودیویی</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">رادیو خودرو Android Auto</div>
+                <p class="hub-item__desc">رادیو AM/FM زنده و موسیقی آفلاین FLAC را روی نمایشگر خودرو با Android Auto پخش کنید. جستجوی صوتی، کاهش خودکار صدا در مسیریابی و کلید سه‌حالته HiFi روی داشبورد.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA و Google Cast</div>
+                <p class="hub-item__desc">رادیو آنلاین AM/FM و آلبوم‌های آفلاین FLAC را از طریق DLNA/UPnP و Google Cast با کنترل دکمه‌های صدای گوشی روی تلویزیون هوشمند، گیرنده AV و اسپیکر پخش کنید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">تایمر خواب رادیو</div>
+                <p class="hub-item__desc">با تایمر خواب انعطاف‌پذیر ۱ تا ۷۲۰ دقیقه، پریست آکوستیک خواب عمیق و تم‌های تیره آرامش‌بخش، همراه جاز ملایم یا رادیو شبانه در اندروید به خواب بروید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">۱۳ تم و حالت تبلت</div>
+                <p class="hub-item__desc">پخش‌کننده رادیو اندروید را با ۱۳ تم تیره و روشن شامل پاستل ریویرا و تیتانیوم Orpheus، صفحه وینیل چرخان، موج صوتی زنده و نمای دوتکه تبلت شخصی‌سازی کنید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">۸ کانال منتخب رادیویی</div>
+                <p class="hub-item__desc">کانال‌های برتر پاپ، کافه جاز، هارد راک، اخبار جهان، HiFi مستر، داغ جهانی، اطراف و رادیوی من را با جستجوی یکپارچه سبک و برچسب در اندروید زنده بشنوید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">رادیو زنده FM و AM جهانی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">رادیو HiFi مستر</h3>
-            <p>رادیو اینترنتی با بیت‌ریت بالا را در اندروید بشنوید. کانال اختصاصی HiFi مستر، نمایش زنده kbps، سازگاری با هدفون بلوتوث و DAC و اکولایزر ۳۲ بانده.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">راهنماها و مرکز اعتماد و حریم خصوصی</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">راهنمای کامل کاربری</div>
+                <p class="hub-item__desc">بر تمام قابلیت‌های FM Radio: HiFi Radio AM FM مسلط شوید. آموزش کامل ۵ تب ناوبری، تیونر آنالوگ FM/AM، اکولایزر ۳۲ بانده، زیرنویس آفلاین، FLAC، پادکست و کست.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">راهنما: تیونر و جستجو</div>
+                <p class="hub-item__desc">راهنمای گام‌به‌گام موج‌یابی FM منطقه‌ای، رفتن به حالت باند ملی AM، گشت‌وگذار در ۳۲×۳۲ شهر محبوب و جستجوی رادیو، پادکست، موسیقی محلی و فیدهای RSS.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">راهنما: تنظیم اکولایزر ۳۲ بانده</div>
+                <p class="hub-item__desc">راهنمای عملی گام‌به‌گام شکل‌دهی بیس، وکال و هوا با اکولایزر ۳۲ بانده، تنظیم نقشه‌های گوشی/هدفون/خودرو، ذخیره ۳ پریست سفارشی و انتخاب PRO یا ECO.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">راهنما: زیرنویس و متن ترانه</div>
+                <p class="hub-item__desc">آموزش گام‌به‌گام فعال‌سازی زیرنویس زنده آفلاین انگلیسی رادیو، ترجمه دوزبانه فارسی، فرهنگ لغت لمسی، افزودن فایل‌های .lrc و تنظیم ±۰.۲ ثانیه.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">راهنما: کست، Auto و توان</div>
+                <p class="hub-item__desc">راهنمای عملی پخش رادیو FM و FLAC روی تلویزیون هوشمند و اسپیکر، اتصال Android Auto و جلوگیری از توقف صدا هنگام خاموش شدن صفحه در اندروید.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">پرسش‌ها و مرکز راهنما</div>
+                <p class="hub-item__desc">پاسخ رایج‌ترین پرسش‌ها درباره FM Radio: HiFi Radio AM FM: پخش بدون هدفون، تفاوت بخش آفلاین و آنلاین، اشتراک VIP، زیرنویس، کست و پشتیبانی.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">حریم خصوصی، متن‌باز و DMCA</div>
+                <p class="hub-item__desc">اصول رسمی حریم خصوصی، انطباق با Google Play، سلب مسئولیت عدم میزبانی فهرست مستقل و RSS باز، ارتباط حذف DMCA و اعلام علائم تجاری.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">زیرنویس زنده آفلاین هوش مصنوعی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">زیرنویس زنده انگلیسی</h3>
-            <p>هنگام گوش دادن به رادیو FM انگلیسی زنده در اندروید، زیرنویس هم‌زمان انگلیسی را بخوانید. پردازش ۱۰۰٪ روی دستگاه با لمس هر کلمه برای ترجمه و فرهنگ لغت.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">زیرنویس زنده آفلاین هوش مصنوعی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">ترجمه دوزبانه رادیو</h3>
-            <p>رادیو FM انگلیسی زنده را همراه با ترجمه هم‌زمان فارسی در اندروید بخوانید. ترجمه عصبی آفلاین روی دستگاه به فارسی، عربی، اردو، چینی، اسپانیایی و ۲۷ زبان دیگر.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">زیرنویس زنده آفلاین هوش مصنوعی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">یادگیری انگلیسی با رادیو</h3>
-            <p>مهارت لیسنینگ واقعی انگلیسی را با رادیو خبری، پادکست انگلیسی، زیرنویس دوزبانه آفلاین، فرهنگ لغت لمسی و EQ مدرس زبان در اندروید تقویت کنید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">زیرنویس زنده آفلاین هوش مصنوعی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">زیرنویس زنده پادکست</h3>
-            <p>پادکست‌های باز RSS انگلیسی را با زیرنویس زنده آفلاین و ترجمه دوزبانه در اندروید بشنوید. بخش ویژه English · CC در ۱۴ دسته‌بندی متنوع.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">زیرنویس زنده آفلاین هوش مصنوعی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">هوش مصنوعی آفلاین و حریم خصوصی</h3>
-            <p>ببینید FM Radio: HiFi Radio AM FM چگونه تشخیص گفتار زنده و ترجمه دوزبانه را ۱۰۰٪ محلی روی اندروید بدون آپلود صدا در سرور و با کنترل کامل حافظه اجرا می‌کند.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">اکولایزر ۳۲ بانده و مسترینگ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">اکولایزر گرافیکی ۳۲ بانده</h3>
-            <p>صدای رادیو FM زنده، پادکست و پخش آفلاین FLAC را با اکولایزر گرافیکی واقعی ۳۲ بانده در اندروید دقیق تنظیم کنید. ۱۲ پریست استودیویی، ۳ اسلات سفارشی و شفافیت بدون دیستورشن.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">اکولایزر ۳۲ بانده و مسترینگ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">کنسول مسترینگ HiFi</h3>
-            <p>پهنای استریو، گستره دینامیکی، Smart HiFi Air، کمپرسور مسترینگ و توازن مستقل اکولایزر وکال (Mid) و اکولایزر ساز (Side) را در اندروید کنترل کنید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">اکولایزر ۳۲ بانده و مسترینگ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">۱۲ پریست و پروفایل دستگاه</h3>
-            <p>با یک ضربه میان ۱۲ پریست آکوستیک و نقشه آکوستیک سخت‌افزار مجزا برای بلندگوی گوشی، هدفون و سیستم صوتی خودرو در اندروید جابه‌جا شوید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">اکولایزر ۳۲ بانده و مسترینگ</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">حالت PRO/ECO و محافظ توان</h3>
-            <p>رادیو FM زنده و موسیقی آفلاین را حتی با صفحه خاموش بی‌وقفه بشنوید. بین کیفیت PRO و کم‌مصرف ECO انتخاب کنید و سیاست باتری اندروید را آسان بهینه نمایید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">پخش‌کننده FLAC و پادکست باز</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">پخش‌کننده آفلاین FLAC</h3>
-            <p>فایل‌های محلی FLAC، WAV، ALAC، APE، M4A، OGG و MP3 را ۱۰۰٪ آفلاین در اندروید پخش کنید. وارد کردن امن پوشه‌ها، اکولایزر ۳۲ بانده، متن LRC و پخش DLNA/Google Cast.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">پخش‌کننده FLAC و پادکست باز</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">متن ترانه هم‌زمان LRC</h3>
-            <p>از نمایشگر روان 120Hz متن هم‌زمان LRC برای موسیقی آفلاین اندروید لذت ببرید. بارگذاری فایل‌های محلی .lrc، لمس هر خط برای پرش زمانی و تنظیم ±۰.۲ ثانیه.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">پخش‌کننده FLAC و پادکست باز</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">لیست پخش و کتابخانه محلی</h3>
-            <p>هزاران آهنگ محلی بدون افت کیفیت را در اندروید با لیست‌های پخش سفارشی، افزودن گروهی چندتایی، پیمایش سریع A-Z، حالت‌های تکرار/تصادفی و اکولایزر ۳۲ بانده مرتب کنید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">پخش‌کننده FLAC و پادکست باز</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">پادکست‌های باز RSS</h3>
-            <p>پادکست‌های عمومی RSS 2.0 را مستقیم از سازندگان در ۱۴ دسته‌بندی روی اندروید بشنوید. چارت‌های منطقه‌ای، فهرست دنبال‌شدگان، جای‌گذاری مستقیم RSS، اکولایزر ۳۲ بانده و زیرنویس زنده.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">خودرو، کست و تم‌های استودیویی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">رادیو خودرو Android Auto</h3>
-            <p>رادیو AM/FM زنده و موسیقی آفلاین FLAC را روی نمایشگر خودرو با Android Auto پخش کنید. جستجوی صوتی، کاهش خودکار صدا در مسیریابی و کلید سه‌حالته HiFi روی داشبورد.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">خودرو، کست و تم‌های استودیویی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA و Google Cast</h3>
-            <p>رادیو آنلاین AM/FM و آلبوم‌های آفلاین FLAC را از طریق DLNA/UPnP و Google Cast با کنترل دکمه‌های صدای گوشی روی تلویزیون هوشمند، گیرنده AV و اسپیکر پخش کنید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">خودرو، کست و تم‌های استودیویی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">تایمر خواب رادیو</h3>
-            <p>با تایمر خواب انعطاف‌پذیر ۱ تا ۷۲۰ دقیقه، پریست آکوستیک خواب عمیق و تم‌های تیره آرامش‌بخش، همراه جاز ملایم یا رادیو شبانه در اندروید به خواب بروید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">خودرو، کست و تم‌های استودیویی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">۱۳ تم و حالت تبلت</h3>
-            <p>پخش‌کننده رادیو اندروید را با ۱۳ تم تیره و روشن شامل پاستل ریویرا و تیتانیوم Orpheus، صفحه وینیل چرخان، موج صوتی زنده و نمای دوتکه تبلت شخصی‌سازی کنید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">خودرو، کست و تم‌های استودیویی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">۸ کانال منتخب رادیویی</h3>
-            <p>کانال‌های برتر پاپ، کافه جاز، هارد راک، اخبار جهان، HiFi مستر، داغ جهانی، اطراف و رادیوی من را با جستجوی یکپارچه سبک و برچسب در اندروید زنده بشنوید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">راهنماها و مرکز اعتماد و حریم خصوصی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">راهنمای کامل کاربری</h3>
-            <p>بر تمام قابلیت‌های FM Radio: HiFi Radio AM FM مسلط شوید. آموزش کامل ۵ تب ناوبری، تیونر آنالوگ FM/AM، اکولایزر ۳۲ بانده، زیرنویس آفلاین، FLAC، پادکست و کست.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">راهنماها و مرکز اعتماد و حریم خصوصی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">راهنما: تیونر و جستجو</h3>
-            <p>راهنمای گام‌به‌گام موج‌یابی FM منطقه‌ای، رفتن به حالت باند ملی AM، گشت‌وگذار در ۳۲×۳۲ شهر محبوب و جستجوی رادیو، پادکست، موسیقی محلی و فیدهای RSS.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">راهنماها و مرکز اعتماد و حریم خصوصی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">راهنما: تنظیم اکولایزر ۳۲ بانده</h3>
-            <p>راهنمای عملی گام‌به‌گام شکل‌دهی بیس، وکال و هوا با اکولایزر ۳۲ بانده، تنظیم نقشه‌های گوشی/هدفون/خودرو، ذخیره ۳ پریست سفارشی و انتخاب PRO یا ECO.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">راهنماها و مرکز اعتماد و حریم خصوصی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">راهنما: زیرنویس و متن ترانه</h3>
-            <p>آموزش گام‌به‌گام فعال‌سازی زیرنویس زنده آفلاین انگلیسی رادیو، ترجمه دوزبانه فارسی، فرهنگ لغت لمسی، افزودن فایل‌های .lrc و تنظیم ±۰.۲ ثانیه.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">راهنماها و مرکز اعتماد و حریم خصوصی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">راهنما: کست، Auto و توان</h3>
-            <p>راهنمای عملی پخش رادیو FM و FLAC روی تلویزیون هوشمند و اسپیکر، اتصال Android Auto و جلوگیری از توقف صدا هنگام خاموش شدن صفحه در اندروید.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">راهنماها و مرکز اعتماد و حریم خصوصی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">پرسش‌ها و مرکز راهنما</h3>
-            <p>پاسخ رایج‌ترین پرسش‌ها درباره FM Radio: HiFi Radio AM FM: پخش بدون هدفون، تفاوت بخش آفلاین و آنلاین، اشتراک VIP، زیرنویس، کست و پشتیبانی.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">راهنماها و مرکز اعتماد و حریم خصوصی</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">حریم خصوصی، متن‌باز و DMCA</h3>
-            <p>اصول رسمی حریم خصوصی، انطباق با Google Play، سلب مسئولیت عدم میزبانی فهرست مستقل و RSS باز، ارتباط حذف DMCA و اعلام علائم تجاری.</p>
-          </div>
-          <div class="card__foot"><span>مطالعه راهنما</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>رادیو AM/FM جهانی + تیونر آنالوگ</strong></td><td class="cmp-muted">فقط فهرست ساده و تخت</td><td class="cmp-yes">۸ کانال منتخب + تیونر آنالوگ FM و باند ملی AM</td></tr>
-            <tr><td><strong>زیرنویس زنده انگلیسی و ترجمه</strong></td><td class="cmp-muted">موجود نیست</td><td class="cmp-yes">زیرنویس هوش مصنوعی ۱۰۰٪ روی دستگاه + ترجمه به ۳۲ زبان</td></tr>
-            <tr><td><strong>اکولایزر دقیق صدا</strong></td><td class="cmp-muted">ندارد یا ۵ بانده ساده</td><td class="cmp-yes">اکولایزر گرافیکی ۳۲ بانده + کنسول مسترینگ Mid/Side + ۱۲ پریست</td></tr>
-            <tr><td><strong>موسیقی آفلاین بدون افت کیفیت و LRC</strong></td><td class="cmp-muted">فقط پخش آنلاین رادیو</td><td class="cmp-yes">پخش‌کننده FLAC، WAV، ALAC، APE + متن هم‌زمان LRC با نرخ 120Hz</td></tr>
-            <tr><td><strong>پادکست‌های باز RSS</strong></td><td class="cmp-muted">نیازمند برنامه جداگانه</td><td class="cmp-yes">بخش پادکست RSS داخلی در ۱۴ دسته‌بندی با زیرنویس زنده</td></tr>
-            <tr><td><strong>اکوسیستم خانه و خودرو</strong></td><td class="cmp-muted">محدود یا قفل‌شده</td><td class="cmp-yes">DLNA/UPnP، Google Cast + Android Auto با کنترل HiFi داشبورد</td></tr>
-            <tr><td><strong>طراحی بصری و زبان‌ها</strong></td><td class="cmp-muted">۱ تا ۲ تم و چند زبان محدود</td><td class="cmp-yes">۱۳ تم تیره و روشن استودیویی + ۳۲ زبان بومی با پشتیبانی کامل RTL</td></tr>
+            <tr><td><strong>رادیو AM/FM جهانی + تیونر آنالوگ</strong></td><td class="cmp-muted" data-label="اپلیکیشن رادیوی عادی">فقط فهرست ساده و تخت</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">۸ کانال منتخب + تیونر آنالوگ FM و باند ملی AM</td></tr>
+            <tr><td><strong>زیرنویس زنده انگلیسی و ترجمه</strong></td><td class="cmp-muted" data-label="اپلیکیشن رادیوی عادی">موجود نیست</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">زیرنویس هوش مصنوعی ۱۰۰٪ روی دستگاه + ترجمه به ۳۲ زبان</td></tr>
+            <tr><td><strong>اکولایزر دقیق صدا</strong></td><td class="cmp-muted" data-label="اپلیکیشن رادیوی عادی">ندارد یا ۵ بانده ساده</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">اکولایزر گرافیکی ۳۲ بانده + کنسول مسترینگ Mid/Side + ۱۲ پریست</td></tr>
+            <tr><td><strong>موسیقی آفلاین بدون افت کیفیت و LRC</strong></td><td class="cmp-muted" data-label="اپلیکیشن رادیوی عادی">فقط پخش آنلاین رادیو</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">پخش‌کننده FLAC، WAV، ALAC، APE + متن هم‌زمان LRC با نرخ 120Hz</td></tr>
+            <tr><td><strong>پادکست‌های باز RSS</strong></td><td class="cmp-muted" data-label="اپلیکیشن رادیوی عادی">نیازمند برنامه جداگانه</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">بخش پادکست RSS داخلی در ۱۴ دسته‌بندی با زیرنویس زنده</td></tr>
+            <tr><td><strong>اکوسیستم خانه و خودرو</strong></td><td class="cmp-muted" data-label="اپلیکیشن رادیوی عادی">محدود یا قفل‌شده</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP، Google Cast + Android Auto با کنترل HiFi داشبورد</td></tr>
+            <tr><td><strong>طراحی بصری و زبان‌ها</strong></td><td class="cmp-muted" data-label="اپلیکیشن رادیوی عادی">۱ تا ۲ تم و چند زبان محدود</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">۱۳ تم تیره و روشن استودیویی + ۳۲ زبان بومی با پشتیبانی کامل RTL</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · اکولایزر ۳۲ بانده · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · اکولایزر ۳۲ بانده · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=fa&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfa%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=fa" data-open-label="باز کردن در برنامه" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#05080D">
+  <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#E8F3FF');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>HiFi Radio AM FM — Canlı FM Radyo, 32 Bant EQ ve AI Altyazı</title>
@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=6">
+  <link rel="stylesheet" href="../assets/site.css?v=7">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -310,6 +310,8 @@
   <symbol id="i-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 1V5.5Z"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
   <symbol id="sc-logo-real" viewBox="10 10 88 88">
     <rect x="10" y="10" width="88" height="88" rx="22" fill="#0A0E18"/>
     <path fill="#FFD700" d="M52,26 L56,26 L56,82 L52,82 Z"/>
@@ -341,7 +343,8 @@
 
     <div class="topbar__actions">
       <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Safir Altın" data-name-riviera="Riviera Pastel" aria-label="Safir Altın" title="Safir Altın / Riviera Pastel">
-        <span class="theme-swatch" aria-hidden="true"></span>
+        <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
         <span class="btn-theme__label" id="themeToggleLabel">Safir Altın</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="Dil Seçin">
@@ -361,7 +364,7 @@
 </header>
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-swatch" aria-hidden="true"></span>
+  <span class="theme-toast__dot" aria-hidden="true"></span>
   <span id="themeToastText">Safir Altın</span>
 </div>
 
@@ -453,31 +456,32 @@
   <section class="hero">
     <div class="container">
       <div class="hero__grid">
-        <div>
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>RESMİ ANDROID SES PORTALI</span>
-          </div>
-          <h1 class="hero-h1">Dünya Geneli Canlı FM ve AM Radyo, Stüdyo HiFi Sesiyle Buluşuyor</h1>
-          <p class="hero-lead">FM Radio: HiFi Radio AM FM; dünya genelinden çevrimiçi AM/FM istasyonlarını, dokunsal analog frekans kadranını, 32 bantlı grafik ekolayzeri, çevrimdışı kayıpsız müzik çaları, açık RSS podcast&#x27;leri ve %100 cihaz içi İngilizce canlı altyazıyı tek bir zarif Android uygulamasında birleştirir.</p>
-          <p class="snippet-definition">FM Radio: HiFi Radio AM FM; Android&#x27;de kulaklık takmadan Wi-Fi veya mobil veri üzerinden binlerce küresel canlı AM ve FM radyo istasyonunu dinlemenizi sağlayan, 32 bant ekolayzer, çevrimdışı FLAC/WAV oynatma, senkronize LRC şarkı sözleri, açık RSS podcast ve gizlilik odaklı cihaz içi İngilizce çift dilli altyazı sunan kapsamlı bir ses uygulamasıdır.</p>
+        <div class="hero__left">
+          <div class="hero__intro">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>RESMİ ANDROID SES PORTALI</span>
+            </div>
+            <h1 class="hero-h1">Dünya Geneli Canlı FM ve AM Radyo, Stüdyo HiFi Sesiyle Buluşuyor</h1>
+            <p class="hero-lead">FM Radio: HiFi Radio AM FM; dünya genelinden çevrimiçi AM/FM istasyonlarını, dokunsal analog frekans kadranını, 32 bantlı grafik ekolayzeri, çevrimdışı kayıpsız müzik çaları, açık RSS podcast&#x27;leri ve %100 cihaz içi İngilizce canlı altyazıyı tek bir zarif Android uygulamasında birleştirir.</p>
 
-          <div class="hero__cta" id="heroCta">
-            <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=tr-TR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dtr%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play&#x27;den İndir">
-              <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Yükle</span><span class="hero-key__lg">Google Play&#x27;den İndir</span></span>
-            </a>
-            <a href="../open/?to=home&amp;lang=tr" rel="nofollow" class="hero-key hero-key--open" aria-label="Uygulamada Aç">
-              <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Uygulama</span><span class="hero-key__lg">Uygulamada Aç</span></span>
-            </a>
-            <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Kullanım Rehberi">
-              <svg aria-hidden="true"><use href="#i-book"/></svg>
-              <span class="hero-key__text"><span class="hero-key__sm">Rehber</span><span class="hero-key__lg">Kullanım Rehberi</span></span>
-            </a>
+            <div class="hero__cta" id="heroCta">
+              <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=tr-TR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dtr%26utm_campaign%3Dindex" target="_blank" rel="noopener" class="hero-key hero-key--play" aria-label="Google Play&#x27;den İndir">
+                <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Yükle</span><span class="hero-key__lg">Google Play&#x27;den İndir</span></span>
+              </a>
+              <a href="../open/?to=home&amp;lang=tr" rel="nofollow" class="hero-key hero-key--open" aria-label="Uygulamada Aç">
+                <svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Uygulama</span><span class="hero-key__lg">Uygulamada Aç</span></span>
+              </a>
+              <a href="user-guide.html" class="hero-key hero-key--guide" aria-label="Kullanım Rehberi">
+                <svg aria-hidden="true"><use href="#i-book"/></svg>
+                <span class="hero-key__text"><span class="hero-key__sm">Rehber</span><span class="hero-key__lg">Kullanım Rehberi</span></span>
+              </a>
+            </div>
           </div>
 
-          <dl class="spec-strip">
+          <dl class="spec-strip hero__specs">
             <div class="spec-card"><dt>AM · FM</dt><dd>Küresel Canlı Radyo</dd></div>
             <div class="spec-card"><dt>32 Bant</dt><dd>Stüdyo Ekolayzer</dd></div>
             <div class="spec-card"><dt>AI · CC</dt><dd>Çevrimdışı Altyazı</dd></div>
@@ -485,11 +489,20 @@
           </dl>
         </div>
 
+        <div class="hero__right">
+        <button type="button" class="hero-visual hero-visual--feature" id="heroVisualTrigger" data-shot-index="0" aria-label="FM Radio: HiFi Radio AM FM — Canlı Online AM/FM Radyo, 32 Bant EQ ve Çevrimdışı Yapay Zeka Altyazı">
+          <img src="../assets/media/feature-graphic.webp" alt="FM Radio: HiFi Radio AM FM — Canlı Online AM/FM Radyo, 32 Bant EQ ve Çevrimdışı Yapay Zeka Altyazı" width="1024" height="500" fetchpriority="high" decoding="async">
+          <div class="hero-visual__bar">
+            <span class="hero-visual__cap">FM Radio: HiFi Radio AM FM Uygulamasını Yakından Görün</span>
+            <span class="hero-visual__tag">GERÇEK ANDROID EKRAN GÖRÜNTÜLERİ &#8599;</span>
+          </div>
+        </button>
+
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
-              <span class="brand__icon" style="width:26px;height:26px;border-radius:8px"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-              <span id="consoleThemeTitle">Safir Altın</span>
+              <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+              <span>HiFi Studio &middot; AM / FM</span>
             </div>
             <span class="console-badge">ETKİLEŞİMLİ</span>
           </div>
@@ -502,10 +515,13 @@
 
           <div class="console-panel is-active" data-panel="tuner">
             <div class="tuner-readout">
-              <div><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-              <div class="tuner-meta">
-                <div class="tuner-live">&#9679; STEREO · CANLI YAYIN &middot; <span id="tunerKbpsOut">320 kbps</span></div>
+              <div class="tuner-readout__top">
+                <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
+                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+              </div>
+              <div class="tuner-readout__foot">
                 <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
+                <div class="tuner-live">STEREO · CANLI YAYIN</div>
               </div>
             </div>
             <div class="tuner-band-row">
@@ -513,9 +529,11 @@
                 <button type="button" class="band-pill is-active" data-band="FM">FM</button>
                 <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span style="font-size:0.75rem;color:var(--fg-3);font-weight:600">Frekansları keşfetmek için kadranı kaydırın</span>
+              <span class="tuner-hint">Frekansları keşfetmek için kadranı kaydırın</span>
             </div>
-            <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            <div class="tuner-dial-wrap">
+              <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
+            </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
             <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
           </div>
@@ -547,6 +565,7 @@
               <span class="console-badge">%100 CİHAZ İÇİ</span>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -581,24 +600,25 @@
     <div class="container">
       <div class="sec-head">
         <div class="sec-eyebrow">TEMEL ÖZELLİKLER</div>
-        <h2 class="sec-title">FM Radyo Ana Sayfa</h2>
+        <h2 class="sec-title">Saf Ses Kalitesi ve Zahmetsiz Keşif İçin Tasarlandı</h2>
       </div>
+      <p class="snippet-definition">FM Radio: HiFi Radio AM FM; Android&#x27;de kulaklık takmadan Wi-Fi veya mobil veri üzerinden binlerce küresel canlı AM ve FM radyo istasyonunu dinlemenizi sağlayan, 32 bant ekolayzer, çevrimdışı FLAC/WAV oynatma, senkronize LRC şarkı sözleri, açık RSS podcast ve gizlilik odaklı cihaz içi İngilizce çift dilli altyazı sunan kapsamlı bir ses uygulamasıdır.</p>
       <div class="card-grid card-grid--3">
-        <article class="card pastel-0">
+        <article class="card">
           <div>
             <span class="card__tag">FM · AM · CANLI</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Küresel Canlı AM/FM ve Analog Kadran</h3>
             <p>8 seçkin canlı kanala göz atın ya da canlı bit hızı göstergesiyle 32x32 Popüler Şehirler arasında etkileşimli Analog FM ve Ulusal AM frekans kadranını kaydırın.</p>
           </div>
         </article>
-        <article class="card pastel-1">
+        <article class="card">
           <div>
             <span class="card__tag">ÇEVRİMDIŞI AI · CC</span>
             <h3 style="margin-top:10px;margin-bottom:8px">Cihaz İçi İngilizce Canlı Altyazı</h3>
             <p>Canlı İngilizce radyo ve podcast yayınlarını senkronize gerçek zamanlı altyazılar ve 32 dilde anlık çift dilli çeviriyle takip edin—sunucuya ses yüklemeden tamamen yerel çalışır.</p>
           </div>
         </article>
-        <article class="card pastel-2">
+        <article class="card">
           <div>
             <span class="card__tag">32 BANT EQ</span>
             <h3 style="margin-top:10px;margin-bottom:8px">32 Bant Stüdyo EQ ve Mastering Konsolu</h3>
@@ -616,255 +636,308 @@
         <h2 class="sec-title">Her Özelliği, Senaryoyu ve Rehberi Keşfedin</h2>
         <p class="sec-lead">Küresel FM/AM ayarı, çevrimdışı çift dilli yapay zeka altyazı, 32 bant stüdyo EQ, kayıpsız FLAC müzik, Android Auto, DLNA yayın aktarımı ve yasal uyumluluk rehberlerine göz atın.</p>
       </div>
-      <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Dünya Geneli Canlı FM ve AM Radyo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Canlı FM Radyo Dinle</h3>
-            <p>Android&#x27;de dünyanın dört bir yanından canlı online FM radyo dinleyin. 8 seçkin kanal, canlı bit hızı göstergesi, tek dokunuşla favoriler ve Wi-Fi ya da 5G üzerinden akıllı arama.</p>
+      <div class="hub-pillars">
+        <details class="hub-pillar" open>
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">01</span>
+              <span class="hub-pillar__title">Dünya Geneli Canlı FM ve AM Radyo</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">6</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="fm-radio-online.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Canlı FM Radyo Dinle</div>
+                <p class="hub-item__desc">Android&#x27;de dünyanın dört bir yanından canlı online FM radyo dinleyin. 8 seçkin kanal, canlı bit hızı göstergesi, tek dokunuşla favoriler ve Wi-Fi ya da 5G üzerinden akıllı arama.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="am-fm-radio-app.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">AM ve FM Radyo Uygulaması</div>
+                <p class="hub-item__desc">Android&#x27;de özel Ulusal AM Bandı modu, ülke seçici ve konuşma netliği sağlayan Vokal EQ ile canlı AM ve FM haber, spor, sohbet ve müzik yayınlarını dinleyin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="analog-fm-tuner.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Analog FM Alıcı</div>
+                <p class="hub-item__desc">Android&#x27;de hassas analog FM ve AM frekans kadranı deneyimini yaşayın. Kaydırarak ayarlayın, SEEK +/- ile atlayın, STEREO sinyalleri yakalayın ve 32x32 Popüler Şehirleri gezin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="fm-radio-without-headphones.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Kulaklıksız FM Radyo</div>
+                <p class="hub-item__desc">Kulaklık, 3.5mm jak veya dahili FM çipi olmayan Android telefonlarda canlı FM ve AM radyo dinleyin. Wi-Fi, 4G, 5G ve Bluetooth hoparlörlerle net stereo yayın keyfi.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-radio-stations-nearby.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Yerel ve Şehir Radyoları</div>
+                <p class="hub-item__desc">Yakınınızdaki yerel radyo istasyonlarını bulun veya 32x32 dünya şehrinden memleket yayınlarını dinleyin. Android gezginleri ve gurbetçiler için çift modlu konum araması.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="high-bitrate-hifi-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">HiFi Master Radyo</div>
+                <p class="hub-item__desc">Android&#x27;de yüksek bit hızlı odyofil internet radyosu dinleyin. Özel HiFi Master kanalı, canlı kbps göstergesi, Bluetooth ses profili ve 32 bant stüdyo EQ.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Dünya Geneli Canlı FM ve AM Radyo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">AM ve FM Radyo Uygulaması</h3>
-            <p>Android&#x27;de özel Ulusal AM Bandı modu, ülke seçici ve konuşma netliği sağlayan Vokal EQ ile canlı AM ve FM haber, spor, sohbet ve müzik yayınlarını dinleyin.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">02</span>
+              <span class="hub-pillar__title">Çevrimdışı Yapay Zeka Canlı Altyazı</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="english-radio-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">İngilizce Canlı Altyazı</div>
+                <p class="hub-item__desc">Android&#x27;de canlı İngilizce FM radyo dinlerken gerçek zamanlı senkronize İngilizce altyazı okuyun. Kelimeye dokunup çevirme özellikli %100 cihaz içi çevrimdışı yapay zeka altyazı.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="bilingual-radio-translation.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Çift Dilli Radyo Çevirisi</div>
+                <p class="hub-item__desc">Android&#x27;de canlı İngilizce FM radyoyu eş zamanlı Türkçe çift dilli altyazıyla takip edin. Çevrimdışı cihaz içi sinirsel çeviriyle Türkçe ve 31 dilde anlık destek.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="learn-english-with-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Radyoyla İngilizce Öğren</div>
+                <p class="hub-item__desc">Canlı haber radyosu, İngilizce podcast&#x27;ler, çevrimdışı çift dilli yapay zeka altyazı, dokun-çevir sözlük ve İngilizce Eğitmeni vokal EQ ile İngilizce dinleme becerinizi geliştirin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="podcast-live-subtitles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Podcast Canlı Altyazı</div>
+                <p class="hub-item__desc">Android&#x27;de açık RSS İngilizce podcast&#x27;leri gerçek zamanlı çevrimdışı yapay zeka altyazı ve çift dilli çeviriyle dinleyin. 14 kategoride özel English CC seçkisi.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="offline-ai-speech-privacy.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Çevrimdışı AI ve Gizlilik</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM uygulamasının sunucuya ses yüklemeden %100 cihaz içi konuşma tanıma, çift dilli çeviri ve kolay önbellek yönetimini nasıl sağladığını öğrenin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="analog-fm-tuner.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Dünya Geneli Canlı FM ve AM Radyo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Analog FM Alıcı</h3>
-            <p>Android&#x27;de hassas analog FM ve AM frekans kadranı deneyimini yaşayın. Kaydırarak ayarlayın, SEEK +/- ile atlayın, STEREO sinyalleri yakalayın ve 32x32 Popüler Şehirleri gezin.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">03</span>
+              <span class="hub-pillar__title">32 Bant EQ ve Mastering Konsolu</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="32-band-equalizer-android.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">32 Bant Grafik EQ</div>
+                <p class="hub-item__desc">Gerçek 32 bant grafik ekolayzer ile Android&#x27;de canlı FM radyo, podcast ve çevrimdışı FLAC müziğe ince ayar yapın. 12 stüdyo ön ayarı, 3 özel yuva ve bozulmasız netlik.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="hifi-mastering-console.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">HiFi Mastering Konsolu</div>
+                <p class="hub-item__desc">Android&#x27;de Stereo Genişliği, Dinamik Aralık, Smart HiFi Air, Mastering Kompresörü ve bağımsız Vokal EQ (Mid) ile Eşlik EQ (Side) dengesini profesyonelce yönetin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="acoustic-presets-profiles.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">12 Ön Ayar ve Cihaz Profilleri</div>
+                <p class="hub-item__desc">Android&#x27;de özenle hazırlanmış 12 akustik ön ayar ile Telefon Hoparlörü, Kulaklık ve Araç Sesi için ayrı Donanım Akustik Haritaları arasında anında geçiş yapın.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="pro-eco-battery-audio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">PRO/ECO ve Güç Koruması</div>
+                <p class="hub-item__desc">Ekran kapalıyken canlı FM radyo ve kayıpsız müzik akışını kesintisiz sürdürün. PRO kalite veya ECO güç tasarrufu seçin, Android arka plan pil politikasını kolayca optimize edin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-without-headphones.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Dünya Geneli Canlı FM ve AM Radyo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Kulaklıksız FM Radyo</h3>
-            <p>Kulaklık, 3.5mm jak veya dahili FM çipi olmayan Android telefonlarda canlı FM ve AM radyo dinleyin. Wi-Fi, 4G, 5G ve Bluetooth hoparlörlerle net stereo yayın keyfi.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">04</span>
+              <span class="hub-pillar__title">Kayıpsız Müzik Çalar ve Podcast</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">4</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="offline-flac-music-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Çevrimdışı FLAC Çalar</div>
+                <p class="hub-item__desc">Android&#x27;de yerel FLAC, WAV, ALAC, APE, M4A, OGG ve MP3 müzikleri %100 çevrimdışı dinleyin. Güvenli klasör içe aktarma, 32 bant EQ, senkronize LRC sözler ve DLNA/Cast.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="synced-lrc-lyrics-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Senkronize LRC Sözler</div>
+                <p class="hub-item__desc">Android&#x27;de çevrimdışı müzikler için akıcı 120Hz senkronize LRC şarkı sözü sahnesi. Yerel .lrc yükleyin, satıra dokunup atlayın, ±0,2 sn zamanlama yapın ve kelime çevirin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="local-playlists-library.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Çalma Listeleri ve Yerel Arşiv</div>
+                <p class="hub-item__desc">Android&#x27;de binlerce yerel kayıpsız parçayı özel çalma listeleri, çoklu seçimle toplu ekleme, A-Z hızlı kaydırma, karışık/tekrar modları ve 32 bant EQ ile düzenleyin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="open-rss-podcast-player.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Açık RSS Podcast&#x27;ler</div>
+                <p class="hub-item__desc">Android&#x27;de 14 kategoride açık RSS 2.0 podcast&#x27;lerini doğrudan üreticilerden dinleyin. Bölgesel listeler, Takip Ettiklerim, doğrudan RSS yapıştırma, 32 bant EQ ve canlı AI altyazı.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-radio-stations-nearby.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Dünya Geneli Canlı FM ve AM Radyo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Yerel ve Şehir Radyoları</h3>
-            <p>Yakınınızdaki yerel radyo istasyonlarını bulun veya 32x32 dünya şehrinden memleket yayınlarını dinleyin. Android gezginleri ve gurbetçiler için çift modlu konum araması.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">05</span>
+              <span class="hub-pillar__title">Araç, Cast ve Stüdyo Temaları</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">5</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="android-auto-car-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Android Auto Araç Radyosu</div>
+                <p class="hub-item__desc">Android Auto ile araç ekranınızda canlı AM/FM radyo ve çevrimdışı FLAC müzik dinleyin. Sesli arama, navigasyon ses kısma ve ekrandan 3 aşamalı HiFi mod geçişi.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="dlna-google-cast-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">DLNA ve Google Cast</div>
+                <p class="hub-item__desc">Canlı AM/FM radyo ve çevrimdışı FLAC albümlerini DLNA/UPnP ve Google Cast ile akıllı TV, AV alıcı ve hoparlörlere aktarın; telefon tuşlarıyla ses kontrolü yapın.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="sleep-timer-bedtime-radio.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Uyku Zamanlayıcılı Radyo</div>
+                <p class="hub-item__desc">Android&#x27;de esnek 1–720 dakikalık Uyku Zamanlayıcısı, Derin Uyku akustik ön ayarı ve göz yormayan koyu stüdyo temalarıyla sakin caz veya sohbet radyosu eşliğinde uykuya dalın.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="studio-themes-tablet-mode.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">13 Tema ve Tablet Modu</div>
+                <p class="hub-item__desc">Android radyo oynatıcınızı Riviera Pastel ve Orpheus Titanyum dahil 13 koyu/açık stüdyo teması, dönen plak görseli, canlı dalga formu ve tablet bölünmüş görünümüyle kişiselleştirin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="music-genres-live-channels.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">8 Seçkin Radyo Kanalı</div>
+                <p class="hub-item__desc">Android&#x27;de canlı Pop Hitleri, Kafe Caz, Hard Rock, Dünya Haberleri, HiFi Master, Küresel Hit, Yakındaki ve Radyom kanallarını birleşik tür ve etiket aramasıyla dinleyin.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="high-bitrate-hifi-radio.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Dünya Geneli Canlı FM ve AM Radyo</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">HiFi Master Radyo</h3>
-            <p>Android&#x27;de yüksek bit hızlı odyofil internet radyosu dinleyin. Özel HiFi Master kanalı, canlı kbps göstergesi, Bluetooth ses profili ve 32 bant stüdyo EQ.</p>
+        </details>
+        <details class="hub-pillar">
+          <summary class="hub-pillar__sum">
+            <span class="hub-pillar__left">
+              <span class="hub-pillar__idx">06</span>
+              <span class="hub-pillar__title">Kullanım Rehberi ve Güven Merkezi</span>
+            </span>
+            <span class="hub-pillar__right">
+              <span class="hub-pillar__count">7</span>
+              <span class="hub-pillar__chev" aria-hidden="true">+</span>
+            </span>
+          </summary>
+          <div class="hub-pillar__grid">
+            <a href="user-guide.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Tam Kullanım Rehberi</div>
+                <p class="hub-item__desc">Android&#x27;de FM Radio: HiFi Radio AM FM uygulamasının tüm özelliklerinde ustalaşın. 5 gezinme sekmesi, Analog FM/AM Alıcı, 32 Bant EQ, Çevrimdışı AI Altyazı, FLAC, Podcast ve Cast rehberi.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-analog-tuner-search.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Rehber: Alıcı ve Arama</div>
+                <p class="hub-item__desc">Bölgesel FM bantlarını ayarlama, Ulusal AM moduna geçme, 32x32 Popüler Şehirleri keşfetme ve radyo, podcast, yerel müzik ile RSS kaynağı arama rehberi.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-equalizer-mastering.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Rehber: 32 Bant EQ Kurulumu</div>
+                <p class="hub-item__desc">32 bant EQ ile bas, vokal ve tiz şekillendirme, Telefon/Kulaklık/Araç haritaları kurma, 3 özel ön ayar kaydetme ve PRO/ECO seçimi için pratik adım adım rehber.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-subtitles-lyrics.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Rehber: Altyazı ve LRC</div>
+                <p class="hub-item__desc">%100 çevrimdışı yapay zeka İngilizce radyo altyazısı, çift dilli çeviri, kelimeye dokunup bakma, .lrc yükleme ve ±0,2 sn söz senkronizasyonu için adım adım kılavuz.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="guide-cast-android-auto.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Rehber: Cast, Auto ve Güç</div>
+                <p class="hub-item__desc">FM radyo ve FLAC müzikleri akıllı TV ve hoparlörlere aktarma, Android Auto bağlama ve Android pil tasarrufunun ekran kapalı yayını durdurmasını önleme kılavuzu.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="faq-help-center.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">SSS ve Yardım Merkezi</div>
+                <p class="hub-item__desc">FM Radio: HiFi Radio AM FM hakkında en sık sorulan soruların yanıtları: kulaklıksız yayın, çevrimdışı müzik ve internet radyosu, VIP abonelik, altyazı, Cast ve destek.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="privacy-legal-dmca.html" class="hub-item">
+              <div class="hub-item__body">
+                <div class="hub-item__title">Gizlilik, Açık Kaynak ve DMCA</div>
+                <p class="hub-item__desc">Resmi gizlilik ilkeleri, Google Play uyumluluk bildirimleri, bağımsız dizin ve açık RSS barındırmama beyanı, DMCA içerik engelleme iletişimi ve ticari marka bildirimleri.</p>
+              </div>
+              <svg class="hub-item__arrow flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
           </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="english-radio-live-subtitles.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Çevrimdışı Yapay Zeka Canlı Altyazı</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">İngilizce Canlı Altyazı</h3>
-            <p>Android&#x27;de canlı İngilizce FM radyo dinlerken gerçek zamanlı senkronize İngilizce altyazı okuyun. Kelimeye dokunup çevirme özellikli %100 cihaz içi çevrimdışı yapay zeka altyazı.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Çevrimdışı Yapay Zeka Canlı Altyazı</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Çift Dilli Radyo Çevirisi</h3>
-            <p>Android&#x27;de canlı İngilizce FM radyoyu eş zamanlı Türkçe çift dilli altyazıyla takip edin. Çevrimdışı cihaz içi sinirsel çeviriyle Türkçe ve 31 dilde anlık destek.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="learn-english-with-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Çevrimdışı Yapay Zeka Canlı Altyazı</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Radyoyla İngilizce Öğren</h3>
-            <p>Canlı haber radyosu, İngilizce podcast&#x27;ler, çevrimdışı çift dilli yapay zeka altyazı, dokun-çevir sözlük ve İngilizce Eğitmeni vokal EQ ile İngilizce dinleme becerinizi geliştirin.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Çevrimdışı Yapay Zeka Canlı Altyazı</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Podcast Canlı Altyazı</h3>
-            <p>Android&#x27;de açık RSS İngilizce podcast&#x27;leri gerçek zamanlı çevrimdışı yapay zeka altyazı ve çift dilli çeviriyle dinleyin. 14 kategoride özel English CC seçkisi.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Çevrimdışı Yapay Zeka Canlı Altyazı</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Çevrimdışı AI ve Gizlilik</h3>
-            <p>FM Radio: HiFi Radio AM FM uygulamasının sunucuya ses yüklemeden %100 cihaz içi konuşma tanıma, çift dilli çeviri ve kolay önbellek yönetimini nasıl sağladığını öğrenin.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="32-band-equalizer-android.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">32 Bant EQ ve Mastering Konsolu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">32 Bant Grafik EQ</h3>
-            <p>Gerçek 32 bant grafik ekolayzer ile Android&#x27;de canlı FM radyo, podcast ve çevrimdışı FLAC müziğe ince ayar yapın. 12 stüdyo ön ayarı, 3 özel yuva ve bozulmasız netlik.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="hifi-mastering-console.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">32 Bant EQ ve Mastering Konsolu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">HiFi Mastering Konsolu</h3>
-            <p>Android&#x27;de Stereo Genişliği, Dinamik Aralık, Smart HiFi Air, Mastering Kompresörü ve bağımsız Vokal EQ (Mid) ile Eşlik EQ (Side) dengesini profesyonelce yönetin.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="acoustic-presets-profiles.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">32 Bant EQ ve Mastering Konsolu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">12 Ön Ayar ve Cihaz Profilleri</h3>
-            <p>Android&#x27;de özenle hazırlanmış 12 akustik ön ayar ile Telefon Hoparlörü, Kulaklık ve Araç Sesi için ayrı Donanım Akustik Haritaları arasında anında geçiş yapın.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="pro-eco-battery-audio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">32 Bant EQ ve Mastering Konsolu</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">PRO/ECO ve Güç Koruması</h3>
-            <p>Ekran kapalıyken canlı FM radyo ve kayıpsız müzik akışını kesintisiz sürdürün. PRO kalite veya ECO güç tasarrufu seçin, Android arka plan pil politikasını kolayca optimize edin.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="offline-flac-music-player.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Kayıpsız Müzik Çalar ve Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Çevrimdışı FLAC Çalar</h3>
-            <p>Android&#x27;de yerel FLAC, WAV, ALAC, APE, M4A, OGG ve MP3 müzikleri %100 çevrimdışı dinleyin. Güvenli klasör içe aktarma, 32 bant EQ, senkronize LRC sözler ve DLNA/Cast.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="synced-lrc-lyrics-player.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Kayıpsız Müzik Çalar ve Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Senkronize LRC Sözler</h3>
-            <p>Android&#x27;de çevrimdışı müzikler için akıcı 120Hz senkronize LRC şarkı sözü sahnesi. Yerel .lrc yükleyin, satıra dokunup atlayın, ±0,2 sn zamanlama yapın ve kelime çevirin.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="local-playlists-library.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Kayıpsız Müzik Çalar ve Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Çalma Listeleri ve Yerel Arşiv</h3>
-            <p>Android&#x27;de binlerce yerel kayıpsız parçayı özel çalma listeleri, çoklu seçimle toplu ekleme, A-Z hızlı kaydırma, karışık/tekrar modları ve 32 bant EQ ile düzenleyin.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="open-rss-podcast-player.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Kayıpsız Müzik Çalar ve Podcast</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Açık RSS Podcast&#x27;ler</h3>
-            <p>Android&#x27;de 14 kategoride açık RSS 2.0 podcast&#x27;lerini doğrudan üreticilerden dinleyin. Bölgesel listeler, Takip Ettiklerim, doğrudan RSS yapıştırma, 32 bant EQ ve canlı AI altyazı.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="android-auto-car-radio.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Araç, Cast ve Stüdyo Temaları</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Android Auto Araç Radyosu</h3>
-            <p>Android Auto ile araç ekranınızda canlı AM/FM radyo ve çevrimdışı FLAC müzik dinleyin. Sesli arama, navigasyon ses kısma ve ekrandan 3 aşamalı HiFi mod geçişi.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="dlna-google-cast-radio.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Araç, Cast ve Stüdyo Temaları</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">DLNA ve Google Cast</h3>
-            <p>Canlı AM/FM radyo ve çevrimdışı FLAC albümlerini DLNA/UPnP ve Google Cast ile akıllı TV, AV alıcı ve hoparlörlere aktarın; telefon tuşlarıyla ses kontrolü yapın.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="sleep-timer-bedtime-radio.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Araç, Cast ve Stüdyo Temaları</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Uyku Zamanlayıcılı Radyo</h3>
-            <p>Android&#x27;de esnek 1–720 dakikalık Uyku Zamanlayıcısı, Derin Uyku akustik ön ayarı ve göz yormayan koyu stüdyo temalarıyla sakin caz veya sohbet radyosu eşliğinde uykuya dalın.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="studio-themes-tablet-mode.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Araç, Cast ve Stüdyo Temaları</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">13 Tema ve Tablet Modu</h3>
-            <p>Android radyo oynatıcınızı Riviera Pastel ve Orpheus Titanyum dahil 13 koyu/açık stüdyo teması, dönen plak görseli, canlı dalga formu ve tablet bölünmüş görünümüyle kişiselleştirin.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Araç, Cast ve Stüdyo Temaları</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">8 Seçkin Radyo Kanalı</h3>
-            <p>Android&#x27;de canlı Pop Hitleri, Kafe Caz, Hard Rock, Dünya Haberleri, HiFi Master, Küresel Hit, Yakındaki ve Radyom kanallarını birleşik tür ve etiket aramasıyla dinleyin.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="user-guide.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Kullanım Rehberi ve Güven Merkezi</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Tam Kullanım Rehberi</h3>
-            <p>Android&#x27;de FM Radio: HiFi Radio AM FM uygulamasının tüm özelliklerinde ustalaşın. 5 gezinme sekmesi, Analog FM/AM Alıcı, 32 Bant EQ, Çevrimdışı AI Altyazı, FLAC, Podcast ve Cast rehberi.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-2">
-          <div>
-            <span class="card__tag">Kullanım Rehberi ve Güven Merkezi</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Rehber: Alıcı ve Arama</h3>
-            <p>Bölgesel FM bantlarını ayarlama, Ulusal AM moduna geçme, 32x32 Popüler Şehirleri keşfetme ve radyo, podcast, yerel müzik ile RSS kaynağı arama rehberi.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-equalizer-mastering.html" class="card pastel-3">
-          <div>
-            <span class="card__tag">Kullanım Rehberi ve Güven Merkezi</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Rehber: 32 Bant EQ Kurulumu</h3>
-            <p>32 bant EQ ile bas, vokal ve tiz şekillendirme, Telefon/Kulaklık/Araç haritaları kurma, 3 özel ön ayar kaydetme ve PRO/ECO seçimi için pratik adım adım rehber.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">Kullanım Rehberi ve Güven Merkezi</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Rehber: Altyazı ve LRC</h3>
-            <p>%100 çevrimdışı yapay zeka İngilizce radyo altyazısı, çift dilli çeviri, kelimeye dokunup bakma, .lrc yükleme ve ±0,2 sn söz senkronizasyonu için adım adım kılavuz.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-cast-android-auto.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Kullanım Rehberi ve Güven Merkezi</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Rehber: Cast, Auto ve Güç</h3>
-            <p>FM radyo ve FLAC müzikleri akıllı TV ve hoparlörlere aktarma, Android Auto bağlama ve Android pil tasarrufunun ekran kapalı yayını durdurmasını önleme kılavuzu.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="faq-help-center.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Kullanım Rehberi ve Güven Merkezi</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">SSS ve Yardım Merkezi</h3>
-            <p>FM Radio: HiFi Radio AM FM hakkında en sık sorulan soruların yanıtları: kulaklıksız yayın, çevrimdışı müzik ve internet radyosu, VIP abonelik, altyazı, Cast ve destek.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="privacy-legal-dmca.html" class="card pastel-1">
-          <div>
-            <span class="card__tag">Kullanım Rehberi ve Güven Merkezi</span>
-            <h3 style="margin-top:10px;margin-bottom:6px">Gizlilik, Açık Kaynak ve DMCA</h3>
-            <p>Resmi gizlilik ilkeleri, Google Play uyumluluk bildirimleri, bağımsız dizin ve açık RSS barındırmama beyanı, DMCA içerik engelleme iletişimi ve ticari marka bildirimleri.</p>
-          </div>
-          <div class="card__foot"><span>Rehberi İncele</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
+        </details>
       </div>
     </div>
   </section>
@@ -885,13 +958,13 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Küresel AM/FM + Analog Kadran</strong></td><td class="cmp-muted">Yalnızca basit düz istasyon listesi</td><td class="cmp-yes">8 seçkin kanal + dokunsal Analog FM ve Ulusal AM kadranı</td></tr>
-            <tr><td><strong>Canlı İngilizce Altyazı ve Çeviri</strong></td><td class="cmp-muted">Bulunmuyor</td><td class="cmp-yes">%100 cihaz içi çevrimdışı yapay zeka altyazı + 32 dilde çeviri</td></tr>
-            <tr><td><strong>Hassas Ses Ekolayzeri</strong></td><td class="cmp-muted">Yok veya temel 5 bant</td><td class="cmp-yes">32 bant grafik EQ + Mid/Side Mastering Konsolu + 12 ön ayar</td></tr>
-            <tr><td><strong>Çevrimdışı Kayıpsız Müzik ve Sözler</strong></td><td class="cmp-muted">Yalnızca radyo akışı</td><td class="cmp-yes">FLAC, WAV, ALAC, APE oynatıcı + 120Hz senkronize LRC sözler</td></tr>
-            <tr><td><strong>Açık RSS Podcast Merkezi</strong></td><td class="cmp-muted">Ayrı uygulama gerektirir</td><td class="cmp-yes">Canlı altyazı destekli 14 kategorili dahili açık RSS podcast merkezi</td></tr>
-            <tr><td><strong>Oturma Odası ve Araç Ekosistemi</strong></td><td class="cmp-muted">Kısıtlı veya kilitli</td><td class="cmp-yes">DLNA/UPnP, Google Cast + araç içi HiFi kontrollü Android Auto</td></tr>
-            <tr><td><strong>Görsel Tasarım ve Dil Desteği</strong></td><td class="cmp-muted">1-2 tema, sınırlı dil</td><td class="cmp-yes">13 koyu ve açık stüdyo teması + 32 yerel dil (RTL dahil)</td></tr>
+            <tr><td><strong>Küresel AM/FM + Analog Kadran</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Yalnızca basit düz istasyon listesi</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">8 seçkin kanal + dokunsal Analog FM ve Ulusal AM kadranı</td></tr>
+            <tr><td><strong>Canlı İngilizce Altyazı ve Çeviri</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Bulunmuyor</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">%100 cihaz içi çevrimdışı yapay zeka altyazı + 32 dilde çeviri</td></tr>
+            <tr><td><strong>Hassas Ses Ekolayzeri</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Yok veya temel 5 bant</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">32 bant grafik EQ + Mid/Side Mastering Konsolu + 12 ön ayar</td></tr>
+            <tr><td><strong>Çevrimdışı Kayıpsız Müzik ve Sözler</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Yalnızca radyo akışı</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">FLAC, WAV, ALAC, APE oynatıcı + 120Hz senkronize LRC sözler</td></tr>
+            <tr><td><strong>Açık RSS Podcast Merkezi</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Ayrı uygulama gerektirir</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">Canlı altyazı destekli 14 kategorili dahili açık RSS podcast merkezi</td></tr>
+            <tr><td><strong>Oturma Odası ve Araç Ekosistemi</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">Kısıtlı veya kilitli</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">DLNA/UPnP, Google Cast + araç içi HiFi kontrollü Android Auto</td></tr>
+            <tr><td><strong>Görsel Tasarım ve Dil Desteği</strong></td><td class="cmp-muted" data-label="Standart Radyo Uygulaması">1-2 tema, sınırlı dil</td><td class="cmp-yes" data-label="FM Radio: HiFi Radio AM FM">13 koyu ve açık stüdyo teması + 32 yerel dil (RTL dahil)</td></tr>
           </tbody>
         </table>
       </div>
@@ -1111,13 +1184,15 @@
 </footer>
 
 <aside class="mobile-dock" id="mobileDock" aria-label="FM Radio: HiFi Radio AM FM">
-  <div class="mobile-dock__badge">
-    <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-    <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-  </div>
-  <div class="mobile-dock__info">
-    <div class="mobile-dock__title">FM Radio HiFi</div>
-    <div class="mobile-dock__sub">AM/FM · 32 Bant EQ · AI CC</div>
+  <div class="mobile-dock__left">
+    <div class="mobile-dock__badge">
+      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
+    </div>
+    <div class="mobile-dock__info">
+      <div class="mobile-dock__title">FM Radio HiFi</div>
+      <div class="mobile-dock__sub">AM/FM · 32 Bant EQ · AI CC</div>
+    </div>
   </div>
   <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=tr-TR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dtr%26utm_campaign%3Dindex" data-open-href="../open/?to=home&amp;lang=tr" data-open-label="Uygulamada Aç" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
     <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
@@ -1183,6 +1258,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=5"></script>
+<script defer src="../assets/app.js?v=6"></script>
 </body>
 </html>
