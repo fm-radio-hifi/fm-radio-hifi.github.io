@@ -218,6 +218,10 @@ ul, ol { padding: 0; list-style: none; }
   flex-shrink: 1;
 }
 
+@media (min-width: 1040px) {
+  .brand { flex-shrink: 0; }
+}
+
 .brand__icon {
   width: 34px;
   height: 34px;
@@ -270,9 +274,9 @@ ul, ol { padding: 0; list-style: none; }
 }
 
 .nav a {
-  padding: 7px 11px;
+  padding: 6px 9px;
   border-radius: 999px;
-  font-size: 0.83rem;
+  font-size: 0.81rem;
   font-weight: 600;
   color: var(--fg-3);
   white-space: nowrap;
@@ -364,9 +368,9 @@ ul, ol { padding: 0; list-style: none; }
 
 .btn-lang svg { width: 14px; height: 14px; color: var(--gold); flex: none; }
 
-.topbar__play { display: none; }
-@media (min-width: 768px) {
-  .topbar__play { display: inline-flex; }
+.btn.topbar__play { display: none; }
+@media (min-width: 860px) {
+  .btn.topbar__play { display: inline-flex; }
 }
 
 .menu-btn {
@@ -1713,19 +1717,25 @@ a.card:hover {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  width: 44px;
-  height: 44px;
+  width: 36px;
+  height: 36px;
   border-radius: 999px;
-  background: rgba(18, 20, 28, 0.84);
+  background: rgba(10, 12, 18, 0.76);
   border: 1px solid rgba(230, 195, 120, 0.34);
   color: #F6DFA1;
-  font-size: 1.6rem;
+  font-size: 1.45rem;
   display: grid;
   place-items: center;
 }
 
-.lb-arrow--prev { inset-inline-start: 14px; }
-.lb-arrow--next { inset-inline-end: 14px; }
+.lb-arrow--prev { inset-inline-start: 8px; }
+.lb-arrow--next { inset-inline-end: 8px; }
+
+@media (min-width: 640px) {
+  .lb-arrow { width: 44px; height: 44px; font-size: 1.6rem; }
+  .lb-arrow--prev { inset-inline-start: 16px; }
+  .lb-arrow--next { inset-inline-end: 16px; }
+}
 
 /* ==================== 11. 6-PILLAR COMPACT DIRECTORY MATRIX ==================== */
 .hub-pillars {
