@@ -1,4 +1,4 @@
-/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Video Facade, Console, Gallery & Smart Dock (v8) */
+/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Video Facade, Console, Multi-Device Gallery & Smart Dock (v9) */
 (function () {
   var THEME_KEY = 'fmradio_theme';
   var THEME_COLORS = { sapphire: '#08090C', riviera: '#F8F7F4' };
@@ -273,6 +273,7 @@
 
   function initGallery() {
     var rail = document.getElementById('gpRail');
+    var filterBar = document.getElementById('gpFilterBar');
     var prev = document.getElementById('gpPrev');
     var next = document.getElementById('gpNext');
     var modal = document.getElementById('lbModal');
@@ -284,13 +285,38 @@
     var lbNext = document.getElementById('lbNext');
     if (!rail || !modal) { return; }
 
-    function items() { return Array.prototype.slice.call(rail.querySelectorAll('.gp-item')); }
+    function items() { return Array.prototype.slice.call(rail.querySelectorAll('.gp-item:not(.is-filtered-out)')); }
     function syncArrows() {
       if (!prev || !next) { return; }
       var maxScroll = Math.max(0, rail.scrollWidth - rail.clientWidth);
       var pos = Math.abs(rail.scrollLeft);
       prev.classList.toggle('is-hidden', pos <= 8);
       next.classList.toggle('is-hidden', pos >= maxScroll - 8);
+    }
+
+    if (filterBar) {
+      var filterTabs = Array.prototype.slice.call(filterBar.querySelectorAll('.gp-tab'));
+      var allItems = Array.prototype.slice.call(rail.querySelectorAll('.gp-item'));
+      filterTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var cat = tab.getAttribute('data-cat') || 'all';
+          filterTabs.forEach(function (t) {
+            var active = t === tab;
+            t.classList.toggle('is-active', active);
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          allItems.forEach(function (el) {
+            var elCat = el.getAttribute('data-cat') || 'phone';
+            var visible = (cat === 'all') || (elCat === cat) || (cat === 'phone' && elCat === 'feature');
+            el.classList.toggle('is-filtered-out', !visible);
+          });
+          if (typeof tab.scrollIntoView === 'function') {
+            try { tab.scrollIntoView({ inline: 'nearest', block: 'nearest', behavior: 'smooth' }); } catch (e) {}
+          }
+          rail.scrollTo({ left: 0, behavior: 'smooth' });
+          setTimeout(syncArrows, 120);
+        });
+      });
     }
     if (prev) { prev.addEventListener('click', function () { rail.scrollBy({ left: -Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
     if (next) { next.addEventListener('click', function () { rail.scrollBy({ left: Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
