@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=11">
+  <link rel="stylesheet" href="../assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -484,24 +484,25 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>స్తంభం 05 · లివింగ్-రూమ్ వైర్‌లెస్ కాస్టింగ్</span>
-          </div>
-          <h1 class="hero-h1">DLNA / UPnP &amp; Google Cast తో మీ లివింగ్ రూమ్‌ను సంగీతంతో నింపండి</h1>
-          <p class="hero-lead">ఇయర్‌బడ్స్ నుండి మీ లివింగ్-రూమ్ స్మార్ట్ టీవీ, AV రిసీవర్ లేదా వైర్‌లెస్ స్మార్ట్ స్పీకర్లకు సునాయాసంగా మారండి. హైబ్రిడ్ డ్యూయల్-ప్రోటోకాల్ డిస్కవరీ వేగంగా కనెక్ట్ అయి మీ ఫోన్ ఫిజికల్ వాల్యూమ్ బటన్లను నేరుగా మ్యాప్ చేస్తుంది.</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>స్తంభం 05 · లివింగ్-రూమ్ వైర్‌లెస్ కాస్టింగ్</span>
+            </div>
+            <h1 class="hero-h1">DLNA / UPnP &amp; Google Cast తో మీ లివింగ్ రూమ్‌ను సంగీతంతో నింపండి</h1>
+            <p class="hero-lead">ఇయర్‌బడ్స్ నుండి మీ లివింగ్-రూమ్ స్మార్ట్ టీవీ, AV రిసీవర్ లేదా వైర్‌లెస్ స్మార్ట్ స్పీకర్లకు సునాయాసంగా మారండి. హైబ్రిడ్ డ్యూయల్-ప్రోటోకాల్ డిస్కవరీ వేగంగా కనెక్ట్ అయి మీ ఫోన్ ఫిజికల్ వాల్యూమ్ బటన్లను నేరుగా మ్యాప్ చేస్తుంది.</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>FM &amp; AM రేడియో</span><span>32-బ్యాండ్ EQ</span><span>AI సబ్‌టైటిల్స్</span><span>లాస్‌లెస్ &amp; పాడ్‌కాస్ట్</span><span>కార్ &amp; కాస్ట్</span><span>32 భాషలు &amp; 13 థీమ్స్</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM &amp; AM రేడియో</span><span>32-బ్యాండ్ EQ</span><span>AI సబ్‌టైటిల్స్</span><span>లాస్‌లెస్ &amp; పాడ్‌కాస్ట్</span><span>కార్ &amp; కాస్ట్</span><span>32 భాషలు &amp; 13 థీమ్స్</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>FM &amp; AM రేడియో</span><span>32-బ్యాండ్ EQ</span><span>AI సబ్‌టైటిల్స్</span><span>లాస్‌లెస్ &amp; పాడ్‌కాస్ట్</span><span>కార్ &amp; కాస్ట్</span><span>32 భాషలు &amp; 13 థీమ్స్</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM &amp; AM రేడియో</span><span>32-బ్యాండ్ EQ</span><span>AI సబ్‌టైటిల్స్</span><span>లాస్‌లెస్ &amp; పాడ్‌కాస్ట్</span><span>కార్ &amp; కాస్ట్</span><span>32 భాషలు &amp; 13 థీమ్స్</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
+          <div class="hero__media" id="heroCta">
           <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="FM Radio అధికారిక డెమో చూడండి">
             <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="FM Radio అధికారిక డెమో చూడండి" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
@@ -511,17 +512,19 @@
               <span class="fm-hero-video__badge">1080p · వీడియో</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>గ్లోబల్ లైవ్ రేడియో</dd></div>
-            <div class="spec-card"><dt>32-బ్యాండ్</dt><dd>స్టూడియో ఈక్వలైజర్</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>ఆఫ్‌లైన్ సబ్‌టైటిల్స్</dd></div>
-            <div class="spec-card"><dt>32</dt><dd>భాషలు &amp; 13 థీమ్స్</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>గ్లోబల్ లైవ్ రేడియో</dd></div>
+          <div class="spec-card"><dt>32-బ్యాండ్</dt><dd>స్టూడియో ఈక్వలైజర్</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>ఆఫ్‌లైన్ సబ్‌టైటిల్స్</dd></div>
+          <div class="spec-card"><dt>32</dt><dd>భాషలు &amp; 13 థీమ్స్</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -589,6 +592,7 @@
               <span class="console-badge">100% పరికరంలోనే</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -602,13 +606,16 @@
           <h2 class="sec-title">FM Radio: HiFi Radio AM FM ప్రత్యక్ష వీక్షణ</h2>
           <p class="sec-lead">లైవ్ AM/FM ఛానెల్స్, 32-బ్యాండ్ ఈక్వలైజర్, ఆఫ్‌లైన్ AI ఇంగ్లీష్ సబ్‌టైటిల్స్, లాస్‌లెస్ FLAC ప్లేబ్యాక్ మరియు 13 స్టూడియో థీమ్స్ చూపే అసలైన Android స్క్రీన్‌షాట్లను స్వైప్ చేసి చూడండి.</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=te-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dte%26utm_campaign%3Ddlna-google-cast-radio" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=te-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dte%26utm_campaign%3Ddlna-google-cast-radio" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -984,6 +991,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=7"></script>
+<script defer src="../assets/app.js?v=8"></script>
 </body>
 </html>

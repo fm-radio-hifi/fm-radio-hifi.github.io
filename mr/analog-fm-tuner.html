@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=11">
+  <link rel="stylesheet" href="../assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -484,24 +484,25 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>स्तंभ ०१ · अचूक फ्रिक्वेन्सी डायल</span>
-          </div>
-          <h1 class="hero-h1">आधुनिक Android साठी घडवलेला स्पर्शक्षम अॅनालॉग FM आणि AM ट्यूनर डायल</h1>
-          <p class="hero-lead">खरा रेडिओ डायल फिरवण्याचा क्लासिक आनंद परत अनुभवा—१२०Hz स्मूथ टच फिजिक्स, झटपट SEEK बटणे, प्रादेशिक बँड स्कॅनिंग आणि जागतिक शहर बदलण्याच्या सुविधेसह.</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>स्तंभ ०१ · अचूक फ्रिक्वेन्सी डायल</span>
+            </div>
+            <h1 class="hero-h1">आधुनिक Android साठी घडवलेला स्पर्शक्षम अॅनालॉग FM आणि AM ट्यूनर डायल</h1>
+            <p class="hero-lead">खरा रेडिओ डायल फिरवण्याचा क्लासिक आनंद परत अनुभवा—१२०Hz स्मूथ टच फिजिक्स, झटपट SEEK बटणे, प्रादेशिक बँड स्कॅनिंग आणि जागतिक शहर बदलण्याच्या सुविधेसह.</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>FM व AM रेडिओ</span><span>३२-बँड EQ</span><span>AI सबटायटल्स</span><span>लॉसलेस व पॉडकास्ट</span><span>कार व Cast</span><span>३२ भाषा आणि १३ थीम्स</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM व AM रेडिओ</span><span>३२-बँड EQ</span><span>AI सबटायटल्स</span><span>लॉसलेस व पॉडकास्ट</span><span>कार व Cast</span><span>३२ भाषा आणि १३ थीम्स</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>FM व AM रेडिओ</span><span>३२-बँड EQ</span><span>AI सबटायटल्स</span><span>लॉसलेस व पॉडकास्ट</span><span>कार व Cast</span><span>३२ भाषा आणि १३ थीम्स</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM व AM रेडिओ</span><span>३२-बँड EQ</span><span>AI सबटायटल्स</span><span>लॉसलेस व पॉडकास्ट</span><span>कार व Cast</span><span>३२ भाषा आणि १३ थीम्स</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
+          <div class="hero__media" id="heroCta">
           <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="FM Radio अधिकृत डेमो पहा">
             <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="FM Radio अधिकृत डेमो पहा" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
@@ -511,17 +512,19 @@
               <span class="fm-hero-video__badge">1080p · व्हिडिओ</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>जागतिक लाइव्ह रेडिओ</dd></div>
-            <div class="spec-card"><dt>३२-बँड</dt><dd>स्टुडिओ इक्वलायझर</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>ऑफलाइन सबटायटल्स</dd></div>
-            <div class="spec-card"><dt>३२</dt><dd>भाषा आणि १३ थीम्स</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>जागतिक लाइव्ह रेडिओ</dd></div>
+          <div class="spec-card"><dt>३२-बँड</dt><dd>स्टुडिओ इक्वलायझर</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>ऑफलाइन सबटायटल्स</dd></div>
+          <div class="spec-card"><dt>३२</dt><dd>भाषा आणि १३ थीम्स</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -589,6 +592,7 @@
               <span class="console-badge">१००% डिव्हाइसवर</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -602,13 +606,16 @@
           <h2 class="sec-title">FM Radio: HiFi Radio AM FM लाइव्ह पहा</h2>
           <p class="sec-lead">खरे Android स्क्रीनशॉट्स स्वाइप करा—लाइव्ह AM/FM चॅनेल्स, ३२-बँड इक्वलायझर, ऑफलाइन AI इंग्रजी सबटायटल्स, लॉसलेस FLAC प्लेबॅक आणि १३ स्टुडिओ थीम्स.</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=mr-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dmr%26utm_campaign%3Danalog-fm-tuner" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=mr-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dmr%26utm_campaign%3Danalog-fm-tuner" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -984,6 +991,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=7"></script>
+<script defer src="../assets/app.js?v=8"></script>
 </body>
 </html>

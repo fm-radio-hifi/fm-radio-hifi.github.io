@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=11">
+  <link rel="stylesheet" href="../assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -484,24 +484,25 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>TERAS 02 · TRANSKRIP AI PODCAST</span>
-          </div>
-          <h1 class="hero-h1">Strim Podcast RSS Terbuka dengan Sarikata AI Luar Talian Masa Nyata</h1>
-          <p class="hero-lead">Setiap episod podcast berbahasa Inggeris kini boleh dibaca mengikut permintaan. Layari carta podcast English · CC dalam Teknologi, Sains, Perniagaan, Berita dan Sejarah lalu mulakan sarikata dwibahasa dengan satu ketikan.</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>TERAS 02 · TRANSKRIP AI PODCAST</span>
+            </div>
+            <h1 class="hero-h1">Strim Podcast RSS Terbuka dengan Sarikata AI Luar Talian Masa Nyata</h1>
+            <p class="hero-lead">Setiap episod podcast berbahasa Inggeris kini boleh dibaca mengikut permintaan. Layari carta podcast English · CC dalam Teknologi, Sains, Perniagaan, Berita dan Sejarah lalu mulakan sarikata dwibahasa dengan satu ketikan.</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>Radio FM &amp; AM</span><span>EQ 32-Jalur</span><span>Sarikata AI</span><span>Lossless &amp; Podcast</span><span>Kereta &amp; Cast</span><span>32 Bahasa &amp; 13 Tema</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>Radio FM &amp; AM</span><span>EQ 32-Jalur</span><span>Sarikata AI</span><span>Lossless &amp; Podcast</span><span>Kereta &amp; Cast</span><span>32 Bahasa &amp; 13 Tema</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>Radio FM &amp; AM</span><span>EQ 32-Jalur</span><span>Sarikata AI</span><span>Lossless &amp; Podcast</span><span>Kereta &amp; Cast</span><span>32 Bahasa &amp; 13 Tema</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>Radio FM &amp; AM</span><span>EQ 32-Jalur</span><span>Sarikata AI</span><span>Lossless &amp; Podcast</span><span>Kereta &amp; Cast</span><span>32 Bahasa &amp; 13 Tema</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
+          <div class="hero__media" id="heroCta">
           <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="Tonton Demo Rasmi FM Radio">
             <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="Tonton Demo Rasmi FM Radio" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
@@ -511,17 +512,19 @@
               <span class="fm-hero-video__badge">1080p · Video</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>Radio Langsung Global</dd></div>
-            <div class="spec-card"><dt>32-Jalur</dt><dd>Penyamaan Studio</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>Sarikata Luar Talian</dd></div>
-            <div class="spec-card"><dt>32</dt><dd>Bahasa &amp; 13 Tema</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>Radio Langsung Global</dd></div>
+          <div class="spec-card"><dt>32-Jalur</dt><dd>Penyamaan Studio</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>Sarikata Luar Talian</dd></div>
+          <div class="spec-card"><dt>32</dt><dd>Bahasa &amp; 13 Tema</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -589,6 +592,7 @@
               <span class="console-badge">100% PADA PERANTI</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -602,13 +606,16 @@
           <h2 class="sec-title">Lihat FM Radio: HiFi Radio AM FM Beraksi</h2>
           <p class="sec-lead">Leret tangkapan skrin Android sebenar yang memaparkan saluran AM/FM langsung, penyamaan 32 jalur, sarikata Inggeris AI luar talian, mainan FLAC lossless dan 13 tema studio.</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=ms&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dms%26utm_campaign%3Dpodcast-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=ms&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dms%26utm_campaign%3Dpodcast-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -984,6 +991,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=7"></script>
+<script defer src="../assets/app.js?v=8"></script>
 </body>
 </html>

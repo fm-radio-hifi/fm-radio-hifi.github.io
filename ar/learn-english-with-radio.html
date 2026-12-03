@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=11">
+  <link rel="stylesheet" href="../assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -484,24 +484,25 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>الركيزة 02 · تدريب استماع واقعي غامر</span>
-          </div>
-          <h1 class="hero-h1">حوّل تنقلاتك اليومية إلى إتقان حقيقي للاستماع للإنجليزية</h1>
-          <p class="hero-lead">الكتب الصوتية تبدو مصطنعة أحياناً. درّب أذنك على نشرات الأخبار الحقيقية والمقابلات والبودكاست بلهجات أصلية—بدعم من الترجمة الفورية الأوفلاين والقاموس ومعادل الصوت البشري.</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>الركيزة 02 · تدريب استماع واقعي غامر</span>
+            </div>
+            <h1 class="hero-h1">حوّل تنقلاتك اليومية إلى إتقان حقيقي للاستماع للإنجليزية</h1>
+            <p class="hero-lead">الكتب الصوتية تبدو مصطنعة أحياناً. درّب أذنك على نشرات الأخبار الحقيقية والمقابلات والبودكاست بلهجات أصلية—بدعم من الترجمة الفورية الأوفلاين والقاموس ومعادل الصوت البشري.</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>راديو FM و AM</span><span>معادل 32 نطاقاً</span><span>ترجمة الذكاء الاصطناعي</span><span>FLAC والبودكاست</span><span>السيارة والبث</span><span>32 لغة و 13 سمة تصميم</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>راديو FM و AM</span><span>معادل 32 نطاقاً</span><span>ترجمة الذكاء الاصطناعي</span><span>FLAC والبودكاست</span><span>السيارة والبث</span><span>32 لغة و 13 سمة تصميم</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>راديو FM و AM</span><span>معادل 32 نطاقاً</span><span>ترجمة الذكاء الاصطناعي</span><span>FLAC والبودكاست</span><span>السيارة والبث</span><span>32 لغة و 13 سمة تصميم</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>راديو FM و AM</span><span>معادل 32 نطاقاً</span><span>ترجمة الذكاء الاصطناعي</span><span>FLAC والبودكاست</span><span>السيارة والبث</span><span>32 لغة و 13 سمة تصميم</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
+          <div class="hero__media" id="heroCta">
           <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="شاهد العرض الرسمي لتطبيق FM Radio">
             <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="شاهد العرض الرسمي لتطبيق FM Radio" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
@@ -511,17 +512,19 @@
               <span class="fm-hero-video__badge">1080p · فيديو</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>راديو عالمي مباشر</dd></div>
-            <div class="spec-card"><dt>32 نطاقاً</dt><dd>معادل استوديو دقيق</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>ترجمة أوفلاين فورية</dd></div>
-            <div class="spec-card"><dt>32</dt><dd>لغة و 13 سمة تصميم</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>راديو عالمي مباشر</dd></div>
+          <div class="spec-card"><dt>32 نطاقاً</dt><dd>معادل استوديو دقيق</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>ترجمة أوفلاين فورية</dd></div>
+          <div class="spec-card"><dt>32</dt><dd>لغة و 13 سمة تصميم</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -589,6 +592,7 @@
               <span class="console-badge">100% على الجهاز</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -602,13 +606,16 @@
           <h2 class="sec-title">شاهد FM Radio: HiFi Radio AM FM أثناء العمل</h2>
           <p class="sec-lead">استعرض لقطات أندرويد الأصلية لقنوات AM/FM المباشرة، ومعادل 32 نطاقاً، والترجمة الإنجليزية الفورية أوفلاين، ومشغل FLAC دون فقدان، و13 سمة استوديو.</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=ar&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dar%26utm_campaign%3Dlearn-english-with-radio" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=ar&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dar%26utm_campaign%3Dlearn-english-with-radio" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -984,6 +991,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=7"></script>
+<script defer src="../assets/app.js?v=8"></script>
 </body>
 </html>

@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=11">
+  <link rel="stylesheet" href="../assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -484,24 +484,25 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>ستون 02 · آف لائن AI سب ٹائٹلز</span>
-          </div>
-          <h1 class="hero-h1">لائیو FM ریڈیو کے لیے ریئل ٹائم انگریزی سب ٹائٹلز—100% ڈیوائس پر</h1>
-          <p class="hero-lead">کسی بھی لائیو انگریزی نیوز، ٹاک یا ثقافتی ریڈیو نشریات کو انٹرایکٹو تحریری ٹرانسکرپٹ میں بدلیں۔ کلاؤڈ پر آڈیو اپ لوڈ کیے بغیر اور اضافی ڈیٹا خرچ کیے بغیر اسکرین پر سب ٹائٹلز چلتے رہتے ہیں۔</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>ستون 02 · آف لائن AI سب ٹائٹلز</span>
+            </div>
+            <h1 class="hero-h1">لائیو FM ریڈیو کے لیے ریئل ٹائم انگریزی سب ٹائٹلز—100% ڈیوائس پر</h1>
+            <p class="hero-lead">کسی بھی لائیو انگریزی نیوز، ٹاک یا ثقافتی ریڈیو نشریات کو انٹرایکٹو تحریری ٹرانسکرپٹ میں بدلیں۔ کلاؤڈ پر آڈیو اپ لوڈ کیے بغیر اور اضافی ڈیٹا خرچ کیے بغیر اسکرین پر سب ٹائٹلز چلتے رہتے ہیں۔</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>FM اور AM ریڈیو</span><span>32 بینڈ EQ</span><span>AI سب ٹائٹلز</span><span>لاس لیس اور پوڈکاسٹ</span><span>کار اور کاسٹ</span><span>32 زبانیں اور 13 تھیمز</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM اور AM ریڈیو</span><span>32 بینڈ EQ</span><span>AI سب ٹائٹلز</span><span>لاس لیس اور پوڈکاسٹ</span><span>کار اور کاسٹ</span><span>32 زبانیں اور 13 تھیمز</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>FM اور AM ریڈیو</span><span>32 بینڈ EQ</span><span>AI سب ٹائٹلز</span><span>لاس لیس اور پوڈکاسٹ</span><span>کار اور کاسٹ</span><span>32 زبانیں اور 13 تھیمز</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM اور AM ریڈیو</span><span>32 بینڈ EQ</span><span>AI سب ٹائٹلز</span><span>لاس لیس اور پوڈکاسٹ</span><span>کار اور کاسٹ</span><span>32 زبانیں اور 13 تھیمز</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
+          <div class="hero__media" id="heroCta">
           <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="FM Radio کا آفیشل ڈیمو دیکھیں">
             <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="FM Radio کا آفیشل ڈیمو دیکھیں" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
@@ -511,17 +512,19 @@
               <span class="fm-hero-video__badge">1080p · ویڈیو</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>عالمی لائیو ریڈیو</dd></div>
-            <div class="spec-card"><dt>32 بینڈ</dt><dd>اسٹوڈیو ایکولائزر</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>آف لائن سب ٹائٹلز</dd></div>
-            <div class="spec-card"><dt>32</dt><dd>زبانیں اور 13 تھیمز</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>عالمی لائیو ریڈیو</dd></div>
+          <div class="spec-card"><dt>32 بینڈ</dt><dd>اسٹوڈیو ایکولائزر</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>آف لائن سب ٹائٹلز</dd></div>
+          <div class="spec-card"><dt>32</dt><dd>زبانیں اور 13 تھیمز</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -589,6 +592,7 @@
               <span class="console-badge">100% ڈیوائس پر</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -602,13 +606,16 @@
           <h2 class="sec-title">FM Radio: HiFi Radio AM FM کو عملی حالت میں دیکھیں</h2>
           <p class="sec-lead">لائیو AM/FM چینلز، 32 بینڈ ایکولائزر، آف لائن AI انگریزی سب ٹائٹلز، لاس لیس FLAC پلے بیک اور 13 اسٹوڈیو تھیمز کے حقیقی Android مناظر دیکھیں۔</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=ur&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dur%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=ur&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dur%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -984,6 +991,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=7"></script>
+<script defer src="../assets/app.js?v=8"></script>
 </body>
 </html>

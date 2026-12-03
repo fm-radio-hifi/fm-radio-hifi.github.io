@@ -1,4 +1,4 @@
-/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Video Facade, Console, Gallery & Smart Dock (v7) */
+/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Video Facade, Console, Gallery & Smart Dock (v8) */
 (function () {
   var THEME_KEY = 'fmradio_theme';
   var THEME_COLORS = { sapphire: '#08090C', riviera: '#F8F7F4' };
@@ -83,6 +83,11 @@
   function initHeroVideo() {
     var cards = document.querySelectorAll('.fm-hero-video');
     cards.forEach(function (card) {
+      var facadeHtml = card.innerHTML;
+      function restoreFacade() {
+        card.classList.remove('is-playing');
+        card.innerHTML = facadeHtml;
+      }
       card.addEventListener('click', function () {
         if (card.classList.contains('is-playing')) { return; }
         var ytId = card.getAttribute('data-yt-id') || '';
@@ -109,6 +114,13 @@
           vid.playsInline = true;
           vid.setAttribute('playsinline', '');
           vid.setAttribute('controlsList', 'nodownload');
+          vid.addEventListener('ended', function () {
+            try { vid.pause(); } catch (e) {}
+            restoreFacade();
+          });
+          vid.addEventListener('error', function () {
+            restoreFacade();
+          });
           card.appendChild(vid);
           var p = vid.play();
           if (p && typeof p.catch === 'function') { p.catch(function () {}); }

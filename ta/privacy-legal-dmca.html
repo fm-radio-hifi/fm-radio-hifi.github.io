@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=11">
+  <link rel="stylesheet" href="../assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -484,24 +484,25 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>தூண் 06 · சட்ட இணக்கம் &amp; நம்பிக்கை மையம்</span>
-          </div>
-          <h1 class="hero-h1">தனியுரிமைக் கொள்கை, சட்ட மறுப்புகள் &amp; DMCA இணக்க மையம்</h1>
-          <p class="hero-lead">வெளிப்படைத்தன்மை, நேயர் தனியுரிமை மீதான மரியாதை, படைப்பாளர்களின் பதிப்புரிமை மற்றும் Google Play கொள்கைகளே FM Radio: HiFi Radio AM FM-இன் அடித்தளம்.</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>தூண் 06 · சட்ட இணக்கம் &amp; நம்பிக்கை மையம்</span>
+            </div>
+            <h1 class="hero-h1">தனியுரிமைக் கொள்கை, சட்ட மறுப்புகள் &amp; DMCA இணக்க மையம்</h1>
+            <p class="hero-lead">வெளிப்படைத்தன்மை, நேயர் தனியுரிமை மீதான மரியாதை, படைப்பாளர்களின் பதிப்புரிமை மற்றும் Google Play கொள்கைகளே FM Radio: HiFi Radio AM FM-இன் அடித்தளம்.</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>FM &amp; AM வானொலி</span><span>32-பேண்ட் EQ</span><span>AI சப்டைட்டில்</span><span>லாஸ்லெஸ் &amp; பாட்காஸ்ட்</span><span>கார் &amp; காஸ்ட்</span><span>32 மொழிகள் &amp; 13 தீம்கள்</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM &amp; AM வானொலி</span><span>32-பேண்ட் EQ</span><span>AI சப்டைட்டில்</span><span>லாஸ்லெஸ் &amp; பாட்காஸ்ட்</span><span>கார் &amp; காஸ்ட்</span><span>32 மொழிகள் &amp; 13 தீம்கள்</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>FM &amp; AM வானொலி</span><span>32-பேண்ட் EQ</span><span>AI சப்டைட்டில்</span><span>லாஸ்லெஸ் &amp; பாட்காஸ்ட்</span><span>கார் &amp; காஸ்ட்</span><span>32 மொழிகள் &amp; 13 தீம்கள்</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM &amp; AM வானொலி</span><span>32-பேண்ட் EQ</span><span>AI சப்டைட்டில்</span><span>லாஸ்லெஸ் &amp; பாட்காஸ்ட்</span><span>கார் &amp; காஸ்ட்</span><span>32 மொழிகள் &amp; 13 தீம்கள்</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
+          <div class="hero__media" id="heroCta">
           <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="FM Radio அதிகாரப்பூர்வ டெமோ காண்க">
             <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="FM Radio அதிகாரப்பூர்வ டெமோ காண்க" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
@@ -511,17 +512,19 @@
               <span class="fm-hero-video__badge">1080p · வீடியோ</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>உலகளாவிய நேரடி வானொலி</dd></div>
-            <div class="spec-card"><dt>32-பேண்ட்</dt><dd>ஸ்டுடியோ ஈக்வலைசர்</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>ஆஃப்லைன் சப்டைட்டில்</dd></div>
-            <div class="spec-card"><dt>32</dt><dd>மொழிகள் &amp; 13 தீம்கள்</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>உலகளாவிய நேரடி வானொலி</dd></div>
+          <div class="spec-card"><dt>32-பேண்ட்</dt><dd>ஸ்டுடியோ ஈக்வலைசர்</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>ஆஃப்லைன் சப்டைட்டில்</dd></div>
+          <div class="spec-card"><dt>32</dt><dd>மொழிகள் &amp; 13 தீம்கள்</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -589,6 +592,7 @@
               <span class="console-badge">100% சாதனத்திலேயே</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -602,13 +606,16 @@
           <h2 class="sec-title">FM Radio: HiFi Radio AM FM நேரடி செயல்பாடு</h2>
           <p class="sec-lead">நேரடி AM/FM சேனல்கள், 32-பேண்ட் ஈக்வலைசர், ஆஃப்லைன் AI ஆங்கில சப்டைட்டில், லாஸ்லெஸ் FLAC இசை மற்றும் 13 ஸ்டுடியோ தீம்களைக் காட்டும் உண்மையான Android திரைக்காட்சிகளைப் புரட்டிப் பாருங்கள்.</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ta-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dprivacy-legal-dmca" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ta-IN&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dta%26utm_campaign%3Dprivacy-legal-dmca" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -984,6 +991,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=7"></script>
+<script defer src="../assets/app.js?v=8"></script>
 </body>
 </html>

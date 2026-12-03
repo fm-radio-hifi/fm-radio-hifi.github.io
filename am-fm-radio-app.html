@@ -79,7 +79,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/site.css?v=11">
+  <link rel="stylesheet" href="assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -485,24 +485,25 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>PILLAR 01 · DUAL-BAND AM &amp; FM</span>
-          </div>
-          <h1 class="hero-h1">Live AM &amp; FM Radio With Dedicated National AM Band Mode</h1>
-          <p class="hero-lead">Go beyond music-only streams. Switch effortlessly between regional FM bands and the dedicated National AM Band to follow live talk shows, breaking news, traffic, finance, and sports commentary.</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>PILLAR 01 · DUAL-BAND AM &amp; FM</span>
+            </div>
+            <h1 class="hero-h1">Live AM &amp; FM Radio With Dedicated National AM Band Mode</h1>
+            <p class="hero-lead">Go beyond music-only streams. Switch effortlessly between regional FM bands and the dedicated National AM Band to follow live talk shows, breaking news, traffic, finance, and sports commentary.</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>FM &amp; AM Radio</span><span>32-Band EQ</span><span>AI Subtitles</span><span>Lossless &amp; Podcasts</span><span>Car &amp; Cast</span><span>32 Languages &amp; 13 Themes</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM &amp; AM Radio</span><span>32-Band EQ</span><span>AI Subtitles</span><span>Lossless &amp; Podcasts</span><span>Car &amp; Cast</span><span>32 Languages &amp; 13 Themes</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>FM &amp; AM Radio</span><span>32-Band EQ</span><span>AI Subtitles</span><span>Lossless &amp; Podcasts</span><span>Car &amp; Cast</span><span>32 Languages &amp; 13 Themes</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM &amp; AM Radio</span><span>32-Band EQ</span><span>AI Subtitles</span><span>Lossless &amp; Podcasts</span><span>Car &amp; Cast</span><span>32 Languages &amp; 13 Themes</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
+          <div class="hero__media" id="heroCta">
           <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="assets/media/fm-radio-official-demo.mp4" data-poster-src="assets/media/hero-video-poster.webp" aria-label="Watch FM Radio Official Demo">
             <img class="fm-hero-video__poster" src="assets/media/hero-video-poster.webp" alt="Watch FM Radio Official Demo" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
@@ -512,17 +513,19 @@
               <span class="fm-hero-video__badge">1080p · Video</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>Global Live Radio</dd></div>
-            <div class="spec-card"><dt>32-Band</dt><dd>Studio Equalizer</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>Offline Subtitles</dd></div>
-            <div class="spec-card"><dt>32</dt><dd>Languages &amp; 13 Themes</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>Global Live Radio</dd></div>
+          <div class="spec-card"><dt>32-Band</dt><dd>Studio Equalizer</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>Offline Subtitles</dd></div>
+          <div class="spec-card"><dt>32</dt><dd>Languages &amp; 13 Themes</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -590,6 +593,7 @@
               <span class="console-badge">100% ON-DEVICE</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -603,13 +607,16 @@
           <h2 class="sec-title">See FM Radio: HiFi Radio AM FM in Action</h2>
           <p class="sec-lead">Swipe through authentic Android captures showcasing live AM/FM channels, the 32-band equalizer, offline AI English subtitles, lossless FLAC playback, and 13 studio themes.</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=en-US&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Dam-fm-radio-app" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=en-US&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Dam-fm-radio-app" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -985,6 +992,6 @@
   </div>
 </div>
 
-<script defer src="assets/app.js?v=7"></script>
+<script defer src="assets/app.js?v=8"></script>
 </body>
 </html>

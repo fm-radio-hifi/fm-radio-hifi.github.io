@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=11">
+  <link rel="stylesheet" href="../assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -484,26 +484,27 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>單元 06 · 隱私合規與信任中心</span>
-          </div>
-          <h1 class="hero-h1">隱私權政策、法律免責聲明與 DMCA 版權合規中心</h1>
-          <p class="hero-lead">透明揭露、守護聽眾隱私、尊重原創廣播與播客著作權，並恪守 Google Play 政策規範，是 FM Radio: HiFi Radio AM FM 始終堅持的核心基石。</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>單元 06 · 隱私合規與信任中心</span>
+            </div>
+            <h1 class="hero-h1">隱私權政策、法律免責聲明與 DMCA 版權合規中心</h1>
+            <p class="hero-lead">透明揭露、守護聽眾隱私、尊重原創廣播與播客著作權，並恪守 Google Play 政策規範，是 FM Radio: HiFi Radio AM FM 始終堅持的核心基石。</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>FM/AM 電台</span><span>32段等化器</span><span>AI 雙語字幕</span><span>無損與播客</span><span>車載與投放</span><span>32 種語言與 13 套主題</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM/AM 電台</span><span>32段等化器</span><span>AI 雙語字幕</span><span>無損與播客</span><span>車載與投放</span><span>32 種語言與 13 套主題</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>FM/AM 電台</span><span>32段等化器</span><span>AI 雙語字幕</span><span>無損與播客</span><span>車載與投放</span><span>32 種語言與 13 套主題</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM/AM 電台</span><span>32段等化器</span><span>AI 雙語字幕</span><span>無損與播客</span><span>車載與投放</span><span>32 種語言與 13 套主題</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
-          <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster-zh.webp" aria-label="觀看 FM Radio 官方功能展示">
-            <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster-zh.webp" alt="觀看 FM Radio 官方功能展示" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+          <div class="hero__media" id="heroCta">
+          <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster-zh-tw.webp" aria-label="觀看 FM Radio 官方功能展示">
+            <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster-zh-tw.webp" alt="觀看 FM Radio 官方功能展示" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
             <span class="fm-hero-video__play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
             <span class="fm-hero-video__bar">
@@ -511,17 +512,19 @@
               <span class="fm-hero-video__badge">1080p · 影片</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>全球線上電台</dd></div>
-            <div class="spec-card"><dt>32 段</dt><dd>專業等化器</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>本機離線字幕</dd></div>
-            <div class="spec-card"><dt>32</dt><dd>種語言與 13 套主題</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>全球線上電台</dd></div>
+          <div class="spec-card"><dt>32 段</dt><dd>專業等化器</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>本機離線字幕</dd></div>
+          <div class="spec-card"><dt>32</dt><dd>種語言與 13 套主題</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -589,6 +592,7 @@
               <span class="console-badge">100% 本機離線</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -602,13 +606,16 @@
           <h2 class="sec-title">直擊 FM Radio: HiFi Radio AM FM 旗艦聽覺介面</h2>
           <p class="sec-lead">左右滑動瀏覽真實 Android 截圖，一次掌握全球線上 AM/FM 頻道、32段等化器、本機離線英文即時雙語字幕、離線 FLAC 無損音樂與 13 套高質感主題。</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dprivacy-legal-dmca" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=zh-TW&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dzh-tw%26utm_campaign%3Dprivacy-legal-dmca" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -984,6 +991,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=7"></script>
+<script defer src="../assets/app.js?v=8"></script>
 </body>
 </html>

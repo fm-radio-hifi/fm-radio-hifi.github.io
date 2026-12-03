@@ -1,4 +1,4 @@
-/* FM Radio: HiFi Radio AM FM — Obsidian Gold Studio & Studio Alabaster Design System (v10) */
+/* FM Radio: HiFi Radio AM FM — Obsidian Gold Studio & Studio Alabaster Design System (v12) */
 
 /* ==================== 1. DESIGN TOKENS ==================== */
 :root,
@@ -538,65 +538,103 @@ ul, ol { padding: 0; list-style: none; }
 .drawer__link.is-current svg { opacity: 1; color: var(--gold); }
 
 /* ==================== 6. BREADCRUMB ==================== */
-.crumb-bar { padding-top: 14px; }
-.crumb-list { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 0.76rem; color: var(--fg-4); }
+.crumb-bar { padding-top: 10px; }
+.crumb-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  gap: 6px;
+  font-size: 0.74rem;
+  color: var(--fg-4);
+  white-space: nowrap;
+}
+.crumb-list::-webkit-scrollbar { display: none; }
 .crumb-list a { color: var(--fg-3); }
 .crumb-list a:hover { color: var(--gold); }
 .crumb-sep { opacity: 0.45; }
 .crumb-current { color: var(--gold); font-weight: 600; }
 
-/* ==================== 7. EDITORIAL FIRST-SCREEN HERO (IMAGE-3 RHYTHM) ==================== */
+/* ==================== 7. 32-LANGUAGE VIEWPORT-LOCKED FIRST-SCREEN HERO (v12) ==================== */
 .hero {
-  padding: 24px 0 40px;
+  padding: 0 0 40px;
+}
+
+.hero__fold {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero__copy,
+.hero__media {
+  min-width: 0;
+}
+
+.hero__below {
+  padding-top: 28px;
+}
+
+@media (max-width: 959px) {
+  /* Viewport-locked first screen: Video Card ends right above Android system nav bar; ZERO below-the-fold bleed! */
+  .hero__fold {
+    min-height: calc(100vh - var(--topbar-h));
+    min-height: calc(100svh - var(--topbar-h));
+    padding-top: clamp(14px, 2.6svh, 28px);
+    padding-bottom: clamp(14px, 2.3svh, 22px);
+  }
+
+  body:not([data-page="index"]) .hero__fold {
+    min-height: calc(100vh - var(--topbar-h) - 30px);
+    min-height: calc(100svh - var(--topbar-h) - 30px);
+    padding-top: clamp(10px, 1.8svh, 18px);
+  }
+
+  .hero__grid {
+    flex: 1 1 auto;
+    justify-content: space-between;
+    gap: clamp(12px, 2.2svh, 22px);
+  }
+
+  .hero__media {
+    margin-top: auto;
+  }
 }
 
 @media (min-width: 960px) {
   .hero { padding: 48px 0 56px; }
-}
-
-.hero__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 22px;
-  align-items: start;
-}
-
-@media (min-width: 960px) {
   .hero__grid {
+    display: grid;
     grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
     gap: 44px;
-    align-items: start;
+    align-items: center;
   }
-}
-
-.hero__copy,
-.hero__aside {
-  min-width: 0;
-}
-
-.hero__aside {
-  display: flex;
-  flex-direction: column;
-  gap: 56px;
-}
-
-@media (min-width: 960px) {
-  .hero__aside { gap: 18px; }
+  .hero__below { padding-top: 38px; }
 }
 
 .eyebrow-pill {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 5px 13px;
+  gap: 7px;
+  max-width: 100%;
+  padding: 4px 12px;
   border-radius: 999px;
   background: var(--surface);
   border: 1px solid var(--line-strong);
   color: var(--fg-2);
-  font-size: 0.73rem;
+  font-size: clamp(0.66rem, 2.85vw, 0.74rem);
   font-weight: 650;
-  letter-spacing: 0.03em;
-  margin-bottom: 16px;
+  letter-spacing: 0.025em;
+  margin-bottom: clamp(10px, 2.1svh, 18px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .eyebrow-dot {
@@ -623,21 +661,21 @@ ul, ol { padding: 0; list-style: none; }
 
 /* Commanding 2-Tier Editorial Brand H1 on Homepage */
 .hero-h1 {
-  font-size: clamp(1.72rem, 6.2vw, 2.95rem);
+  font-size: clamp(1.52rem, 5.5vw, 2.85rem);
   font-weight: 850;
   line-height: 1.16;
-  letter-spacing: -0.028em;
+  letter-spacing: -0.026em;
   color: var(--fg);
   text-wrap: balance;
 }
 
 .hero-h1--home {
-  line-height: 1.08;
+  line-height: 1.06;
 }
 
 .hero-h1__brand {
   display: block;
-  font-size: clamp(2.42rem, 9.6vw, 4.15rem);
+  font-size: clamp(2.15rem, 8.8vw, 4.10rem);
   font-weight: 850;
   letter-spacing: -0.036em;
   line-height: 1.04;
@@ -646,24 +684,86 @@ ul, ol { padding: 0; list-style: none; }
 
 .hero-h1__sub {
   display: block;
-  margin-top: 10px;
-  font-size: clamp(1.08rem, 4.3vw, 1.82rem);
+  margin-top: clamp(6px, 1.2svh, 10px);
+  font-size: clamp(0.95rem, 3.85vw, 1.76rem);
   font-weight: 750;
-  letter-spacing: -0.018em;
-  line-height: 1.28;
+  letter-spacing: -0.016em;
+  line-height: 1.25;
   color: var(--fg);
   text-wrap: balance;
 }
 
+html[lang^="zh"] .hero-h1__sub,
+html[lang="ja"] .hero-h1__sub,
+html[lang="ko"] .hero-h1__sub {
+  font-size: clamp(1.02rem, 4.25vw, 1.84rem);
+  letter-spacing: -0.012em;
+  line-height: 1.28;
+}
+
+html[lang="ko"] .hero-h1__sub,
+html[lang="ko"] .hero-lead {
+  word-break: keep-all;
+}
+
 .hero-lead {
-  margin-top: 15px;
-  font-size: clamp(0.92rem, 2.5vw, 1.04rem);
-  line-height: 1.66;
+  margin-top: clamp(10px, 2.0svh, 16px);
+  font-size: clamp(0.84rem, 3.55vw, 1.02rem);
+  line-height: 1.56;
   color: var(--fg-2);
   max-width: 56ch;
 }
 
-/* Seamless Single-Row Infinite Capability Ticker (triggers floating dock once scrolled past) */
+/* Tall-script & verbose-script micro-calibration so all 32 languages fit 1 mobile fold cleanly */
+@media (max-width: 959px) {
+  html[lang="ta"] .hero-h1__sub,
+  html[lang="te"] .hero-h1__sub,
+  html[lang="kn"] .hero-h1__sub,
+  html[lang="bn"] .hero-h1__sub,
+  html[lang="gu"] .hero-h1__sub,
+  html[lang="pa"] .hero-h1__sub,
+  html[lang="mr"] .hero-h1__sub,
+  html[lang="hi"] .hero-h1__sub,
+  html[lang="th"] .hero-h1__sub,
+  html[lang="ur"] .hero-h1__sub {
+    font-size: clamp(0.90rem, 3.65vw, 1.12rem);
+    line-height: 1.32;
+  }
+
+  html[lang="ta"] .hero-lead,
+  html[lang="te"] .hero-lead,
+  html[lang="kn"] .hero-lead,
+  html[lang="bn"] .hero-lead,
+  html[lang="gu"] .hero-lead,
+  html[lang="pa"] .hero-lead,
+  html[lang="mr"] .hero-lead,
+  html[lang="hi"] .hero-lead,
+  html[lang="th"] .hero-lead,
+  html[lang="ar"] .hero-lead,
+  html[lang="fa"] .hero-lead,
+  html[lang="ur"] .hero-lead {
+    font-size: clamp(0.80rem, 3.35vw, 0.92rem);
+    line-height: 1.58;
+  }
+
+  html[lang="sw"] .hero-h1__sub,
+  html[lang="pl"] .hero-h1__sub,
+  html[lang="de"] .hero-h1__sub,
+  html[lang="fr"] .hero-h1__sub,
+  html[lang="nl"] .hero-h1__sub,
+  html[lang="fil"] .hero-h1__sub,
+  html[lang="id"] .hero-h1__sub,
+  html[lang="ms"] .hero-h1__sub,
+  html[lang="tr"] .hero-h1__sub,
+  html[lang="ru"] .hero-h1__sub,
+  html[lang="uk"] .hero-h1__sub,
+  html[lang="vi"] .hero-h1__sub {
+    font-size: clamp(0.92rem, 3.7vw, 1.14rem);
+    line-height: 1.24;
+  }
+}
+
+/* Seamless Single-Row Infinite Capability Ticker */
 @keyframes fmMarquee {
   0% { transform: translate3d(0, 0, 0); }
   100% { transform: translate3d(-50%, 0, 0); }
@@ -676,10 +776,10 @@ ul, ol { padding: 0; list-style: none; }
 
 .fm-hero-marquee {
   position: relative;
-  margin-top: 20px;
+  margin-top: clamp(12px, 2.4svh, 22px);
   width: 100%;
   overflow: hidden;
-  padding: 9px 0;
+  padding: 7px 0;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
@@ -700,8 +800,8 @@ html[dir="rtl"] .fm-hero-marquee__track { animation-name: fmMarqueeRtl; }
   display: inline-flex;
   align-items: center;
   flex: none;
-  gap: 10px;
-  padding-inline-end: 10px;
+  gap: 9px;
+  padding-inline-end: 9px;
 }
 
 .fm-hero-marquee__group span {
@@ -710,9 +810,9 @@ html[dir="rtl"] .fm-hero-marquee__track { animation-name: fmMarqueeRtl; }
   gap: 6px;
   flex: none;
   white-space: nowrap;
-  padding: 4px 12px;
+  padding: 4px 11px;
   border-radius: 999px;
-  font-size: 0.73rem;
+  font-size: 0.72rem;
   font-weight: 600;
   color: var(--fg-2);
   background: var(--btn-sec-bg);
@@ -729,7 +829,7 @@ html[dir="rtl"] .fm-hero-marquee__track { animation-name: fmMarqueeRtl; }
   flex: none;
 }
 
-/* 16:9 Flagship Official Video Player Card (Lazy-Load HD MP4 / YouTube Facade) */
+/* 16:9 Flagship Official Video Player Card (Lazy-Load HD MP4 / YouTube Facade + Zero Black End) */
 .fm-hero-video {
   position: relative;
   display: block;
@@ -763,35 +863,35 @@ html[dir="rtl"] .fm-hero-marquee__track { animation-name: fmMarqueeRtl; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.86) contrast(1.03);
+  filter: brightness(0.95) contrast(1.02);
   transition: transform 0.45s var(--ease), filter 0.28s var(--ease);
 }
 
 .fm-hero-video:hover .fm-hero-video__poster {
   transform: scale(1.025);
-  filter: brightness(0.94) contrast(1.04);
+  filter: brightness(1.0) contrast(1.03);
 }
 
 .fm-hero-video__scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(7, 9, 14, 0.08) 0%, rgba(7, 9, 14, 0.16) 52%, rgba(7, 9, 14, 0.86) 100%);
+  background: linear-gradient(180deg, rgba(7, 9, 14, 0.02) 0%, rgba(7, 9, 14, 0.10) 56%, rgba(7, 9, 14, 0.84) 100%);
   pointer-events: none;
 }
 
 .fm-hero-video__play {
   position: absolute;
-  top: 44%;
+  top: 56%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 58px;
-  height: 58px;
+  width: 56px;
+  height: 56px;
   border-radius: 50%;
   background: linear-gradient(135deg, #F5DF9F 0%, #DCA847 100%);
   color: #090A0D;
   display: grid;
   place-items: center;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.56), 0 0 0 6px rgba(230, 195, 120, 0.22);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.60), 0 0 0 6px rgba(230, 195, 120, 0.22);
   transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease);
   pointer-events: none;
 }
@@ -1237,24 +1337,25 @@ html.is-sbrowser .tuner-slider::-webkit-slider-thumb {
 .gp-store-bar {
   display: flex;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
   padding: 10px 12px;
   border-radius: 14px;
   background: var(--surface);
   border: 1px solid var(--line-strong);
   box-shadow: var(--shadow-sm);
   flex: none;
-  transition: border-color 0.2s var(--ease), transform 0.2s var(--ease);
+  transition: border-color 0.2s var(--ease), transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
 }
 
 .gp-store-bar:hover {
   border-color: var(--line-gold);
   transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
 }
 
 .gp-store-bar__icon {
-  width: 38px;
-  height: 38px;
+  width: 36px;
+  height: 36px;
   border-radius: 10px;
   overflow: hidden;
   border: 1px solid var(--line-gold);
@@ -1268,12 +1369,13 @@ html.is-sbrowser .tuner-slider::-webkit-slider-thumb {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  line-height: 1.25;
+  line-height: 1.24;
 }
 
 .gp-store-bar__name {
-  font-size: 0.87rem;
+  font-size: 0.83rem;
   font-weight: 800;
+  letter-spacing: -0.015em;
   color: var(--fg);
   white-space: nowrap;
   overflow: hidden;
@@ -1281,25 +1383,40 @@ html.is-sbrowser .tuner-slider::-webkit-slider-thumb {
 }
 
 .gp-store-bar__dev {
-  font-size: 0.73rem;
+  font-size: 0.71rem;
   font-weight: 600;
   color: var(--fg-3);
   margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.gp-store-bar__arrow {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  border: 1px solid var(--line-gold);
-  background: var(--gold-soft);
-  color: var(--gold-hi);
-  display: grid;
-  place-items: center;
+.gp-store-bar__cta {
   flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-inline-start: 11px;
+  border-inline-start: 1px solid var(--line);
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--fg-2);
+  white-space: nowrap;
+  transition: color 0.18s var(--ease);
 }
 
-.gp-store-bar__arrow svg { width: 15px; height: 15px; }
+.gp-store-bar:hover .gp-store-bar__cta { color: var(--gold-hi); }
+.gp-store-bar__gico { width: 15px; height: 15px; flex: none; }
+
+@media (max-width: 400px) {
+  .gp-store-bar { padding: 9px 10px; gap: 8px; }
+  .gp-store-bar__icon { width: 34px; height: 34px; border-radius: 9px; }
+  .gp-store-bar__name { font-size: 0.79rem; }
+  .gp-store-bar__dev { font-size: 0.69rem; }
+  .gp-store-bar__cta { padding-inline-start: 9px; gap: 5px; font-size: 0.71rem; }
+  .gp-store-bar__gico { width: 14px; height: 14px; }
+}
 
 .gp-stage { position: relative; }
 
@@ -1614,14 +1731,14 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
 .callout-legal { padding: 16px 18px; border-radius: var(--radius-md); background: var(--surface); border: 1px solid var(--line); font-size: 0.81rem; line-height: 1.65; color: var(--fg-3); }
 .callout-legal strong { color: var(--fg-2); }
 
-/* ==================== 14. FOOTER + IMAGE-1 EXACT SISTER PROMO CARD ==================== */
+/* ==================== 14. AIRY EDITORIAL FOOTER + IMAGE-1 SISTER PROMO CARD ==================== */
 .site-footer {
-  padding: 52px 0 calc(84px + env(safe-area-inset-bottom));
+  padding: 56px 0 calc(86px + env(safe-area-inset-bottom));
   background: var(--bg-elev);
   border-top: 1px solid var(--line);
 }
 
-@media (min-width: 640px) { .site-footer { padding: 64px 0 44px; } }
+@media (min-width: 640px) { .site-footer { padding: 68px 0 48px; } }
 
 .footer-cta {
   position: relative;
@@ -1634,7 +1751,7 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
   border: 1px solid var(--line-gold);
   box-shadow: var(--shadow-md);
   overflow: hidden;
-  margin-bottom: 38px;
+  margin-bottom: 48px;
 }
 
 [data-theme="sapphire"] .footer-cta {
@@ -1654,40 +1771,69 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
 .footer-cta__btns { display: flex; flex-wrap: wrap; gap: 10px; flex: none; }
 @media (max-width: 519px) { .footer-cta__btns { flex-direction: column; } .footer-cta__btns .btn { width: 100%; } }
 
-/* Clean 2-Column Mobile Footer Links Grid (matches Image 1, zero half-empty row) */
+/* Spacious, Calm Multi-Column Editorial Footer Links (Airy Vertical Rhythm + Zero Crowding Across 32 Langs) */
 .footer-cols {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px 16px;
-  margin-bottom: 30px;
+  gap: 36px 26px;
+  margin-bottom: 42px;
 }
 
 .footer-brand { grid-column: 1 / -1; }
-.footer-brand p { margin-top: 10px; font-size: 0.85rem; color: var(--fg-3); max-width: 38ch; line-height: 1.6; }
+.footer-brand p { margin-top: 13px; font-size: 0.85rem; color: var(--fg-3); max-width: 40ch; line-height: 1.68; }
 
 @media (max-width: 959px) {
-  .footer-cols > .footer-col:last-child { grid-column: 1 / -1; }
+  .footer-brand {
+    padding-bottom: 26px;
+    border-bottom: 1px solid var(--line);
+  }
+  .footer-cols > .footer-col:last-child {
+    grid-column: 1 / -1;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+  }
   .footer-cols > .footer-col:last-child ul {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 9px 16px;
+    gap: 14px 26px;
   }
 }
 
 @media (min-width: 960px) {
-  .footer-cols { grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
+  .footer-cols { grid-template-columns: 1.45fr 1fr 1fr 1fr; gap: 36px; }
   .footer-brand { grid-column: auto; }
 }
 
-.footer-col h4 { font-size: 0.74rem; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 11px; }
-.footer-col ul { display: flex; flex-direction: column; gap: 8px; }
-.footer-col a { font-size: 0.81rem; color: var(--fg-3); line-height: 1.42; transition: color 0.16s var(--ease); }
-@media (min-width: 640px) { .footer-col a { font-size: 0.85rem; } }
+.footer-col h4 {
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+
+.footer-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-col a {
+  display: inline-block;
+  font-size: 0.83rem;
+  color: var(--fg-3);
+  line-height: 1.48;
+  overflow-wrap: break-word;
+  transition: color 0.16s var(--ease);
+}
+
+@media (min-width: 640px) { .footer-col a { font-size: 0.86rem; } }
 .footer-col a:hover { color: var(--fg); }
 
 /* Image-1 Exact Compact Single-Row Bottom Sister Promo Card */
 .studio-ecosystem {
-  padding: 0 0 24px;
+  padding: 0 0 32px;
 }
 
 .studio-promo-card {
@@ -1965,7 +2111,8 @@ html.is-sbrowser .mobile-dock__guide { display: none; }
 
 /* ==================== 17. RTL & REDUCED MOTION ==================== */
 [dir="rtl"] .flip-rtl { transform: scaleX(-1); }
-[dir="rtl"] .studio-promo-title { direction: ltr; unicode-bidi: isolate; text-align: right; }
+[dir="rtl"] .studio-promo-title,
+[dir="rtl"] .gp-store-bar__name { direction: ltr; unicode-bidi: isolate; text-align: right; }
 [dir="rtl"] .studio-promo-eyebrow { letter-spacing: 0; font-family: var(--font-sans); }
 
 @media (prefers-reduced-motion: reduce) {

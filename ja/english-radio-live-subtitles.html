@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=11">
+  <link rel="stylesheet" href="../assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -484,24 +484,25 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>ピラー 02 · 端末内オフラインAI音声認識</span>
-          </div>
-          <h1 class="hero-h1">英語ライブFMラジオに、100%端末内処理のリアルタイム字幕を</h1>
-          <p class="hero-lead">生放送の英語ニュースやインタビューを、その場で読めるインタラクティブな字幕画面へ。音声のクラウド送信は一切なし、追加モバイル通信量もゼロで快適に稼働します。</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>ピラー 02 · 端末内オフラインAI音声認識</span>
+            </div>
+            <h1 class="hero-h1">英語ライブFMラジオに、100%端末内処理のリアルタイム字幕を</h1>
+            <p class="hero-lead">生放送の英語ニュースやインタビューを、その場で読めるインタラクティブな字幕画面へ。音声のクラウド送信は一切なし、追加モバイル通信量もゼロで快適に稼働します。</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>FM・AMラジオ</span><span>32バンドEQ</span><span>AIライブ字幕</span><span>ロスレス＆ポッドキャスト</span><span>車載＆キャスト</span><span>32 言語＆13テーマ</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM・AMラジオ</span><span>32バンドEQ</span><span>AIライブ字幕</span><span>ロスレス＆ポッドキャスト</span><span>車載＆キャスト</span><span>32 言語＆13テーマ</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>FM・AMラジオ</span><span>32バンドEQ</span><span>AIライブ字幕</span><span>ロスレス＆ポッドキャスト</span><span>車載＆キャスト</span><span>32 言語＆13テーマ</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM・AMラジオ</span><span>32バンドEQ</span><span>AIライブ字幕</span><span>ロスレス＆ポッドキャスト</span><span>車載＆キャスト</span><span>32 言語＆13テーマ</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
+          <div class="hero__media" id="heroCta">
           <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="FM Radio 公式デモ動画を見る">
             <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="FM Radio 公式デモ動画を見る" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
@@ -511,17 +512,19 @@
               <span class="fm-hero-video__badge">1080p · 動画</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>世界のライブ放送</dd></div>
-            <div class="spec-card"><dt>32バンド</dt><dd>スタジオEQ搭載</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>端末内オフライン字幕</dd></div>
-            <div class="spec-card"><dt>32</dt><dd>言語＆13テーマ</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>世界のライブ放送</dd></div>
+          <div class="spec-card"><dt>32バンド</dt><dd>スタジオEQ搭載</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>端末内オフライン字幕</dd></div>
+          <div class="spec-card"><dt>32</dt><dd>言語＆13テーマ</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -589,6 +592,7 @@
               <span class="console-badge">100% 端末内処理</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -602,13 +606,16 @@
           <h2 class="sec-title">FM Radio: HiFi Radio AM FM の洗練された操作画面</h2>
           <p class="sec-lead">世界のライブAM・FMチャンネル、32バンド量子イコライザー、オフラインAI英語字幕、オフラインFLAC再生、13種類のデザインテーマを実機画面でご覧ください。</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -984,6 +991,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=7"></script>
+<script defer src="../assets/app.js?v=8"></script>
 </body>
 </html>

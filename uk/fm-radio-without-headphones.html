@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=11">
+  <link rel="stylesheet" href="../assets/site.css?v=12">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -484,24 +484,25 @@
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>НАПРЯМ 01 · СТРІМІНГ БЕЗ АНТЕНИ</span>
-          </div>
-          <h1 class="hero-h1">Слухайте FM та AM радіо без дротових навушників і роз&#x27;єму 3.5 мм</h1>
-          <p class="hero-lead">Більшість сучасних смартфонів Android не мають ані аудіороз&#x27;єму, ані апаратного FM-модуля. Слухайте місцеві й міжнародні ефіри чисто через Wi-Fi, 4G або 5G на динаміку чи Bluetooth-навушниках.</p>
+      <div class="hero__fold">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>НАПРЯМ 01 · СТРІМІНГ БЕЗ АНТЕНИ</span>
+            </div>
+            <h1 class="hero-h1">Слухайте FM та AM радіо без дротових навушників і роз&#x27;єму 3.5 мм</h1>
+            <p class="hero-lead">Більшість сучасних смартфонів Android не мають ані аудіороз&#x27;єму, ані апаратного FM-модуля. Слухайте місцеві й міжнародні ефіри чисто через Wi-Fi, 4G або 5G на динаміку чи Bluetooth-навушниках.</p>
 
-          <div class="fm-hero-marquee" id="heroCta" aria-label="FM Radio: HiFi Radio AM FM">
-            <div class="fm-hero-marquee__track">
-              <div class="fm-hero-marquee__group"><span>FM та AM радіо</span><span>32-смуговий EQ</span><span>ШІ-субтитри</span><span>Lossless і подкасти</span><span>Авто та Cast</span><span>32 Мови та 13 тем</span></div>
-              <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM та AM радіо</span><span>32-смуговий EQ</span><span>ШІ-субтитри</span><span>Lossless і подкасти</span><span>Авто та Cast</span><span>32 Мови та 13 тем</span></div>
+            <div class="fm-hero-marquee" aria-label="FM Radio: HiFi Radio AM FM">
+              <div class="fm-hero-marquee__track">
+                <div class="fm-hero-marquee__group"><span>FM та AM радіо</span><span>32-смуговий EQ</span><span>ШІ-субтитри</span><span>Lossless і подкасти</span><span>Авто та Cast</span><span>32 Мови та 13 тем</span></div>
+                <div class="fm-hero-marquee__group" aria-hidden="true"><span>FM та AM радіо</span><span>32-смуговий EQ</span><span>ШІ-субтитри</span><span>Lossless і подкасти</span><span>Авто та Cast</span><span>32 Мови та 13 тем</span></div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="hero__aside">
+          <div class="hero__media" id="heroCta">
           <button type="button" class="fm-hero-video" id="heroVideoTrigger" data-video-src="../assets/media/fm-radio-official-demo.mp4" data-poster-src="../assets/media/hero-video-poster.webp" aria-label="Дивитись офіційне демо FM Radio">
             <img class="fm-hero-video__poster" src="../assets/media/hero-video-poster.webp" alt="Дивитись офіційне демо FM Radio" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
             <span class="fm-hero-video__scrim" aria-hidden="true"></span>
@@ -511,17 +512,19 @@
               <span class="fm-hero-video__badge">1080p · Відео</span>
             </span>
           </button>
-
-          <dl class="spec-strip">
-            <div class="spec-card"><dt>AM · FM</dt><dd>Світове радіо наживо</dd></div>
-            <div class="spec-card"><dt>32 смуги</dt><dd>Студійний еквалайзер</dd></div>
-            <div class="spec-card"><dt>AI · CC</dt><dd>Офлайн-субтитри</dd></div>
-            <div class="spec-card"><dt>32</dt><dd>Мови та 13 тем</dd></div>
-          </dl>
+          </div>
         </div>
       </div>
 
-      <div class="console-wrap">
+      <div class="hero__below">
+        <dl class="spec-strip">
+          <div class="spec-card"><dt>AM · FM</dt><dd>Світове радіо наживо</dd></div>
+          <div class="spec-card"><dt>32 смуги</dt><dd>Студійний еквалайзер</dd></div>
+          <div class="spec-card"><dt>AI · CC</dt><dd>Офлайн-субтитри</dd></div>
+          <div class="spec-card"><dt>32</dt><dd>Мови та 13 тем</dd></div>
+        </dl>
+
+        <div class="console-wrap">
         <div class="studio-console" id="hifiConsole">
           <div class="console-head">
             <div class="console-brand">
@@ -589,6 +592,7 @@
               <span class="console-badge">100% НА ПРИСТРОЇ</span>
             </div>
           </div>
+          </div>
         </div>
       </div>
     </div>
@@ -602,13 +606,16 @@
           <h2 class="sec-title">Подивіться FM Radio: HiFi Radio AM FM у дії</h2>
           <p class="sec-lead">Перегляньте справжні знімки екрана Android: прямі канали AM/FM, 32-смуговий еквалайзер, офлайн ШІ-субтитри англійською, офлайн FLAC-плеєр та 13 студійних тем.</p>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=uk&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Duk%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=uk&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Duk%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
             <span class="gp-store-bar__dev">Phoenix Global Studios</span>
           </span>
-          <span class="gp-store-bar__arrow" aria-hidden="true"><svg class="flip-rtl" aria-hidden="true"><use href="#i-ne"/></svg></span>
+          <span class="gp-store-bar__cta" aria-hidden="true">
+            <svg class="gp-store-bar__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Google Play</span>
+          </span>
         </a>
       </div>
       <div class="gp-stage">
@@ -984,6 +991,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=7"></script>
+<script defer src="../assets/app.js?v=8"></script>
 </body>
 </html>
