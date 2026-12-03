@@ -49,4 +49,4 @@
 
 ## Legal & Compliance
 - Independent audio player and technical directory for publicly accessible third-party internet streams and open RSS feeds. Does not host, store, or rebroadcast third-party audio. DMCA inquiries: phoenixglobalstudios@gmail.com.
-- Sister Flagship App: Code Editor: SuperCode IDE (https://supercode-ide.github.io/).
+- Sister Flagship App: Code Editor: SuperCode IDE (https://supercodeide.app/).
