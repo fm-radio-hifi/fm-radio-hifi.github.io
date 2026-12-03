@@ -153,6 +153,7 @@
         var videoSrc = card.getAttribute('data-video-src') || '';
         var posterSrc = card.getAttribute('data-poster-src') || '';
         if (!ytId && !videoSrc) { return; }
+        try { window.dispatchEvent(new CustomEvent('fm:pause-tuner')); } catch (e) {}
         card.classList.add('is-playing');
         card.innerHTML = '';
 
@@ -258,6 +259,13 @@
 
     var tabs = root.querySelectorAll('.console-tab');
     var panels = root.querySelectorAll('.console-panel');
+    var gpCta = document.getElementById('consoleGpCta');
+    var gpHook = document.getElementById('consoleGpHook');
+    function syncConsoleCtaHook(key) {
+      if (!gpCta || !gpHook) { return; }
+      var txt = gpCta.getAttribute('data-hook-' + key);
+      if (txt) { gpHook.textContent = txt; }
+    }
     tabs.forEach(function (btn) {
       btn.addEventListener('click', function () {
         var key = btn.getAttribute('data-panel');
@@ -269,86 +277,9 @@
         panels.forEach(function (p) {
           p.classList.toggle('is-active', p.getAttribute('data-panel') === key);
         });
+        syncConsoleCtaHook(key);
       });
     });
-
-    var band = 'FM';
-    var slider = document.getElementById('tunerSlider');
-    var freqOut = document.getElementById('tunerFreqOut');
-    var unitOut = document.getElementById('tunerUnitOut');
-    var stOut = document.getElementById('tunerStationOut');
-    var kbpsOut = document.getElementById('tunerKbpsOut');
-    var scaleBox = document.getElementById('tunerScale');
-    var presetBox = document.getElementById('tunerPresets');
-    var bandBtns = root.querySelectorAll('.band-pill');
-
-    function updateTunerDisplay(val) {
-      var num = parseFloat(val);
-      if (band === 'FM') {
-        if (freqOut) { freqOut.textContent = num.toFixed(1); }
-        if (unitOut) { unitOut.textContent = 'MHz'; }
-        var nearest = FM_PRESETS.reduce(function (a, b) {
-          return Math.abs(b.freq - num) < Math.abs(a.freq - num) ? b : a;
-        });
-        if (stOut) { stOut.textContent = nearest.label; }
-        if (kbpsOut) { kbpsOut.textContent = nearest.kbps; }
-      } else {
-        var amVal = Math.round(num);
-        if (freqOut) { freqOut.textContent = String(amVal); }
-        if (unitOut) { unitOut.textContent = 'kHz'; }
-        var nearestAm = AM_PRESETS.reduce(function (a, b) {
-          return Math.abs(b.freq - amVal) < Math.abs(a.freq - amVal) ? b : a;
-        });
-        if (stOut) { stOut.textContent = nearestAm.label; }
-        if (kbpsOut) { kbpsOut.textContent = nearestAm.kbps; }
-      }
-    }
-
-    function renderPresets() {
-      if (!presetBox || !slider) { return; }
-      var list = band === 'FM' ? FM_PRESETS : AM_PRESETS;
-      presetBox.innerHTML = '';
-      list.forEach(function (item, idx) {
-        var b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'chip-btn' + (idx === 0 ? ' is-active' : '');
-        b.textContent = band === 'FM' ? (item.freq.toFixed(1) + ' FM') : (item.freq + ' AM');
-        b.addEventListener('click', function () {
-          slider.value = String(item.freq);
-          updateTunerDisplay(item.freq);
-          presetBox.querySelectorAll('.chip-btn').forEach(function (x) { x.classList.remove('is-active'); });
-          b.classList.add('is-active');
-        });
-        presetBox.appendChild(b);
-      });
-      if (scaleBox) {
-        scaleBox.innerHTML = band === 'FM'
-          ? '<span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span>'
-          : '<span>530</span><span>750</span><span>980</span><span>1200</span><span>1450</span><span>1710</span>';
-      }
-    }
-
-    bandBtns.forEach(function (bb) {
-      bb.addEventListener('click', function () {
-        band = bb.getAttribute('data-band') || 'FM';
-        bandBtns.forEach(function (x) { x.classList.toggle('is-active', x === bb); });
-        if (slider) {
-          if (band === 'FM') {
-            slider.min = '87.5'; slider.max = '108.0'; slider.step = '0.1'; slider.value = '98.5';
-          } else {
-            slider.min = '530'; slider.max = '1710'; slider.step = '10'; slider.value = '710';
-          }
-          renderPresets();
-          updateTunerDisplay(slider.value);
-        }
-      });
-    });
-
-    if (slider) {
-      slider.addEventListener('input', function () { updateTunerDisplay(slider.value); });
-      renderPresets();
-      updateTunerDisplay(slider.value);
-    }
 
     var eqStage = document.getElementById('eqStage32');
     var eqDr = document.getElementById('eqDrOut');

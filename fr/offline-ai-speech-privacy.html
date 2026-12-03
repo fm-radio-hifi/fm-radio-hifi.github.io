@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=14">
+  <link rel="stylesheet" href="../assets/site.css?v=15">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -532,7 +532,7 @@
         </dl>
 
         <div class="console-wrap">
-        <div class="studio-console" id="hifiConsole">
+        <div class="studio-console" id="hifiConsole" data-tuner-i18n="{&quot;ready&quot;: &quot;Appuyez sur Play ou glissez&quot;, &quot;tuning&quot;: &quot;Syntonisation...&quot;, &quot;connecting&quot;: &quot;Connexion...&quot;, &quot;live&quot;: &quot;EN DIRECT&quot;, &quot;paused&quot;: &quot;EN PAUSE&quot;, &quot;static&quot;: &quot;Sans signal · Glissez sur un point&quot;, &quot;retry&quot;: &quot;Station suivante...&quot;, &quot;not_found&quot;: &quot;Aucune station HTTPS trouvée&quot;}">
           <div class="console-head">
             <div class="console-brand">
               <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
@@ -548,28 +548,57 @@
           </div>
 
           <div class="console-panel" data-panel="tuner">
+            <div class="tuner-loc-bar">
+              <button type="button" class="tuner-loc-btn" id="tunerLocateBtn" aria-label="Localiser">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/><circle cx="12" cy="12" r="7"/></svg>
+                <span id="tunerLocLabel">Localiser</span>
+              </button>
+              <form class="tuner-search" id="tunerSearchForm" role="search">
+                <input type="search" class="tuner-search__input" id="tunerSearchInput" placeholder="Ville ou pays..." aria-label="Rechercher une ville ou un pays" autocomplete="off" maxlength="48">
+                <button type="submit" class="tuner-search__btn" aria-label="Rechercher une ville ou un pays">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+                </button>
+              </form>
+            </div>
             <div class="tuner-readout">
               <div class="tuner-readout__top">
                 <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+                <div class="tuner-readout__right">
+                  <span class="tuner-kbps-pill is-static" id="tunerKbpsPill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">FM</span></span>
+                  <button type="button" class="tuner-play-btn" id="tunerPlayBtn" aria-label="Lire ou mettre en pause" aria-pressed="false">
+                    <svg class="ico-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                    <svg class="ico-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1.2"/><rect x="13.5" y="4" width="4.5" height="16" rx="1.2"/></svg>
+                    <svg class="ico-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/></svg>
+                  </button>
+                </div>
               </div>
               <div class="tuner-readout__foot">
-                <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
-                <div class="tuner-live">STÉRÉO · EN DIRECT</div>
+                <div class="tuner-station" id="tunerStationOut">FM Radio · HiFi Studio</div>
+                <div class="tuner-live" id="tunerLiveOut">Appuyez sur Play ou glissez</div>
               </div>
             </div>
             <div class="tuner-band-row">
-              <div class="band-pills">
-                <button type="button" class="band-pill is-active" data-band="FM">FM</button>
-                <button type="button" class="band-pill" data-band="AM">AM</button>
+              <div class="tuner-controls-left">
+                <div class="band-pills">
+                  <button type="button" class="band-pill is-active" data-band="FM">FM</button>
+                  <button type="button" class="band-pill" data-band="AM">AM</button>
+                </div>
+                <div class="tuner-seek-group">
+                  <button type="button" class="tuner-seek-btn" id="tunerPrevBtn" aria-label="Station précédente">&#8249;</button>
+                  <button type="button" class="tuner-seek-btn" id="tunerNextBtn" aria-label="Station suivante">&#8250;</button>
+                </div>
               </div>
               <span class="tuner-hint">Faites glisser le cadran pour explorer les fréquences</span>
             </div>
             <div class="tuner-dial-wrap">
+              <div class="tuner-ticks" id="tunerTicks" aria-hidden="true"></div>
               <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
-            <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
+            <div class="tuner-legal-micro">
+              <span>Flux publics tiers en direct · Ni hébergés ni enregistrés.</span>
+              <a href="privacy-legal-dmca.html">DMCA</a>
+            </div>
           </div>
 
           <div class="console-panel" data-panel="eq">
@@ -599,7 +628,23 @@
               <span class="console-badge">100 % SUR L&#x27;APPAREIL</span>
             </div>
           </div>
-          </div>
+
+          <a class="console-gp-cta" id="consoleGpCta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Doffline-ai-speech-privacy_console" target="_blank" rel="noopener"
+             data-hook-tuner="Scan complet 40 stations, arrière-plan &amp; Android Auto"
+             data-hook-eq="Vrai EQ 32 bandes, 150 profils casques &amp; 10 réverbes"
+             data-hook-cc="Sous-titres IA 100% hors ligne &amp; paroles 120Hz"
+             aria-label="FM Radio: HiFi Radio AM FM — Google Play">
+            <span class="console-gp-cta__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+            <span class="console-gp-cta__meta">
+              <span class="console-gp-cta__name">FM Radio: HiFi Radio AM FM</span>
+              <span class="console-gp-cta__hook" id="consoleGpHook">Sous-titres IA 100% hors ligne &amp; paroles 120Hz</span>
+            </span>
+            <span class="console-gp-cta__btn" aria-hidden="true">
+              <svg class="console-gp-cta__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>Google Play</span>
+            </span>
+          </a>
+        </div>
         </div>
       </div>
     </div>
@@ -1038,6 +1083,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=10"></script>
+<script defer src="../assets/app.js?v=11"></script>
+<script defer src="../assets/tuner-engine.min.js?v=1"></script>
 </body>
 </html>

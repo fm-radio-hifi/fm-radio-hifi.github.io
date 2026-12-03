@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=14">
+  <link rel="stylesheet" href="../assets/site.css?v=15">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -532,7 +532,7 @@
         </dl>
 
         <div class="console-wrap">
-        <div class="studio-console" id="hifiConsole">
+        <div class="studio-console" id="hifiConsole" data-tuner-i18n="{&quot;ready&quot;: &quot;กดเล่นหรือเลื่อนหน้าปัด&quot;, &quot;tuning&quot;: &quot;กำลังจูนคลื่น...&quot;, &quot;connecting&quot;: &quot;กำลังเชื่อมต่อ...&quot;, &quot;live&quot;: &quot;กำลังออกอากาศ&quot;, &quot;paused&quot;: &quot;หยุดชั่วคราว&quot;, &quot;static&quot;: &quot;ไม่มีสัญญาณ · เลื่อนไปที่จุดสีทอง&quot;, &quot;retry&quot;: &quot;กำลังลองสถานีถัดไป...&quot;, &quot;not_found&quot;: &quot;ไม่พบสถานี HTTPS&quot;}">
           <div class="console-head">
             <div class="console-brand">
               <span class="console-brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
@@ -548,28 +548,57 @@
           </div>
 
           <div class="console-panel is-active" data-panel="tuner">
+            <div class="tuner-loc-bar">
+              <button type="button" class="tuner-loc-btn" id="tunerLocateBtn" aria-label="ตำแหน่ง">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/><circle cx="12" cy="12" r="7"/></svg>
+                <span id="tunerLocLabel">ตำแหน่ง</span>
+              </button>
+              <form class="tuner-search" id="tunerSearchForm" role="search">
+                <input type="search" class="tuner-search__input" id="tunerSearchInput" placeholder="ค้นหาเมืองหรือประเทศ..." aria-label="ค้นหาเมืองหรือประเทศ" autocomplete="off" maxlength="48">
+                <button type="submit" class="tuner-search__btn" aria-label="ค้นหาเมืองหรือประเทศ">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+                </button>
+              </form>
+            </div>
             <div class="tuner-readout">
               <div class="tuner-readout__top">
                 <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
-                <span class="tuner-kbps-pill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">320 kbps</span></span>
+                <div class="tuner-readout__right">
+                  <span class="tuner-kbps-pill is-static" id="tunerKbpsPill"><span class="tuner-kbps-dot" aria-hidden="true"></span><span id="tunerKbpsOut">FM</span></span>
+                  <button type="button" class="tuner-play-btn" id="tunerPlayBtn" aria-label="เล่นหรือหยุดวิทยุ" aria-pressed="false">
+                    <svg class="ico-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                    <svg class="ico-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4.5" height="16" rx="1.2"/><rect x="13.5" y="4" width="4.5" height="16" rx="1.2"/></svg>
+                    <svg class="ico-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/></svg>
+                  </button>
+                </div>
               </div>
               <div class="tuner-readout__foot">
-                <div class="tuner-station" id="tunerStationOut">Skyline Acoustic FM</div>
-                <div class="tuner-live">STEREO · ออกอากาศสด</div>
+                <div class="tuner-station" id="tunerStationOut">FM Radio · HiFi Studio</div>
+                <div class="tuner-live" id="tunerLiveOut">กดเล่นหรือเลื่อนหน้าปัด</div>
               </div>
             </div>
             <div class="tuner-band-row">
-              <div class="band-pills">
-                <button type="button" class="band-pill is-active" data-band="FM">FM</button>
-                <button type="button" class="band-pill" data-band="AM">AM</button>
+              <div class="tuner-controls-left">
+                <div class="band-pills">
+                  <button type="button" class="band-pill is-active" data-band="FM">FM</button>
+                  <button type="button" class="band-pill" data-band="AM">AM</button>
+                </div>
+                <div class="tuner-seek-group">
+                  <button type="button" class="tuner-seek-btn" id="tunerPrevBtn" aria-label="สถานีก่อนหน้า">&#8249;</button>
+                  <button type="button" class="tuner-seek-btn" id="tunerNextBtn" aria-label="สถานีถัดไป">&#8250;</button>
+                </div>
               </div>
               <span class="tuner-hint">เลื่อนแป้นหมุนเพื่อสำรวจคลื่นความถี่</span>
             </div>
             <div class="tuner-dial-wrap">
+              <div class="tuner-ticks" id="tunerTicks" aria-hidden="true"></div>
               <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
-            <div class="tuner-presets tuner-presets--4" id="tunerPresets"></div>
+            <div class="tuner-legal-micro">
+              <span>สตรีมสาธารณะจากภายนอกโดยตรง · ไม่ได้โฮสต์หรือบันทึกเสียง</span>
+              <a href="privacy-legal-dmca.html">DMCA</a>
+            </div>
           </div>
 
           <div class="console-panel" data-panel="eq">
@@ -599,7 +628,23 @@
               <span class="console-badge">ประมวลผลบนเครื่อง 100%</span>
             </div>
           </div>
-          </div>
+
+          <a class="console-gp-cta" id="consoleGpCta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=th&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dth%26utm_campaign%3Ddlna-google-cast-radio_console" target="_blank" rel="noopener"
+             data-hook-tuner="สแกนครบ 40 สถานี เล่นพื้นหลัง และรองรับ Android Auto"
+             data-hook-eq="EQ 32 แบนด์ C++ แท้ โปรไฟล์หูฟัง 150 แบบ และ 10 รีเวิร์บ"
+             data-hook-cc="ซับไตเติล AI อังกฤษออฟไลน์ 100% และเนื้อเพลงซิงก์ 120Hz"
+             aria-label="FM Radio: HiFi Radio AM FM — Google Play">
+            <span class="console-gp-cta__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
+            <span class="console-gp-cta__meta">
+              <span class="console-gp-cta__name">FM Radio: HiFi Radio AM FM</span>
+              <span class="console-gp-cta__hook" id="consoleGpHook">สแกนครบ 40 สถานี เล่นพื้นหลัง และรองรับ Android Auto</span>
+            </span>
+            <span class="console-gp-cta__btn" aria-hidden="true">
+              <svg class="console-gp-cta__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+              <span>Google Play</span>
+            </span>
+          </a>
+        </div>
         </div>
       </div>
     </div>
@@ -1038,6 +1083,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=10"></script>
+<script defer src="../assets/app.js?v=11"></script>
+<script defer src="../assets/tuner-engine.min.js?v=1"></script>
 </body>
 </html>
