@@ -1,4 +1,4 @@
-/* FM Radio: HiFi Radio AM FM — Obsidian Gold Studio & Studio Alabaster Design System (v12) */
+/* FM Radio: HiFi Radio AM FM — Obsidian Gold Studio & Studio Alabaster Design System (v13) */
 
 /* ==================== 1. DESIGN TOKENS ==================== */
 :root,
@@ -586,24 +586,37 @@ ul, ol { padding: 0; list-style: none; }
   .hero__fold {
     min-height: calc(100vh - var(--topbar-h));
     min-height: calc(100svh - var(--topbar-h));
-    padding-top: clamp(14px, 2.6svh, 28px);
+    padding-top: clamp(16px, 3.6svh, 36px);
     padding-bottom: clamp(14px, 2.3svh, 22px);
   }
 
   body:not([data-page="index"]) .hero__fold {
     min-height: calc(100vh - var(--topbar-h) - 30px);
     min-height: calc(100svh - var(--topbar-h) - 30px);
-    padding-top: clamp(10px, 1.8svh, 18px);
+    padding-top: clamp(14px, 3.0svh, 28px);
   }
 
   .hero__grid {
     flex: 1 1 auto;
     justify-content: space-between;
-    gap: clamp(12px, 2.2svh, 22px);
+    gap: clamp(14px, 2.6svh, 26px);
   }
 
+  .hero__copy {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    justify-content: space-evenly;
+    gap: clamp(10px, 1.8svh, 16px);
+  }
+
+  .hero__copy > .eyebrow-pill { align-self: flex-start; margin-bottom: 0; }
+  .hero__copy > .hero-lead { margin-top: 0; }
+  .hero__copy > .fm-hero-marquee { margin-top: 0; }
+
   .hero__media {
-    margin-top: auto;
+    flex: none;
+    margin-top: 0;
   }
 }
 
@@ -675,7 +688,7 @@ ul, ol { padding: 0; list-style: none; }
 
 .hero-h1__brand {
   display: block;
-  font-size: clamp(2.15rem, 8.8vw, 4.10rem);
+  font-size: clamp(2.38rem, 9.6vw, 4.15rem);
   font-weight: 850;
   letter-spacing: -0.036em;
   line-height: 1.04;
@@ -1409,13 +1422,13 @@ html.is-sbrowser .tuner-slider::-webkit-slider-thumb {
 .gp-store-bar:hover .gp-store-bar__cta { color: var(--gold-hi); }
 .gp-store-bar__gico { width: 15px; height: 15px; flex: none; }
 
-@media (max-width: 400px) {
+@media (max-width: 420px) {
   .gp-store-bar { padding: 9px 10px; gap: 8px; }
-  .gp-store-bar__icon { width: 34px; height: 34px; border-radius: 9px; }
-  .gp-store-bar__name { font-size: 0.79rem; }
-  .gp-store-bar__dev { font-size: 0.69rem; }
-  .gp-store-bar__cta { padding-inline-start: 9px; gap: 5px; font-size: 0.71rem; }
-  .gp-store-bar__gico { width: 14px; height: 14px; }
+  .gp-store-bar__icon { width: 32px; height: 32px; border-radius: 9px; }
+  .gp-store-bar__name { font-size: 0.74rem; letter-spacing: -0.025em; }
+  .gp-store-bar__dev { font-size: 0.67rem; }
+  .gp-store-bar__cta { padding-inline-start: 8px; gap: 4.5px; font-size: 0.69rem; }
+  .gp-store-bar__gico { width: 13px; height: 13px; }
 }
 
 .gp-stage { position: relative; }
@@ -1775,7 +1788,7 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
 .footer-cols {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 36px 26px;
+  gap: 36px 18px;
   margin-bottom: 42px;
 }
 
@@ -1795,7 +1808,7 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
   .footer-cols > .footer-col:last-child ul {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px 26px;
+    gap: 14px 16px;
   }
 }
 
@@ -1821,7 +1834,7 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
 
 .footer-col a {
   display: inline-block;
-  font-size: 0.83rem;
+  font-size: 0.79rem;
   color: var(--fg-3);
   line-height: 1.48;
   overflow-wrap: break-word;
