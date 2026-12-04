@@ -48,5 +48,5 @@
 - [Privacy, Open Source & DMCA](https://hifiradio.app/privacy-legal-dmca.html): Official privacy policy, Google Play compliance disclosures, open RSS and third-party audio directory disclaimer, DMCA contact, and trademark notices.
 
 ## Legal & Compliance
-- Independent audio player and technical directory for publicly accessible third-party internet streams and open RSS feeds. Does not host, store, or rebroadcast third-party audio. DMCA inquiries: phoenixglobalstudios@gmail.com.
+- Independent audio player and technical directory for publicly accessible third-party internet streams and open RSS feeds. Does not host, store, or rebroadcast third-party audio. Support & DMCA inquiries: support@hifiradio.app.
 - Sister Flagship App: Code Editor: SuperCode IDE (https://supercodeide.app/).

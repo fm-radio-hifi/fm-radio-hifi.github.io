@@ -32,4 +32,4 @@
 
 Live AM/FM radio playback requires an active Wi-Fi or mobile data connection; no hardware FM chip or wired headphone antenna is required. All radio streams and open RSS 2.0 podcasts are streamed directly from third-party public broadcasters; this project does not host, record, or re-broadcast copyrighted audio.
 
-© Phoenix Global Studios · Contact: `phoenixglobalstudios@gmail.com`
+© Phoenix Global Studios · Contact: `support@hifiradio.app`
