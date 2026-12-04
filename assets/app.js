@@ -82,6 +82,71 @@
 
   function initHeroVideo() {
     var cards = document.querySelectorAll('.fm-hero-video');
+    if (!cards.length) { return; }
+
+    // Dual-insurance video reachability detector (0ms instant local MP4 when YouTube is unavailable)
+    // Layer 1: Edge region policy via fm:geo-policy (`yt: 0 | 1`)
+    // Layer 2: Silent 1.2s local reachability probe if timezone is restricted OR edge signal did not arrive
+    var ytAllowed = (typeof window.__FM_YT_ALLOWED === 'boolean') ? window.__FM_YT_ALLOWED : null;
+    var probeStarted = false;
+
+    function isRestrictedTimezone() {
+      try {
+        var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+        return /^(Asia\/Shanghai|Asia\/Chongqing|Asia\/Harbin|Asia\/Urumqi|Asia\/Kashgar|Asia\/Tehran|Asia\/Ashgabat|Asia\/Pyongyang)$/i.test(tz);
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function runSilentYtProbe() {
+      if (probeStarted || ytAllowed !== null) { return; }
+      probeStarted = true;
+      if (typeof fetch !== 'function') { return; }
+      var ctrl = (typeof AbortController === 'function') ? new AbortController() : null;
+      var done = false;
+      var tid = setTimeout(function () {
+        if (done) { return; }
+        done = true;
+        if (ctrl) { try { ctrl.abort(); } catch (e) {} }
+        if (ytAllowed === null) { ytAllowed = false; }
+      }, 1200);
+      try {
+        var opts = { mode: 'no-cors', cache: 'no-store' };
+        if (ctrl) { opts.signal = ctrl.signal; }
+        fetch('https://www.youtube.com/favicon.ico', opts).then(function () {
+          if (done) { return; }
+          done = true;
+          clearTimeout(tid);
+          if (ytAllowed === null) { ytAllowed = true; }
+        }).catch(function () {
+          if (done) { return; }
+          done = true;
+          clearTimeout(tid);
+          if (ytAllowed === null) { ytAllowed = false; }
+        });
+      } catch (e) {
+        clearTimeout(tid);
+        if (ytAllowed === null) { ytAllowed = false; }
+      }
+    }
+
+    window.addEventListener('fm:geo-policy', function (ev) {
+      if (ev && ev.detail && typeof ev.detail.yt === 'boolean') {
+        ytAllowed = ev.detail.yt;
+      }
+    });
+
+    if (ytAllowed === null) {
+      if (isRestrictedTimezone()) {
+        setTimeout(runSilentYtProbe, 240);
+      } else {
+        setTimeout(function () {
+          if (ytAllowed === null) { runSilentYtProbe(); }
+        }, 1150);
+      }
+    }
+
     cards.forEach(function (card, idx) {
       var facadeHtml = card.innerHTML;
       var activeCleanup = null;
@@ -157,7 +222,9 @@
         card.classList.add('is-playing');
         card.innerHTML = '';
 
-        if (ytId) {
+        // 0ms seamless local MP4 switch when visitor is in CN / YouTube-restricted region (zero YouTube requests!)
+        var forceLocalMp4 = !!(videoSrc && (ytAllowed === false || window.__FM_YT_ALLOWED === false || (ytAllowed === null && isRestrictedTimezone())));
+        if (ytId && !forceLocalMp4) {
           mountPosterUnderlay(posterSrc);
           var playerId = 'fmYtHero_' + idx;
           var originParam = '';
@@ -235,9 +302,10 @@
           if (videoSrc) {
             timers.push(setTimeout(function () {
               if (!ytConnected && card.classList.contains('is-playing')) {
+                ytAllowed = false;
                 playLocalMp4(videoSrc, posterSrc);
               }
-            }, 5500));
+            }, 3200));
           }
 
           activeCleanup = function () {
