@@ -78,7 +78,7 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=15">
+  <link rel="stylesheet" href="../assets/site.css?v=16">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -548,18 +548,6 @@
           </div>
 
           <div class="console-panel" data-panel="tuner">
-            <div class="tuner-loc-bar">
-              <button type="button" class="tuner-loc-btn" id="tunerLocateBtn" aria-label="Eneo">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/><circle cx="12" cy="12" r="7"/></svg>
-                <span id="tunerLocLabel">Eneo</span>
-              </button>
-              <form class="tuner-search" id="tunerSearchForm" role="search">
-                <input type="search" class="tuner-search__input" id="tunerSearchInput" placeholder="Tafuta mji au nchi..." aria-label="Tafuta mji au nchi" autocomplete="off" maxlength="48">
-                <button type="submit" class="tuner-search__btn" aria-label="Tafuta mji au nchi">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-                </button>
-              </form>
-            </div>
             <div class="tuner-readout">
               <div class="tuner-readout__top">
                 <div class="tuner-freq-group"><span class="tuner-freq" id="tunerFreqOut">98.5</span><span class="tuner-unit" id="tunerUnitOut">MHz</span></div>
@@ -577,18 +565,21 @@
                 <div class="tuner-live" id="tunerLiveOut">Bofya Cheza au sogeza kipimo</div>
               </div>
             </div>
-            <div class="tuner-band-row">
-              <div class="tuner-controls-left">
-                <div class="band-pills">
-                  <button type="button" class="band-pill is-active" data-band="FM">FM</button>
-                  <button type="button" class="band-pill" data-band="AM">AM</button>
-                </div>
-                <div class="tuner-seek-group">
-                  <button type="button" class="tuner-seek-btn" id="tunerPrevBtn" aria-label="Kituo kilichopita">&#8249;</button>
-                  <button type="button" class="tuner-seek-btn" id="tunerNextBtn" aria-label="Kituo kifuatacho">&#8250;</button>
-                </div>
+            <div class="tuner-toolbar">
+              <div class="band-seg" role="group" aria-label="FM / AM">
+                <button type="button" class="band-pill is-active" data-band="FM">FM</button>
+                <button type="button" class="band-pill" data-band="AM">AM</button>
               </div>
-              <span class="tuner-hint">Telezesha piga ili kuchunguza masafa</span>
+              <button type="button" class="tuner-loc-btn" id="tunerLocateBtn" aria-label="Eneo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/><circle cx="12" cy="12" r="7"/></svg>
+                <span id="tunerLocLabel">Eneo</span>
+              </button>
+              <form class="tuner-search" id="tunerSearchForm" role="search">
+                <input type="search" class="tuner-search__input" id="tunerSearchInput" placeholder="Tafuta mji au nchi..." aria-label="Tafuta mji au nchi" autocomplete="off" maxlength="48">
+                <button type="submit" class="tuner-search__btn" aria-label="Tafuta mji au nchi">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+                </button>
+              </form>
             </div>
             <div class="tuner-dial-wrap">
               <div class="tuner-ticks" id="tunerTicks" aria-hidden="true"></div>
@@ -629,19 +620,19 @@
             </div>
           </div>
 
-          <a class="console-gp-cta" id="consoleGpCta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Dlocal-playlists-library_console" target="_blank" rel="noopener"
+          <a class="console-play-strip" id="consoleGpCta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=sw&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dsw%26utm_campaign%3Dlocal-playlists-library_console" target="_blank" rel="noopener"
              data-hook-tuner="Skani vituo 40, cheza chinichini na Android Auto"
              data-hook-eq="EQ halisi ya bendi 32, mipangilio 150 na reverb 10"
              data-hook-cc="Manukuu ya AI 100% nje ya mtandao na mashairi 120Hz"
              aria-label="FM Radio: HiFi Radio AM FM — Google Play">
-            <span class="console-gp-cta__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-            <span class="console-gp-cta__meta">
-              <span class="console-gp-cta__name">FM Radio: HiFi Radio AM FM</span>
-              <span class="console-gp-cta__hook" id="consoleGpHook">EQ halisi ya bendi 32, mipangilio 150 na reverb 10</span>
+            <span class="console-play-strip__copy">
+              <span class="console-play-strip__dot" aria-hidden="true"></span>
+              <span class="console-play-strip__hook" id="consoleGpHook">EQ halisi ya bendi 32, mipangilio 150 na reverb 10</span>
             </span>
-            <span class="console-gp-cta__btn" aria-hidden="true">
-              <svg class="console-gp-cta__gico" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span class="console-play-strip__action" aria-hidden="true">
+              <svg class="console-play-strip__ico"><use href="#i-play-mono"/></svg>
               <span>Google Play</span>
+              <svg class="console-play-strip__arr flip-rtl" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg>
             </span>
           </a>
         </div>
@@ -1084,6 +1075,6 @@
 </div>
 
 <script defer src="../assets/app.js?v=11"></script>
-<script defer src="../assets/tuner-engine.min.js?v=1"></script>
+<script defer src="../assets/tuner-engine.min.js?v=2"></script>
 </body>
 </html>
