@@ -89,6 +89,22 @@
     // Layer 2: Silent 1.2s local reachability probe if timezone is restricted OR edge signal did not arrive
     var ytAllowed = (typeof window.__FM_YT_ALLOWED === 'boolean') ? window.__FM_YT_ALLOWED : null;
     var probeStarted = false;
+    var VIDEO_TAB_ID = 'v_' + Math.random().toString(36).slice(2) + '_' + Date.now();
+    var videoFocusBc = null;
+    try {
+      if (typeof BroadcastChannel === 'function') {
+        videoFocusBc = new BroadcastChannel('fm_radio_audio_focus');
+      }
+    } catch (e) { videoFocusBc = null; }
+
+    function claimVideoAudioFocus() {
+      try { window.dispatchEvent(new CustomEvent('fm:pause-tuner')); } catch (e) {}
+      var payload = { type: 'focus', source: 'video', tabId: VIDEO_TAB_ID, ts: Date.now() };
+      if (videoFocusBc) {
+        try { videoFocusBc.postMessage(payload); } catch (e) {}
+      }
+      try { localStorage.setItem('fm_audio_focus_ping', JSON.stringify(payload)); } catch (e) {}
+    }
 
     function isRestrictedTimezone() {
       try {
@@ -161,6 +177,29 @@
         card.innerHTML = facadeHtml;
       }
 
+      // Bidirectional Audio Focus Arbiter: if radio starts on this page or another tab claims audio, silence & restore video immediately!
+      window.addEventListener('fm:tuner-play', function () {
+        if (card.classList.contains('is-playing')) {
+          restoreFacade();
+        }
+      });
+      if (videoFocusBc) {
+        videoFocusBc.addEventListener('message', function (ev) {
+          var d = ev && ev.data;
+          if (d && d.tabId && d.tabId !== VIDEO_TAB_ID && card.classList.contains('is-playing')) {
+            restoreFacade();
+          }
+        });
+      }
+      window.addEventListener('storage', function (ev) {
+        if (ev && ev.key === 'fm_audio_focus_ping' && ev.newValue && card.classList.contains('is-playing')) {
+          try {
+            var d = JSON.parse(ev.newValue);
+            if (d && d.tabId && d.tabId !== VIDEO_TAB_ID) { restoreFacade(); }
+          } catch (e) {}
+        }
+      });
+
       function mountPosterUnderlay(posterSrc) {
         if (!posterSrc) { return; }
         var bg = document.createElement('img');
@@ -197,6 +236,7 @@
           try { vid.pause(); } catch (e) {}
           restoreFacade();
         }
+        vid.addEventListener('play', claimVideoAudioFocus);
         vid.addEventListener('ended', onDone);
         vid.addEventListener('timeupdate', function () {
           if (vid.duration && isFinite(vid.duration) && vid.duration > 10 && vid.currentTime >= vid.duration - 0.65) {
@@ -218,7 +258,7 @@
         var videoSrc = card.getAttribute('data-video-src') || '';
         var posterSrc = card.getAttribute('data-poster-src') || '';
         if (!ytId && !videoSrc) { return; }
-        try { window.dispatchEvent(new CustomEvent('fm:pause-tuner')); } catch (e) {}
+        claimVideoAudioFocus();
         card.classList.add('is-playing');
         card.innerHTML = '';
 
@@ -270,11 +310,18 @@
               if (videoSrc) { playLocalMp4(videoSrc, posterSrc); } else { restoreFacade(); }
               return;
             }
+            if (msg.event === 'onStateChange' && (msg.info === 1 || msg.info === 3)) {
+              claimVideoAudioFocus();
+              return;
+            }
             if (msg.event === 'onStateChange' && msg.info === 0) {
               restoreFacade();
               return;
             }
             if (msg.event === 'infoDelivery' && msg.info && typeof msg.info === 'object') {
+              if (msg.info.playerState === 1) {
+                claimVideoAudioFocus();
+              }
               if (typeof msg.info.duration === 'number' && msg.info.duration > 10) {
                 lastDuration = msg.info.duration;
               }
@@ -312,6 +359,12 @@
             window.removeEventListener('message', onYtMessage);
             timers.forEach(function (t) { clearTimeout(t); });
             timers = [];
+            if (frame.contentWindow) {
+              try {
+                frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'stopVideo', args: [] }), '*');
+                frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*');
+              } catch (e) {}
+            }
           };
           card.appendChild(frame);
         } else {
