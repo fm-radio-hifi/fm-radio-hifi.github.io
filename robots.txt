@@ -28,4 +28,4 @@ User-agent: *
 Allow: /
 Allow: /.well-known/
 
-Sitemap: https://fm-radio-hifi.github.io/sitemap.xml
+Sitemap: https://hifiradio.app/sitemap.xml
