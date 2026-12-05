@@ -2283,6 +2283,10 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
 
 .footer-brand { grid-column: 1 / -1; }
 .footer-brand p { margin-top: 13px; font-size: 0.85rem; color: var(--fg-3); max-width: 40ch; line-height: 1.68; }
+.footer-ph-badge { margin-top: 14px; }
+.footer-ph-badge a { display: inline-block; line-height: 0; border-radius: 10px; transition: opacity 0.18s ease, transform 0.18s ease; }
+.footer-ph-badge a:hover { opacity: 0.92; transform: translateY(-1px); }
+.footer-ph-badge img { width: 220px; height: 48px; max-width: 100%; display: block; }
 
 @media (max-width: 959px) {
   .footer-brand {

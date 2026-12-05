@@ -1,17 +1,24 @@
-# FM Radio: HiFi Radio AM FM (Android)
+# FM Radio: HiFi Radio AM FM (Android, Wear OS 5, Android Auto, Chromebook & Android XR)
 
-> Official multilingual web portal for FM Radio: HiFi Radio AM FM by Phoenix Global Studios (Android 8.0+ · v1.50.61).
-> Google Play: https://play.google.com/store/apps/details?id=com.hifiradio.fmradio
-> Official Website: https://hifiradio.app/
+> Official 32-language web portal & live browser analog AM/FM tuner for FM Radio: HiFi Radio AM FM by Phoenix Global Studios (v1.50.61).
+> Official Website & Instant Browser Tuner: https://hifiradio.app/
+> Google Play Store: https://play.google.com/store/apps/details?id=com.hifiradio.fmradio
+> Google Play Custom Listings: AI Subtitles (?id=com.hifiradio.fmradio&listing=subtitles) | 32-Band EQ (?id=com.hifiradio.fmradio&listing=equalizer) | Offline FLAC (?id=com.hifiradio.fmradio&listing=lossless)
+> Official Demo Video (1080p60): https://youtu.be/ceTHjUPrpiQ
+> Product Hunt: https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm
+> GitHub Organization: https://github.com/fm-radio-hifi
+> Full AI Documentation Corpus: https://hifiradio.app/llms-full.txt
 > Sitemap Index (1024 URLs across 32 languages): https://hifiradio.app/sitemap.xml
 > RSS Feed: https://hifiradio.app/feed.xml
 
-## Product Highlights
-- Global Live Online AM & FM Radio with Analog FM/AM Dial Tuner, 8 curated channels, 32x32 Hot Cities & Geo search (requires Wi-Fi or mobile data; no headphone antenna required).
-- 100% On-Device Offline AI Live English Subtitles & Bilingual Translation across 32 languages with tap-to-translate word lookup and English Tutor vocal clarity EQ.
-- Studio 32-Band Graphic Equalizer, Mastering Console (Mid/Side Voice & Accomp EQ, Dynamic Range, Stereo Width, Smart Air), 12 studio presets, 3 custom slots, and Phone/Headphones/Car device profiles.
+## Product Highlights & Supported Platforms
+- Zero-Install Browser Analog AM/FM Tuner at https://hifiradio.app/ (powered by https://edge.hifiradio.app over HTTP/3 QUIC) plus native Android 8.0-16 app.
+- Full Multi-Form-Factor Ecosystem: Android Phones, 7-inch & 10-inch Tablets, Chromebooks / ChromeOS Desktop workstation UI, Android XR spatial widescreen, Standalone & Companion Wear OS 5 smartwatches (rotary crown volume, 13 AMOLED themes, local watch audio), Android Auto in-car console, DLNA/UPnP, and Google Cast.
+- Global Live Online AM & FM Radio with tactile Analog FM/AM Dial Tuner, 8 curated channels, 32x32 Hot Cities & Geo search (uses Wi-Fi or mobile data; no headphone wire antenna required).
+- 100% On-Device Offline AI Live English Subtitles & Bilingual Translation across 32 languages with tap-to-translate word lookup and English Tutor vocal clarity EQ (zero cloud audio upload).
+- Studio 32-Band Graphic Equalizer, Mastering Console (Mid/Side Voice & Accomp EQ, Dynamic Range, Stereo Width, Smart Air), True-Stereo Acoustic Reverb rooms, 12 studio presets, 3 custom slots, and Phone/Headphones/Car device profiles.
 - Offline Lossless Hi-Res Local Music Player (FLAC, WAV, ALAC, APE, M4A, OGG, MP3) with 120Hz Synchronized LRC Lyrics stage, tap-to-seek timestamps, and +/-0.2s offset tuning.
-- Open RSS 2.0 Podcast Player across 14 categories with live English AI subtitles, plus Android Auto, DLNA/UPnP, Google Cast, 13 Studio Themes, and 1-720 min Sleep Timer.
+- Open RSS 2.0 Podcast Player across 14 categories with live English AI subtitles, 13 Studio Themes, and 1-720 min Sleep Timer.
 
 ## All 32 Pages (Available in 32 Languages: en, zh, zh-tw, hi, id, es, pt, de, fr, ja, ko, ru, ar, vi, tr, bn, ur, fa, mr, te, ta, gu, kn, pa, th, ms, fil, it, pl, uk, nl, sw)
 - [FM Radio Home](https://hifiradio.app/): Listen live to 50,000+ global AM/FM stations with a real analog tuner, 32-band HiFi EQ, offline FLAC player, Android Auto & on-device AI live subtitles.
@@ -47,6 +54,40 @@
 - [FAQ & Help Center](https://hifiradio.app/faq-help-center.html): Answers to common questions about FM Radio: HiFi Radio AM FM: headphone-free radio, offline music vs streaming, VIP plans, AI subtitles & casting.
 - [Privacy, Open Source & DMCA](https://hifiradio.app/privacy-legal-dmca.html): Official privacy policy, Google Play compliance disclosures, open RSS and third-party audio directory disclaimer, DMCA contact, and trademark notices.
 
+## 32 Localized Language Portals
+- [English (en)](https://hifiradio.app/)
+- [简体中文 (zh-Hans)](https://hifiradio.app/zh/)
+- [繁體中文 (zh-Hant)](https://hifiradio.app/zh-tw/)
+- [हिन्दी (hi)](https://hifiradio.app/hi/)
+- [Bahasa Indonesia (id)](https://hifiradio.app/id/)
+- [Español (es)](https://hifiradio.app/es/)
+- [Português (Brasil) (pt-BR)](https://hifiradio.app/pt/)
+- [Deutsch (de)](https://hifiradio.app/de/)
+- [Français (fr)](https://hifiradio.app/fr/)
+- [日本語 (ja)](https://hifiradio.app/ja/)
+- [한국어 (ko)](https://hifiradio.app/ko/)
+- [Русский (ru)](https://hifiradio.app/ru/)
+- [العربية (ar)](https://hifiradio.app/ar/)
+- [Tiếng Việt (vi)](https://hifiradio.app/vi/)
+- [Türkçe (tr)](https://hifiradio.app/tr/)
+- [বাংলা (bn)](https://hifiradio.app/bn/)
+- [اردو (ur)](https://hifiradio.app/ur/)
+- [فارسی (fa)](https://hifiradio.app/fa/)
+- [मराठी (mr)](https://hifiradio.app/mr/)
+- [తెలుగు (te)](https://hifiradio.app/te/)
+- [தமிழ் (ta)](https://hifiradio.app/ta/)
+- [ગુજરાતી (gu)](https://hifiradio.app/gu/)
+- [ಕನ್ನಡ (kn)](https://hifiradio.app/kn/)
+- [ਪੰਜਾਬੀ (pa)](https://hifiradio.app/pa/)
+- [ไทย (th)](https://hifiradio.app/th/)
+- [Bahasa Melayu (ms)](https://hifiradio.app/ms/)
+- [Filipino (fil)](https://hifiradio.app/fil/)
+- [Italiano (it)](https://hifiradio.app/it/)
+- [Polski (pl)](https://hifiradio.app/pl/)
+- [Українська (uk)](https://hifiradio.app/uk/)
+- [Nederlands (nl)](https://hifiradio.app/nl/)
+- [Kiswahili (sw)](https://hifiradio.app/sw/)
+
 ## Legal & Compliance
-- Independent audio player and technical directory for publicly accessible third-party internet streams and open RSS feeds. Does not host, store, or rebroadcast third-party audio. Support & DMCA inquiries: support@hifiradio.app.
+- Independent audio player and technical directory for publicly accessible third-party internet streams and open RSS feeds. Does not host, store, or rebroadcast third-party audio. Privacy & DMCA Trust Center: https://hifiradio.app/privacy-legal-dmca.html | Contact: support@hifiradio.app.
 - Sister Flagship App: Code Editor: SuperCode IDE (https://supercodeide.app/).
