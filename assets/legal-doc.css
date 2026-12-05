@@ -1,6 +1,11 @@
 /* FM Radio: HiFi Radio AM FM — Official Legal & Privacy Trust Center Stylesheet (v1) */
 /* Default: Crisp Paper-White Editorial Reader (Google / Apple / Stripe Legal Grade) */
 
+html:has(body[data-page="privacy-legal-dmca"]),
+body[data-page="privacy-legal-dmca"] {
+  overflow-x: clip !important;
+}
+
 body[data-page="privacy-legal-dmca"] {
   --ld-bg: #FFFFFF;
   --ld-hero-bg: #F8FAFC;
@@ -70,6 +75,25 @@ body[data-page="privacy-legal-dmca"] {
 body[data-page="privacy-legal-dmca"] .crumb-bar {
   background: var(--ld-hero-bg);
   border-bottom: 1px solid var(--ld-border);
+}
+
+@media (max-width: 480px) {
+  body[data-page="privacy-legal-dmca"] .topbar__inner {
+    gap: 6px;
+  }
+  body[data-page="privacy-legal-dmca"] .brand {
+    gap: 6px;
+    min-width: 0;
+  }
+  body[data-page="privacy-legal-dmca"] .brand__name {
+    font-size: 0.92rem;
+  }
+  body[data-page="privacy-legal-dmca"] .brand__tag {
+    font-size: 0.62rem;
+    padding: 2px 6px;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
 }
 
 .ldoc-shell-w {
@@ -296,7 +320,7 @@ body[data-page="privacy-legal-dmca"] .snippet-definition strong {
   display: grid;
   grid-template-columns: 1fr;
   gap: 28px;
-  align-items: start;
+  align-items: stretch;
 }
 
 @media (min-width: 1024px) {
@@ -309,6 +333,7 @@ body[data-page="privacy-legal-dmca"] .snippet-definition strong {
 /* Sticky Left Sidebar Outline */
 .ldoc-sidebar {
   display: none;
+  align-self: stretch;
 }
 
 @media (min-width: 1024px) {
