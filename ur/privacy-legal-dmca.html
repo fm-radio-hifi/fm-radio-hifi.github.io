@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ur" dir="rtl" data-theme="sapphire">
+<html lang="ur" dir="rtl" data-theme="riviera">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#08090C">
-  <meta name="color-scheme" content="only dark">
-  <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{if(/SamsungBrowser/i.test(navigator.userAgent))document.documentElement.classList.add('is-sbrowser');var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light dark">
+  <script>(function(){try{if(/SamsungBrowser/i.test(navigator.userAgent))document.documentElement.classList.add('is-sbrowser');if(localStorage.getItem('fmradio_legal_theme')==='sapphire'){document.documentElement.setAttribute('data-theme','sapphire');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#0B0E14');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','dark');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>پرائیویسی پالیسی، اوپن سورس اور DMCA نوٹس — HiFi Radio AM FM</title>
@@ -78,7 +78,8 @@
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=18">
+  <link rel="stylesheet" href="../assets/site.css?v=17">
+  <link rel="stylesheet" href="../assets/legal-doc.css?v=1">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -329,27 +330,27 @@
 </svg>
 
 <header class="topbar">
-  <div class="container topbar__inner">
+  <div class="container ldoc-shell-w topbar__inner">
     <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
       <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
       <span class="brand__name">FM Radio</span>
-      <span class="brand__tag">HiFi</span>
+      <span class="brand__tag">Trust Center</span>
     </a>
 
-    <nav class="nav" aria-label="Primary Navigation">
-      <a href="fm-radio-online.html">FM اور AM ریڈیو</a>
-      <a href="english-radio-live-subtitles.html">AI سب ٹائٹلز</a>
-      <a href="32-band-equalizer-android.html">32 بینڈ EQ</a>
-      <a href="offline-flac-music-player.html">لاس لیس اور پوڈکاسٹ</a>
-      <a href="android-auto-car-radio.html">کار اور کاسٹ</a>
-      <a href="user-guide.html">صارف گائیڈز</a>
+    <nav class="nav" aria-label="Legal Section Navigation">
+      <a href="#part-1">Privacy Policy</a>
+      <a href="#sec-2">Data Safety</a>
+      <a href="#sec-6">Permissions</a>
+      <a href="#part-2">Disclaimers &amp; DMCA</a>
+      <a href="#sec-16">Contact</a>
+      <a href="index.html">Official Site</a>
     </nav>
 
     <div class="topbar__actions">
-      <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="نیلم گولڈ" data-name-riviera="ریویرا پیسٹل" aria-label="نیلم گولڈ" title="نیلم گولڈ / ریویرا پیسٹل">
+      <button id="legalThemeBtn" class="btn-theme" type="button" aria-label="Toggle Light or Dark Reader" title="Toggle Light Paper / Dark Reader">
         <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
         <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
-        <span class="btn-theme__label" id="themeToggleLabel">نیلم گولڈ</span>
+        <span class="btn-theme__label" id="legalThemeLabel">Light</span>
       </button>
       <button id="langModalBtn" class="btn-lang" type="button" aria-label="زبان منتخب کریں">
         <svg aria-hidden="true"><use href="#i-globe"/></svg>
@@ -363,11 +364,6 @@
   </div>
 </header>
 
-<div class="theme-toast" id="themeToast" role="status" aria-live="polite">
-  <span class="theme-toast__dot" aria-hidden="true"></span>
-  <span id="themeToastText">نیلم گولڈ</span>
-</div>
-
 <div class="drawer" id="siteDrawer" hidden>
   <nav class="container" aria-label="مکمل سائٹ ڈائریکٹری">
     <div class="drawer__head">
@@ -375,13 +371,13 @@
       <span class="drawer__badge">32 صفحات · 32 زبانیں</span>
     </div>
     <div class="drawer-themes">
-      <button type="button" class="drawer-theme-opt is-active" data-set-theme="sapphire">
-        <span class="swatch-dot swatch-dot--sapphire" aria-hidden="true"></span>
-        <span>نیلم گولڈ</span>
-      </button>
-      <button type="button" class="drawer-theme-opt" data-set-theme="riviera">
+      <button type="button" class="drawer-theme-opt is-active" data-set-theme="riviera">
         <span class="swatch-dot swatch-dot--riviera" aria-hidden="true"></span>
-        <span>ریویرا پیسٹل</span>
+        <span>Light Paper</span>
+      </button>
+      <button type="button" class="drawer-theme-opt" data-set-theme="sapphire">
+        <span class="swatch-dot swatch-dot--sapphire" aria-hidden="true"></span>
+        <span>Dark Reader</span>
       </button>
     </div>
     <div class="drawer__grid">
@@ -451,7 +447,7 @@
   </nav>
 </div>
 
-<main id="top" class="legal-page">
+<main id="top" class="ldoc-page">
   <nav class="crumb-bar" aria-label="Breadcrumb">
     <div class="container">
       <ol class="crumb-list">
@@ -464,34 +460,32 @@
     </div>
   </nav>
 
-  <section class="legal-hero">
-    <div class="container legal-container">
-      <div class="legal-top-actions">
-        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ur&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dur%26utm_campaign%3Dprivacy-legal-dmca" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
-          <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-          <span>&larr; Return to App / Google Play</span>
-        </a>
-        <a href="index.html" class="btn btn--sec btn--sm">Official Home</a>
-        <button type="button" class="btn btn--sec btn--sm legal-print-btn" onclick="window.print()">Print / Save PDF</button>
+  <header class="ldoc-hero">
+    <div class="container ldoc-shell-w">
+      <div class="ldoc-hero__bar">
+        <span class="ldoc-badge">OFFICIAL LEGAL DOCUMENT &middot; GOOGLE PLAY COMPLIANCE</span>
+        <div class="ldoc-hero__btns">
+          <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ur&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dur%26utm_campaign%3Dprivacy-legal-dmca" target="_blank" rel="noopener" class="ldoc-btn ldoc-btn--accent">
+            <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
+            <span>Return to App / Google Play</span>
+          </a>
+          <button type="button" class="ldoc-btn" onclick="window.print()">Print / Save PDF</button>
+        </div>
       </div>
 
-      <div class="eyebrow-pill">
-        <span class="eyebrow-dot" aria-hidden="true"></span>
-        <span>OFFICIAL COMPLIANCE &amp; TRUST CENTER</span>
-      </div>
-      <h1 class="legal-h1">پرائیویسی پالیسی، قانونی اعلانات اور DMCA کمپلائنس سینٹر</h1>
-      <p class="legal-sub">شفافیت اور سامعین کی پرائیویسی، تخلیق کاروں کے کاپی رائٹس اور Google Play پالیسیوں کا احترام FM Radio: HiFi Radio AM FM کی بنیادی اساس ہے۔</p>
+      <h1 class="ldoc-h1">پرائیویسی پالیسی، قانونی اعلانات اور DMCA کمپلائنس سینٹر</h1>
+      <p class="ldoc-lead">شفافیت اور سامعین کی پرائیویسی، تخلیق کاروں کے کاپی رائٹس اور Google Play پالیسیوں کا احترام FM Radio: HiFi Radio AM FM کی بنیادی اساس ہے۔</p>
 
-      <dl class="legal-meta-grid">
-        <div><dt>Developer / Controller</dt><dd><strong>Phoenix Global Studios</strong></dd></div>
-        <div><dt>Application</dt><dd><strong>FM Radio: HiFi Radio AM FM</strong> (<code>com.hifiradio.fmradio</code>)</dd></div>
+      <dl class="ldoc-meta">
+        <div><dt>Developer / Entity</dt><dd><strong>Phoenix Global Studios</strong></dd></div>
+        <div><dt>Application &amp; Package ID</dt><dd><strong>FM Radio: HiFi Radio AM FM</strong> <code>com.hifiradio.fmradio</code></dd></div>
         <div><dt>Effective &amp; Last Updated</dt><dd><time datetime="2026-12-04">December 4, 2026</time></dd></div>
         <div><dt>Privacy, EU DSA &amp; DMCA Contact</dt><dd><a href="mailto:support@hifiradio.app">support@hifiradio.app</a></dd></div>
       </dl>
 
-      <section class="legal-localized-summary" aria-label="پرائیویسی، اوپن سورس اور DMCA">
+      <div class="lloc-summary">
         <p class="snippet-definition">FM Radio: HiFi Radio AM FM صرف عوامی فریقِ ثالث انٹرنیٹ ریڈیو اسٹریمز اور اوپن RSS 2.0 پوڈکاسٹ فیڈز کے لیے ایک آزاد Android آڈیو پلیئر اور تکنیکی ڈائریکٹری ہے۔ ہم فریقِ ثالث کا آڈیو ہوسٹ، ذخیرہ یا دوبارہ نشر نہیں کرتے؛ لائیو AI سب ٹائٹلز 100% ڈیوائس پر چلتے ہیں؛ اور DMCA درخواستوں پر support@hifiradio.app کے ذریعے فوری کارروائی کی جاتی ہے۔</p>
-        <div class="card-grid card-grid--3" style="margin-top:18px">
+        <div class="card-grid card-grid--3" style="margin-top:16px">
         <article class="card">
           <div>
             <span class="card__tag">پرائیویسی اول</span>
@@ -514,7 +508,7 @@
           </div>
         </article>
         </div>
-        <div class="steps-grid" style="margin-top:22px">
+        <div class="steps-grid" style="margin-top:18px">
         <div class="step-card" id="step-1">
           <div class="step-num">01</div>
           <h3>اشتہاری رضا مندی دیکھیں یا واپس لیں</h3>
@@ -531,382 +525,611 @@
           <p>براڈکاسٹرز، پوڈکاسٹرز یا حقوق کے مالکان ڈائریکٹری سے فوری ہٹانے کے لیے اسٹیشن یا RSS فیڈ کی تفصیل support@hifiradio.app پر بھیج سکتے ہیں۔</p>
         </div>
         </div>
-        <div class="legal-box legal-box--notice" style="margin-top:22px">
-          <strong>Notice:</strong> Authoritative Legal Text Notice: The localized summary above is provided for convenience. The complete, binding 16-section Privacy Policy, Google Play Data Safety Matrix, and Legal / DMCA / EU DSA Disclaimers are set forth in full in English below. In the event of any discrepancy, the English text governs.
+        <div class="lcallout lcallout--info" style="margin-top:18px">
+          <div class="lcallout__title">Authoritative Language Notice</div>
+          <p style="margin:0">Authoritative Legal Text Notice: The localized summary above is provided for convenience. The complete, binding 16-section Privacy Policy, Google Play Data Safety Matrix, and Legal / DMCA / EU DSA Disclaimers are set forth in full in English below. In the event of any discrepancy, the English text governs.</p>
         </div>
-      </section>
+      </div>
     </div>
-  </section>
+  </header>
 
-  <section class="legal-body-wrap">
-    <div class="container legal-container">
-      <div class="legal-article" lang="en" dir="ltr">
-      <nav class="legal-toc" aria-label="Document Table of Contents">
-        <div class="legal-toc__head">Document Contents (16 Sections)</div>
-        <div class="legal-toc__cols">
-          <div class="legal-toc__group">
-            <div class="legal-toc__part">Part I &middot; Privacy Policy &amp; Google Play Data Safety</div>
-            <ol>
-              <li><a href="#sec-1">1. Scope, Developer Entity &amp; Covered Platforms</a></li>
-              <li><a href="#sec-2">2. Google Play Data Safety Disclosure Matrix</a></li>
-              <li><a href="#sec-3">3. Third-Party SDKs, Advertising, Play Billing &amp; Directories</a></li>
-              <li><a href="#sec-4">4. On-Device AI Subtitles, Audio DSP &amp; Local Media</a></li>
-              <li><a href="#sec-5">5. Wear OS 5, Android Auto, Casting &amp; Website Privacy</a></li>
-              <li><a href="#sec-6">6. Android &amp; Wear OS System Permissions Disclosure</a></li>
-              <li><a href="#sec-7">7. Data Retention, Deletion, Consent Withdrawal &amp; Device IDs</a></li>
-              <li><a href="#sec-8">8. Regional Privacy Rights (GDPR, UK, CCPA/CPRA, LGPD)</a></li>
-              <li><a href="#sec-9">9. Children&#x27;s Privacy &amp; Target Audience (18+)</a></li>
-              <li><a href="#sec-10">10. Data Security, Encryption in Transit &amp; Transfers</a></li>
+  <div class="ldoc-main-wrap">
+    <div class="container ldoc-shell-w">
+      <div class="ldoc-layout" lang="en" dir="ltr">
+      <aside class="ldoc-sidebar" aria-label="Document Outline">
+        <div class="ldoc-sidebar__sticky">
+          <div class="ldoc-sidebar__brand">
+            <span class="ldoc-dot" aria-hidden="true"></span>
+            <span>Legal Navigation</span>
+          </div>
+
+          <div class="ltoc-group">
+            <div class="ltoc-group__title">Part I &middot; Privacy Policy</div>
+            <ol class="ltoc-list">
+            <li><a href="#sec-1" data-toc-link="sec-1"><span class="ltoc-num">01</span><span>Scope &amp; Entity Identity</span></a></li>
+            <li><a href="#sec-2" data-toc-link="sec-2"><span class="ltoc-num">02</span><span>Google Play Data Safety Matrix</span></a></li>
+            <li><a href="#sec-3" data-toc-link="sec-3"><span class="ltoc-num">03</span><span>SDKs, Ads, Billing &amp; Directories</span></a></li>
+            <li><a href="#sec-4" data-toc-link="sec-4"><span class="ltoc-num">04</span><span>On-Device AI, DSP &amp; Local Media</span></a></li>
+            <li><a href="#sec-5" data-toc-link="sec-5"><span class="ltoc-num">05</span><span>Wear OS, Auto, Cast &amp; Website</span></a></li>
+            <li><a href="#sec-6" data-toc-link="sec-6"><span class="ltoc-num">06</span><span>Android &amp; Wear OS Permissions</span></a></li>
+            <li><a href="#sec-7" data-toc-link="sec-7"><span class="ltoc-num">07</span><span>Retention, Deletion &amp; Device IDs</span></a></li>
+            <li><a href="#sec-8" data-toc-link="sec-8"><span class="ltoc-num">08</span><span>GDPR, CCPA/CPRA &amp; LGPD Rights</span></a></li>
+            <li><a href="#sec-9" data-toc-link="sec-9"><span class="ltoc-num">09</span><span>Children&#x27;s Privacy (18+)</span></a></li>
+            <li><a href="#sec-10" data-toc-link="sec-10"><span class="ltoc-num">10</span><span>Security, TLS &amp; Transfers</span></a></li>
             </ol>
           </div>
-          <div class="legal-toc__group">
-            <div class="legal-toc__part">Part II &middot; Legal Disclaimers, DMCA &amp; Terms of Use</div>
-            <ol start="11">
-              <li><a href="#sec-11">11. Neutral Conduit, Radio, Open RSS &amp; Lyrics Disclaimer</a></li>
-              <li><a href="#sec-12">12. Copyright, DMCA &amp; EU DSA Takedown Procedure</a></li>
-              <li><a href="#sec-13">13. Driving Safety, Hearing, AI Accuracy, Billing &amp; Liability</a></li>
-              <li><a href="#sec-14">14. Open-Source Licenses &amp; Trademark Non-Affiliation</a></li>
-              <li><a href="#sec-15">15. Changes to This Privacy Policy &amp; Legal Notice</a></li>
-              <li><a href="#sec-16">16. Official Developer, Privacy, EU DSA &amp; DMCA Contact</a></li>
+
+          <div class="ltoc-group">
+            <div class="ltoc-group__title">Part II &middot; Disclaimers &amp; DMCA</div>
+            <ol class="ltoc-list">
+            <li><a href="#sec-11" data-toc-link="sec-11"><span class="ltoc-num">11</span><span>Radio, RSS &amp; Lyrics Disclaimer</span></a></li>
+            <li><a href="#sec-12" data-toc-link="sec-12"><span class="ltoc-num">12</span><span>DMCA &amp; EU DSA Takedown Notice</span></a></li>
+            <li><a href="#sec-13" data-toc-link="sec-13"><span class="ltoc-num">13</span><span>Safety, AI, Billing &amp; Liability</span></a></li>
+            <li><a href="#sec-14" data-toc-link="sec-14"><span class="ltoc-num">14</span><span>Open-Source &amp; Trademarks</span></a></li>
+            <li><a href="#sec-15" data-toc-link="sec-15"><span class="ltoc-num">15</span><span>Policy Updates</span></a></li>
+            <li><a href="#sec-16" data-toc-link="sec-16"><span class="ltoc-num">16</span><span>Official Legal Contact</span></a></li>
+            </ol>
+          </div>
+
+          <div class="ldoc-sidebar__card">
+            <div class="ldoc-sidebar__card-k">Privacy / EU DSA / DMCA</div>
+            <a class="ldoc-sidebar__mail" href="mailto:support@hifiradio.app">support@hifiradio.app</a>
+            <div class="ldoc-sidebar__card-note">Typical DMCA response: 24&ndash;72 hours</div>
+          </div>
+        </div>
+      </aside>
+        <article class="ldoc-content">
+      <details class="ldoc-mobile-toc">
+        <summary>
+          <span class="ldoc-mobile-toc__title">Jump to Section (16 Sections)</span>
+          <span class="ldoc-mobile-toc__chev" aria-hidden="true">&#9662;</span>
+        </summary>
+        <div class="ldoc-mobile-toc__body">
+          <div class="ltoc-group">
+            <div class="ltoc-group__title">Part I &middot; Privacy Policy &amp; Data Safety</div>
+            <ol class="ltoc-list">
+            <li><a href="#sec-1" data-toc-link="sec-1"><span class="ltoc-num">01</span><span>Scope &amp; Entity Identity</span></a></li>
+            <li><a href="#sec-2" data-toc-link="sec-2"><span class="ltoc-num">02</span><span>Google Play Data Safety Matrix</span></a></li>
+            <li><a href="#sec-3" data-toc-link="sec-3"><span class="ltoc-num">03</span><span>SDKs, Ads, Billing &amp; Directories</span></a></li>
+            <li><a href="#sec-4" data-toc-link="sec-4"><span class="ltoc-num">04</span><span>On-Device AI, DSP &amp; Local Media</span></a></li>
+            <li><a href="#sec-5" data-toc-link="sec-5"><span class="ltoc-num">05</span><span>Wear OS, Auto, Cast &amp; Website</span></a></li>
+            <li><a href="#sec-6" data-toc-link="sec-6"><span class="ltoc-num">06</span><span>Android &amp; Wear OS Permissions</span></a></li>
+            <li><a href="#sec-7" data-toc-link="sec-7"><span class="ltoc-num">07</span><span>Retention, Deletion &amp; Device IDs</span></a></li>
+            <li><a href="#sec-8" data-toc-link="sec-8"><span class="ltoc-num">08</span><span>GDPR, CCPA/CPRA &amp; LGPD Rights</span></a></li>
+            <li><a href="#sec-9" data-toc-link="sec-9"><span class="ltoc-num">09</span><span>Children&#x27;s Privacy (18+)</span></a></li>
+            <li><a href="#sec-10" data-toc-link="sec-10"><span class="ltoc-num">10</span><span>Security, TLS &amp; Transfers</span></a></li>
+            </ol>
+          </div>
+          <div class="ltoc-group">
+            <div class="ltoc-group__title">Part II &middot; Disclaimers, DMCA &amp; Terms</div>
+            <ol class="ltoc-list">
+            <li><a href="#sec-11" data-toc-link="sec-11"><span class="ltoc-num">11</span><span>Radio, RSS &amp; Lyrics Disclaimer</span></a></li>
+            <li><a href="#sec-12" data-toc-link="sec-12"><span class="ltoc-num">12</span><span>DMCA &amp; EU DSA Takedown Notice</span></a></li>
+            <li><a href="#sec-13" data-toc-link="sec-13"><span class="ltoc-num">13</span><span>Safety, AI, Billing &amp; Liability</span></a></li>
+            <li><a href="#sec-14" data-toc-link="sec-14"><span class="ltoc-num">14</span><span>Open-Source &amp; Trademarks</span></a></li>
+            <li><a href="#sec-15" data-toc-link="sec-15"><span class="ltoc-num">15</span><span>Policy Updates</span></a></li>
+            <li><a href="#sec-16" data-toc-link="sec-16"><span class="ltoc-num">16</span><span>Official Legal Contact</span></a></li>
             </ol>
           </div>
         </div>
-      </nav>
-      <div class="legal-part-banner" id="part-1">
-        <span>PART I</span>
-        <h2>Privacy Policy &amp; Google Play Data Safety Disclosures</h2>
-      </div>
-
-      <section class="legal-section" id="sec-1">
-        <h3>1. Scope, Developer Entity &amp; Covered Platforms</h3>
-        <p><strong>Phoenix Global Studios</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) develops and operates the <strong>FM Radio: HiFi Radio AM FM</strong> application (Google Play Package ID: <code>com.hifiradio.fmradio</code>, hereinafter the &ldquo;App&rdquo;) and its official companion website at <a href="https://hifiradio.app/">https://hifiradio.app/</a> (the &ldquo;Website&rdquo;).</p>
-        <p>This Privacy Policy explains how user data is collected, processed, shared, retained, and protected across every supported platform and form factor, in compliance with the <strong>Google Play User Data Policy</strong>, Google Play <strong>Data Safety</strong> requirements, the <strong>Google EU User Consent Policy (EUUCP)</strong>, the EU/UK General Data Protection Regulation (<strong>GDPR</strong>), the California Consumer Privacy Act / Privacy Rights Act (<strong>CCPA/CPRA</strong>), and Brazil&#x27;s General Data Protection Law (<strong>LGPD</strong>):</p>
-        <ul>
-          <li><strong>Android Mobile, Tablet, ChromeOS / Desktop &amp; Android XR</strong> (<code>com.hifiradio.fmradio</code> primary edition);</li>
-          <li><strong>Android Auto</strong> in-car media integration (via AndroidX Media3 <code>MediaLibraryService</code>);</li>
-          <li><strong>Wear OS by Google</strong> standalone and companion smartwatch edition (<code>com.hifiradio.fmradio</code> Wear edition, strictly ad-free); and</li>
-          <li><strong>Official Website &amp; Web Tuner Preview</strong> hosted at <code>https://hifiradio.app/</code> and metadata directory gateway <code>https://edge.hifiradio.app</code>.</li>
-        </ul>
-      </section>
-
-      <section class="legal-section" id="sec-2">
-        <h3>2. Google Play Data Safety Disclosure Matrix</h3>
-        <p>The App does <strong>not</strong> require or offer user account registration, does <strong>not</strong> operate any developer-owned cloud user database, and performs all 32-band HiFi DSP processing, spatial reverb rendering, and live English AI subtitle transcription <strong>100% locally on your device</strong>. However, certified third-party SDKs embedded in the primary Android edition (such as Google AdMob, Google Play Services, Google Cast, and Google ML Kit) automatically collect and share specific device, telemetry, and coarse network signals over encrypted HTTPS/TLS connections.</p>
-        <p>In exact 1:1 alignment with our live <strong>Google Play Console Data Safety</strong> declaration, the matrix below discloses every required data category and data type transmitted off your device:</p>
-
-        <div class="legal-table-wrap">
-          <table class="legal-table">
-            <thead>
-              <tr>
-                <th>Google Play Category &amp; Data Type</th>
-                <th>Concrete Examples</th>
-                <th>Collected / Shared</th>
-                <th>Ephemeral &amp; User Control</th>
-                <th>Declared Purposes (Exact Play Alignment)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Device or other IDs</strong><br><span class="legal-muted">Device or other IDs</span></td>
-                <td>Google Advertising ID (AAID), Android ID, App Set ID, Play Services Installation ID</td>
-                <td>
-                  <span class="legal-pill">Collected: Yes</span>
-                  <span class="legal-pill">Shared: Yes</span>
-                </td>
-                <td><strong>Ephemeral: No.</strong><br>Required for SDK operation; ad personalization is controlled via Google UMP consent and Android system Ads settings.</td>
-                <td>
-                  <strong>Collected for:</strong> App functionality; Analytics; Advertising or marketing; Fraud prevention, security, and compliance.<br>
-                  <strong>Shared for:</strong> Analytics; Advertising or marketing; Fraud prevention, security, and compliance.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Location</strong><br><span class="legal-muted">Approximate location</span></td>
-                <td>Coarse IP-derived country/region/city for &ldquo;Nearby&rdquo; radio matching &amp; AdMob regional compliance (<strong>NO precise GPS</strong>)</td>
-                <td>
-                  <span class="legal-pill">Collected: Yes</span>
-                  <span class="legal-pill">Shared: Yes</span>
-                </td>
-                <td><strong>Ephemeral: No.</strong><br>Required for regional directory &amp; ad compliance; <strong>no GPS or system location permission is ever requested.</strong></td>
-                <td>
-                  <strong>Collected for:</strong> App functionality; Analytics; Advertising or marketing; Fraud prevention, security, and compliance; Personalization.<br>
-                  <strong>Shared for:</strong> Analytics; Advertising or marketing; Fraud prevention, security, and compliance.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>App activity</strong><br><span class="legal-muted">App interactions</span></td>
-                <td>Ad impressions, ad clicks, SDK interaction telemetry</td>
-                <td>
-                  <span class="legal-pill">Collected: Yes</span>
-                  <span class="legal-pill">Shared: Yes</span>
-                </td>
-                <td><strong>Ephemeral: No.</strong><br>Required for SDK measurement and invalid-traffic protection; encrypted via HTTPS/TLS.</td>
-                <td>
-                  <strong>Collected for:</strong> App functionality; Analytics; Advertising or marketing; Fraud prevention, security, and compliance.<br>
-                  <strong>Shared for:</strong> Analytics; Advertising or marketing; Fraud prevention, security, and compliance.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>App info and performance</strong><br><span class="legal-muted">Crash logs</span></td>
-                <td>SDK crash/ANR stability traces (note: the App&#x27;s local <code>CrashBlackbox</code> file remains 100% on-device unless you manually email support)</td>
-                <td>
-                  <span class="legal-pill">Collected: Yes</span>
-                  <span class="legal-pill">Shared: Yes</span>
-                </td>
-                <td><strong>Ephemeral: No.</strong><br>Required for SDK stability monitoring; encrypted via HTTPS/TLS.</td>
-                <td>
-                  <strong>Collected for:</strong> App functionality; Analytics; Fraud prevention, security, and compliance.<br>
-                  <strong>Shared for:</strong> Analytics; Fraud prevention, security, and compliance.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>App info and performance</strong><br><span class="legal-muted">Diagnostics</span></td>
-                <td>Ad load latency, SDK initialization health, model download integrity metrics</td>
-                <td>
-                  <span class="legal-pill">Collected: Yes</span>
-                  <span class="legal-pill">Shared: Yes</span>
-                </td>
-                <td><strong>Ephemeral: No.</strong><br>Required for SDK reliability and performance diagnostics; encrypted via HTTPS/TLS.</td>
-                <td>
-                  <strong>Collected for:</strong> App functionality; Analytics; Fraud prevention, security, and compliance.<br>
-                  <strong>Shared for:</strong> Analytics; Fraud prevention, security, and compliance.
-                </td>
-              </tr>
-            </tbody>
-          </table>
+      </details>
+        <div class="lpart-head" id="part-1">
+          <div class="lpart-head__kicker">PART I &middot; SECTIONS 01&ndash;10</div>
+          <h2>Privacy Policy &amp; Google Play Data Safety Disclosures</h2>
+          <p>Complete transparency on what certified SDKs collect or share, how on-device processing protects your audio, and how you control your privacy across every Android form factor.</p>
         </div>
 
-        <div class="legal-box legal-box--safe">
-          <strong>Data We Explicitly Do NOT Collect or Access:</strong>
-          <ul>
-            <li><strong>No User Accounts or Credentials:</strong> We do not ask you to sign up, create a password, or provide your real name, physical address, phone number, contacts, call logs, or SMS messages.</li>
-            <li><strong>No Precise GPS Location:</strong> The App declares zero <code>ACCESS_FINE_LOCATION</code> or <code>ACCESS_COARSE_LOCATION</code> permissions.</li>
-            <li><strong>No Microphone or Audio Uploads:</strong> The App declares zero <code>RECORD_AUDIO</code> permission and never records, stores, or uploads live broadcasts, voice memos, or personal music files to any server.</li>
-            <li><strong>No Firebase Analytics / Crashlytics &amp; Zero Wear OS Ads:</strong> The App does not integrate Firebase Analytics or Crashlytics, and the Wear OS edition contains zero advertising SDKs.</li>
+        <section class="lsec" id="sec-1">
+          <div class="lsec__head">
+            <span class="lsec__num">01</span>
+            <h3>Scope, Developer Entity &amp; Covered Platforms</h3>
+          </div>
+          <p><strong>Phoenix Global Studios</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) develops and operates the <strong>FM Radio: HiFi Radio AM FM</strong> application (Google Play Package ID: <code>com.hifiradio.fmradio</code>, hereinafter the &ldquo;App&rdquo;) and its official companion website at <a href="https://hifiradio.app/">https://hifiradio.app/</a> (the &ldquo;Website&rdquo;).</p>
+          <p>This Privacy Policy governs how user data is collected, used, shared, retained, and safeguarded across every platform we distribute, in compliance with the <strong>Google Play User Data Policy</strong>, Google Play <strong>Data Safety</strong> framework, the <strong>Google EU User Consent Policy (EUUCP)</strong>, the EU/UK General Data Protection Regulation (<strong>GDPR</strong>), the California Consumer Privacy Act / Privacy Rights Act (<strong>CCPA/CPRA</strong>), and Brazil&#x27;s General Data Protection Law (<strong>LGPD</strong>):</p>
+          <div class="lgrid-2">
+            <div class="lmini-card">
+              <div class="lmini-card__t">Android Mobile, Tablet, Desktop &amp; XR</div>
+              <p>Primary Android distribution (<code>com.hifiradio.fmradio</code>) for phones, 7&Prime;/10&Prime; tablets, ChromeOS / Android Desktop, and Android XR.</p>
+            </div>
+            <div class="lmini-card">
+              <div class="lmini-card__t">Android Auto In-Car Media</div>
+              <p>In-vehicle media browsing and playback via AndroidX Media3 <code>MediaLibraryService</code> with automatic ad suppression during projection.</p>
+            </div>
+            <div class="lmini-card">
+              <div class="lmini-card__t">Wear OS by Google (Ad-Free)</div>
+              <p>Standalone &amp; companion smartwatch edition (<code>com.hifiradio.fmradio</code> Watch track) containing zero advertising SDKs.</p>
+            </div>
+            <div class="lmini-card">
+              <div class="lmini-card__t">Official Website &amp; Web Tuner</div>
+              <p>Documentation and preview site at <code>https://hifiradio.app/</code> plus stateless metadata gateway <code>https://edge.hifiradio.app</code>.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="lsec" id="sec-2">
+          <div class="lsec__head">
+            <span class="lsec__num">02</span>
+            <h3>Google Play Data Safety Disclosure Matrix</h3>
+          </div>
+          <p>The App requires <strong>no user account registration</strong>, maintains <strong>no developer-owned cloud user database</strong>, and executes all 32-band HiFi DSP rendering, spatial room acoustics, and live English AI subtitle transcription <strong>100% locally on your device</strong>. Certified third-party SDKs integrated into the primary Android edition (Google AdMob, Google Play Services, Google Cast, and Google ML Kit) automatically collect and share specific device, interaction, diagnostic, and coarse network signals over encrypted HTTPS/TLS connections.</p>
+          <p>In exact <strong>1:1 alignment</strong> with our live Google Play Console Data Safety declaration, the table below itemizes all five declared data types across four categories:</p>
+
+          <div class="ltable-wrap">
+            <table class="ltable ltable--ds">
+              <thead>
+                <tr>
+                  <th style="width:19%">Data Category &amp; Type</th>
+                  <th style="width:22%">Concrete Examples</th>
+                  <th style="width:14%">Status</th>
+                  <th style="width:19%">Handling &amp; Control</th>
+                  <th style="width:26%">Declared Purposes (Play Exact Match)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-col="Data Category &amp; Type"><strong>Device or other IDs</strong><br><span class="lmuted">Device or other IDs</span></td>
+                  <td data-col="Concrete Examples">Google Advertising ID (AAID), Android ID, App Set ID, Play Services Installation ID</td>
+                  <td data-col="Status">
+                    <span class="lchip lchip--info">Collected: Yes</span>
+                    <span class="lchip lchip--amber">Shared: Yes</span>
+                  </td>
+                  <td data-col="Handling &amp; Control"><strong>Ephemeral: No</strong><br><span class="lmuted">Required by SDKs; personalized ads controlled via Google UMP &amp; Android Ads settings.</span></td>
+                  <td data-col="Declared Purposes">
+                    <div class="lpurp"><strong>Collected:</strong> App functionality; Analytics; Advertising or marketing; Fraud prevention, security, and compliance.</div>
+                    <div class="lpurp"><strong>Shared:</strong> Analytics; Advertising or marketing; Fraud prevention, security, and compliance.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-col="Data Category &amp; Type"><strong>Location</strong><br><span class="lmuted">Approximate location</span></td>
+                  <td data-col="Concrete Examples">Coarse IP-derived country/region/city for &ldquo;Nearby&rdquo; radio discovery &amp; AdMob geo-compliance (<strong>NO precise GPS</strong>)</td>
+                  <td data-col="Status">
+                    <span class="lchip lchip--info">Collected: Yes</span>
+                    <span class="lchip lchip--amber">Shared: Yes</span>
+                  </td>
+                  <td data-col="Handling &amp; Control"><strong>Ephemeral: No</strong><br><span class="lmuted">Required for regional directories &amp; ad compliance; <strong>zero GPS permission requested.</strong></span></td>
+                  <td data-col="Declared Purposes">
+                    <div class="lpurp"><strong>Collected:</strong> App functionality; Analytics; Advertising or marketing; Fraud prevention, security, and compliance; Personalization.</div>
+                    <div class="lpurp"><strong>Shared:</strong> Analytics; Advertising or marketing; Fraud prevention, security, and compliance.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-col="Data Category &amp; Type"><strong>App activity</strong><br><span class="lmuted">App interactions</span></td>
+                  <td data-col="Concrete Examples">Ad impressions, ad clicks, SDK interaction telemetry</td>
+                  <td data-col="Status">
+                    <span class="lchip lchip--info">Collected: Yes</span>
+                    <span class="lchip lchip--amber">Shared: Yes</span>
+                  </td>
+                  <td data-col="Handling &amp; Control"><strong>Ephemeral: No</strong><br><span class="lmuted">Required for ad attribution &amp; invalid-traffic defense; encrypted via HTTPS/TLS.</span></td>
+                  <td data-col="Declared Purposes">
+                    <div class="lpurp"><strong>Collected:</strong> App functionality; Analytics; Advertising or marketing; Fraud prevention, security, and compliance.</div>
+                    <div class="lpurp"><strong>Shared:</strong> Analytics; Advertising or marketing; Fraud prevention, security, and compliance.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-col="Data Category &amp; Type"><strong>App info &amp; performance</strong><br><span class="lmuted">Crash logs</span></td>
+                  <td data-col="Concrete Examples">SDK crash &amp; ANR traces (the App&#x27;s local <code>CrashBlackbox</code> log stays 100% on-device unless you manually email support)</td>
+                  <td data-col="Status">
+                    <span class="lchip lchip--info">Collected: Yes</span>
+                    <span class="lchip lchip--amber">Shared: Yes</span>
+                  </td>
+                  <td data-col="Handling &amp; Control"><strong>Ephemeral: No</strong><br><span class="lmuted">Required for SDK stability diagnostics; encrypted via HTTPS/TLS.</span></td>
+                  <td data-col="Declared Purposes">
+                    <div class="lpurp"><strong>Collected:</strong> App functionality; Analytics; Fraud prevention, security, and compliance.</div>
+                    <div class="lpurp"><strong>Shared:</strong> Analytics; Fraud prevention, security, and compliance.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-col="Data Category &amp; Type"><strong>App info &amp; performance</strong><br><span class="lmuted">Diagnostics</span></td>
+                  <td data-col="Concrete Examples">Ad load latency, SDK initialization health, offline model download integrity metrics</td>
+                  <td data-col="Status">
+                    <span class="lchip lchip--info">Collected: Yes</span>
+                    <span class="lchip lchip--amber">Shared: Yes</span>
+                  </td>
+                  <td data-col="Handling &amp; Control"><strong>Ephemeral: No</strong><br><span class="lmuted">Required for SDK reliability monitoring; encrypted via HTTPS/TLS.</span></td>
+                  <td data-col="Declared Purposes">
+                    <div class="lpurp"><strong>Collected:</strong> App functionality; Analytics; Fraud prevention, security, and compliance.</div>
+                    <div class="lpurp"><strong>Shared:</strong> Analytics; Fraud prevention, security, and compliance.</div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="lcallout lcallout--emerald">
+            <div class="lcallout__title">Data We Explicitly Do NOT Collect or Access</div>
+            <div class="lcheck-grid">
+              <div><strong>No Accounts or Personal Identity</strong><span>No login, password, real name, mailing address, phone number, contacts, call logs, or SMS.</span></div>
+              <div><strong>No Precise GPS Location</strong><span>Zero <code>ACCESS_FINE_LOCATION</code> or <code>ACCESS_COARSE_LOCATION</code> permissions declared anywhere.</span></div>
+              <div><strong>No Microphone or Audio Uploads</strong><span>Zero <code>RECORD_AUDIO</code> permission; radio streams, voice memos, and local tracks never upload to servers.</span></div>
+              <div><strong>Zero Firebase &amp; Zero Wear OS Ads</strong><span>No Firebase Analytics/Crashlytics anywhere, and zero advertising SDKs in the Wear OS edition.</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="lsec" id="sec-3">
+          <div class="lsec__head">
+            <span class="lsec__num">03</span>
+            <h3>Third-Party SDKs, Advertising, Play Billing &amp; Public Directories</h3>
+          </div>
+          <p>Below is a complete inventory of every third-party SDK and public network directory integrated into the App, together with links to their official privacy policies:</p>
+
+          <div class="lsdk-list">
+            <article class="lsdk-card">
+              <div class="lsdk-card__top">
+                <h4>Google AdMob, Privacy Sandbox on Android &amp; Google UMP</h4>
+                <span class="lchip lchip--amber">Advertising &amp; Consent (CMP)</span>
+              </div>
+              <p>Libraries: <code>com.google.android.gms:play-services-ads</code> &amp; <code>com.google.android.ump:user-messaging-platform</code>. For non-VIP users on phone, tablet, Chromebook, and Android XR (never on Wear OS and never during Android Auto projection), AdMob serves banner, app-open, and optional rewarded ads (for temporary AI subtitle access). AdMob collects and shares <strong>Device or other IDs</strong> (AAID, App Set ID), IP-derived <strong>Approximate location</strong>, <strong>App interactions</strong>, and <strong>Crash logs / Diagnostics</strong> for ad delivery, analytics, and invalid-traffic defense. In the EEA, UK, Switzerland, and applicable US states, consent is collected via Google UMP (IAB TCF v2.2 compliant) before initializing AdMob.</p>
+              <div class="lsdk-card__links">
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy &#8599;</a>
+                <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information From Partner Apps (EUUCP) &#8599;</a>
+              </div>
+            </article>
+
+            <article class="lsdk-card">
+              <div class="lsdk-card__top">
+                <h4>First-Party Ecosystem Fallback (SuperCode IDE)</h4>
+                <span class="lchip lchip--slate">First-Party · Zero Tracking</span>
+              </div>
+              <p>When offline or when AdMob banner inventory is unavailable, non-VIP editions may display a static first-party banner for Phoenix Global Studios&#x27; sister developer tool (<em>Code Editor: SuperCode IDE</em>). This local fallback uses zero third-party ad SDKs and conducts zero behavioral tracking.</p>
+            </article>
+
+            <article class="lsdk-card">
+              <div class="lsdk-card__top">
+                <h4>Google Play Billing V8</h4>
+                <span class="lchip lchip--info">Subscriptions &amp; Entitlements</span>
+              </div>
+              <p>Library: <code>com.android.billingclient:billing</code>. Optional VIP subscriptions and purchase restorations are processed exclusively by Google Play on Google&#x27;s secure infrastructure. Phoenix Global Studios operates no billing server, never accesses your payment card or bank account, and verifies entitlement status locally via Google Play BillingClient.</p>
+            </article>
+
+            <article class="lsdk-card">
+              <div class="lsdk-card__top">
+                <h4>Google ML Kit On-Device Translation</h4>
+                <span class="lchip lchip--emerald">On-Device Neural Translation</span>
+              </div>
+              <p>Library: <code>com.google.mlkit:translate</code>. All subtitle and lyrics translations execute 100% locally on your device. When you choose to download an offline neural language pack (~30 MB), ML Kit&#x27;s internal <code>datatransport</code> service transmits installation/device identifiers and download integrity diagnostics to Google over HTTPS.</p>
+            </article>
+
+            <article class="lsdk-card">
+              <div class="lsdk-card__top">
+                <h4>Google Cast, Play Core &amp; Wearable Data Layer</h4>
+                <span class="lchip lchip--info">Platform Services</span>
+              </div>
+              <p><code>play-services-cast-framework</code> discovers local Chromecast receivers; Play Core libraries (<code>app-update</code>, <code>review</code>, and <code>asset-delivery</code> for on-demand <code>vosk_model_asset</code> and <code>reverb_ir_asset</code> packs) communicate with Google Play Services over HTTPS for secure delivery; and <code>play-services-wearable</code> syncs playback state and favorites locally between your paired Android phone and Wear OS smartwatch without touching any developer server.</p>
+            </article>
+
+            <article class="lsdk-card">
+              <div class="lsdk-card__top">
+                <h4>Public Radio &amp; Open RSS 2.0 Podcast Directories</h4>
+                <span class="lchip lchip--slate">Public Metadata Only</span>
+              </div>
+              <p>The App retrieves publicly listed station metadata and open RSS 2.0 podcast directories over HTTPS from community/public directories including <strong>Radio-Browser</strong> (<code>api.radio-browser.info</code>), <strong>SomaFM</strong> (<code>api.somafm.com</code>), and the public <strong>Apple Podcast Search &amp; Charts Directory</strong> (<code>itunes.apple.com</code> / <code>rss.marketingtools.apple.com</code>), plus user-pasted third-party RSS 2.0 XML feeds.</p>
+              <div class="lsdk-card__links">
+                <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy &#8599;</a>
+              </div>
+            </article>
+
+            <article class="lsdk-card">
+              <div class="lsdk-card__top">
+                <h4>Coarse IP Geolocation &amp; City Lookup (Zero GPS)</h4>
+                <span class="lchip lchip--slate">Regional Station Discovery</span>
+              </div>
+              <p>To match &ldquo;Nearby&rdquo; radio stations without requesting GPS permissions, the App may query public IP-to-country/city endpoints (<code>ipapi.co</code>, <code>ipwho.is</code>, <code>freeipapi.com</code>) over HTTPS. When you type an uncommon city name not in our built-in offline 1,024-city index, the App queries <strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) solely to resolve the city&#x27;s country/region code.</p>
+              <div class="lsdk-card__links">
+                <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">OpenStreetMap Privacy Policy &#8599;</a>
+              </div>
+            </article>
+
+            <article class="lsdk-card">
+              <div class="lsdk-card__top">
+                <h4>Optional Community Lyrics &amp; 6-Layer Local PII Firewall</h4>
+                <span class="lchip lchip--emerald">Sanitized Metadata Only</span>
+              </div>
+              <p>When you opt into automatic synchronized lyrics matching for local music tracks, the App queries open community lyrics services (<code>lrclib.net</code> and fallback <code>api.lrc.cx</code>) over HTTPS. Before any query leaves your phone, an on-device <strong>6-layer PII Privacy Firewall</strong> strictly blocks voice memos, call recordings, and messenger/recorder folders, and strips local file paths and usernames so only sanitized song title and artist metadata are queried.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="lsec" id="sec-4">
+          <div class="lsec__head">
+            <span class="lsec__num">04</span>
+            <h3>100% On-Device AI Subtitles, Audio DSP &amp; Local Lossless Media</h3>
+          </div>
+          <ul class="lclean-list">
+            <li><strong>On-Device AI Speech Recognition (Live English Subtitles):</strong> When you turn on live CC subtitles, playback audio is decoded exclusively inside volatile memory (RAM) using the embedded Apache 2.0 <strong>Vosk</strong> speech engine (<code>vosk-model-small-en-us-0.15</code>). Broadcast audio and spoken words are <strong>never</strong> recorded to storage or uploaded to our servers or any cloud AI API.</li>
+            <li><strong>On-Device HiFi Mastering DSP &amp; Spatial Convolution Reverb:</strong> The 32-band graphic equalizer, dynamic limiter, and true-stereo room acoustics engine (using proprietary Phoenix Global Studios original impulse response assets) run entirely in native C++ on your device&#x27;s CPU with zero cloud processing.</li>
+            <li><strong>Local Lossless Audio &amp; LRC Files (Android SAF &amp; Desktop Intents):</strong> On phones, tablets, Chromebooks, and Android XR, local tracks (FLAC, WAV, ALAC, APE, MP3, M4A, OGG) and <code>.lrc</code> files are read strictly from folders you explicitly grant via Android&#x27;s system <strong>Storage Access Framework (SAF)</strong> or files you explicitly open/share via system <code>ACTION_VIEW</code> / <code>ACTION_SEND</code> intents. Your personal files never leave your device.</li>
           </ul>
+        </section>
+
+        <section class="lsec" id="sec-5">
+          <div class="lsec__head">
+            <span class="lsec__num">05</span>
+            <h3>Multi-Platform Disclosures (Wear OS 5, Android Auto, Casting &amp; Website)</h3>
+          </div>
+          <div class="lgrid-2">
+            <div class="lplat-card">
+              <div class="lplat-card__head"><strong>Wear OS 5 Smartwatch Edition</strong><span class="lchip lchip--emerald">100% Ad-Free</span></div>
+              <p>Contains <strong>zero AdMob or advertising SDKs</strong>. Because Wear OS omits Android&#x27;s SAF folder picker, the watch app requests <code>READ_MEDIA_AUDIO</code> (or <code>READ_EXTERNAL_STORAGE</code> on Wear API &le; 32) strictly to read audio files synced onto your watch via <code>MediaStore</code>. Companion controls and favorites sync locally via Google Play Services Wearable Data Layer.</p>
+            </div>
+            <div class="lplat-card">
+              <div class="lplat-card__head"><strong>Android Auto In-Car Mode</strong><span class="lchip lchip--info">Silent Projection</span></div>
+              <p>During active Android Auto projection, banner and full-screen ads are automatically suppressed (<code>silent / occluded</code>) to prevent visual or audio driver distraction. Media browsing and steering-wheel controls operate natively via AndroidX Media3 <code>MediaLibraryService</code>.</p>
+            </div>
+            <div class="lplat-card">
+              <div class="lplat-card__head"><strong>DLNA / UPnP &amp; Google Cast</strong><span class="lchip lchip--slate">Local LAN Only</span></div>
+              <p>Smart TV and speaker discovery runs strictly on your local Wi-Fi network (LAN). When casting local lossless audio or relaying streams to a DLNA device, the App creates a temporary local-LAN-only HTTP stream endpoint bound to your private Wi-Fi IP&mdash;never exposed to the public internet and terminated automatically when casting ends.</p>
+            </div>
+            <div class="lplat-card">
+              <div class="lplat-card__head"><strong>Website &amp; Edge Web Tuner</strong><span class="lchip lchip--emerald">Zero Proxy · Zero Logs</span></div>
+              <p><code>https://hifiradio.app/</code> uses browser <code>localStorage</code> solely for functional theme/language preferences with <strong>zero cross-site ad cookies</strong>. Our metadata gateway <code>https://edge.hifiradio.app</code> performs <strong>zero audio proxying, zero rebroadcasting, zero recording, and zero IP/listening-history logging</strong>: your browser plays original public broadcaster HTTPS/HLS streams directly, and Cloudflare <code>request.cf</code> is read strictly in-memory per request.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="lsec" id="sec-6">
+          <div class="lsec__head">
+            <span class="lsec__num">06</span>
+            <h3>Complete Android &amp; Wear OS System Permissions Disclosure</h3>
+          </div>
+          <p>Every Android permission declared directly by our code or automatically merged by certified Google SDKs into our signed release bundles (all 17 merged permissions across <code>:app</code> and <code>:wear</code>) is documented below:</p>
+
+          <div class="ltable-wrap">
+            <table class="ltable ltable--perm">
+              <thead>
+                <tr>
+                  <th style="width:36%">System Permission</th>
+                  <th style="width:22%">Module / Source</th>
+                  <th style="width:42%">Strict Functional Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-col="System Permission"><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td>
+                  <td data-col="Module / Source">Main App &amp; Wear OS</td>
+                  <td data-col="Strict Functional Purpose">Stream public online radio and open RSS podcasts, query public directories, detect network changes, and download optional offline AI subtitle packs.</td>
+                </tr>
+                <tr>
+                  <td data-col="System Permission"><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code><br><code>WAKE_LOCK</code></td>
+                  <td data-col="Module / Source">Main App &amp; Wear OS</td>
+                  <td data-col="Strict Functional Purpose">Keep HiFi audio playing reliably with a visible media notification when your screen is locked, switching apps, casting, or driving with Android Auto.</td>
+                </tr>
+                <tr>
+                  <td data-col="System Permission"><code>FOREGROUND_SERVICE_DATA_SYNC</code></td>
+                  <td data-col="Module / Source">Main App <span class="lmuted">(Play Asset Delivery SDK)</span></td>
+                  <td data-col="Strict Functional Purpose">Used exclusively by Google Play Core&#x27;s <code>ExtractionForegroundService</code> on Android 14&ndash;16 to unpack on-demand offline packs (<code>vosk_model_asset</code> / <code>reverb_ir_asset</code>).</td>
+                </tr>
+                <tr>
+                  <td data-col="System Permission"><code>POST_NOTIFICATIONS</code></td>
+                  <td data-col="Module / Source">Main App &amp; Wear OS</td>
+                  <td data-col="Strict Functional Purpose">Display persistent Android 13+ media playback controls in the notification shade. We never send promotional push spam.</td>
+                </tr>
+                <tr>
+                  <td data-col="System Permission"><code>ACCESS_WIFI_STATE</code><br><code>CHANGE_WIFI_MULTICAST_STATE</code></td>
+                  <td data-col="Module / Source">Main App</td>
+                  <td data-col="Strict Functional Purpose">Discover UPnP/DLNA smart TVs and Google Cast speakers on your private local Wi-Fi network (LAN).</td>
+                </tr>
+                <tr>
+                  <td data-col="System Permission"><code>BLUETOOTH</code> (&le;API 30)<br><code>BLUETOOTH_CONNECT</code></td>
+                  <td data-col="Module / Source">Main App</td>
+                  <td data-col="Strict Functional Purpose">Read active Bluetooth audio output route and codec sample rate (e.g., LDAC / aptX / AAC) for HiFi sample-rate matching. Never scans or tracks nearby devices.</td>
+                </tr>
+                <tr>
+                  <td data-col="System Permission"><code>com.google.android.gms.permission.AD_ID</code></td>
+                  <td data-col="Module / Source">Main App</td>
+                  <td data-col="Strict Functional Purpose">Allows Google AdMob to access the resettable Advertising ID for ad serving, analytics, and fraud prevention (disabled for VIP users and governed by UMP consent).</td>
+                </tr>
+                <tr>
+                  <td data-col="System Permission"><code>ACCESS_ADSERVICES_AD_ID</code><br><code>ACCESS_ADSERVICES_ATTRIBUTION</code><br><code>ACCESS_ADSERVICES_TOPICS</code></td>
+                  <td data-col="Module / Source">Main App <span class="lmuted">(Google Mobile Ads SDK 23.6.0)</span></td>
+                  <td data-col="Strict Functional Purpose">Merged automatically by the Google Mobile Ads SDK for Privacy Sandbox on Android measurement and relevance, subject to Android OS Ad Privacy settings and UMP consent.</td>
+                </tr>
+                <tr>
+                  <td data-col="System Permission"><code>com.android.vending.BILLING</code></td>
+                  <td data-col="Module / Source">Main App</td>
+                  <td data-col="Strict Functional Purpose">Handle optional VIP subscriptions and purchase restorations exclusively via Google Play Billing V8.</td>
+                </tr>
+                <tr>
+                  <td data-col="System Permission"><code>READ_MEDIA_AUDIO</code><br><code>READ_EXTERNAL_STORAGE</code> (&le;API 32)</td>
+                  <td data-col="Module / Source">Wear OS Only</td>
+                  <td data-col="Strict Functional Purpose">Required solely on Wear OS smartwatches (which lack Android SAF) to read local audio files synced by you onto the watch via <code>MediaStore</code>.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="lsec" id="sec-7">
+          <div class="lsec__head">
+            <span class="lsec__num">07</span>
+            <h3>Data Retention, Account &amp; Data Deletion, Ad Consent &amp; Device IDs</h3>
+          </div>
+
+          <div class="lcallout lcallout--info">
+            <div class="lcallout__title">No Account Creation / Account Deletion Clarity</div>
+            <p style="margin:0"><strong>FM Radio: HiFi Radio AM FM</strong> does <strong>not</strong> offer or require user account registration. Consequently, no developer-hosted user accounts or cloud user profiles exist to delete, and Phoenix Global Studios retains <strong>zero personal user data</strong> on developer-owned servers.</p>
+          </div>
+
+          <ul class="lclean-list">
+            <li><strong>On-Device Storage Retention:</strong> Favorites, recent history, 32-band EQ presets, offline subtitle models, and local <code>CrashBlackbox</code> logs stay exclusively on your device until you clear App storage or uninstall the App.</li>
+            <li><strong>Voluntary Support &amp; DMCA Correspondence:</strong> Emails voluntarily sent to <a href="mailto:support@hifiradio.app">support@hifiradio.app</a> are retained only as long as reasonably necessary to resolve your request or satisfy legal/DMCA recordkeeping, and will be permanently erased within <strong>30 days</strong> of your written deletion request unless legal retention applies.</li>
+            <li><strong>Third-Party SDK Retention:</strong> Data processed by Google AdMob, Google Play Services, and Google ML Kit is retained and deleted in accordance with <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener noreferrer">Google&#x27;s Data Retention Policies &#8599;</a>.</li>
+          </ul>
+
+          <div class="lgrid-2 lctrl-grid">
+            <div class="lctrl-card">
+              <div class="lctrl-card__num">Control 01</div>
+              <h4>Withdraw or Edit Ad Consent In-App</h4>
+              <p>In regulated regions (EEA, UK, Switzerland, applicable US states), open <strong>Control Center (My tab) &rarr; Privacy &amp; Ad Settings</strong> anytime to reopen Google UMP and modify or withdraw consent immediately.</p>
+            </div>
+            <div class="lctrl-card">
+              <div class="lctrl-card__num">Control 02</div>
+              <h4>Reset or Delete Advertising ID (AAID)</h4>
+              <p>Open Android <code>Settings &rarr; Google &rarr; All services &rarr; Ads &rarr; Reset advertising ID</code> or <code>Delete advertising ID</code> (or <code>Settings &rarr; Privacy &rarr; Ads</code>). Manage Privacy Sandbox under <code>Ads &rarr; Ad privacy</code>.</p>
+            </div>
+            <div class="lctrl-card">
+              <div class="lctrl-card__num">Control 03</div>
+              <h4>Erase All Local App Data &amp; Crash Logs</h4>
+              <p>Open Android <code>Settings &rarr; Apps &rarr; FM Radio: HiFi Radio AM FM &rarr; Storage &rarr; Clear data</code>, or uninstall the App to permanently wipe all on-device data.</p>
+            </div>
+            <div class="lctrl-card">
+              <div class="lctrl-card__num">Control 04</div>
+              <h4>Request Support Email Deletion</h4>
+              <p>Email <a href="mailto:support@hifiradio.app?subject=Privacy%20Data%20Deletion%20Request">support@hifiradio.app</a> from the email address used to contact us; we complete verified correspondence deletion within 30 days.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="lsec" id="sec-8">
+          <div class="lsec__head">
+            <span class="lsec__num">08</span>
+            <h3>Regional Privacy Rights (GDPR / EEA / UK / Switzerland, CCPA / CPRA &amp; LGPD)</h3>
+          </div>
+          <ul class="lclean-list">
+            <li><strong>EEA, United Kingdom &amp; Switzerland (GDPR / UK GDPR / FADP):</strong> Third-party SDK processing for personalized advertising relies on your explicit <strong>consent</strong> (Art. 6(1)(a) GDPR via Google UMP / IAB TCF v2.2); core playback connectivity, security, and fraud prevention rely on <strong>performance of a requested service</strong> (Art. 6(1)(b)) or <strong>legitimate interests</strong> (Art. 6(1)(f)). You have the right to access, rectify, erase, restrict, or object to processing, withdraw consent at any time without affecting prior lawful processing, and lodge a complaint with your supervisory Data Protection Authority.</li>
+            <li><strong>California (CCPA / CPRA) &amp; US State Privacy Laws:</strong> Phoenix Global Studios does <strong>not</strong> sell personal information for monetary consideration. Sharing of Device IDs or ad interaction signals with Google AdMob for cross-context behavioral advertising may qualify as &ldquo;sharing&rdquo; under CPRA; you may opt out anytime via in-app <strong>Privacy &amp; Ad Settings</strong>, Android&#x27;s <strong>Delete Advertising ID</strong> setting, or ad-free VIP. We will never discriminate against you for exercising your privacy rights.</li>
+            <li><strong>Brazil (LGPD) &amp; Global Users:</strong> You may request confirmation, access, correction, anonymization, deletion, or consent revocation anytime via <a href="mailto:support@hifiradio.app">support@hifiradio.app</a>.</li>
+          </ul>
+        </section>
+
+        <section class="lsec" id="sec-9">
+          <div class="lsec__head">
+            <span class="lsec__num">09</span>
+            <h3>Children&#x27;s Privacy &amp; Target Audience (18+)</h3>
+          </div>
+          <p><strong>FM Radio: HiFi Radio AM FM</strong> is designed for a general adult audience (<strong>18+</strong>, matching our Google Play Target Audience declaration) and is <strong>not</strong> directed to children under the age of 13 (or under 16 in the EEA/UK, or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has sent personal information to us (for example, by email), please contact <a href="mailto:support@hifiradio.app">support@hifiradio.app</a> for prompt deletion.</p>
+        </section>
+
+        <section class="lsec" id="sec-10">
+          <div class="lsec__head">
+            <span class="lsec__num">10</span>
+            <h3>Data Security, Encryption in Transit &amp; International Transfers</h3>
+          </div>
+          <ul class="lclean-list">
+            <li><strong>Encryption in Transit:</strong> <strong>All user data collected or shared by the App and its integrated SDKs</strong> (Google AdMob, Google UMP, Google Play Billing, Google Play Services, Google ML Kit, directory metadata lookups, and sanitized lyrics queries) is encrypted in transit using <strong>HTTPS / TLS</strong>. Certain legacy third-party public radio broadcasts and temporary local-LAN-only DLNA media relays may stream media over standard HTTP where required by the third-party broadcaster or local smart-TV/speaker hardware; no personal user data is transmitted over those media-only HTTP streams.</li>
+            <li><strong>On-Device Sandboxing &amp; Backup Exclusion:</strong> The App enforces <code>android:allowBackup="false"</code> and explicitly excludes local crash logs (<code>hifi_crash_blackbox.xml</code>) and billing cache files (<code>hifi_vip_billing_prefs.xml</code>) via Android <code>data_extraction_rules</code> so transient local state is never silently uploaded to cloud backups.</li>
+            <li><strong>International Transfers:</strong> Certified third-party SDK providers (such as Google LLC) may process technical SDK data across global infrastructure under recognized transfer safeguards (including Standard Contractual Clauses where applicable).</li>
+          </ul>
+        </section>
+
+        <div class="lpart-head lpart-head--p2" id="part-2">
+          <div class="lpart-head__kicker">PART II &middot; SECTIONS 11&ndash;16</div>
+          <h2>Legal Disclaimers, Copyright / DMCA / EU DSA Notice &amp; Terms of Use</h2>
+          <p>Neutral-conduit media player architecture, rapid 24&ndash;72 hour copyright takedown procedures, driving &amp; hearing safety notices, subscription governance, and statutory liability boundaries.</p>
         </div>
-      </section>
 
-      <section class="legal-section" id="sec-3">
-        <h3>3. Third-Party SDKs, Advertising, Play Billing &amp; Public Directories</h3>
-        <p>To keep live radio accessible worldwide while supporting optional ad-free VIP memberships, the App integrates the following certified SDKs and public metadata services:</p>
-        <ul>
-          <li><strong>Google AdMob, Privacy Sandbox on Android &amp; Google UMP (<code>play-services-ads</code> &amp; <code>user-messaging-platform</code>):</strong> For non-VIP users on phone, tablet, Chromebook, and Android XR (never on Wear OS and never while projecting to Android Auto), Google AdMob displays banner ads, app-open ads, and optional rewarded ads (to unlock temporary AI subtitle sessions). AdMob collects and shares <strong>Device or other IDs</strong> (AAID, App Set ID), IP-derived <strong>Approximate location</strong>, <strong>App interactions</strong>, and <strong>Crash logs / Diagnostics</strong> for ad delivery, analytics, and fraud prevention. In the EEA, UK, Switzerland, and applicable US states, consent is requested and stored via Google UMP (IAB TCF v2.2 compliant) before initializing AdMob. You can review Google&#x27;s data practices at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and learn how Google uses information from apps that use its advertising services at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information From Sites or Apps That Use Our Services</a>.</li>
-          <li><strong>First-Party Ecosystem Cross-Promotion (SuperCode IDE):</strong> When offline or when AdMob banner inventory is unavailable, non-VIP editions may display a static first-party promotion for Phoenix Global Studios&#x27; sister developer tool (<em>Code Editor: SuperCode IDE</em>). This local fallback uses zero third-party ad networks and performs zero behavioral tracking.</li>
-          <li><strong>Google Play Billing V8 (<code>com.android.billingclient:billing</code>):</strong> Optional VIP subscriptions and entitlement restorations are processed exclusively by Google Play on Google&#x27;s secure infrastructure. Phoenix Global Studios operates no billing server, never collects or accesses your credit card or bank details, and verifies active subscription status locally via Google Play BillingClient.</li>
-          <li><strong>Google ML Kit On-Device Translation (<code>com.google.mlkit:translate</code>):</strong> All subtitle and lyrics translations execute 100% locally on your device. When you opt to download an offline neural translation language pack (~30 MB), ML Kit&#x27;s internal <code>datatransport</code> service transmits installation/device identifiers and model download diagnostics to Google over HTTPS for reliability and delivery metrics.</li>
-          <li><strong>Google Cast, Play Core &amp; Wearable Data Layer:</strong> <code>play-services-cast-framework</code> discovers local Chromecast receivers; Google Play Core libraries (<code>app-update</code>, <code>review</code>, and <code>asset-delivery</code> for on-demand <code>vosk_model_asset</code> and <code>reverb_ir_asset</code> packs) communicate with Google Play Services over HTTPS for secure delivery; and <code>play-services-wearable</code> syncs playback state and favorites locally between your paired Android phone and Wear OS smartwatch without touching any developer cloud server.</li>
-          <li><strong>Public Radio &amp; Open Podcast Directories:</strong> The App fetches publicly available station metadata and open RSS 2.0 podcast directories directly over HTTPS from community/public directories including <strong>Radio-Browser</strong> (<code>api.radio-browser.info</code>), <strong>SomaFM</strong> (<code>api.somafm.com</code>), and the public <strong>Apple Podcast Search &amp; Charts Directory</strong> (<code>itunes.apple.com</code> / <code>rss.marketingtools.apple.com</code>; see <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>), as well as user-pasted third-party RSS 2.0 XML feeds.</li>
-          <li><strong>Coarse IP Geolocation &amp; City Name Lookup (Zero GPS):</strong> To populate &ldquo;Nearby&rdquo; regional stations without requesting GPS permissions, the App may query public IP-to-country/city lookup endpoints (<code>ipapi.co</code>, <code>ipwho.is</code>, <code>freeipapi.com</code>) over HTTPS. When you type an uncommon city name not present in our built-in offline 1,024-city index, the App queries <strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>; see <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">OpenStreetMap Privacy Policy</a>) solely to resolve the city&#x27;s country/region code.</li>
-          <li><strong>Optional Community Synchronized Lyrics &amp; 6-Layer Local Privacy Firewall:</strong> When you enable optional automatic lyrics matching for local music tracks, the App queries open community lyrics services (<code>lrclib.net</code> and fallback <code>api.lrc.cx</code>) over HTTPS. Before any network request is made, an on-device <strong>6-layer PII Privacy Firewall</strong> automatically blocks personal voice memos, call recordings, WhatsApp/recorder directories, and strips local file paths/usernames so that only sanitized song title and artist metadata are queried.</li>
-        </ul>
-      </section>
+        <section class="lsec" id="sec-11">
+          <div class="lsec__head">
+            <span class="lsec__num">11</span>
+            <h3>Neutral Conduit, Third-Party Radio, Open RSS 2.0 Podcasts &amp; Lyrics Disclaimer</h3>
+          </div>
+          <div class="lcallout lcallout--amber">
+            <div class="lcallout__title">Independent Media Player &amp; Technical Directory Only (Zero Hosting &middot; Zero Proxying &middot; Zero Recording)</div>
+            <p style="margin:0"><strong>FM Radio: HiFi Radio AM FM</strong> operates strictly as an independent software media player, open RSS 2.0 reader, and public directory aggregator&mdash;comparable to a web browser or podcast client&mdash;connecting your device directly to publicly accessible third-party internet radio streams and open RSS 2.0 feeds.</p>
+          </div>
+          <ul class="lclean-list">
+            <li><strong>Zero Hosting, Proxying, Caching or Modification:</strong> Phoenix Global Studios does <strong>not</strong> host, store, archive, upload, proxy (neither inside the Android App nor via <code>edge.hifiradio.app</code>), alter, insert audio advertisements into, or rebroadcast any third-party radio broadcast, musical recording, or podcast episode.</li>
+            <li><strong>Zero Stream-Recording or Redistribution Capability:</strong> The App contains <strong>no</strong> stream-ripping, audio recording, or broadcast redistribution tools. Temporary RAM buffers used for optional on-device AI subtitles exist strictly in volatile memory during real-time speech decoding and are discarded immediately without being saved to disk.</li>
+            <li><strong>Broadcaster &amp; Publisher Sole Responsibility:</strong> Each third-party broadcaster, radio station, podcast publisher, and lyrics contributor bears sole legal responsibility for its stream uptime, broadcast content, regional geo-restrictions, performance royalties, music licensing, and compliance with applicable laws. Phoenix Global Studios exercises no editorial control over third-party broadcasts and implies no endorsement of any third-party content.</li>
+            <li><strong>User Responsibility for Local Media &amp; Regional Compliance:</strong> You are solely responsible for ensuring that local audio or <code>.lrc</code> files you import are lawfully obtained and that your access to public third-party streams complies with applicable local laws.</li>
+          </ul>
+        </section>
 
-      <section class="legal-section" id="sec-4">
-        <h3>4. 100% On-Device AI Subtitles, Audio DSP &amp; Local Lossless Media</h3>
-        <ul>
-          <li><strong>On-Device AI Speech Recognition (Live English Subtitles):</strong> When you activate live CC subtitles, incoming playback audio is tapped strictly inside volatile device memory (RAM) and decoded offline by the embedded Apache 2.0 <strong>Vosk</strong> speech engine (<code>vosk-model-small-en-us-0.15</code>). No broadcast audio, podcast audio, or spoken words are ever recorded to storage or transmitted to our servers or any third-party AI cloud API.</li>
-          <li><strong>On-Device HiFi Mastering DSP &amp; Convolution Reverb:</strong> The 32-band equalizer, dynamic range processor, and true-stereo room acoustics engine (using proprietary Phoenix Global Studios original impulse response assets) run entirely in native C++ on your device&#x27;s CPU with zero cloud processing.</li>
-          <li><strong>Local Lossless Audio &amp; LRC Files (Android SAF &amp; Desktop Intents):</strong> On phones, tablets, Chromebooks, and Android XR, local audio files (FLAC, WAV, ALAC, APE, MP3, M4A, OGG) and <code>.lrc</code> files are accessed solely from folders you explicitly authorize via Android&#x27;s system <strong>Storage Access Framework (SAF)</strong> or files you explicitly open/share via system <code>ACTION_VIEW</code> / <code>ACTION_SEND</code> intents. Your audio files never leave your device.</li>
-        </ul>
-      </section>
+        <section class="lsec" id="sec-12">
+          <div class="lsec__head">
+            <span class="lsec__num">12</span>
+            <h3>Copyright, DMCA (17 U.S.C. &sect; 512) &amp; EU DSA Takedown Notice Procedure</h3>
+          </div>
+          <p>Phoenix Global Studios respects the copyrights and broadcast rights of stations, podcasters, labels, songwriters, and publishers globally. If you are a rights holder, authorized agent, or broadcaster requesting removal or blocking of a station link, artwork reference, or open RSS feed listed in the App or Website, please email <a href="mailto:support@hifiradio.app?subject=DMCA%20%2F%20Copyright%20Takedown%20Request%20%E2%80%94%20com.hifiradio.fmradio"><strong>support@hifiradio.app</strong></a> with subject line <code>DMCA / Copyright Takedown Request &mdash; com.hifiradio.fmradio</code>.</p>
 
-      <section class="legal-section" id="sec-5">
-        <h3>5. Multi-Platform Disclosures (Wear OS 5, Android Auto, Casting &amp; Website)</h3>
-        <ul>
-          <li><strong>Wear OS 5 Smartwatch Edition (100% Ad-Free):</strong> The Wear OS release (<code>com.hifiradio.fmradio</code> Watch track) contains <strong>zero AdMob or advertising SDKs</strong>. Because Wear OS does not include Android&#x27;s SAF folder picker, the watch app requests <code>READ_MEDIA_AUDIO</code> (or <code>READ_EXTERNAL_STORAGE</code> on Wear OS API &le; 32) strictly to list and play audio files you have synced onto your watch. Watch-to-phone playback controls and favorite synchronization run locally via Google Play Services Wearable Data Layer.</li>
-          <li><strong>Android Auto In-Car Experience:</strong> While connected to Android Auto, banner and full-screen ads are automatically suppressed (<code>silent/occluded</code>) to prevent visual or audio distraction. Media browsing and steering-wheel controls operate natively through AndroidX Media3 <code>MediaLibraryService</code>.</li>
-          <li><strong>DLNA / UPnP &amp; Google Cast Local Casting:</strong> Discovering smart TVs and speakers occurs exclusively over your private local Wi-Fi network (LAN). When casting local lossless files or relaying incompatible streams to a DLNA speaker/TV on your home Wi-Fi, the App starts a temporary, local-LAN-only HTTP stream server bound to your private Wi-Fi IP address; it is never exposed to the public internet and terminates automatically when casting stops.</li>
-          <li><strong>Official Website (<code>https://hifiradio.app/</code>) &amp; Interactive Web Tuner Gateway (<code>https://edge.hifiradio.app</code>):</strong> Our Website uses browser <code>localStorage</code> strictly for functional UI preferences (dark/light theme and manual language choice) and sets <strong>zero cross-site advertising cookies</strong>. Our interactive Web Tuner metadata gateway (<code>edge.hifiradio.app</code>, running on Cloudflare Workers) performs <strong>zero audio proxying, zero rebroadcasting, zero audio recording, and zero IP or listening-history logging</strong>: your browser connects directly to original public broadcaster HTTPS/HLS streams, and Cloudflare edge country metadata (<code>request.cf</code>) is read strictly in-memory per request to match regional radio directories.</li>
-        </ul>
-      </section>
+          <div class="lcallout lcallout--slate">
+            <div class="lcallout__title">Notice Elements (17 U.S.C. &sect; 512(c)(3) &amp; EU DSA Article 16 Checklist)</div>
+            <ol class="lnum-list">
+              <li>Identification of the copyrighted work, station, or broadcast rights claimed to be infringed;</li>
+              <li>The exact station name, stream URL, or RSS feed URL appearing in the App or Website so we can precisely locate and block the entry;</li>
+              <li>Your full name, organization/station name, email address, and (if applicable) telephone number or postal address;</li>
+              <li>A statement that you have a good-faith belief that the disputed listing or stream access is not authorized by the rights holder, its agent, or the law; and</li>
+              <li>A statement that the notice is accurate and that you are the copyright/broadcast rights owner or authorized to act on the owner&#x27;s behalf, accompanied by your electronic or physical signature.</li>
+            </ol>
+          </div>
 
-      <section class="legal-section" id="sec-6">
-        <h3>6. Complete Android &amp; Wear OS System Permissions Disclosure</h3>
-        <p>Every permission declared directly by our code or merged automatically by certified Google SDKs into our signed release bundles is disclosed below:</p>
-        <div class="legal-table-wrap">
-          <table class="legal-table">
-            <thead>
-              <tr>
-                <th>Permission</th>
-                <th>Module / Source</th>
-                <th>Strict Purpose &amp; Scope</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
-                <td>Main App &amp; Wear OS</td>
-                <td>Stream public online radio/RSS podcasts, query public station directories, check network connectivity, and download optional offline AI subtitle packs.</td>
-              </tr>
-              <tr>
-                <td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> &amp; <code>WAKE_LOCK</code></td>
-                <td>Main App &amp; Wear OS</td>
-                <td>Maintain uninterrupted background HiFi audio playback with a visible media notification when the screen is locked, switching apps, casting, or using Android Auto.</td>
-              </tr>
-              <tr>
-                <td><code>FOREGROUND_SERVICE_DATA_SYNC</code></td>
-                <td>Main App <span class="legal-muted">(Google Play Asset Delivery SDK)</span></td>
-                <td>Used exclusively by Google Play Core&#x27;s <code>ExtractionForegroundService</code> on Android 14&ndash;16 when unpacking on-demand offline asset packs (<code>vosk_model_asset</code> / <code>reverb_ir_asset</code>).</td>
-              </tr>
-              <tr>
-                <td><code>POST_NOTIFICATIONS</code></td>
-                <td>Main App &amp; Wear OS</td>
-                <td>Display Android 13+ persistent media playback controls in the notification shade (we never send unsolicited promotional push spam).</td>
-              </tr>
-              <tr>
-                <td><code>ACCESS_WIFI_STATE</code> &amp; <code>CHANGE_WIFI_MULTICAST_STATE</code></td>
-                <td>Main App</td>
-                <td>Discover UPnP/DLNA smart TVs and Google Cast speakers on your local Wi-Fi network (LAN).</td>
-              </tr>
-              <tr>
-                <td><code>BLUETOOTH</code> (&le;API 30) &amp; <code>BLUETOOTH_CONNECT</code></td>
-                <td>Main App</td>
-                <td>Read active Bluetooth audio output route and codec sample rate (e.g., LDAC / aptX / AAC) for HiFi sample-rate matching and audio-route switching. Never scans or tracks nearby devices.</td>
-              </tr>
-              <tr>
-                <td><code>com.google.android.gms.permission.AD_ID</code></td>
-                <td>Main App</td>
-                <td>Used by Google AdMob to access the resettable Google Advertising ID for ad serving, measurement, and fraud prevention (disabled for VIP subscribers and subject to UMP consent).</td>
-              </tr>
-              <tr>
-                <td><code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code> &amp; <code>ACCESS_ADSERVICES_TOPICS</code></td>
-                <td>Main App <span class="legal-muted">(Google Mobile Ads SDK 23.6.0)</span></td>
-                <td>Automatically merged by the certified Google Mobile Ads SDK for Privacy Sandbox on Android ad measurement and relevance, subject to OS-level Android Ad Privacy settings and UMP consent.</td>
-              </tr>
-              <tr>
-                <td><code>com.android.vending.BILLING</code></td>
-                <td>Main App</td>
-                <td>Process optional VIP subscriptions and restore purchases exclusively through Google Play Billing V8.</td>
-              </tr>
-              <tr>
-                <td><code>READ_MEDIA_AUDIO</code> &amp; <code>READ_EXTERNAL_STORAGE</code> (&le;API 32)</td>
-                <td>Wear OS Only</td>
-                <td>Required solely on Wear OS smartwatches (which lack Android&#x27;s SAF document picker) to read local audio files synced by you onto the watch via <code>MediaStore</code>.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
+          <p><strong>Prompt 24&ndash;72 Hour Action:</strong> Upon receiving a complete good-faith notice, we review and promptly delist or block the referenced directory entry&mdash;typically within <strong>24 to 72 hours</strong>&mdash;and send confirmation by email. Because we do not host third-party streams, blocking an entry in our directory prevents access via our App but does not remove streams hosted on broadcasters&#x27; own servers or upstream public directories (such as Radio-Browser); you may also notify upstream directories directly. We permanently block repeat-infringing third-party stream URLs from our curated listings.</p>
+        </section>
 
-      <section class="legal-section" id="sec-7">
-        <h3>7. Data Retention, Account &amp; Data Deletion, Ad Consent Withdrawal &amp; Device IDs</h3>
-        <ul>
-          <li><strong>No Account Creation / Account Deletion Notice:</strong> <strong>FM Radio: HiFi Radio AM FM</strong> does not offer or require user account creation; therefore, no developer-hosted user accounts or cloud user profiles exist to delete.</li>
-          <li><strong>Data Retention Policy:</strong>
-            <ul>
-              <li><em>Developer Servers:</em> Phoenix Global Studios stores <strong>zero personal user data</strong> on developer-owned servers.</li>
-              <li><em>Local On-Device Storage:</em> Your favorites, recent listening history, 32-band EQ presets, downloaded offline subtitle packs, and local <code>CrashBlackbox</code> logs reside exclusively on your device until you clear them or uninstall the App.</li>
-              <li><em>Voluntary Support &amp; Legal Emails:</em> If you voluntarily email <a href="mailto:support@hifiradio.app">support@hifiradio.app</a>, we retain your message only as long as reasonably needed to respond or fulfill DMCA/legal compliance records, and will permanently delete support correspondence within <strong>30 days</strong> of your written deletion request unless retention is legally required.</li>
-              <li><em>Third-Party SDKs:</em> Data collected by Google AdMob, Google Play Services, and Google ML Kit is retained and deleted according to <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener noreferrer">Google&#x27;s Data Retention Policies</a>.</li>
-            </ul>
-          </li>
-          <li><strong>Review or Withdraw Ad Consent Anytime (EEA / UK / Switzerland / US States):</strong> Open the App &rarr; <strong>Control Center (My tab) &rarr; Privacy &amp; Ad Settings</strong> to reopen the Google UMP consent form and modify or withdraw consent with immediate effect.</li>
-          <li><strong>Delete All Local Data &amp; Crash Logs:</strong> Go to Android <code>Settings &rarr; Apps &rarr; FM Radio: HiFi Radio AM FM &rarr; Storage &rarr; Clear data</code>, or simply uninstall the App.</li>
-          <li><strong>Reset or Permanently Delete Your Advertising ID (AAID):</strong> On your Android device, go to <code>Settings &rarr; Google &rarr; All services &rarr; Ads &rarr; Reset advertising ID</code> or <code>Delete advertising ID</code> (on some devices: <code>Settings &rarr; Privacy &rarr; Ads</code>). You can also manage Privacy Sandbox controls under Android <code>Settings &rarr; Privacy &rarr; Ads &rarr; Ad privacy</code>.</li>
-        </ul>
-      </section>
+        <section class="lsec" id="sec-13">
+          <div class="lsec__head">
+            <span class="lsec__num">13</span>
+            <h3>Driving Safety, Hearing Health, AI Accuracy, Subscriptions &amp; Liability</h3>
+          </div>
+          <div class="lgrid-2">
+            <div class="lplat-card">
+              <div class="lplat-card__head"><strong>Driving Safety (Android Auto)</strong><span class="lchip lchip--amber">Safety</span></div>
+              <p>Always obey traffic laws and keep your eyes on the road and hands on the wheel. Never operate or adjust your phone screen while driving; use only native Android Auto head-unit or steering-wheel controls when safe and legally permitted. You bear sole responsibility for safe vehicle operation.</p>
+            </div>
+            <div class="lplat-card">
+              <div class="lplat-card__head"><strong>Hearing Health Advisory</strong><span class="lchip lchip--amber">Safety</span></div>
+              <p>Prolonged listening at high volume levels or extreme equalizer gain may cause permanent hearing damage. While the App includes an on-device true-peak limiter to reduce harsh digital clipping, it does not replace responsible volume management.</p>
+            </div>
+            <div class="lplat-card">
+              <div class="lplat-card__head"><strong>AI Subtitles Non-Reliance</strong><span class="lchip lchip--slate">Assistive Only</span></div>
+              <p>On-device speech recognition and bilingual translation are automated assistive features for casual listening and language study. We do <strong>not</strong> warrant 100% accuracy; never rely on AI captions for emergency alerts, weather/safety warnings, medical guidance, legal advice, or financial decisions.</p>
+            </div>
+            <div class="lplat-card">
+              <div class="lplat-card__head"><strong>VIP Subscriptions &amp; Refunds</strong><span class="lchip lchip--info">Google Play</span></div>
+              <p>Optional VIP plans auto-renew exclusively through Google Play unless canceled at least 24 hours before the end of the current period. All billing, cancellation, and refund requests are handled exclusively via <strong>Google Play Store &rarr; Payments &amp; subscriptions</strong> under Google Play&#x27;s refund policies.</p>
+            </div>
+          </div>
 
-      <section class="legal-section" id="sec-8">
-        <h3>8. Regional Privacy Rights (GDPR / EEA / UK / Switzerland, CCPA / CPRA &amp; LGPD)</h3>
-        <ul>
-          <li><strong>EEA, UK &amp; Switzerland (GDPR / UK GDPR / FADP):</strong> Where applicable, third-party SDK processing for personalized advertising relies on your explicit <strong>consent</strong> (Art. 6(1)(a) GDPR via Google UMP / IAB TCF v2.2); core playback connectivity, security, and fraud prevention rely on <strong>performance of a service requested by you</strong> (Art. 6(1)(b)) or <strong>legitimate interests</strong> (Art. 6(1)(f)). You have the right to access, rectify, erase, restrict, or object to processing, withdraw consent at any time without affecting prior lawful processing, and lodge a complaint with your local Data Protection Authority.</li>
-          <li><strong>California (CCPA / CPRA) &amp; Applicable US State Privacy Laws:</strong> Phoenix Global Studios does <strong>not</strong> sell personal information for monetary consideration. Sharing of Device IDs or ad interaction signals with Google AdMob for cross-context behavioral advertising may constitute &ldquo;sharing&rdquo; under CPRA; you may opt out anytime via in-app <strong>Privacy &amp; Ad Settings</strong>, Android&#x27;s <strong>Delete Advertising ID</strong> control, or upgrading to ad-free VIP. We will never discriminate against you for exercising your privacy rights.</li>
-          <li><strong>Brazil (LGPD) &amp; Global Users:</strong> You may exercise confirmation, access, correction, anonymization, deletion, or consent revocation rights by contacting <a href="mailto:support@hifiradio.app">support@hifiradio.app</a>.</li>
-        </ul>
-      </section>
+          <div class="lcallout lcallout--slate" style="margin-top:16px">
+            <div class="lcallout__title">&ldquo;AS IS&rdquo; Warranty Disclaimer, Limitation of Liability &amp; Statutory Rights</div>
+            <p>To the maximum extent permitted by applicable law, the App and Website are provided on an <strong>&ldquo;AS IS&rdquo;</strong> and <strong>&ldquo;AS AVAILABLE&rdquo;</strong> basis without warranties of any kind (express, implied, or statutory), including implied warranties of merchantability, fitness for a particular purpose, non-infringement, or uninterrupted availability of third-party radio streams, podcasts, or lyrics servers. To the fullest extent permitted by law, Phoenix Global Studios shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or loss of data, revenue, or enjoyment arising out of your use of or inability to use the App, third-party broadcasts, or AI captions.</p>
+            <p style="margin:0"><strong>Mandatory Consumer Rights &amp; Severability:</strong> Nothing in this document excludes or limits any statutory consumer right or liability that cannot lawfully be excluded under applicable mandatory law (including in the European Union, the United Kingdom, or your local jurisdiction). If any provision is held invalid or unenforceable, all remaining provisions stay in full force and effect.</p>
+          </div>
+        </section>
 
-      <section class="legal-section" id="sec-9">
-        <h3>9. Children&#x27;s Privacy &amp; Target Audience (18+)</h3>
-        <p><strong>FM Radio: HiFi Radio AM FM</strong> is intended for a general adult audience (<strong>18+</strong>, matching our Google Play Target Audience declaration) and is <strong>not</strong> directed to children under the age of 13 (or under 16 in the EEA/UK, or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has submitted personal data to us (for example, via email), please contact <a href="mailto:support@hifiradio.app">support@hifiradio.app</a> and we will promptly delete it.</p>
-      </section>
+        <section class="lsec" id="sec-14">
+          <div class="lsec__head">
+            <span class="lsec__num">14</span>
+            <h3>Open-Source Licenses &amp; Trademark Non-Affiliation Notices</h3>
+          </div>
+          <ul class="lclean-list">
+            <li><strong>Open-Source Software (Apache License 2.0):</strong> The App incorporates respected open-source libraries licensed under Apache License 2.0 (including Vosk offline speech recognition, AndroidX Media3, OkHttp, Retrofit, Coil, and Cling UPnP). Full open-source notices and offline AI model storage controls are accessible inside the App under <strong>Control Center (My tab) &rarr; AI Subtitle Engine &amp; License</strong>.</li>
+            <li><strong>Original First-Party Acoustic Assets:</strong> All 10 true-stereo spatial impulse responses in the <em>Phoenix Master True-Stereo Convolution IR Suite</em> (<code>reverb_ir_asset</code>) are 100% original proprietary syntheses owned by Phoenix Global Studios containing zero third-party copyrighted venue or hardware recordings.</li>
+            <li><strong>Trademark Non-Affiliation Disclaimer:</strong> All radio station names, call signs, broadcast logos, podcast titles, artwork, and third-party brand names displayed from public directories belong solely to their respective owners and appear strictly for nominative identification with zero implied affiliation or endorsement. <strong>Android</strong>, <strong>Google Play</strong>, <strong>Android Auto</strong>, <strong>Google Cast</strong>, <strong>Wear OS by Google</strong>, <strong>Chromebook</strong>, and <strong>Android XR</strong> are trademarks of Google LLC. <strong>DLNA</strong> is a trademark of the Digital Living Network Alliance. <strong>Apple Podcasts</strong> is a trademark of Apple Inc.</li>
+          </ul>
+        </section>
 
-      <section class="legal-section" id="sec-10">
-        <h3>10. Data Security, Encryption in Transit &amp; International Data Transfers</h3>
-        <ul>
-          <li><strong>Encryption in Transit:</strong> <strong>All user data collected or shared by the App and its integrated SDKs</strong> (including Google AdMob, Google UMP, Google Play Billing, Google Play Services, Google ML Kit, directory lookups, and sanitized lyrics queries) is strictly encrypted in transit using <strong>HTTPS / TLS</strong>. Certain legacy third-party public radio broadcasts and temporary local-LAN-only DLNA media relays may transport media streams over standard HTTP where required by the third-party broadcaster or local smart-TV/speaker hardware; no personal user data is transmitted over those media-only HTTP streams.</li>
-          <li><strong>Local Isolation &amp; Backup Exclusion:</strong> The App sets <code>android:allowBackup="false"</code> and explicitly excludes local crash logs (<code>hifi_crash_blackbox.xml</code>) and billing cache files (<code>hifi_vip_billing_prefs.xml</code>) via Android <code>data_extraction_rules</code> so transient local state is never silently backed up to third-party cloud backups.</li>
-          <li><strong>International Transfers:</strong> Certified third-party SDK providers (such as Google LLC) may process technical SDK data on global infrastructure subject to appropriate international transfer safeguards (including Standard Contractual Clauses where required).</li>
-        </ul>
-      </section>
+        <section class="lsec" id="sec-15">
+          <div class="lsec__head">
+            <span class="lsec__num">15</span>
+            <h3>Changes to This Privacy Policy &amp; Legal Notice</h3>
+          </div>
+          <p>We may update this Privacy Policy and Legal Notice periodically to reflect new features, form-factor support, SDK updates, or regulatory changes. Any material update will be posted directly on this canonical URL (<code>https://hifiradio.app/privacy-legal-dmca.html</code>) with a revised &ldquo;Effective &amp; Last Updated&rdquo; date at the top of the document. Continued use of the App or Website after updates take effect constitutes acknowledgment of the revised policy.</p>
+        </section>
 
-      <div class="legal-part-banner legal-part-banner--alt" id="part-2">
-        <span>PART II</span>
-        <h2>Legal Disclaimers, Copyright / DMCA / EU DSA Notice &amp; Terms of Use</h2>
-      </div>
+        <section class="lsec lsec--last" id="sec-16">
+          <div class="lsec__head">
+            <span class="lsec__num">16</span>
+            <h3>Official Developer, Privacy, EU DSA &amp; DMCA Contact</h3>
+          </div>
+          <p>For privacy inquiries, data deletion requests, GDPR/CCPA/LGPD exercises, EU Digital Services Act (DSA) single-point-of-contact inquiries, or Copyright/DMCA takedown requests, please contact the developer directly:</p>
+          <div class="lcontact-box">
+            <div class="lcontact-box__grid">
+              <div><span class="lcontact-k">Developer / Data Controller</span><strong>Phoenix Global Studios</strong></div>
+              <div><span class="lcontact-k">Application Name</span><strong>FM Radio: HiFi Radio AM FM</strong></div>
+              <div><span class="lcontact-k">Google Play Package ID</span><code>com.hifiradio.fmradio</code></div>
+              <div><span class="lcontact-k">Official Website</span><a href="https://hifiradio.app/">https://hifiradio.app/</a></div>
+              <div class="lcontact-span"><span class="lcontact-k">Privacy, Legal, EU DSA &amp; DMCA Email</span><a class="lcontact-mail" href="mailto:support@hifiradio.app">support@hifiradio.app</a></div>
+            </div>
+          </div>
+        </section>
 
-      <section class="legal-section" id="sec-11">
-        <h3>11. Neutral Conduit, Third-Party Radio Streams, Open RSS 2.0 Podcasts &amp; Lyrics Disclaimer</h3>
-        <div class="legal-box legal-box--warn">
-          <strong>Independent Client &amp; Technical Directory Only (Zero Hosting / Zero Rebroadcasting / Zero Recording):</strong>
-          <strong>FM Radio: HiFi Radio AM FM</strong> functions solely as an independent software media player, open RSS 2.0 reader, and public metadata directory&mdash;comparable to a web browser or podcast client&mdash;connecting your device directly to publicly accessible third-party internet radio streams and open RSS 2.0 podcast feeds.
-        </div>
-        <ul>
-          <li><strong>No Hosting, Proxying, Caching or Modification:</strong> Phoenix Global Studios does <strong>not</strong> host, store, archive, upload, proxy (neither in the Android App nor via <code>edge.hifiradio.app</code>), modify, insert audio ads into, or rebroadcast any third-party radio broadcast, musical recording, or podcast episode.</li>
-          <li><strong>Zero Stream-Recording or Redistribution Capability:</strong> The App provides <strong>no</strong> stream-ripping, recording, or broadcast redistribution functionality. Temporary RAM audio buffers used for optional on-device AI subtitles exist strictly in volatile memory for real-time speech decoding and are discarded immediately without being written to disk.</li>
-          <li><strong>Broadcaster &amp; Publisher Responsibility:</strong> Each third-party broadcaster, radio station, podcast publisher, and lyrics contributor bears sole legal responsibility for its stream availability, broadcast content, regional geo-restrictions, performance royalties, music licensing, and compliance with applicable laws. Phoenix Global Studios exercises no editorial control over third-party broadcasts and disclaims any endorsement of third-party viewpoints or content.</li>
-          <li><strong>User Responsibility for Local Files &amp; Regional Laws:</strong> You are solely responsible for ensuring that any local audio files or <code>.lrc</code> lyrics files you import onto your device are lawfully obtained and that your access to third-party public streams complies with applicable local laws.</li>
-        </ul>
-      </section>
-
-      <section class="legal-section" id="sec-12">
-        <h3>12. Copyright, DMCA (17 U.S.C. &sect; 512) &amp; EU DSA Takedown Notice Procedure</h3>
-        <p>Phoenix Global Studios respects the intellectual property rights of broadcasters, podcasters, record labels, songwriters, and publishers worldwide. If you are a copyright owner, authorized agent, or broadcaster requesting the removal or directory blocking of a specific radio station link, artwork reference, or open RSS feed listed in the App or on <code>hifiradio.app</code>, please email our Copyright &amp; Content Compliance Contact at <a href="mailto:support@hifiradio.app?subject=DMCA%20%2F%20Copyright%20Takedown%20Request%20%E2%80%94%20com.hifiradio.fmradio"><strong>support@hifiradio.app</strong></a> with the subject line <code>DMCA / Copyright Takedown Request &mdash; com.hifiradio.fmradio</code>.</p>
-        <p>To enable swift action under applicable copyright and notice-and-action frameworks (including the elements of 17 U.S.C. &sect; 512(c)(3) and EU Digital Services Act Article 16), please include:</p>
-        <ol>
-          <li>Identification of the copyrighted work, station, or broadcast rights claimed to be infringed;</li>
-          <li>The exact station name, stream URL, or RSS feed URL appearing in the App or Website so we can precisely locate and block the entry;</li>
-          <li>Your full name, organization/station name, email address, and (if applicable) telephone number or postal address;</li>
-          <li>A statement that you have a good-faith belief that the disputed listing or stream access is not authorized by the rights holder, its agent, or the law; and</li>
-          <li>A statement that the information in your notice is accurate and that you are the copyright/broadcast rights owner or authorized to act on the owner&#x27;s behalf, accompanied by your electronic or physical signature.</li>
-        </ol>
-        <p><strong>Prompt Removal Commitment:</strong> Upon receipt of a complete, good-faith notice, we will review and promptly delist or block the referenced directory entry&mdash;typically within <strong>24 to 72 hours</strong>&mdash;and send email confirmation. Please note that because we do not host third-party streams, removing an entry from our directory blocks access within our App but does not remove the stream from external public directories (such as Radio-Browser) or the broadcaster&#x27;s own servers; you may also wish to notify upstream public directories directly. We maintain a policy of permanently blocking repeat-infringing third-party stream URLs from our curated directories.</p>
-      </section>
-
-      <section class="legal-section" id="sec-13">
-        <h3>13. Driving Safety, Hearing Health, AI Accuracy, Subscriptions &amp; Limitation of Liability</h3>
-        <ul>
-          <li><strong>Driving Safety Warning (Android Auto &amp; In-Vehicle Use):</strong> Always obey all traffic laws and keep your eyes on the road and hands on the wheel. Never operate, browse, or adjust settings on your phone screen while driving; use only your vehicle&#x27;s native Android Auto head-unit or steering-wheel controls when safe and legally permitted. You assume sole responsibility for safe vehicle operation.</li>
-          <li><strong>Hearing Health Advisory:</strong> Prolonged listening at high volume levels or with extreme equalizer amplification may cause permanent hearing damage. While the App includes an on-device true-peak limiter to reduce harsh digital clipping, it does not replace responsible volume management.</li>
-          <li><strong>AI Subtitles &amp; Translation Accuracy Disclaimer:</strong> On-device real-time speech recognition and bilingual translation are automated assistive conveniences for language learning and casual listening. Because live radio broadcasts involve accents, background music, and varying audio fidelity, <strong>we do not warrant 100% transcription or translation accuracy</strong>. Never rely on automated subtitles for emergency alerts, weather/safety warnings, medical guidance, legal advice, or financial decisions.</li>
-          <li><strong>VIP Subscriptions, Auto-Renewal &amp; Refunds:</strong> Optional VIP memberships are billed and auto-renewed exclusively through your Google Play account unless canceled at least 24 hours before the end of the current billing period. All subscription management, cancellation, and refund requests are governed exclusively by Google Play via <strong>Google Play Store &rarr; Payments &amp; subscriptions</strong> and Google Play&#x27;s refund policies.</li>
-          <li><strong>&ldquo;AS IS&rdquo; Warranty Disclaimer &amp; Limitation of Liability:</strong> To the maximum extent permitted by applicable law, the App and Website are provided on an <strong>&ldquo;AS IS&rdquo;</strong> and <strong>&ldquo;AS AVAILABLE&rdquo;</strong> basis without warranties of any kind (express, implied, or statutory), including implied warranties of merchantability, fitness for a particular purpose, non-infringement, or uninterrupted availability of third-party radio streams, podcasts, or lyrics servers. To the fullest extent permitted by applicable law, Phoenix Global Studios shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, revenue, or enjoyment arising from your use of or inability to use the App, third-party streams, or AI subtitles.</li>
-          <li><strong>Mandatory Statutory Consumer Rights &amp; Severability:</strong> Nothing in these terms excludes or limits any statutory consumer right or liability that cannot lawfully be excluded under applicable mandatory law (including in the European Union, the United Kingdom, or your local jurisdiction). If any provision of this document is held invalid or unenforceable, the remaining provisions shall remain in full force and effect.</li>
-        </ul>
-      </section>
-
-      <section class="legal-section" id="sec-14">
-        <h3>14. Open-Source Software Licenses &amp; Trademark Non-Affiliation Notices</h3>
-        <ul>
-          <li><strong>Open-Source Software Attributions (Apache License 2.0):</strong> The App incorporates respected open-source components licensed under the Apache License 2.0 (including Vosk offline speech recognition, AndroidX Media3, OkHttp, Retrofit, Coil, and Cling UPnP). Full open-source notices and offline AI model management are directly accessible inside the App under <strong>Control Center (My tab) &rarr; AI Subtitle Engine &amp; License</strong>.</li>
-          <li><strong>Original First-Party Acoustic Assets:</strong> All 10 true-stereo spatial impulse responses in the <em>Phoenix Master True-Stereo Convolution IR Suite</em> (<code>reverb_ir_asset</code>) are 100% original proprietary acoustic syntheses owned by Phoenix Global Studios and contain zero third-party copyrighted hardware or venue recordings.</li>
-          <li><strong>Trademark Non-Affiliation Disclaimer:</strong> All radio station names, call signs, broadcast logos, podcast titles, artwork, and third-party brand names displayed from public directories belong solely to their respective owners and appear strictly for nominative identification. No sponsorship, partnership, or endorsement by any broadcaster or publisher is implied. <strong>Android</strong>, <strong>Google Play</strong>, <strong>Android Auto</strong>, <strong>Google Cast</strong>, <strong>Wear OS by Google</strong>, <strong>Chromebook</strong>, and <strong>Android XR</strong> are trademarks of Google LLC. <strong>DLNA</strong> is a trademark of the Digital Living Network Alliance. <strong>Apple Podcasts</strong> is a trademark of Apple Inc.</li>
-        </ul>
-      </section>
-
-      <section class="legal-section" id="sec-15">
-        <h3>15. Changes to This Privacy Policy &amp; Legal Notice</h3>
-        <p>We may update this Privacy Policy and Legal Notice from time to time to reflect new App features, platform expansions, SDK updates, or regulatory changes. Any material changes will be published on this exact URL (<code>https://hifiradio.app/privacy-legal-dmca.html</code>) with an updated &ldquo;Effective &amp; Last Updated&rdquo; date at the top of the page. Continued use of the App or Website after an update takes effect constitutes acknowledgment of the revised notice.</p>
-      </section>
-
-      <section class="legal-section" id="sec-16">
-        <h3>16. Official Developer, Privacy, EU DSA &amp; DMCA Contact</h3>
-        <p>For privacy inquiries, data access/deletion requests, GDPR/CCPA/LGPD notices, EU Digital Services Act (DSA) single-point-of-contact inquiries, or Copyright/DMCA takedown requests, please contact the developer directly:</p>
-        <div class="legal-contact-card">
-          <div><strong>Developer / Data Controller:</strong> Phoenix Global Studios</div>
-          <div><strong>Application Name:</strong> FM Radio: HiFi Radio AM FM</div>
-          <div><strong>Google Play Package ID:</strong> <code>com.hifiradio.fmradio</code></div>
-          <div><strong>Official Website:</strong> <a href="https://hifiradio.app/">https://hifiradio.app/</a></div>
-          <div><strong>Privacy, Legal, EU DSA &amp; DMCA Email:</strong> <a href="mailto:support@hifiradio.app">support@hifiradio.app</a></div>
-        </div>
-      </section>
-      </div>
-
-      <section class="legal-faq-wrap" id="faq">
-        <div class="sec-head" style="margin-bottom:18px">
-          <div class="sec-eyebrow">اکثر پوچھے جانے والے سوالات</div>
-          <h2 class="sec-title">سامعین کے لیے واضح جوابات</h2>
-        </div>
-        <div class="faq-list">
+          <section class="lsec lsec--faq" id="faq">
+            <div class="lsec__head">
+              <span class="lsec__num">FAQ</span>
+              <h3>سامعین کے لیے واضح جوابات</h3>
+            </div>
+            <div class="faq-list">
         <details class="faq-item" open>
           <summary><span>کیا FM Radio: HiFi Radio AM FM کاپی رائٹ ریڈیو یا پوڈکاسٹ اسٹریمز کی میزبانی یا دوبارہ نشریات کرتا ہے؟</span><span class="faq-plus" aria-hidden="true">+</span></summary>
           <div class="faq-answer">نہیں۔ یہ ایپلیکیشن صرف ایک آزاد میڈیا پلیئر اور تکنیکی ڈائریکٹری کے طور پر کام کرتی ہے جو براہ راست عوامی فریقِ ثالث اسٹریمز اور اوپن RSS 2.0 فیڈز سے منسلک ہوتی ہے۔</div>
@@ -919,14 +1142,16 @@
           <summary><span>میں مکمل پرائیویسی پالیسی کہاں پڑھ سکتا ہوں یا ڈیولپر سے کیسے رابطہ کروں؟</span><span class="faq-plus" aria-hidden="true">+</span></summary>
           <div class="faq-answer">آپ ہمارے پرائیویسی وعدے یہاں، ایپ کے کنٹرول سینٹر میں پرائیویسی پالیسی لنک پر پڑھ سکتے ہیں، یا Phoenix Global Studios کو براہ راست support@hifiradio.app پر ای میل کر سکتے ہیں۔</div>
         </details>
-        </div>
-      </section>
+            </div>
+          </section>
+        </article>
+      </div>
     </div>
-  </section>
+  </div>
 </main>
 
 <footer class="site-footer" id="siteFooter">
-  <div class="container legal-container">
+  <div class="container ldoc-shell-w">
     <div class="footer-cols">
       <div class="footer-brand">
         <a href="index.html" class="brand">
@@ -1028,6 +1253,6 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=13"></script>
+<script defer src="../assets/legal-doc.js?v=1"></script>
 </body>
 </html>
