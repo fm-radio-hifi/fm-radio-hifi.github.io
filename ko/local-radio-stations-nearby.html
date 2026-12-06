@@ -80,7 +80,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preload" as="image" href="../assets/media/video-posters/poster-ko.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/site.css?v=19">
+  <link rel="stylesheet" href="../assets/site.css?v=20">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -570,18 +570,15 @@
               <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
-            <div class="qt-bar" aria-label="원탭 즉시 청취">
-              <span class="qt-bar__label">원탭 즉시 청취:</span>
-              <div class="qt-bar__chips">
-              <button type="button" class="qt-chip" data-qt-query="new york" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>New York</span></button>
-              <button type="button" class="qt-chip" data-qt-query="london" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>London</span></button>
-              <button type="button" class="qt-chip" data-qt-query="tokyo" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Tokyo</span></button>
-              <button type="button" class="qt-chip" data-qt-query="berlin" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Berlin</span></button>
-              <button type="button" class="qt-chip" data-qt-query="paris" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Paris</span></button>
-              <button type="button" class="qt-chip" data-qt-query="sao paulo" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>São Paulo</span></button>
-              <button type="button" class="qt-chip" data-qt-query="sydney" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Sydney</span></button>
-              <button type="button" class="qt-chip" data-qt-query="seoul" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Seoul</span></button>
-              </div>
+            <div class="qt-bar" role="group" aria-label="원탭 즉시 청취">
+              <button type="button" class="qt-chip" data-qt-id="c10"><span class="qt-chip__dot" aria-hidden="true"></span><span>뉴욕</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c11"><span class="qt-chip__dot" aria-hidden="true"></span><span>런던</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c08"><span class="qt-chip__dot" aria-hidden="true"></span><span>도쿄</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c15"><span class="qt-chip__dot" aria-hidden="true"></span><span>베를린</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c16"><span class="qt-chip__dot" aria-hidden="true"></span><span>파리</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c17"><span class="qt-chip__dot" aria-hidden="true"></span><span>상파울루</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c18"><span class="qt-chip__dot" aria-hidden="true"></span><span>시드니</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c19"><span class="qt-chip__dot" aria-hidden="true"></span><span>서울</span></button>
             </div>
             <div class="tuner-legal-micro">
               <span>제3자 공개 스트림 직접 연결 · 호스팅 및 녹음 없음.</span>
@@ -1048,7 +1045,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=14"></script>
-<script defer src="../assets/tuner-engine.min.js?v=9"></script>
+<script defer src="../assets/app.js?v=15"></script>
+<script defer src="../assets/tuner-engine.min.js?v=10"></script>
 </body>
 </html>

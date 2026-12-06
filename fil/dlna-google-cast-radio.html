@@ -80,7 +80,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preload" as="image" href="../assets/media/video-posters/poster-fil.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/site.css?v=19">
+  <link rel="stylesheet" href="../assets/site.css?v=20">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -570,16 +570,13 @@
               <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
-            <div class="qt-bar" aria-label="Makinig Nang Live">
-              <span class="qt-bar__label">Makinig Nang Live:</span>
-              <div class="qt-bar__chips">
-              <button type="button" class="qt-chip" data-qt-query="jazz" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Living Room Jazz</span></button>
-              <button type="button" class="qt-chip" data-qt-query="classical" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Classical</span></button>
-              <button type="button" class="qt-chip" data-qt-query="acoustic" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Acoustic</span></button>
-              <button type="button" class="qt-chip" data-qt-query="flac" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>FLAC Radio</span></button>
-              <button type="button" class="qt-chip" data-qt-query="chill" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Chillout</span></button>
-              <button type="button" class="qt-chip" data-qt-query="lounge" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Lounge</span></button>
-              </div>
+            <div class="qt-bar" role="group" aria-label="Makinig Nang Live">
+              <button type="button" class="qt-chip" data-qt-id="c01"><span class="qt-chip__dot" aria-hidden="true"></span><span>Jazz FM</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c03"><span class="qt-chip__dot" aria-hidden="true"></span><span>Klasikal</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c09"><span class="qt-chip__dot" aria-hidden="true"></span><span>Acoustic</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c20"><span class="qt-chip__dot" aria-hidden="true"></span><span>FLAC HiFi</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c06"><span class="qt-chip__dot" aria-hidden="true"></span><span>Lo-Fi Chill</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c28"><span class="qt-chip__dot" aria-hidden="true"></span><span>Lounge</span></button>
             </div>
             <div class="tuner-legal-micro">
               <span>Direktang pampublikong stream · Hindi naka-host o nire-record.</span>
@@ -1046,7 +1043,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=14"></script>
-<script defer src="../assets/tuner-engine.min.js?v=9"></script>
+<script defer src="../assets/app.js?v=15"></script>
+<script defer src="../assets/tuner-engine.min.js?v=10"></script>
 </body>
 </html>

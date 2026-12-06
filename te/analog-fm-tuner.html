@@ -80,7 +80,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preload" as="image" href="../assets/media/video-posters/poster-te.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/site.css?v=19">
+  <link rel="stylesheet" href="../assets/site.css?v=20">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -570,16 +570,13 @@
               <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
-            <div class="qt-bar" aria-label="ఇప్పుడే లైవ్ వినండి">
-              <span class="qt-bar__label">ఇప్పుడే లైవ్ వినండి:</span>
-              <div class="qt-bar__chips">
-              <button type="button" class="qt-chip" data-qt-query="jazz" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>88–108 FM Jazz</span></button>
-              <button type="button" class="qt-chip" data-qt-query="talk" data-qt-band="AM"><span class="qt-chip__dot" aria-hidden="true"></span><span>530–1710 AM Talk</span></button>
-              <button type="button" class="qt-chip" data-qt-query="new york" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>New York FM</span></button>
-              <button type="button" class="qt-chip" data-qt-query="london" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>London FM</span></button>
-              <button type="button" class="qt-chip" data-qt-query="tokyo" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Tokyo FM</span></button>
-              <button type="button" class="qt-chip" data-qt-query="berlin" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Berlin FM</span></button>
-              </div>
+            <div class="qt-bar" role="group" aria-label="ఇప్పుడే లైవ్ వినండి">
+              <button type="button" class="qt-chip" data-qt-id="c01"><span class="qt-chip__dot" aria-hidden="true"></span><span>జాజ్ FM</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c07"><span class="qt-chip__dot" aria-hidden="true"></span><span>AM టాక్</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c10"><span class="qt-chip__dot" aria-hidden="true"></span><span>న్యూయార్క్</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c11"><span class="qt-chip__dot" aria-hidden="true"></span><span>లండన్</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c08"><span class="qt-chip__dot" aria-hidden="true"></span><span>టోక్యో</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c15"><span class="qt-chip__dot" aria-hidden="true"></span><span>బెర్లిన్</span></button>
             </div>
             <div class="tuner-legal-micro">
               <span>నేరుగా థర్డ్-పార్టీ పబ్లిక్ స్ట్రీమ్‌లు · హోస్టింగ్/రికార్డింగ్ లేదు.</span>
@@ -1046,7 +1043,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=14"></script>
-<script defer src="../assets/tuner-engine.min.js?v=9"></script>
+<script defer src="../assets/app.js?v=15"></script>
+<script defer src="../assets/tuner-engine.min.js?v=10"></script>
 </body>
 </html>

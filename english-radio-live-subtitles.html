@@ -81,7 +81,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preload" as="image" href="assets/media/video-posters/poster-en.webp" fetchpriority="high">
-  <link rel="stylesheet" href="assets/site.css?v=19">
+  <link rel="stylesheet" href="assets/site.css?v=20">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -589,16 +589,13 @@
               <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
-            <div class="qt-bar" aria-label="Instant Live Tune">
-              <span class="qt-bar__label">Instant Live Tune:</span>
-              <div class="qt-bar__chips">
-              <button type="button" class="qt-chip" data-qt-query="english news" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>English News</span></button>
-              <button type="button" class="qt-chip" data-qt-query="talk" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>World Talk</span></button>
-              <button type="button" class="qt-chip" data-qt-query="science" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Science &amp; Tech</span></button>
-              <button type="button" class="qt-chip" data-qt-query="business" data-qt-band="AM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Business AM</span></button>
-              <button type="button" class="qt-chip" data-qt-query="london" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>London Live</span></button>
-              <button type="button" class="qt-chip" data-qt-query="new york news" data-qt-band="AM"><span class="qt-chip__dot" aria-hidden="true"></span><span>New York Talk</span></button>
-              </div>
+            <div class="qt-bar" role="group" aria-label="Instant Live Tune">
+              <button type="button" class="qt-chip" data-qt-id="c24"><span class="qt-chip__dot" aria-hidden="true"></span><span>English News</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c02"><span class="qt-chip__dot" aria-hidden="true"></span><span>World News</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c07"><span class="qt-chip__dot" aria-hidden="true"></span><span>AM Talk</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c25"><span class="qt-chip__dot" aria-hidden="true"></span><span>Science &amp; Tech</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c11"><span class="qt-chip__dot" aria-hidden="true"></span><span>London</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c10"><span class="qt-chip__dot" aria-hidden="true"></span><span>New York</span></button>
             </div>
             <div class="tuner-legal-micro">
               <span>Direct public third-party streams · Not hosted or recorded.</span>
@@ -1069,7 +1066,7 @@
   </div>
 </div>
 
-<script defer src="assets/app.js?v=14"></script>
-<script defer src="assets/tuner-engine.min.js?v=9"></script>
+<script defer src="assets/app.js?v=15"></script>
+<script defer src="assets/tuner-engine.min.js?v=10"></script>
 </body>
 </html>

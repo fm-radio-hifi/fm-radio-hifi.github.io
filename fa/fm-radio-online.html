@@ -80,7 +80,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preload" as="image" href="../assets/media/video-posters/poster-fa.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/site.css?v=19">
+  <link rel="stylesheet" href="../assets/site.css?v=20">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -564,18 +564,15 @@
               <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
-            <div class="qt-bar" aria-label="پخش زنده فوری">
-              <span class="qt-bar__label">پخش زنده فوری:</span>
-              <div class="qt-bar__chips">
-              <button type="button" class="qt-chip" data-qt-query="jazz" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Jazz FM</span></button>
-              <button type="button" class="qt-chip" data-qt-query="news" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>World News</span></button>
-              <button type="button" class="qt-chip" data-qt-query="classical" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Classical HiFi</span></button>
-              <button type="button" class="qt-chip" data-qt-query="rock" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Rock Live</span></button>
-              <button type="button" class="qt-chip" data-qt-query="pop" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Pop Hits</span></button>
-              <button type="button" class="qt-chip" data-qt-query="acoustic" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Acoustic</span></button>
-              <button type="button" class="qt-chip" data-qt-query="new york" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>New York</span></button>
-              <button type="button" class="qt-chip" data-qt-query="london" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>London</span></button>
-              </div>
+            <div class="qt-bar" role="group" aria-label="پخش زنده فوری">
+              <button type="button" class="qt-chip" data-qt-id="c01"><span class="qt-chip__dot" aria-hidden="true"></span><span>جاز FM</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c02"><span class="qt-chip__dot" aria-hidden="true"></span><span>اخبار جهان</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c03"><span class="qt-chip__dot" aria-hidden="true"></span><span>کلاسیک</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c04"><span class="qt-chip__dot" aria-hidden="true"></span><span>راک کلاسیک</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c05"><span class="qt-chip__dot" aria-hidden="true"></span><span>پاپ برتر</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c09"><span class="qt-chip__dot" aria-hidden="true"></span><span>آکوستیک</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c10"><span class="qt-chip__dot" aria-hidden="true"></span><span>نیویورک</span></button>
+              <button type="button" class="qt-chip" data-qt-id="c11"><span class="qt-chip__dot" aria-hidden="true"></span><span>لندن</span></button>
             </div>
             <div class="tuner-legal-micro">
               <span>پخش مستقیم جریان‌های عمومی شخص ثالث · بدون میزبانی یا ضبط.</span>
@@ -1042,7 +1039,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=14"></script>
-<script defer src="../assets/tuner-engine.min.js?v=9"></script>
+<script defer src="../assets/app.js?v=15"></script>
+<script defer src="../assets/tuner-engine.min.js?v=10"></script>
 </body>
 </html>
