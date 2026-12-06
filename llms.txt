@@ -21,23 +21,23 @@
 - Open RSS 2.0 Podcast Player across 14 categories with live English AI subtitles, 13 Studio Themes, and 1-720 min Sleep Timer.
 
 ## All 32 Pages (Available in 32 Languages: en, zh, zh-tw, hi, id, es, pt, de, fr, ja, ko, ru, ar, vi, tr, bn, ur, fa, mr, te, ta, gu, kn, pa, th, ms, fil, it, pl, uk, nl, sw)
-- [FM Radio Home](https://hifiradio.app/): Listen live to 50,000+ global AM/FM stations with a real analog tuner, 32-band HiFi EQ, offline FLAC player, Android Auto & on-device AI live subtitles.
-- [Live FM Radio Online](https://hifiradio.app/fm-radio-online.html): Listen to live FM radio online worldwide on Android. Explore 8 curated channels, live bitrates, instant favorites, and smart search over Wi-Fi or 5G.
-- [AM & FM Radio App](https://hifiradio.app/am-fm-radio-app.html): Tune live local & global AM/FM radio right in your browser or on Android. Analog dial, 50,000+ stations, 32-band HiFi EQ, Android Auto & AI subtitles.
+- [FM Radio Home](https://hifiradio.app/): Stream live FM radio online and AM stations worldwide in your browser or Android app—with 32-band EQ, offline FLAC player, Android Auto & AI subtitles.
+- [Live FM Radio Online](https://hifiradio.app/fm-radio-online.html): Listen to live online FM radio from 200+ countries in your browser or on Android—real-time bitrate telemetry, 8 live channels, analog dial & 32-band EQ.
+- [AM & FM Radio App](https://hifiradio.app/am-fm-radio-app.html): Stream live AM (530–1710 kHz) and FM (76–108 MHz) stations on Android with zero RF static, National AM talk/sports mode, 32-band EQ & Android Auto.
 - [Analog FM Tuner](https://hifiradio.app/analog-fm-tuner.html): Spin a real tactile analog FM & AM dial online or on Android. Lock local & global stations by city, switch AM/FM bands & enjoy studio 32-band HiFi audio.
 - [FM Radio Without Headphones](https://hifiradio.app/fm-radio-without-headphones.html): Listen to live FM and AM radio on Android without headphones, 3.5mm jack, or FM chip. Stream crisp stereo stations over Wi-Fi, 4G, 5G & Bluetooth.
 - [Local & City Radio](https://hifiradio.app/local-radio-stations-nearby.html): Find local radio stations near you or tune hometown broadcasts across 32x32 global cities. Search by station name, genre, or city on Android.
 - [HiFi Master Radio](https://hifiradio.app/high-bitrate-hifi-radio.html): Stream high-bitrate audiophile internet radio on Android with a dedicated HiFi Master channel, live kbps telemetry, Bluetooth codecs & 32-band EQ.
-- [English Live Subtitles](https://hifiradio.app/english-radio-live-subtitles.html): Read real-time synchronized English subtitles while listening to live English FM radio on Android. 100% offline on-device AI captions with word lookup.
+- [English Live Subtitles](https://hifiradio.app/english-radio-live-subtitles.html): Follow live English radio and podcasts with 100% on-device offline AI subtitles, 32-language bilingual translation & tap-to-translate lookup—zero uploads.
 - [Bilingual Radio Translation](https://hifiradio.app/bilingual-radio-translation.html): Listen to live English FM radio with real-time synchronized bilingual subtitles in 32 languages on Android. 100% on-device offline AI + tap-to-translate.
 - [Learn English With Radio](https://hifiradio.app/learn-english-with-radio.html): Improve real-world English listening with live news radio, English podcasts, offline AI bilingual subtitles, tap-to-translate lookup & vocal Tutor EQ.
 - [Podcast Live Subtitles](https://hifiradio.app/podcast-live-subtitles.html): Stream open RSS English podcasts with real-time offline AI captions and bilingual translation on Android. Dedicated English CC spotlight in 14 genres.
 - [Offline AI & Privacy](https://hifiradio.app/offline-ai-speech-privacy.html): See how FM Radio: HiFi Radio AM FM runs real-time speech recognition and bilingual translation 100% locally on Android with zero server audio uploads.
-- [32-Band Graphic EQ](https://hifiradio.app/32-band-equalizer-android.html): Dial in studio sound on Android with a true 32-band graphic EQ, 12 pro presets, Mid/Side balance & 150+ headphone profiles for live radio & local FLAC.
+- [32-Band Graphic EQ](https://hifiradio.app/32-band-equalizer-android.html): Shape live radio, podcasts & offline FLAC with a true 32-band ISO graphic equalizer (20 Hz–20 kHz), Mid/Side mastering, 10 reverb rooms & device profiles.
 - [HiFi Mastering Console](https://hifiradio.app/hifi-mastering-console.html): Shape soundstage width, dynamic range, Smart HiFi Air, mastering compression, and independent Mid (Vocal) vs Side (Accompaniment) balance on Android.
 - [12 Presets & Device Profiles](https://hifiradio.app/acoustic-presets-profiles.html): Switch instantly between 12 crafted acoustic presets and automatic Hardware Acoustic Maps for Phone Speakers, Headphones, and Car Audio on Android.
 - [PRO/ECO & Power Guard](https://hifiradio.app/pro-eco-battery-audio.html): Keep live FM radio and lossless music playing smoothly with screen off. Pick PRO fidelity or ECO power saving and tune Android background battery.
-- [Offline FLAC Player](https://hifiradio.app/offline-flac-music-player.html): Play local FLAC, WAV, ALAC & APE 100% offline on Android. Studio 32-band graphic EQ, synced LRC lyrics, folder import & DLNA/Cast on Google Play.
+- [Offline FLAC Player](https://hifiradio.app/offline-flac-music-player.html): Play 16/24-bit offline FLAC, WAV, ALAC & APE music on Android with SAF folder browsing, 32-band EQ, 120Hz synced LRC lyrics, DLNA/Cast & Android Auto.
 - [Synced LRC Lyrics](https://hifiradio.app/synced-lrc-lyrics-player.html): Enjoy a smooth 120Hz synchronized LRC lyrics stage for offline music on Android. Mount .lrc files, tap lines to seek, adjust ±0.2s sync & translate.
 - [Playlists & Local Library](https://hifiradio.app/local-playlists-library.html): Organize local lossless tracks on Android with custom playlists, multi-select batch add, A-Z fast scroller, shuffle/repeat modes & 32-band studio EQ.
 - [Open RSS Podcasts](https://hifiradio.app/open-rss-podcast-player.html): Subscribe to any open RSS 2.0 podcast on Android with zero lock-in. 14 global genres, direct RSS paste, 32-band HiFi EQ & offline AI English subtitles.
@@ -61,7 +61,7 @@
 - [हिन्दी (hi)](https://hifiradio.app/hi/)
 - [Bahasa Indonesia (id)](https://hifiradio.app/id/)
 - [Español (es)](https://hifiradio.app/es/)
-- [Português (Brasil) (pt-BR)](https://hifiradio.app/pt/)
+- [Português (pt)](https://hifiradio.app/pt/)
 - [Deutsch (de)](https://hifiradio.app/de/)
 - [Français (fr)](https://hifiradio.app/fr/)
 - [日本語 (ja)](https://hifiradio.app/ja/)

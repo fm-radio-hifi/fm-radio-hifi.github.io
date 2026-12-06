@@ -692,6 +692,36 @@
     }).catch(function () {});
   }
 
+  function initQuickTune() {
+    var chips = document.querySelectorAll('.qt-chip[data-qt-query]');
+    if (!chips.length) { return; }
+    var root = document.getElementById('hifiConsole');
+    var searchForm = document.getElementById('tunerSearchForm');
+    var searchInput = document.getElementById('tunerSearchInput');
+    if (!root || !searchForm || !searchInput) { return; }
+
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var q = (chip.getAttribute('data-qt-query') || '').trim();
+        var band = (chip.getAttribute('data-qt-band') || 'FM').toUpperCase();
+        if (!q) { return; }
+        chips.forEach(function (c) { c.classList.toggle('is-active', c === chip); });
+        // Ensure Tuner tab is active before triggering search playback
+        var tunerTab = root.querySelector('.console-tab[data-panel="tuner"]');
+        if (tunerTab && !tunerTab.classList.contains('is-active')) {
+          tunerTab.click();
+        }
+        // Switch band pill if requested (AM vs FM)
+        var bandBtn = root.querySelector('.band-pill[data-band="' + band + '"]');
+        if (bandBtn && !bandBtn.classList.contains('is-active')) {
+          bandBtn.click();
+        }
+        searchInput.value = q;
+        searchForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+      });
+    });
+  }
+
   function initHubPillars() {
     var groups = document.querySelectorAll('.hub-pillar');
     if (!groups.length) { return; }
@@ -704,6 +734,7 @@
     initDualTheme();
     initHeroVideo();
     initConsole();
+    initQuickTune();
     initGallery();
     initHubPillars();
     initNavigation();

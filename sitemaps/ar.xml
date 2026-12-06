@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://hifiradio.app/ar/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/"/>
@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/fm-radio-online.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/fm-radio-online.html"/>
@@ -53,7 +53,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/fm-radio-online.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/fm-radio-online.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/fm-radio-online.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/fm-radio-online.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/fm-radio-online.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/fm-radio-online.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/fm-radio-online.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/fm-radio-online.html"/>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/am-fm-radio-app.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/am-fm-radio-app.html"/>
@@ -93,7 +93,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/am-fm-radio-app.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/am-fm-radio-app.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/am-fm-radio-app.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/am-fm-radio-app.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/am-fm-radio-app.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/am-fm-radio-app.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/am-fm-radio-app.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/am-fm-radio-app.html"/>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/analog-fm-tuner.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/analog-fm-tuner.html"/>
@@ -133,7 +133,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/analog-fm-tuner.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/analog-fm-tuner.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/analog-fm-tuner.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/analog-fm-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/analog-fm-tuner.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/analog-fm-tuner.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/analog-fm-tuner.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/analog-fm-tuner.html"/>
@@ -162,7 +162,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/fm-radio-without-headphones.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/fm-radio-without-headphones.html"/>
@@ -173,7 +173,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/fm-radio-without-headphones.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/fm-radio-without-headphones.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/fm-radio-without-headphones.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/fm-radio-without-headphones.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/fm-radio-without-headphones.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/fm-radio-without-headphones.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/fm-radio-without-headphones.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/fm-radio-without-headphones.html"/>
@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/local-radio-stations-nearby.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/local-radio-stations-nearby.html"/>
@@ -213,7 +213,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/local-radio-stations-nearby.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/local-radio-stations-nearby.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/local-radio-stations-nearby.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/local-radio-stations-nearby.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/local-radio-stations-nearby.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/local-radio-stations-nearby.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/local-radio-stations-nearby.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/local-radio-stations-nearby.html"/>
@@ -242,7 +242,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/high-bitrate-hifi-radio.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/high-bitrate-hifi-radio.html"/>
@@ -253,7 +253,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/high-bitrate-hifi-radio.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/high-bitrate-hifi-radio.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/high-bitrate-hifi-radio.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/high-bitrate-hifi-radio.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/high-bitrate-hifi-radio.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/high-bitrate-hifi-radio.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/high-bitrate-hifi-radio.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/high-bitrate-hifi-radio.html"/>
@@ -282,7 +282,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/english-radio-live-subtitles.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/english-radio-live-subtitles.html"/>
@@ -293,7 +293,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/english-radio-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/english-radio-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/english-radio-live-subtitles.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/english-radio-live-subtitles.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/english-radio-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/english-radio-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/english-radio-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/english-radio-live-subtitles.html"/>
@@ -322,7 +322,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/bilingual-radio-translation.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/bilingual-radio-translation.html"/>
@@ -333,7 +333,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/bilingual-radio-translation.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/bilingual-radio-translation.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/bilingual-radio-translation.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/bilingual-radio-translation.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/bilingual-radio-translation.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/bilingual-radio-translation.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/bilingual-radio-translation.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/bilingual-radio-translation.html"/>
@@ -362,7 +362,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/learn-english-with-radio.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/learn-english-with-radio.html"/>
@@ -373,7 +373,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/learn-english-with-radio.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/learn-english-with-radio.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/learn-english-with-radio.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/learn-english-with-radio.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/learn-english-with-radio.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/learn-english-with-radio.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/learn-english-with-radio.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/learn-english-with-radio.html"/>
@@ -402,7 +402,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/podcast-live-subtitles.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/podcast-live-subtitles.html"/>
@@ -413,7 +413,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/podcast-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/podcast-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/podcast-live-subtitles.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/podcast-live-subtitles.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/podcast-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/podcast-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/podcast-live-subtitles.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/podcast-live-subtitles.html"/>
@@ -442,7 +442,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/offline-ai-speech-privacy.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/offline-ai-speech-privacy.html"/>
@@ -453,7 +453,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/offline-ai-speech-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/offline-ai-speech-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/offline-ai-speech-privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/offline-ai-speech-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/offline-ai-speech-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/offline-ai-speech-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/offline-ai-speech-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/offline-ai-speech-privacy.html"/>
@@ -482,7 +482,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/32-band-equalizer-android.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/32-band-equalizer-android.html"/>
@@ -493,7 +493,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/32-band-equalizer-android.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/32-band-equalizer-android.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/32-band-equalizer-android.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/32-band-equalizer-android.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/32-band-equalizer-android.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/32-band-equalizer-android.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/32-band-equalizer-android.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/32-band-equalizer-android.html"/>
@@ -522,7 +522,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/hifi-mastering-console.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/hifi-mastering-console.html"/>
@@ -533,7 +533,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/hifi-mastering-console.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/hifi-mastering-console.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/hifi-mastering-console.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/hifi-mastering-console.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/hifi-mastering-console.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/hifi-mastering-console.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/hifi-mastering-console.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/hifi-mastering-console.html"/>
@@ -562,7 +562,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/acoustic-presets-profiles.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/acoustic-presets-profiles.html"/>
@@ -573,7 +573,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/acoustic-presets-profiles.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/acoustic-presets-profiles.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/acoustic-presets-profiles.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/acoustic-presets-profiles.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/acoustic-presets-profiles.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/acoustic-presets-profiles.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/acoustic-presets-profiles.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/acoustic-presets-profiles.html"/>
@@ -602,7 +602,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/pro-eco-battery-audio.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/pro-eco-battery-audio.html"/>
@@ -613,7 +613,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/pro-eco-battery-audio.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/pro-eco-battery-audio.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/pro-eco-battery-audio.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/pro-eco-battery-audio.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/pro-eco-battery-audio.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/pro-eco-battery-audio.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/pro-eco-battery-audio.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/pro-eco-battery-audio.html"/>
@@ -642,7 +642,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/offline-flac-music-player.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.94</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/offline-flac-music-player.html"/>
@@ -653,7 +653,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/offline-flac-music-player.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/offline-flac-music-player.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/offline-flac-music-player.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/offline-flac-music-player.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/offline-flac-music-player.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/offline-flac-music-player.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/offline-flac-music-player.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/offline-flac-music-player.html"/>
@@ -682,7 +682,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/synced-lrc-lyrics-player.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/synced-lrc-lyrics-player.html"/>
@@ -693,7 +693,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/synced-lrc-lyrics-player.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/synced-lrc-lyrics-player.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/synced-lrc-lyrics-player.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/synced-lrc-lyrics-player.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/synced-lrc-lyrics-player.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/synced-lrc-lyrics-player.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/synced-lrc-lyrics-player.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/synced-lrc-lyrics-player.html"/>
@@ -722,7 +722,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/local-playlists-library.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/local-playlists-library.html"/>
@@ -733,7 +733,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/local-playlists-library.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/local-playlists-library.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/local-playlists-library.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/local-playlists-library.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/local-playlists-library.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/local-playlists-library.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/local-playlists-library.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/local-playlists-library.html"/>
@@ -762,7 +762,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/open-rss-podcast-player.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/open-rss-podcast-player.html"/>
@@ -773,7 +773,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/open-rss-podcast-player.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/open-rss-podcast-player.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/open-rss-podcast-player.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/open-rss-podcast-player.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/open-rss-podcast-player.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/open-rss-podcast-player.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/open-rss-podcast-player.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/open-rss-podcast-player.html"/>
@@ -802,7 +802,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/android-auto-car-radio.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/android-auto-car-radio.html"/>
@@ -813,7 +813,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/android-auto-car-radio.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/android-auto-car-radio.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/android-auto-car-radio.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/android-auto-car-radio.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/android-auto-car-radio.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/android-auto-car-radio.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/android-auto-car-radio.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/android-auto-car-radio.html"/>
@@ -842,7 +842,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/dlna-google-cast-radio.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/dlna-google-cast-radio.html"/>
@@ -853,7 +853,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/dlna-google-cast-radio.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/dlna-google-cast-radio.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/dlna-google-cast-radio.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/dlna-google-cast-radio.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/dlna-google-cast-radio.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/dlna-google-cast-radio.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/dlna-google-cast-radio.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/dlna-google-cast-radio.html"/>
@@ -882,7 +882,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/sleep-timer-bedtime-radio.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/sleep-timer-bedtime-radio.html"/>
@@ -893,7 +893,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/sleep-timer-bedtime-radio.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/sleep-timer-bedtime-radio.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/sleep-timer-bedtime-radio.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/sleep-timer-bedtime-radio.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/sleep-timer-bedtime-radio.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/sleep-timer-bedtime-radio.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/sleep-timer-bedtime-radio.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/sleep-timer-bedtime-radio.html"/>
@@ -922,7 +922,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/studio-themes-tablet-mode.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/studio-themes-tablet-mode.html"/>
@@ -933,7 +933,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/studio-themes-tablet-mode.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/studio-themes-tablet-mode.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/studio-themes-tablet-mode.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/studio-themes-tablet-mode.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/studio-themes-tablet-mode.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/studio-themes-tablet-mode.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/studio-themes-tablet-mode.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/studio-themes-tablet-mode.html"/>
@@ -962,7 +962,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/music-genres-live-channels.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/music-genres-live-channels.html"/>
@@ -973,7 +973,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/music-genres-live-channels.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/music-genres-live-channels.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/music-genres-live-channels.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/music-genres-live-channels.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/music-genres-live-channels.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/music-genres-live-channels.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/music-genres-live-channels.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/music-genres-live-channels.html"/>
@@ -1002,7 +1002,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/user-guide.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/user-guide.html"/>
@@ -1013,7 +1013,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/user-guide.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/user-guide.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/user-guide.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/user-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/user-guide.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/user-guide.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/user-guide.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/user-guide.html"/>
@@ -1042,7 +1042,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/guide-analog-tuner-search.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/guide-analog-tuner-search.html"/>
@@ -1053,7 +1053,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/guide-analog-tuner-search.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/guide-analog-tuner-search.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/guide-analog-tuner-search.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/guide-analog-tuner-search.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/guide-analog-tuner-search.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/guide-analog-tuner-search.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/guide-analog-tuner-search.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/guide-analog-tuner-search.html"/>
@@ -1082,7 +1082,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/guide-equalizer-mastering.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/guide-equalizer-mastering.html"/>
@@ -1093,7 +1093,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/guide-equalizer-mastering.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/guide-equalizer-mastering.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/guide-equalizer-mastering.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/guide-equalizer-mastering.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/guide-equalizer-mastering.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/guide-equalizer-mastering.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/guide-equalizer-mastering.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/guide-equalizer-mastering.html"/>
@@ -1122,7 +1122,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/guide-subtitles-lyrics.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/guide-subtitles-lyrics.html"/>
@@ -1133,7 +1133,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/guide-subtitles-lyrics.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/guide-subtitles-lyrics.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/guide-subtitles-lyrics.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/guide-subtitles-lyrics.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/guide-subtitles-lyrics.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/guide-subtitles-lyrics.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/guide-subtitles-lyrics.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/guide-subtitles-lyrics.html"/>
@@ -1162,7 +1162,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/guide-cast-android-auto.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/guide-cast-android-auto.html"/>
@@ -1173,7 +1173,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/guide-cast-android-auto.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/guide-cast-android-auto.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/guide-cast-android-auto.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/guide-cast-android-auto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/guide-cast-android-auto.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/guide-cast-android-auto.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/guide-cast-android-auto.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/guide-cast-android-auto.html"/>
@@ -1202,7 +1202,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/faq-help-center.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/faq-help-center.html"/>
@@ -1213,7 +1213,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/faq-help-center.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hifiradio.app/id/faq-help-center.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://hifiradio.app/es/faq-help-center.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/faq-help-center.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/faq-help-center.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hifiradio.app/de/faq-help-center.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/faq-help-center.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/faq-help-center.html"/>
@@ -1242,7 +1242,7 @@
   </url>
   <url>
     <loc>https://hifiradio.app/ar/privacy-legal-dmca.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/privacy-legal-dmca.html"/>

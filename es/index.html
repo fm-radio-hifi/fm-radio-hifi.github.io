@@ -13,7 +13,7 @@
   <meta name="description" content="Escucha radio FM y AM global en vivo en Android con dial analógico, EQ de 32 bandas, reproductor FLAC offline, podcasts RSS y subtítulos IA en vivo.">
   <meta name="keywords" content="radio fm en vivo, radio am fm online, emisoras de radio android, hifi radio, estaciones de radio gratis, ecualizador 32 bandas, reproductor flac sin conexión, subtítulos en inglés en vivo, radio para android auto">
   <meta name="author" content="Phoenix Global Studios">
-  <meta name="application-name" content="FM Radio: HiFi Radio AM FM">
+  <meta name="application-name" content="HiFi Radio">
   <meta name="google-site-verification" content="_GZ_AbaN8pt8D5GMZo3gd3CmGAd6_VD7O_Kkf0ePces">
   <meta name="msvalidate.01" content="11AE0008A2078E3F228DA1F9F74D1D5C">
   <meta name="google-play-app" content="app-id=com.hifiradio.fmradio">
@@ -28,7 +28,7 @@
   <link rel="alternate" hreflang="hi" href="https://hifiradio.app/hi/">
   <link rel="alternate" hreflang="id" href="https://hifiradio.app/id/">
   <link rel="alternate" hreflang="es" href="https://hifiradio.app/es/">
-  <link rel="alternate" hreflang="pt-BR" href="https://hifiradio.app/pt/">
+  <link rel="alternate" hreflang="pt" href="https://hifiradio.app/pt/">
   <link rel="alternate" hreflang="de" href="https://hifiradio.app/de/">
   <link rel="alternate" hreflang="fr" href="https://hifiradio.app/fr/">
   <link rel="alternate" hreflang="ja" href="https://hifiradio.app/ja/">
@@ -57,7 +57,7 @@
   <link rel="alternate" type="application/rss+xml" title="FM Radio: HiFi Radio AM FM Feed" href="https://hifiradio.app/feed.xml">
 
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="FM Radio: HiFi Radio AM FM">
+  <meta property="og:site_name" content="HiFi Radio">
   <meta property="og:title" content="FM Radio: HiFi AM/FM en Vivo, EQ 32 Bandas y FLAC">
   <meta property="og:description" content="Escucha radio FM y AM global en vivo en Android con dial analógico, EQ de 32 bandas, reproductor FLAC offline, podcasts RSS y subtítulos IA en vivo.">
   <meta property="og:url" content="https://hifiradio.app/es/">
@@ -73,12 +73,14 @@
   <meta name="twitter:image" content="https://hifiradio.app/assets/media/og-cover.png">
 
   <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
   <link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
   <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=17">
+  <link rel="preload" as="image" href="../assets/media/video-posters/poster-es.webp" fetchpriority="high">
+  <link rel="stylesheet" href="../assets/site.css?v=19">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"href_matches": "/*.html"}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -188,12 +190,12 @@
         "name": "FM Radio: HiFi Radio AM FM — Official Android Studio Walkthrough",
         "description": "Official walkthrough of FM Radio: HiFi Radio AM FM on Android: global online AM/FM channels, 32-band graphic equalizer, offline FLAC/WAV playback, 120Hz synced LRC lyrics, and 100% on-device AI English bilingual subtitles.",
         "thumbnailUrl": "https://hifiradio.app/assets/media/video-posters/poster-es.webp",
-        "uploadDate": "2026-12-05T00:00:00Z",
+        "uploadDate": "2026-12-06T00:00:00Z",
         "duration": "PT52S",
         "contentUrl": "https://www.youtube.com/watch?v=ceTHjUPrpiQ",
         "embedUrl": "https://www.youtube.com/embed/ceTHjUPrpiQ"
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "BreadcrumbList",
@@ -202,7 +204,7 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "FM Radio: HiFi Radio AM FM",
+          "name": "HiFi Radio",
           "item": "https://hifiradio.app/es/"
         }
       ]
@@ -267,37 +269,6 @@
           }
         }
       ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://hifiradio.app/#website",
-      "name": "FM Radio: HiFi Radio AM FM",
-      "alternateName": [
-        "FM Radio",
-        "HiFi Radio AM FM"
-      ],
-      "url": "https://hifiradio.app/",
-      "inLanguage": "es",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Phoenix Global Studios",
-        "url": "https://hifiradio.app/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://hifiradio.app/icon-512x512.png",
-          "width": 512,
-          "height": 512
-        },
-        "sameAs": [
-          "https://hifiradio.app/",
-          "https://supercodeide.app/",
-          "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
-          "https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor",
-          "https://github.com/fm-radio-hifi",
-          "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-          "https://www.youtube.com/@weixiewu6928"
-        ]
-      }
     }
   ]
 }
@@ -582,6 +553,19 @@
               <input type="range" class="tuner-slider" id="tunerSlider" min="87.5" max="108.0" step="0.1" value="98.5" aria-label="FM AM Frequency Dial">
             </div>
             <div class="tuner-scale" id="tunerScale"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
+            <div class="qt-bar" aria-label="Sintonizar en Vivo">
+              <span class="qt-bar__label">Sintonizar en Vivo:</span>
+              <div class="qt-bar__chips">
+              <button type="button" class="qt-chip" data-qt-query="jazz" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Jazz FM</span></button>
+              <button type="button" class="qt-chip" data-qt-query="news" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>World News</span></button>
+              <button type="button" class="qt-chip" data-qt-query="classical" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Classical</span></button>
+              <button type="button" class="qt-chip" data-qt-query="rock" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Classic Rock</span></button>
+              <button type="button" class="qt-chip" data-qt-query="pop" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Pop Hits</span></button>
+              <button type="button" class="qt-chip" data-qt-query="chill" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Lo-Fi Chill</span></button>
+              <button type="button" class="qt-chip" data-qt-query="talk" data-qt-band="AM"><span class="qt-chip__dot" aria-hidden="true"></span><span>AM Talk</span></button>
+              <button type="button" class="qt-chip" data-qt-query="tokyo" data-qt-band="FM"><span class="qt-chip__dot" aria-hidden="true"></span><span>Tokyo</span></button>
+              </div>
+            </div>
             <div class="tuner-legal-micro">
               <span>Emisiones públicas de terceros · Sin alojamiento ni grabación.</span>
               <a href="privacy-legal-dmca.html">DMCA</a>
@@ -1060,7 +1044,6 @@
       </div>
     </div>
   </section>
-
   <section class="section section--tinted" id="comparison">
     <div class="container">
       <div class="sec-head">
@@ -1089,6 +1072,7 @@
       </div>
     </div>
   </section>
+
 
   <section class="section" id="howto">
     <div class="container">
@@ -1357,7 +1341,7 @@
         <a class="lang-opt" data-lang-slug="hi" href="../hi/" hreflang="hi"><span>हिन्दी</span><span class="lang-opt__code">HI</span></a>
         <a class="lang-opt" data-lang-slug="id" href="../id/" hreflang="id"><span>Bahasa Indonesia</span><span class="lang-opt__code">ID</span></a>
         <a class="lang-opt active" data-lang-slug="es" href="./" hreflang="es"><span>Español</span><span class="lang-opt__code">ES</span></a>
-        <a class="lang-opt" data-lang-slug="pt" href="../pt/" hreflang="pt-BR"><span>Português (Brasil)</span><span class="lang-opt__code">PT</span></a>
+        <a class="lang-opt" data-lang-slug="pt" href="../pt/" hreflang="pt"><span>Português</span><span class="lang-opt__code">PT</span></a>
         <a class="lang-opt" data-lang-slug="de" href="../de/" hreflang="de"><span>Deutsch</span><span class="lang-opt__code">DE</span></a>
         <a class="lang-opt" data-lang-slug="fr" href="../fr/" hreflang="fr"><span>Français</span><span class="lang-opt__code">FR</span></a>
         <a class="lang-opt" data-lang-slug="ja" href="../ja/" hreflang="ja"><span>日本語</span><span class="lang-opt__code">日本語</span></a>
@@ -1387,7 +1371,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=13"></script>
+<script defer src="../assets/app.js?v=14"></script>
 <script defer src="../assets/tuner-engine.min.js?v=9"></script>
 </body>
 </html>

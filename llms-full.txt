@@ -21,23 +21,23 @@
 - Open RSS 2.0 Podcast Player across 14 categories with live English AI subtitles, 13 Studio Themes, and 1-720 min Sleep Timer.
 
 ## All 32 Pages (Available in 32 Languages: en, zh, zh-tw, hi, id, es, pt, de, fr, ja, ko, ru, ar, vi, tr, bn, ur, fa, mr, te, ta, gu, kn, pa, th, ms, fil, it, pl, uk, nl, sw)
-- [FM Radio Home](https://hifiradio.app/): Listen live to 50,000+ global AM/FM stations with a real analog tuner, 32-band HiFi EQ, offline FLAC player, Android Auto & on-device AI live subtitles.
-- [Live FM Radio Online](https://hifiradio.app/fm-radio-online.html): Listen to live FM radio online worldwide on Android. Explore 8 curated channels, live bitrates, instant favorites, and smart search over Wi-Fi or 5G.
-- [AM & FM Radio App](https://hifiradio.app/am-fm-radio-app.html): Tune live local & global AM/FM radio right in your browser or on Android. Analog dial, 50,000+ stations, 32-band HiFi EQ, Android Auto & AI subtitles.
+- [FM Radio Home](https://hifiradio.app/): Stream live FM radio online and AM stations worldwide in your browser or Android app—with 32-band EQ, offline FLAC player, Android Auto & AI subtitles.
+- [Live FM Radio Online](https://hifiradio.app/fm-radio-online.html): Listen to live online FM radio from 200+ countries in your browser or on Android—real-time bitrate telemetry, 8 live channels, analog dial & 32-band EQ.
+- [AM & FM Radio App](https://hifiradio.app/am-fm-radio-app.html): Stream live AM (530–1710 kHz) and FM (76–108 MHz) stations on Android with zero RF static, National AM talk/sports mode, 32-band EQ & Android Auto.
 - [Analog FM Tuner](https://hifiradio.app/analog-fm-tuner.html): Spin a real tactile analog FM & AM dial online or on Android. Lock local & global stations by city, switch AM/FM bands & enjoy studio 32-band HiFi audio.
 - [FM Radio Without Headphones](https://hifiradio.app/fm-radio-without-headphones.html): Listen to live FM and AM radio on Android without headphones, 3.5mm jack, or FM chip. Stream crisp stereo stations over Wi-Fi, 4G, 5G & Bluetooth.
 - [Local & City Radio](https://hifiradio.app/local-radio-stations-nearby.html): Find local radio stations near you or tune hometown broadcasts across 32x32 global cities. Search by station name, genre, or city on Android.
 - [HiFi Master Radio](https://hifiradio.app/high-bitrate-hifi-radio.html): Stream high-bitrate audiophile internet radio on Android with a dedicated HiFi Master channel, live kbps telemetry, Bluetooth codecs & 32-band EQ.
-- [English Live Subtitles](https://hifiradio.app/english-radio-live-subtitles.html): Read real-time synchronized English subtitles while listening to live English FM radio on Android. 100% offline on-device AI captions with word lookup.
+- [English Live Subtitles](https://hifiradio.app/english-radio-live-subtitles.html): Follow live English radio and podcasts with 100% on-device offline AI subtitles, 32-language bilingual translation & tap-to-translate lookup—zero uploads.
 - [Bilingual Radio Translation](https://hifiradio.app/bilingual-radio-translation.html): Listen to live English FM radio with real-time synchronized bilingual subtitles in 32 languages on Android. 100% on-device offline AI + tap-to-translate.
 - [Learn English With Radio](https://hifiradio.app/learn-english-with-radio.html): Improve real-world English listening with live news radio, English podcasts, offline AI bilingual subtitles, tap-to-translate lookup & vocal Tutor EQ.
 - [Podcast Live Subtitles](https://hifiradio.app/podcast-live-subtitles.html): Stream open RSS English podcasts with real-time offline AI captions and bilingual translation on Android. Dedicated English CC spotlight in 14 genres.
 - [Offline AI & Privacy](https://hifiradio.app/offline-ai-speech-privacy.html): See how FM Radio: HiFi Radio AM FM runs real-time speech recognition and bilingual translation 100% locally on Android with zero server audio uploads.
-- [32-Band Graphic EQ](https://hifiradio.app/32-band-equalizer-android.html): Dial in studio sound on Android with a true 32-band graphic EQ, 12 pro presets, Mid/Side balance & 150+ headphone profiles for live radio & local FLAC.
+- [32-Band Graphic EQ](https://hifiradio.app/32-band-equalizer-android.html): Shape live radio, podcasts & offline FLAC with a true 32-band ISO graphic equalizer (20 Hz–20 kHz), Mid/Side mastering, 10 reverb rooms & device profiles.
 - [HiFi Mastering Console](https://hifiradio.app/hifi-mastering-console.html): Shape soundstage width, dynamic range, Smart HiFi Air, mastering compression, and independent Mid (Vocal) vs Side (Accompaniment) balance on Android.
 - [12 Presets & Device Profiles](https://hifiradio.app/acoustic-presets-profiles.html): Switch instantly between 12 crafted acoustic presets and automatic Hardware Acoustic Maps for Phone Speakers, Headphones, and Car Audio on Android.
 - [PRO/ECO & Power Guard](https://hifiradio.app/pro-eco-battery-audio.html): Keep live FM radio and lossless music playing smoothly with screen off. Pick PRO fidelity or ECO power saving and tune Android background battery.
-- [Offline FLAC Player](https://hifiradio.app/offline-flac-music-player.html): Play local FLAC, WAV, ALAC & APE 100% offline on Android. Studio 32-band graphic EQ, synced LRC lyrics, folder import & DLNA/Cast on Google Play.
+- [Offline FLAC Player](https://hifiradio.app/offline-flac-music-player.html): Play 16/24-bit offline FLAC, WAV, ALAC & APE music on Android with SAF folder browsing, 32-band EQ, 120Hz synced LRC lyrics, DLNA/Cast & Android Auto.
 - [Synced LRC Lyrics](https://hifiradio.app/synced-lrc-lyrics-player.html): Enjoy a smooth 120Hz synchronized LRC lyrics stage for offline music on Android. Mount .lrc files, tap lines to seek, adjust ±0.2s sync & translate.
 - [Playlists & Local Library](https://hifiradio.app/local-playlists-library.html): Organize local lossless tracks on Android with custom playlists, multi-select batch add, A-Z fast scroller, shuffle/repeat modes & 32-band studio EQ.
 - [Open RSS Podcasts](https://hifiradio.app/open-rss-podcast-player.html): Subscribe to any open RSS 2.0 podcast on Android with zero lock-in. 14 global genres, direct RSS paste, 32-band HiFi EQ & offline AI English subtitles.
@@ -61,7 +61,7 @@
 - [हिन्दी (hi)](https://hifiradio.app/hi/)
 - [Bahasa Indonesia (id)](https://hifiradio.app/id/)
 - [Español (es)](https://hifiradio.app/es/)
-- [Português (Brasil) (pt-BR)](https://hifiradio.app/pt/)
+- [Português (pt)](https://hifiradio.app/pt/)
 - [Deutsch (de)](https://hifiradio.app/de/)
 - [Français (fr)](https://hifiradio.app/fr/)
 - [日本語 (ja)](https://hifiradio.app/ja/)
@@ -97,7 +97,7 @@
 ## Detailed Feature Specifications, Guides & Verified FAQ
 
 ### FM Radio Home (https://hifiradio.app/)
-Listen live to 50,000+ global AM/FM stations with a real analog tuner, 32-band HiFi EQ, offline FLAC player, Android Auto & on-device AI live subtitles.
+Stream live FM radio online and AM stations worldwide in your browser or Android app—with 32-band EQ, offline FLAC player, Android Auto & AI subtitles.
 - **Global Online AM/FM & Analog Dial**: Browse 8 curated live channels or slide the interactive Analog FM and National AM frequency tuner across 32x32 Hot Cities with real-time stream bitrate display.
 - **On-Device English Live Subtitles**: Follow live English radio and podcasts with synchronized real-time captions and instant bilingual translation into 32 languages—processed locally with zero audio uploads.
 - **32-Band Studio EQ & Mastering Console**: Sculpt audio across 32 bands with 12 studio presets, 3 custom slots, Mid/Side vocal balance, Dynamic Range, Stereo Width, and separate Phone, Headphone, and Car profiles.
@@ -110,7 +110,7 @@ Listen live to 50,000+ global AM/FM stations with a real analog tuner, 32-band H
   - **Q: Is the app free to use?** — Yes. The app is free to download and includes ads. An optional VIP Pass subscription removes all ads and unlocks unlimited continuous live AI subtitles, while non-subscribers can still use live subtitles in generous free sessions.
 
 ### Live FM Radio Online (https://hifiradio.app/fm-radio-online.html)
-Listen to live FM radio online worldwide on Android. Explore 8 curated channels, live bitrates, instant favorites, and smart search over Wi-Fi or 5G.
+Listen to live online FM radio from 200+ countries in your browser or on Android—real-time bitrate telemetry, 8 live channels, analog dial & 32-band EQ.
 - **Curated Live Radio Hall**: Switch smoothly between My Radio, Nearby, Global Hot, HiFi Master, Pop Hits, Cafe Jazz, Hardcore Rock, and Global News in one swipeable top bar.
 - **Live Bitrate & Waveform Dashboard**: Verify stream quality in real time with visible kbps bitrate badges, spinning vinyl artwork, and responsive live frequency visualization.
 - **One-Tap Favorites & History**: Pin go-to stations to My Radio and revisit recently tuned broadcasts anytime without creating an account or signing in.
@@ -121,9 +121,12 @@ Listen to live FM radio online worldwide on Android. Explore 8 curated channels,
   - **Q: Can I listen to international FM radio stations online from another country?** — Yes. Because stations stream over the internet via Wi-Fi or mobile data, you can tune into broadcasts from cities worldwide regardless of your physical location.
   - **Q: Do I need to register an account to save favorite FM stations?** — No account or login is required. Your favorites and listening history are saved directly on your Android device for instant access.
   - **Q: Why does a radio station occasionally show Stream Offline?** — Public internet broadcasters sometimes pause or change stream URLs. You can tap retry, choose another station in the list, or report an offline stream from the player.
+  - **Q: How much mobile data does streaming online FM radio use per hour?** — Data usage scales directly with stream bitrate: a 64 kbps AAC talk station uses about 28 MB per hour, a standard 128 kbps music stream uses roughly 56 MB per hour, a 192 kbps stream uses about 86 MB per hour, and a 320 kbps high-bitrate music stream uses approximately 144 MB per hour.
+  - **Q: Can I listen to international FM radio stations from another country?** — Yes. Because broadcasts stream over the internet rather than local VHF radio waves, you can tune into hometown news, music, and cultural FM stations from the US, UK, Europe, Japan, Latin America, India, and over 200 regions from anywhere in the world.
+  - **Q: Can I test live online FM radio on this website before installing the Android app?** — Yes. The interactive analog tuner at the top of this page connects directly to live public FM and AM streams in your browser—just tap Play, pick an instant preset chip, or type any city or genre in the search box.
 
 ### AM & FM Radio App (https://hifiradio.app/am-fm-radio-app.html)
-Tune live local & global AM/FM radio right in your browser or on Android. Analog dial, 50,000+ stations, 32-band HiFi EQ, Android Auto & AI subtitles.
+Stream live AM (530–1710 kHz) and FM (76–108 MHz) stations on Android with zero RF static, National AM talk/sports mode, 32-band EQ & Android Auto.
 - **Dedicated National AM Band Mode**: Toggle directly from FM to AM inside the tuner to explore country-wide AM talk, public news, weather, and sports broadcasts without static interference.
 - **Radio Vocal & Speech Presets**: Activate the built-in Radio Vocal or English Tutor preset to lift human voices clearly above road noise, kitchen ambience, or background music.
 - **Country Selector & Quick Search**: Switch AM countries in seconds or enter any city or call sign in Unified Search to reach your preferred news and commentary stations.
@@ -134,6 +137,9 @@ Tune live local & global AM/FM radio right in your browser or on Android. Analog
   - **Q: Why listen to AM radio online instead of traditional analog airwaves?** — Traditional AM airwaves suffer from building interference, night-time static, and short range. Online AM streaming delivers clean digital audio anywhere you have Wi-Fi or mobile data.
   - **Q: Can I switch between FM and AM quickly while browsing?** — Yes. A single tap toggles between Regional FM Band and National AM Band right inside the tuner interface.
   - **Q: Does AM talk radio work with live English subtitles?** — Yes. Whenever you listen to an English-language AM news or talk broadcast, tap CC on the player to launch private on-device live English captions.
+  - **Q: Does this AM FM radio app include live sports, weather, and news talk stations?** — Yes. Switch the analog dial to National AM (530–1710 kHz) or open the Global News and Nearby channels to access thousands of live news, weather, finance, and sports talk streams alongside FM music stations.
+  - **Q: Why does AM radio sound clearer in this app than on a car's built-in AM antenna?** — Traditional AM antennas pick up static from power lines, bridges, and electric motors. Streaming AM stations digitally over Wi-Fi or mobile data bypasses RF electrical noise entirely, and pairing it with the Radio Vocal EQ preset further sharpens spoken dialogue.
+  - **Q: Does the app support both Android Auto and background screen-off playback?** — Yes. You can browse pinned AM/FM stations safely on your Android Auto dashboard and keep broadcasts playing continuously with the screen locked using lightweight foreground media controls.
 
 ### Analog FM Tuner (https://hifiradio.app/analog-fm-tuner.html)
 Spin a real tactile analog FM & AM dial online or on Android. Lock local & global stations by city, switch AM/FM bands & enjoy studio 32-band HiFi audio.
@@ -147,6 +153,9 @@ Spin a real tactile analog FM & AM dial online or on Android. Lock local & globa
   - **Q: Does the Analog FM Tuner tune real local radio stations?** — Yes. It maps publicly available online streams for each selected city or country onto an intuitive FM or AM frequency band so you can browse stations like a classic HiFi receiver.
   - **Q: Can I search for smaller cities outside the Hot Cities list?** — Yes. Type any city name into the tuner region search box and tap Tune to scan available stations for that region.
   - **Q: Does the dial work in landscape or on Android tablets?** — Yes. The tuner adapts smoothly to both portrait phones and landscape tablets for bedside or desk use.
+  - **Q: Can I switch between FM (MHz) and AM (kHz) directly on the analog dial?** — Yes. Tap the FM / AM band toggle right on the tuner console to switch immediately between FM stereo music dials (76–108 MHz) and National AM news/talk/sports dials (530–1710 kHz).
+  - **Q: What is the 32×32 Hot Cities feature on the analog tuner?** — Hot Cities lets you jump straight to major broadcast hubs worldwide—from New York, London, and Tokyo to Berlin, São Paulo, and Seoul—populating the dial with authentic local stations from that region.
+  - **Q: Can I try the analog FM/AM tuner dial online right now?** — Yes. Drag the frequency slider or press Play inside the interactive console at the top of this page to tune live streams directly from your browser.
 
 ### FM Radio Without Headphones (https://hifiradio.app/fm-radio-without-headphones.html)
 Listen to live FM and AM radio on Android without headphones, 3.5mm jack, or FM chip. Stream crisp stereo stations over Wi-Fi, 4G, 5G & Bluetooth.
@@ -160,6 +169,9 @@ Listen to live FM and AM radio on Android without headphones, 3.5mm jack, or FM 
   - **Q: Does this app work offline without Wi-Fi or mobile data for live FM radio?** — No. To comply with full transparency and work on all modern phones lacking an internal FM radio chip, live online AM/FM radio requires Wi-Fi or mobile data. Imported local audio files and downloaded subtitle models work 100% offline.
   - **Q: Can I play FM radio on my phone speaker or Bluetooth headphones?** — Yes. Audio routes seamlessly to built-in phone speakers, Bluetooth earbuds, wired USB-C DACs, Android Auto, DLNA, and Google Cast devices.
   - **Q: How much mobile data does online FM radio use?** — Standard radio streams typically use roughly 30 to 60 MB per hour depending on the broadcaster's bitrate, which is visible directly inside the app.
+  - **Q: Can ANY Android app receive offline FM radio waves without headphones or an FM chip?** — No. Receiving over-the-air VHF radio waves offline requires both physical FM tuner hardware inside the phone and a wired antenna. On modern Android devices without FM chips or 3.5mm jacks, internet radio streaming over Wi-Fi or mobile data is the reliable way to play live FM stations without headphones.
+  - **Q: Will a USB-C to 3.5mm dongle make a hardware FM chip app work?** — No. USB-C audio adapters handle digital-to-analog audio conversion over USB data pins and are not wired to an internal RF receiver pin. Streaming live FM stations via Wi-Fi or 4G/5G works immediately on every USB-C Android phone without adapters.
+  - **Q: Can I play radio out loud through my phone speaker or Bluetooth speaker?** — Yes. Because live stations stream over IP, audio plays straight out of your phone's built-in speakers, wireless Bluetooth headphones, living-room smart speakers via Cast/DLNA, or your car stereo with zero cables plugged in.
 
 ### Local & City Radio (https://hifiradio.app/local-radio-stations-nearby.html)
 Find local radio stations near you or tune hometown broadcasts across 32x32 global cities. Search by station name, genre, or city on Android.
@@ -173,6 +185,9 @@ Find local radio stations near you or tune hometown broadcasts across 32x32 glob
   - **Q: Can I listen to my hometown FM station while living in another country?** — Yes. Search your hometown city by name or select it in the Analog FM Tuner to stream publicly available online broadcasts from anywhere in the world.
   - **Q: Does Nearby search require GPS tracking permissions?** — No invasive background GPS tracking is needed. You can browse Nearby channels and manually search any city or country freely.
   - **Q: Can I search both radio stations and podcasts from one search box?** — Yes. Unified Search returns grouped results across Radio, Podcasts, and Local Audio—and even accepts direct RSS feed URLs.
+  - **Q: Do I have to grant precise GPS location to listen to local radio stations?** — No. Approximate region lookup works smoothly without precise GPS tracking, and you can also manually choose any city or country worldwide via Hot Cities or unified search.
+  - **Q: Can I listen to my hometown FM station while traveling internationally?** — Yes. Pin your hometown stations to My Radio once and stream them reliably from any country over hotel Wi-Fi or mobile data.
+  - **Q: How many countries are covered in the station directory?** — The live public directory spans more than 200 countries and territories across all 32 supported interface languages.
 
 ### HiFi Master Radio (https://hifiradio.app/high-bitrate-hifi-radio.html)
 Stream high-bitrate audiophile internet radio on Android with a dedicated HiFi Master channel, live kbps telemetry, Bluetooth codecs & 32-band EQ.
@@ -188,7 +203,7 @@ Stream high-bitrate audiophile internet radio on Android with a dedicated HiFi M
   - **Q: Does high-bitrate streaming work with DLNA HiFi receivers?** — Yes. Cast high-bitrate radio stations directly to compatible DLNA/UPnP receivers and Google Cast speakers from the player console.
 
 ### English Live Subtitles (https://hifiradio.app/english-radio-live-subtitles.html)
-Read real-time synchronized English subtitles while listening to live English FM radio on Android. 100% offline on-device AI captions with word lookup.
+Follow live English radio and podcasts with 100% on-device offline AI subtitles, 32-language bilingual translation & tap-to-translate lookup—zero uploads.
 - **Synchronized Real-Time Captions**: Tap the CC button on the player console during any English broadcast to open a clean, readable live transcript that follows the speaker continuously.
 - **Instant Word Lookup & Copy**: Scroll up anytime to pause auto-scroll, tap any unfamiliar English word to look up its definition or copy it, then tap Resume Live.
 - **One-Tap Vocal Clarity Boost**: Activate the English Tutor EQ chip right inside the subtitle screen to make announcers and fast interviews easier to distinguish.
@@ -199,6 +214,9 @@ Read real-time synchronized English subtitles while listening to live English FM
   - **Q: Does live subtitle recognition consume extra mobile data?** — Only a one-time ~40 MB download is needed to install the offline speech model. After that, all speech recognition runs 100% locally on your device using zero mobile data.
   - **Q: How accurate are live radio subtitles?** — Clear news and talk broadcasts recognize with high clarity. Heavy background music, overlapping voices, or strong noise can affect recognition accuracy, and enabling English Tutor EQ helps improve vocal clarity.
   - **Q: Is there a usage limit on live AI subtitles?** — Non-VIP listeners enjoy 20-minute free subtitle sessions that can be extended anytime via an optional sponsor ad, while VIP Pass subscribers unlock unlimited continuous live subtitles with zero ads.
+  - **Q: Do live English subtitles upload my audio or require microphone permission?** — No. Speech recognition and bilingual translation execute 100% locally on your Android device via an internal audio tap—no microphone permission is requested and zero audio leaves your phone.
+  - **Q: Which languages can live English radio subtitles be translated into?** — Simultaneous bilingual translation supports all 32 interface languages including Chinese (Simplified & Traditional), Spanish, Portuguese, Hindi, Indonesian, Japanese, Korean, German, French, Russian, Arabic, Vietnamese, Turkish, Thai, Italian, Polish, and more.
+  - **Q: Can I also use live AI subtitles on Open RSS English podcasts?** — Yes. Open any English episode inside the built-in 14-category Open RSS podcast player and tap CC for the exact same real-time on-device captions and tap-to-translate dictionary.
 
 ### Bilingual Radio Translation (https://hifiradio.app/bilingual-radio-translation.html)
 Listen to live English FM radio with real-time synchronized bilingual subtitles in 32 languages on Android. 100% on-device offline AI + tap-to-translate.
@@ -253,7 +271,7 @@ See how FM Radio: HiFi Radio AM FM runs real-time speech recognition and bilingu
   - **Q: Does the app require creating an account or collecting personal data?** — No account registration is required to use radio, EQ, local music, podcasts, or offline subtitles. Full privacy details are published in our Privacy & Legal Center.
 
 ### 32-Band Graphic EQ (https://hifiradio.app/32-band-equalizer-android.html)
-Dial in studio sound on Android with a true 32-band graphic EQ, 12 pro presets, Mid/Side balance & 150+ headphone profiles for live radio & local FLAC.
+Shape live radio, podcasts & offline FLAC with a true 32-band ISO graphic equalizer (20 Hz–20 kHz), Mid/Side mastering, 10 reverb rooms & device profiles.
 - **Pinpoint Frequency Control**: Tame boomy car doors, brighten recessed earbuds, or lift delicate string harmonics with 32 independent frequency faders from deep bass to ultra-highs.
 - **Save & Rename Your Signatures**: Dial in your ideal curve and save it into 3 dedicated custom slots—rename each slot for your favorite headphones, speakers, or music styles.
 - **Works Across Radio, Podcasts & FLAC**: Every EQ curve applies seamlessly whether you are streaming live online FM/AM radio, following a podcast, or playing offline local FLAC albums.
@@ -264,6 +282,9 @@ Dial in studio sound on Android with a true 32-band graphic EQ, 12 pro presets, 
   - **Q: Why is a 32-band equalizer better than a 5-band or 10-band EQ?** — A 32-band equalizer divides the audible spectrum into fine 1/3-octave steps, allowing you to correct specific headphone peaks or speaker resonances without distorting neighboring instruments.
   - **Q: Does the 32-band EQ work with offline local MP3 and FLAC files?** — Yes. Both live internet radio/podcasts and local lossless files in the Local tab pass through the same 32-band equalizer and mastering chain.
   - **Q: Can I temporarily bypass the equalizer to compare original vs tuned sound?** — Yes. Toggle the master switch at the top of the HiFi Control Center anytime for instant A/B sound comparison.
+  - **Q: Does the 32-band equalizer work on both live online radio and offline FLAC files?** — Yes. Every live AM/FM station, open RSS podcast, and locally imported FLAC, WAV, ALAC, or MP3 track routes through the exact same 32-band graphic EQ, Mastering Console, and acoustic reverb engine.
+  - **Q: How do I prevent audio distortion when boosting bass bands?** — The audio pipeline maintains 32-bit floating-point internal headroom and finishes with a dual-stage true-peak limiter, preventing harsh digital clipping even when you engage Super Bass or custom high-gain curves.
+  - **Q: Can I save separate 32-band EQ presets for my headphones and my car?** — Yes. Dedicated device profiles remember separate EQ presets and mastering settings for Phone Speakers, Headphones/Earbuds, and Car Audio, switching automatically whenever your audio output route changes.
 
 ### HiFi Mastering Console (https://hifiradio.app/hifi-mastering-console.html)
 Shape soundstage width, dynamic range, Smart HiFi Air, mastering compression, and independent Mid (Vocal) vs Side (Accompaniment) balance on Android.
@@ -305,7 +326,7 @@ Keep live FM radio and lossless music playing smoothly with screen off. Pick PRO
   - **Q: Does disabling Unused App Hibernation affect my privacy?** — No. It simply stops Android from automatically revoking Bluetooth or audio permissions if you take a break from the app for a few weeks.
 
 ### Offline FLAC Player (https://hifiradio.app/offline-flac-music-player.html)
-Play local FLAC, WAV, ALAC & APE 100% offline on Android. Studio 32-band graphic EQ, synced LRC lyrics, folder import & DLNA/Cast on Google Play.
+Play 16/24-bit offline FLAC, WAV, ALAC & APE music on Android with SAF folder browsing, 32-band EQ, 120Hz synced LRC lyrics, DLNA/Cast & Android Auto.
 - **FLAC, WAV, ALAC, APE & More**: Enjoy lossless studio albums and everyday MP3, M4A, or OGG libraries completely offline with HI-RES LOSSLESS badges and rich metadata.
 - **Privacy-Safe Android Folder Picker**: Import specific music folders or single tracks cleanly through Android's native system file picker—no broad invasive permission popups required.
 - **32-Band EQ, Lyrics & Wireless Cast**: Apply all 32 equalizer bands, view 120Hz synced LRC lyrics, or cast your offline FLAC library directly to living-room DLNA receivers and Google Cast speakers.
@@ -316,6 +337,9 @@ Play local FLAC, WAV, ALAC & APE 100% offline on Android. Studio 32-band graphic
   - **Q: Which local audio formats are supported offline?** — The Local Library natively plays FLAC, WAV, ALAC, APE, M4A, OGG, and MP3 audio files completely offline with zero internet connection.
   - **Q: Does importing local music copy or duplicate my audio files?** — No. The app indexes secure references to the folders you select so your phone storage is never wasted with duplicate copies.
   - **Q: Can I play my offline FLAC songs in my car via Android Auto?** — Yes. Imported local tracks and playlists appear inside your Android Auto media library for safe hands-free driving playback.
+  - **Q: Can this FLAC player play 24-bit / 96 kHz and 192 kHz Hi-Res audio files?** — Yes. Local 16-bit and 24-bit high-resolution FLAC, WAV, ALAC, and APE files decode natively through an uncompromising floating-point audio pipeline optimized for wired USB-C DACs and high-resolution Bluetooth codecs.
+  - **Q: Does offline local music playback work in airplane mode with zero Wi-Fi or mobile data?** — Yes. Once your folders are imported from device storage or SD card, all local music playback, playlists, 32-band EQ shaping, and synchronized LRC lyrics run 100% offline.
+  - **Q: Does it automatically read embedded cover art and external .lrc lyric files?** — Yes. Album artwork, artist/album metadata, embedded lyrics, and sidecar UTF-8 .lrc files load automatically and render on the smooth 120Hz tap-to-seek lyrics stage.
 
 ### Synced LRC Lyrics (https://hifiradio.app/synced-lrc-lyrics-player.html)
 Enjoy a smooth 120Hz synchronized LRC lyrics stage for offline music on Android. Mount .lrc files, tap lines to seek, adjust ±0.2s sync & translate.
@@ -355,6 +379,9 @@ Subscribe to any open RSS 2.0 podcast on Android with zero lock-in. 14 global ge
   - **Q: Does FM Radio: HiFi Radio AM FM host or re-encode podcast files?** — No. It operates strictly as an independent open RSS 2.0 client. All audio, artwork, titles, and copyrights remain solely with each podcast creator and publisher.
   - **Q: Can I add a podcast by pasting its RSS feed link?** — Yes. Paste any public RSS 2.0 feed URL directly into the Unified Search bar to inspect episodes and stream immediately.
   - **Q: How can copyright holders report a podcast feed?** — Every podcast page includes an Open RSS & Copyright Notice menu with a one-tap Report Content / DMCA contact link to support@hifiradio.app.
+  - **Q: Do I need to create an account to browse and play Open RSS podcasts?** — No. All 14 curated podcast categories stream directly from publicly accessible RSS 2.0 feeds with zero mandatory login.
+  - **Q: Can I enable live bilingual subtitles while listening to English podcasts?** — Yes. Tap the CC button during any English podcast episode to display synchronized real-time on-device subtitles and native translation in 32 languages.
+  - **Q: Does this podcast player host or modify third-party podcast episodes?** — No. It acts purely as a technical open RSS player connecting directly to publishers' public RSS enclosures.
 
 ### Android Auto Car Radio (https://hifiradio.app/android-auto-car-radio.html)
 Stream live AM/FM radio and offline FLAC music on your car dashboard with Android Auto, voice search, navigation ducking & 3-stage in-dash HiFi mode.
@@ -368,6 +395,9 @@ Stream live AM/FM radio and offline FLAC music on your car dashboard with Androi
   - **Q: Will full-screen ads interrupt my audio while driving on Android Auto?** — No. Car mode detection strictly prevents disruptive full-screen ad takeovers while connected to Android Auto so driving stays focused and uninterrupted.
   - **Q: Can I play my offline local FLAC albums on Android Auto?** — Yes. Local lossless tracks and custom playlists are exposed cleanly through the Android Auto media browser.
   - **Q: Is Android Auto an official trademark of Google?** — Yes. Android Auto is a trademark of Google LLC; FM Radio: HiFi Radio AM FM is an independent compatible media application.
+  - **Q: Does Android Auto work with both wired USB and wireless car head units?** — Yes. The native MediaSession service supports both USB-connected and wireless Android Auto displays across Android 8.0 through Android 16.
+  - **Q: Can I play my offline FLAC music library through Android Auto when I lose cell signal?** — Yes. Your imported local music folders and playlists appear directly inside the Android Auto browse menu alongside live AM/FM radio channels.
+  - **Q: Will steering-wheel track buttons switch between radio stations?** — Yes. Pressing Next or Previous on your steering wheel cycles cleanly through your active channel or favorites queue without taking your eyes off the road.
 
 ### DLNA & Google Cast (https://hifiradio.app/dlna-google-cast-radio.html)
 Cast live AM/FM radio and offline FLAC albums to Smart TVs, AV receivers & Chromecast speakers via DLNA/UPnP and Google Cast with volume control.
