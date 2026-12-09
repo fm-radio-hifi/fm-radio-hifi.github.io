@@ -21,8 +21,8 @@
 - Open RSS 2.0 Podcast Player across 14 categories with live English AI subtitles, 13 Studio Themes, and 1-720 min Sleep Timer.
 
 ## All 32 Pages (Available in 32 Languages: en, zh, zh-tw, hi, id, es, pt, de, fr, ja, ko, ru, ar, vi, tr, bn, ur, fa, mr, te, ta, gu, kn, pa, th, ms, fil, it, pl, uk, nl, sw)
-- [FM Radio Home](https://hifiradio.app/): Stream live FM radio online and AM stations worldwide in your browser or Android app—with 32-band EQ, offline FLAC player, Android Auto & AI subtitles.
-- [Live FM Radio Online](https://hifiradio.app/fm-radio-online.html): Listen to live online FM radio from 200+ countries in your browser or on Android—real-time bitrate telemetry, 8 live channels, analog dial & 32-band EQ.
+- [FM Radio Home](https://hifiradio.app/): FM Radio: stream live FM and AM radio stations worldwide in your browser or Android app—analog dial, 32-band EQ, offline FLAC player & AI subtitles.
+- [Live FM Radio Online](https://hifiradio.app/fm-radio-online.html): Listen to FM radio live and online from 200+ countries in your browser or on Android—real-time kbps telemetry, 8 channels, analog dial & 32-band EQ.
 - [AM & FM Radio App](https://hifiradio.app/am-fm-radio-app.html): Stream live AM (530–1710 kHz) and FM (76–108 MHz) stations on Android with zero RF static, National AM talk/sports mode, 32-band EQ & Android Auto.
 - [Analog FM Tuner](https://hifiradio.app/analog-fm-tuner.html): Spin a real tactile analog FM & AM dial online or on Android. Lock local & global stations by city, switch AM/FM bands & enjoy studio 32-band HiFi audio.
 - [FM Radio Without Headphones](https://hifiradio.app/fm-radio-without-headphones.html): Listen to live FM and AM radio on Android without headphones, 3.5mm jack, or FM chip. Stream crisp stereo stations over Wi-Fi, 4G, 5G & Bluetooth.
