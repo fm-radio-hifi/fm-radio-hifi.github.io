@@ -47,7 +47,8 @@
       }
 
       function buildRelativeTarget(targetSlug) {
-        var slugFile = (curPage && curPage !== 'index') ? (curPage + '.html') : '';
+        var isFile = location.protocol === 'file:';
+        var slugFile = (curPage && curPage !== 'index') ? (curPage + '.html') : (isFile ? 'index.html' : '');
         var prefix = '';
         if (curLang === 'en') {
           prefix = (targetSlug === 'en') ? './' : (targetSlug + '/');
@@ -55,6 +56,28 @@
           prefix = (targetSlug === 'en') ? '../' : ('../' + targetSlug + '/');
         }
         return prefix + slugFile + (location.search || '') + (location.hash || '');
+      }
+
+      // Local Windows file:/// double-click convenience (100% no-op on http/https):
+      // resolves directory links like "./", "../", "zh/" directly to ".../index.html" so Chrome renders the page instead of a folder listing.
+      if (location.protocol === 'file:') {
+        document.addEventListener('click', function (ev) {
+          var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+          if (!a) { return; }
+          var raw = a.getAttribute('href') || '';
+          if (!raw || raw.charAt(0) === '#' || /^(https?:|mailto:|tel:|javascript:)/i.test(raw)) { return; }
+          var hashIdx = raw.indexOf('#');
+          var hashPart = hashIdx >= 0 ? raw.slice(hashIdx) : '';
+          var noHash = hashIdx >= 0 ? raw.slice(0, hashIdx) : raw;
+          var qIdx = noHash.indexOf('?');
+          var qPart = qIdx >= 0 ? noHash.slice(qIdx) : '';
+          var pathPart = qIdx >= 0 ? noHash.slice(0, qIdx) : noHash;
+          if (pathPart === '.' || pathPart === '..' || pathPart.slice(-1) === '/') {
+            ev.preventDefault();
+            var dir = pathPart.slice(-1) === '/' ? pathPart : (pathPart + '/');
+            location.href = dir + 'index.html' + qPart + hashPart;
+          }
+        });
       }
 
       var initialSys = detectSystemSlug();
