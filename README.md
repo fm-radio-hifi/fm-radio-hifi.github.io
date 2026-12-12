@@ -1,12 +1,12 @@
-# FM Radio: HiFi Radio AM FM
+# HiFi Radio: Live AM FM Tuner
+
+> Formerly **FM Radio: HiFi Radio AM FM** · Official Website & Live Online Analog AM/FM Tuner: **[https://hifiradio.app/](https://hifiradio.app/)**
 
 [![Official Website](https://img.shields.io/badge/Official%20Website-hifiradio.app-D4AF37?style=for-the-badge)](https://hifiradio.app/)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download%20App-01875F?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.hifiradio.fmradio)
 [![YouTube Promo](https://img.shields.io/badge/YouTube-Official%20Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/ceTHjUPrpiQ)
 
-> **Official Website & Live Online Analog AM/FM Tuner:** **[https://hifiradio.app/](https://hifiradio.app/)**
-
-**FM Radio: HiFi Radio AM FM** is a native Android high-fidelity internet radio player, offline lossless music player, and live bilingual English broadcast subtitle companion — paired with a zero-login **live analog AM/FM web tuner** at **[hifiradio.app](https://hifiradio.app/)**.
+**HiFi Radio: Live AM FM Tuner** (*formerly FM Radio: HiFi Radio AM FM*) is a native Android high-fidelity internet radio player, offline lossless music player, and live bilingual English broadcast subtitle companion — paired with a zero-login **live analog AM/FM web tuner** at **[hifiradio.app](https://hifiradio.app/)**.
 
 ## Highlights
 
