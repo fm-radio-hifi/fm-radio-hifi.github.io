@@ -1,12 +1,13 @@
-# FM Radio: HiFi Radio AM FM Official Website — Search & AI Crawler Directives
+# HiFi Radio: Live AM FM Tuner (FM Radio) Official Website — Search & AI Crawler Directives
+User-agent: *
+Allow: /
+Allow: /.well-known/
+
 User-agent: Googlebot
 Allow: /
 Allow: /.well-known/
 
 User-agent: Googlebot-Image
-Allow: /
-
-User-agent: Google Favicon
 Allow: /
 
 User-agent: Bingbot
@@ -23,9 +24,5 @@ Allow: /
 
 User-agent: Applebot
 Allow: /
-
-User-agent: *
-Allow: /
-Allow: /.well-known/
 
 Sitemap: https://hifiradio.app/sitemap.xml

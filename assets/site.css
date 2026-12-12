@@ -58,7 +58,7 @@
   --radius-md: 16px;
   --radius-lg: 20px;
   --maxw: 1180px;
-  --topbar-h: 58px;
+  --topbar-h: 54px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Roboto Mono", monospace;
@@ -135,6 +135,12 @@ html {
   scroll-padding-top: calc(var(--topbar-h) + 16px);
   -webkit-text-size-adjust: 100%;
   background: var(--bg);
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+@media (min-width: 860px) {
+  :root { --topbar-h: 58px; }
 }
 
 body {
@@ -148,6 +154,7 @@ body {
   background-repeat: no-repeat;
   background-size: 100% 760px;
   overflow-x: clip;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -189,6 +196,7 @@ ul, ol { padding: 0; list-style: none; }
 
 .topbar__inner {
   height: 100%;
+  max-width: 1300px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -230,16 +238,17 @@ ul, ol { padding: 0; list-style: none; }
 .brand__tag {
   display: inline-flex;
   align-items: center;
-  padding: 2px 6px;
+  padding: 2px 5px;
   border-radius: 6px;
   border: 1px solid var(--line-strong);
   background: var(--btn-sec-bg);
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.61rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   color: var(--fg-3);
   line-height: 1.25;
+  white-space: nowrap;
   flex: none;
 }
 
@@ -323,11 +332,7 @@ ul, ol { padding: 0; list-style: none; }
 [data-theme="riviera"] .btn-theme__icon--sun { display: none; }
 [data-theme="riviera"] .btn-theme__icon--moon { display: block; }
 .btn-theme__label { display: none; font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
-
-@media (min-width: 1400px) {
-  .btn-theme { padding-inline: 11px; }
-  .btn-theme__label { display: inline; }
-}
+/* Keep theme switcher compact icon-only inside 1180px container so 6-item primary nav never clips at 1400px-1920px */
 
 .btn-lang {
   height: 36px;
@@ -445,8 +450,48 @@ ul, ol { padding: 0; list-style: none; }
   border-color: var(--line-gold);
 }
 
-.btn.topbar__play { display: none; }
-@media (min-width: 860px) { .btn.topbar__play { display: inline-flex; } }
+.btn.topbar__play {
+  display: inline-flex;
+  min-height: 32px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  gap: 5px;
+}
+.btn.topbar__play .gp-prism { width: 14px; height: 14px; }
+.topbar__play-label { display: none; }
+.topbar__play-short { display: inline; }
+
+@media (max-width: 430px) {
+  .container { padding-inline: 12px; }
+  .topbar__inner { gap: 6px; }
+  .brand { gap: 5px; }
+  .brand__icon { width: 28px; height: 28px; border-radius: 8px; }
+  .brand__name { font-size: 0.87rem; }
+  .brand__tag { font-size: 0.56rem; padding: 2px 4px; letter-spacing: 0.03em; }
+  .topbar__actions { gap: 4px; }
+  .btn-theme, .menu-btn { width: 32px; height: 32px; min-width: 32px; padding-inline: 0; border-radius: 9px; }
+  .btn-lang { height: 32px; padding-inline: 7px; font-size: 0.72rem; border-radius: 9px; gap: 4px; }
+  .btn.topbar__play { padding: 0 8px; font-size: 0.72rem; gap: 4px; }
+}
+@media (max-width: 389px) {
+  .btn-lang svg { display: none; }
+}
+
+@media (min-width: 860px) {
+  .btn.topbar__play {
+    min-height: 36px;
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 10px;
+    font-size: 0.79rem;
+    gap: 8px;
+  }
+  .btn.topbar__play .gp-prism { width: 16px; height: 16px; }
+  .topbar__play-label { display: inline; }
+  .topbar__play-short { display: none; }
+}
 
 /* ==================== 5. SITEMAP DRAWER ==================== */
 .drawer {
@@ -509,10 +554,20 @@ ul, ol { padding: 0; list-style: none; }
 }
 
 .drawer__grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-@media (min-width: 720px) { .drawer__grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1040px) { .drawer__grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 860px) { .drawer__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1120px) { .drawer__grid { grid-template-columns: repeat(4, 1fr); } }
 
-.drawer__group { padding: 14px 16px; border-radius: var(--radius-md); background: var(--surface); border: 1px solid var(--line); }
+.drawer__group { min-width: 0; padding: 14px 16px; border-radius: var(--radius-md); background: var(--surface); border: 1px solid var(--line); }
+
+.hero-grid > *,
+.footer-grid > *,
+.bento > *,
+.cards > *,
+.pillar-grid > *,
+.feature-grid > *,
+.compare-grid > *,
+.specs-grid > *,
+.faq-grid > * { min-width: 0; }
 
 .drawer__group-title {
   font-size: 0.72rem;
@@ -2490,82 +2545,8 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
 .footer-legal a { color: var(--fg-3); }
 .footer-legal a:hover { color: var(--gold); }
 
-/* ==================== 15. SMART AUTO-HIDING MOBILE BAR (IMAGE-2 STYLE) ==================== */
-.mobile-dock {
-  position: fixed;
-  bottom: calc(10px + env(safe-area-inset-bottom));
-  inset-inline: 12px;
-  z-index: 55;
-  max-width: 460px;
-  margin-inline: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 9px;
-  padding: 7px 8px 7px 9px;
-  border-radius: 14px;
-  background: var(--dock-bg);
-  backdrop-filter: saturate(180%) blur(18px);
-  -webkit-backdrop-filter: saturate(180%) blur(18px);
-  border: 1px solid var(--line-strong);
-  box-shadow: 0 18px 42px -10px rgba(0, 0, 0, 0.86);
-  opacity: 0;
-  transform: translateY(calc(100% + 26px));
-  pointer-events: none;
-  transition: opacity 0.24s var(--ease), transform 0.3s var(--ease);
-}
-
-.mobile-dock.is-visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
-@media (min-width: 640px) { .mobile-dock { display: none; } }
-
-.mobile-dock__left { display: flex; align-items: center; gap: 9px; min-width: 0; flex: 1; }
-.mobile-dock__badge { position: relative; flex: none; }
-.mobile-dock__icon { width: 34px; height: 34px; border-radius: 9px; overflow: hidden; border: 1px solid var(--line-gold); display: block; }
-.mobile-dock__icon svg { width: 100%; height: 100%; }
-.mobile-dock__live-dot { position: absolute; inset-inline-end: -2px; bottom: -2px; width: 8px; height: 8px; border-radius: 999px; background: var(--live); border: 2px solid var(--bg); }
-.mobile-dock__info { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
-.mobile-dock__title { font-size: 0.82rem; font-weight: 800; color: var(--fg); line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.mobile-dock__sub { display: none; font-size: 0.65rem; font-weight: 600; color: var(--gold); line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-@media (min-width: 400px) { .mobile-dock__sub { display: block; } }
-html.is-sbrowser .mobile-dock__sub { display: none; }
-
-.mobile-dock__actions { display: inline-flex; align-items: center; gap: 6px; flex: none; }
-
-.mobile-dock__guide {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 33px;
-  padding: 0 10px;
-  border-radius: 9px;
-  background: var(--btn-sec-bg);
-  border: 1px solid var(--line-strong);
-  color: var(--fg-2);
-  font-size: 0.74rem;
-  font-weight: 650;
-  white-space: nowrap;
-}
-
-html.is-sbrowser .mobile-dock__guide { display: none; }
-
-.mobile-dock__cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  height: 33px;
-  padding: 0 12px;
-  border-radius: 9px;
-  background: var(--btn-primary-bg);
-  color: var(--btn-primary-fg);
-  border: 1px solid var(--btn-primary-border);
-  box-shadow: var(--btn-primary-shadow);
-  font-size: 0.75rem;
-  font-weight: 800;
-  white-space: nowrap;
-}
-
-.mobile-dock__cta .gp-prism { width: 13px; height: 13px; }
+/* ==================== 15. SCHEME-D ZERO BOTTOM BAR (CLEAN MOBILE READING) ==================== */
+/* Mobile bottom floating dock intentionally removed; compact Google Play capsule lives permanently in sticky topbar. */
 
 /* ==================== 16. 32-LANGUAGE MODAL ==================== */
 .modal-overlay {

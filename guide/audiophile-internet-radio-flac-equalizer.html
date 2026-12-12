@@ -6,7 +6,6 @@
   <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Audiophile Internet Radio &amp; Offline FLAC — 32-Band ISO EQ, 150 Profiles &amp; Reverb</title>
@@ -16,7 +15,6 @@
   <meta name="google-play-app" content="app-id=com.hifiradio.fmradio">
 
   <link rel="canonical" href="https://hifiradio.app/guide/audiophile-internet-radio-flac-equalizer.html">
-  <link rel="manifest" href="/manifest.webmanifest">
   <link rel="alternate" type="application/rss+xml" title="HiFi Radio: Live AM FM Tuner Feed" href="https://hifiradio.app/feed.xml">
 
   <meta property="og:type" content="article">
@@ -35,16 +33,39 @@
   <meta name="twitter:description" content="Master live high-bitrate internet radio and offline 16/24-bit FLAC/WAV/ALAC audio on Android with a 32-band ISO graphic EQ, Mid/Side console, 150 device profiles &amp; 10 reverb spaces.">
   <meta name="twitter:image" content="https://hifiradio.app/assets/media/og-cover.png">
 
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
-  <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=21">
+  <link rel="icon" href="../favicon-v2.ico" sizes="any">
+  <link rel="shortcut icon" href="../favicon-v2.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48x48-v2.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96-v2.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192x192-v2.png">
+  <link rel="icon" href="../favicon-v2.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/site.css?v=24">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hifiradio.app/#organization",
+      "name": "Phoenix Global Studios",
+      "url": "https://hifiradio.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://hifiradio.app/#logo",
+        "url": "https://hifiradio.app/icon-512x512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "HiFi Radio: Live AM FM Tuner"
+      },
+      "sameAs": [
+        "https://github.com/fm-radio-hifi",
+        "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
+        "https://www.youtube.com/@weixiewu6928"
+      ]
+    },
     {
       "@type": [
         "SoftwareApplication",
@@ -167,6 +188,7 @@
   <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.6 8.6 0 1 0 10.9 10.9Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
 </svg>
 
 <header class="topbar">
@@ -174,7 +196,7 @@
     <a href="../" class="brand" aria-label="HiFi Radio: Live AM FM Tuner">
       <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
       <span class="brand__name">HiFi Radio</span>
-      <span class="brand__tag">AM/FM</span>
+      <span class="brand__tag">AM FM</span>
     </a>
 
     <nav class="nav" aria-label="Primary Navigation">
@@ -187,14 +209,18 @@
     </nav>
 
     <div class="topbar__actions">
-      <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Obsidian Gold" data-name-riviera="Studio Alabaster" aria-label="Obsidian Gold" title="Obsidian Gold / Studio Alabaster">
+      <button id="themeToggleBtn" class="btn-theme" type="button" data-name-sapphire="Sapphire Gold" data-name-riviera="Riviera Pastel" aria-label="Sapphire Gold" title="Sapphire Gold / Riviera Pastel">
         <svg class="btn-theme__icon btn-theme__icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
         <svg class="btn-theme__icon btn-theme__icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
-        <span class="btn-theme__label" id="themeToggleLabel">Obsidian Gold</span>
+        <span class="btn-theme__label" id="themeToggleLabel">Sapphire Gold</span>
+      </button>
+      <button id="langModalBtn" class="btn-lang" type="button" aria-label="Select Language">
+        <svg aria-hidden="true"><use href="#i-globe"/></svg>
+        <span>EN</span>
       </button>
       <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=equalizer&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dguide%26utm_campaign%3Daudiophile_internet_radio_flac_equalizer" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
         <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-        <span>Get on Google Play</span>
+        <span class="topbar__play-label">Get on Google Play</span><span class="topbar__play-short" aria-hidden="true">Play</span>
       </a>
       <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="Complete Site Directory">
         <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7.5h16M4 12h16M4 16.5h16"/></svg>
@@ -206,7 +232,7 @@
 
 <div class="theme-toast" id="themeToast" role="status" aria-live="polite">
   <span class="theme-toast__dot" aria-hidden="true"></span>
-  <span id="themeToastText">Obsidian Gold</span>
+  <span id="themeToastText">Sapphire Gold</span>
 </div>
 
 <div class="drawer" id="siteDrawer" hidden>
@@ -218,11 +244,11 @@
     <div class="drawer-themes">
       <button type="button" class="drawer-theme-opt is-active" data-set-theme="sapphire">
         <span class="swatch-dot swatch-dot--sapphire" aria-hidden="true"></span>
-        <span>Obsidian Gold</span>
+        <span>Sapphire Gold</span>
       </button>
       <button type="button" class="drawer-theme-opt" data-set-theme="riviera">
         <span class="swatch-dot swatch-dot--riviera" aria-hidden="true"></span>
-        <span>Studio Alabaster</span>
+        <span>Riviera Pastel</span>
       </button>
     </div>
     <div class="drawer__grid">
@@ -237,20 +263,25 @@
         </div>
       </div>
       <div class="drawer__group pastel-1">
-        <div class="drawer__group-title">AI Subtitles, EQ &amp; Lossless</div>
+        <div class="drawer__group-title">AI Subtitles &amp; 32-Band EQ</div>
         <div class="drawer__links">
           <a class="drawer__link" href="../english-radio-live-subtitles.html"><span>English Live Subtitles</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="../learn-english-with-radio.html"><span>Learn English With Radio</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="../32-band-equalizer-android.html"><span>32-Band Graphic EQ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="../offline-flac-music-player.html"><span>Offline FLAC Player</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="../open-rss-podcast-player.html"><span>Open RSS Podcasts</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="drawer__group pastel-2">
-        <div class="drawer__group-title">Car, Cast &amp; Help Center</div>
+        <div class="drawer__group-title">Lossless FLAC, Podcasts &amp; Cast</div>
         <div class="drawer__links">
+          <a class="drawer__link" href="../offline-flac-music-player.html"><span>Offline FLAC Player</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="../open-rss-podcast-player.html"><span>Open RSS Podcasts</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="../android-auto-car-radio.html"><span>Android Auto Car Radio</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="../dlna-google-cast-radio.html"><span>DLNA &amp; Google Cast</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="drawer__group pastel-3">
+        <div class="drawer__group-title">User Guides &amp; Trust Center</div>
+        <div class="drawer__links">
           <a class="drawer__link" href="../user-guide.html"><span>Complete User Guide</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="../faq-help-center.html"><span>FAQ &amp; Help Center</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="../privacy-legal-dmca.html"><span>Privacy, Open Source &amp; DMCA</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -549,26 +580,50 @@
   </div>
 </footer>
 
-<aside class="mobile-dock" id="mobileDock" aria-label="HiFi Radio: Live AM FM Tuner">
-  <div class="mobile-dock__left">
-    <div class="mobile-dock__badge">
-      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-    </div>
-    <div class="mobile-dock__info">
-      <div class="mobile-dock__title">HiFi Radio</div>
-      <div class="mobile-dock__sub">AM/FM · 32-Band EQ · AI CC</div>
-    </div>
-  </div>
-  <div class="mobile-dock__actions">
-    <a href="../user-guide.html" class="mobile-dock__guide">Guide</a>
-    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=equalizer&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dguide%26utm_campaign%3Daudiophile_internet_radio_flac_equalizer" data-open-href="../open/?to=home&amp;lang=en" data-open-label="Open App" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
-      <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-      <span id="dockActionLabel">Install</span>
-    </a>
-  </div>
-</aside>
 
-<script defer src="../assets/app.js?v=16"></script>
+<div class="modal-overlay" id="langModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="langModalHeading">
+  <div class="lang-modal">
+    <div class="lang-modal__head">
+      <h3 id="langModalHeading">Select Language <span class="drawer__badge">32</span></h3>
+      <button type="button" class="menu-btn" id="langModalClose" aria-label="Close">&times;</button>
+    </div>
+    <div class="lang-grid">
+        <a class="lang-opt active" data-lang-slug="en" href="../" hreflang="en"><span>English</span> <span class="lang-opt__code">EN</span></a>
+        <a class="lang-opt" data-lang-slug="zh" href="../zh/" hreflang="zh-Hans"><span>简体中文</span> <span class="lang-opt__code">简中</span></a>
+        <a class="lang-opt" data-lang-slug="zh-tw" href="../zh-tw/" hreflang="zh-Hant"><span>繁體中文</span> <span class="lang-opt__code">繁中</span></a>
+        <a class="lang-opt" data-lang-slug="hi" href="../hi/" hreflang="hi"><span>हिन्दी</span> <span class="lang-opt__code">HI</span></a>
+        <a class="lang-opt" data-lang-slug="id" href="../id/" hreflang="id"><span>Bahasa Indonesia</span> <span class="lang-opt__code">ID</span></a>
+        <a class="lang-opt" data-lang-slug="es" href="../es/" hreflang="es"><span>Español</span> <span class="lang-opt__code">ES</span></a>
+        <a class="lang-opt" data-lang-slug="pt" href="../pt/" hreflang="pt"><span>Português</span> <span class="lang-opt__code">PT</span></a>
+        <a class="lang-opt" data-lang-slug="de" href="../de/" hreflang="de"><span>Deutsch</span> <span class="lang-opt__code">DE</span></a>
+        <a class="lang-opt" data-lang-slug="fr" href="../fr/" hreflang="fr"><span>Français</span> <span class="lang-opt__code">FR</span></a>
+        <a class="lang-opt" data-lang-slug="ja" href="../ja/" hreflang="ja"><span>日本語</span> <span class="lang-opt__code">日本語</span></a>
+        <a class="lang-opt" data-lang-slug="ko" href="../ko/" hreflang="ko"><span>한국어</span> <span class="lang-opt__code">한국어</span></a>
+        <a class="lang-opt" data-lang-slug="ru" href="../ru/" hreflang="ru"><span>Русский</span> <span class="lang-opt__code">RU</span></a>
+        <a class="lang-opt" data-lang-slug="ar" href="../ar/" hreflang="ar"><span>العربية</span> <span class="lang-opt__code">AR</span></a>
+        <a class="lang-opt" data-lang-slug="vi" href="../vi/" hreflang="vi"><span>Tiếng Việt</span> <span class="lang-opt__code">VI</span></a>
+        <a class="lang-opt" data-lang-slug="tr" href="../tr/" hreflang="tr"><span>Türkçe</span> <span class="lang-opt__code">TR</span></a>
+        <a class="lang-opt" data-lang-slug="bn" href="../bn/" hreflang="bn"><span>বাংলা</span> <span class="lang-opt__code">BN</span></a>
+        <a class="lang-opt" data-lang-slug="ur" href="../ur/" hreflang="ur"><span>اردو</span> <span class="lang-opt__code">UR</span></a>
+        <a class="lang-opt" data-lang-slug="fa" href="../fa/" hreflang="fa"><span>فارسی</span> <span class="lang-opt__code">FA</span></a>
+        <a class="lang-opt" data-lang-slug="mr" href="../mr/" hreflang="mr"><span>मराठी</span> <span class="lang-opt__code">MR</span></a>
+        <a class="lang-opt" data-lang-slug="te" href="../te/" hreflang="te"><span>తెలుగు</span> <span class="lang-opt__code">TE</span></a>
+        <a class="lang-opt" data-lang-slug="ta" href="../ta/" hreflang="ta"><span>தமிழ்</span> <span class="lang-opt__code">TA</span></a>
+        <a class="lang-opt" data-lang-slug="gu" href="../gu/" hreflang="gu"><span>ગુજરાતી</span> <span class="lang-opt__code">GU</span></a>
+        <a class="lang-opt" data-lang-slug="kn" href="../kn/" hreflang="kn"><span>ಕನ್ನಡ</span> <span class="lang-opt__code">KN</span></a>
+        <a class="lang-opt" data-lang-slug="pa" href="../pa/" hreflang="pa"><span>ਪੰਜਾਬੀ</span> <span class="lang-opt__code">PA</span></a>
+        <a class="lang-opt" data-lang-slug="th" href="../th/" hreflang="th"><span>ไทย</span> <span class="lang-opt__code">ไทย</span></a>
+        <a class="lang-opt" data-lang-slug="ms" href="../ms/" hreflang="ms"><span>Bahasa Melayu</span> <span class="lang-opt__code">MS</span></a>
+        <a class="lang-opt" data-lang-slug="fil" href="../fil/" hreflang="fil"><span>Filipino</span> <span class="lang-opt__code">FIL</span></a>
+        <a class="lang-opt" data-lang-slug="it" href="../it/" hreflang="it"><span>Italiano</span> <span class="lang-opt__code">IT</span></a>
+        <a class="lang-opt" data-lang-slug="pl" href="../pl/" hreflang="pl"><span>Polski</span> <span class="lang-opt__code">PL</span></a>
+        <a class="lang-opt" data-lang-slug="uk" href="../uk/" hreflang="uk"><span>Українська</span> <span class="lang-opt__code">UK</span></a>
+        <a class="lang-opt" data-lang-slug="nl" href="../nl/" hreflang="nl"><span>Nederlands</span> <span class="lang-opt__code">NL</span></a>
+        <a class="lang-opt" data-lang-slug="sw" href="../sw/" hreflang="sw"><span>Kiswahili</span> <span class="lang-opt__code">SW</span></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="../assets/app.js?v=18"></script>
 </body>
 </html>

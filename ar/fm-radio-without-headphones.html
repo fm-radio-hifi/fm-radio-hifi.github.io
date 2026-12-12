@@ -6,7 +6,6 @@
   <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>راديو FM بدون سماعات لأندرويد — يعمل دون منفذ 3.5mm أو شريحة FM</title>
@@ -18,7 +17,6 @@
   <meta name="google-play-app" content="app-id=com.hifiradio.fmradio">
 
   <link rel="canonical" href="https://hifiradio.app/ar/fm-radio-without-headphones.html">
-  <link rel="manifest" href="/manifest.webmanifest">
   <link rel="alternate" href="android-app://com.hifiradio.fmradio/https/hifiradio.app/ar/fm-radio-without-headphones.html">
   <link rel="alternate" hreflang="x-default" href="https://hifiradio.app/fm-radio-without-headphones.html">
   <link rel="alternate" hreflang="en" href="https://hifiradio.app/fm-radio-without-headphones.html">
@@ -71,20 +69,41 @@
   <meta name="twitter:description" content="استمع إلى راديو FM و AM مباشر على هواتف أندرويد بدون سماعات سلكية أو منفذ 3.5mm أو شريحة FM مدمجة. بث ستيريو نقي عبر Wi-Fi و 4G و 5G وسماعات البلوتوث.">
   <meta name="twitter:image" content="https://hifiradio.app/assets/media/og-cover.png">
 
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
-  <link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
-  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
-  <link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" href="../favicon-v2.ico" sizes="any">
+  <link rel="shortcut icon" href="../favicon-v2.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48x48-v2.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96-v2.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192x192-v2.png">
+  <link rel="icon" href="../favicon-v2.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <link rel="preload" as="image" href="../assets/media/video-posters/poster-ar.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/site.css?v=21">
+  <link rel="stylesheet" href="../assets/site.css?v=24">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"and": [{"selector_matches": "a[href$='.html']"}, {"not": {"selector_matches": "[rel~='nofollow']"}}]}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hifiradio.app/#organization",
+      "name": "Phoenix Global Studios",
+      "url": "https://hifiradio.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://hifiradio.app/#logo",
+        "url": "https://hifiradio.app/icon-512x512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "HiFi Radio: Live AM FM Tuner"
+      },
+      "sameAs": [
+        "https://github.com/fm-radio-hifi",
+        "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
+        "https://www.youtube.com/@weixiewu6928"
+      ]
+    },
     {
       "@type": [
         "SoftwareApplication",
@@ -330,8 +349,8 @@
   <div class="container topbar__inner">
     <a href="./" class="brand" aria-label="HiFi Radio: Live AM FM Tuner">
       <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-      <span class="brand__name">FM Radio</span>
-      <span class="brand__tag">HiFi</span>
+      <span class="brand__name">HiFi Radio</span>
+      <span class="brand__tag">AM FM</span>
     </a>
 
     <nav class="nav" aria-label="Primary Navigation">
@@ -355,7 +374,7 @@
       </button>
       <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dar%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
         <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-        <span>احصل عليه من Google Play</span>
+        <span class="topbar__play-label">احصل عليه من Google Play</span><span class="topbar__play-short" aria-hidden="true">Play</span>
       </a>
       <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteDrawer" aria-label="الدليل الكامل للموقع">
         <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7.5h16M4 12h16M4 16.5h16"/></svg>
@@ -398,33 +417,23 @@
         </div>
       </div>
       <div class="drawer__group pastel-1">
-        <div class="drawer__group-title">ترجمة إنجليزية أوفلاين بالذكاء الاصطناعي</div>
+        <div class="drawer__group-title">ترجمة AI ومعادل 32 نطاقاً</div>
         <div class="drawer__links">
           <a class="drawer__link" href="english-radio-live-subtitles.html"><span>ترجمة إنجليزية مباشرة</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="learn-english-with-radio.html"><span>تعلّم الإنجليزية عبر الراديو</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-      <div class="drawer__group pastel-2">
-        <div class="drawer__group-title">معادل 32 نطاقاً ووحدة ماسترينغ</div>
-        <div class="drawer__links">
           <a class="drawer__link" href="32-band-equalizer-android.html"><span>معادل رسومي 32 نطاقاً</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
-      <div class="drawer__group pastel-3">
-        <div class="drawer__group-title">مشغل FLAC والبودكاست المفتوح</div>
+      <div class="drawer__group pastel-2">
+        <div class="drawer__group-title">FLAC والبودكاست والسيارة والبث</div>
         <div class="drawer__links">
           <a class="drawer__link" href="offline-flac-music-player.html"><span>مشغل FLAC أوفلاين</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="open-rss-podcast-player.html"><span>بودكاست RSS المفتوح</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-      <div class="drawer__group pastel-4">
-        <div class="drawer__group-title">السيارة والبث وسمات الاستوديو</div>
-        <div class="drawer__links">
           <a class="drawer__link" href="android-auto-car-radio.html"><span>راديو السيارة Android Auto</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="dlna-google-cast-radio.html"><span>بث DLNA و Google Cast</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
-      <div class="drawer__group pastel-5">
+      <div class="drawer__group pastel-3">
         <div class="drawer__group-title">أدلة الاستخدام ومركز الثقة</div>
         <div class="drawer__links">
           <a class="drawer__link" href="user-guide.html"><span>دليل الاستخدام الكامل</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -632,6 +641,7 @@
       <div class="gp-stage">
         <button type="button" class="gp-nav gp-nav--prev is-hidden" id="gpPrev" aria-label="Previous">&#8249;</button>
         <div class="gp-rail" id="gpRail">
+          <button type="button" class="gp-item gp-item--feature" data-cat="feature" aria-label="HiFi Radio: Live AM FM Tuner — راديو AM/FM مباشر أونلاين، معادل 32 نطاقاً وترجمة إنجليزية فورية أوفلاين"><img src="../assets/media/feature-graphic.webp" data-cap="HiFi Radio: Live AM FM Tuner — راديو AM/FM مباشر أونلاين، معادل 32 نطاقاً وترجمة إنجليزية فورية أوفلاين" alt="HiFi Radio: Live AM FM Tuner — راديو AM/FM مباشر أونلاين، معادل 32 نطاقاً وترجمة إنجليزية فورية أوفلاين" width="1024" height="500" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
           <button type="button" class="gp-item gp-item--shot" data-cat="phone" aria-label="راديو FM بدون سماعات — راديو AM و FM عالمي مباشر"><img src="../assets/gallery/ar/01_global_radio_hifi.webp" data-cap="راديو FM بدون سماعات — راديو AM و FM عالمي مباشر" alt="راديو FM بدون سماعات — راديو AM و FM عالمي مباشر" width="540" height="960" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
           <button type="button" class="gp-item gp-item--shot" data-cat="phone" aria-label="راديو FM بدون سماعات — معادل 32 نطاقاً ووحدة ماسترينغ"><img src="../assets/gallery/ar/02_32band_eq_dsp.webp" data-cap="راديو FM بدون سماعات — معادل 32 نطاقاً ووحدة ماسترينغ" alt="راديو FM بدون سماعات — معادل 32 نطاقاً ووحدة ماسترينغ" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
           <button type="button" class="gp-item gp-item--wide" data-cat="tablet" aria-label="راديو AM و FM بشاشة مزدوجة — قنوات مختارة ومحطات قريبة ومشغل فينيل دائم على الشاشة"><img src="../assets/gallery/ar/tab_01.webp" data-cap="راديو AM و FM بشاشة مزدوجة — قنوات مختارة ومحطات قريبة ومشغل فينيل دائم على الشاشة" alt="راديو AM و FM بشاشة مزدوجة — قنوات مختارة ومحطات قريبة ومشغل فينيل دائم على الشاشة" width="960" height="540" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
@@ -900,30 +910,11 @@
   </div>
 </footer>
 
-<aside class="mobile-dock" id="mobileDock" aria-label="HiFi Radio: Live AM FM Tuner">
-  <div class="mobile-dock__left">
-    <div class="mobile-dock__badge">
-      <span class="mobile-dock__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
-      <span class="mobile-dock__live-dot" aria-hidden="true"></span>
-    </div>
-    <div class="mobile-dock__info">
-      <div class="mobile-dock__title">FM Radio</div>
-      <div class="mobile-dock__sub">AM/FM · معادل 32 نطاقاً · AI CC</div>
-    </div>
-  </div>
-  <div class="mobile-dock__actions">
-    <a href="user-guide.html" class="mobile-dock__guide">الدليل</a>
-    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dar%26utm_campaign%3Dfm-radio-without-headphones" data-open-href="../open/?to=home&amp;lang=ar" data-open-label="التطبيق" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
-      <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
-      <span id="dockActionLabel">تثبيت</span>
-    </a>
-  </div>
-</aside>
 
 <div class="lb-modal" id="lbModal" role="dialog" aria-modal="true" aria-hidden="true">
   <div class="lb-top">
     <div class="lb-meta">
-      <span class="lb-counter" id="lbCounter">1 / 9</span>
+      <span class="lb-counter" id="lbCounter">1 / 6</span>
       <span class="lb-title" id="lbTitle"></span>
     </div>
     <button type="button" class="lb-close" id="lbClose" aria-label="إغلاق">&times;</button>
@@ -978,7 +969,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=16"></script>
+<script defer src="../assets/app.js?v=18"></script>
 <script defer src="../assets/tuner-engine.min.js?v=11"></script>
 </body>
 </html>

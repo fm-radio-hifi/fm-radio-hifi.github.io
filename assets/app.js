@@ -1,7 +1,35 @@
-/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Zero-UA Language Auto-Sync, Video Facade, Console, Multi-Device Gallery & Smart Dock (v16) */
+/* HiFi Radio: Live AM FM Tuner — Wave-18 Obsidian Gold / Alabaster Theme, Zero-UA Realtime Language Sync, Video Facade, Console & Multi-Device Gallery (v17) */
 (function () {
+  if (window.__FM_APP_INIT_DONE) { return; }
+  window.__FM_APP_INIT_DONE = true;
+
   var THEME_KEY = 'fmradio_theme';
   var THEME_COLORS = { sapphire: '#08090C', riviera: '#F8F7F4' };
+
+  // Local Windows file:/// double-click convenience (100% no-op on http/https):
+  // resolves directory links like "./", "../", "zh/" directly to ".../index.html" across ALL pages including /guide/.
+  function initLocalFilePreview() {
+    if (location.protocol !== 'file:') { return; }
+    if (document.documentElement.dataset.fmFileBound === '1') { return; }
+    document.documentElement.dataset.fmFileBound = '1';
+    document.addEventListener('click', function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!a) { return; }
+      var raw = a.getAttribute('href') || '';
+      if (!raw || raw.charAt(0) === '#' || /^(https?:|mailto:|tel:|javascript:)/i.test(raw)) { return; }
+      var hashIdx = raw.indexOf('#');
+      var hashPart = hashIdx >= 0 ? raw.slice(hashIdx) : '';
+      var noHash = hashIdx >= 0 ? raw.slice(0, hashIdx) : raw;
+      var qIdx = noHash.indexOf('?');
+      var qPart = qIdx >= 0 ? noHash.slice(qIdx) : '';
+      var pathPart = qIdx >= 0 ? noHash.slice(0, qIdx) : noHash;
+      if (pathPart === '.' || pathPart === '..' || pathPart.slice(-1) === '/') {
+        ev.preventDefault();
+        var dir = pathPart.slice(-1) === '/' ? pathPart : (pathPart + '/');
+        location.href = dir + 'index.html' + qPart + hashPart;
+      }
+    });
+  }
 
   function initLanguageSync() {
     try {
@@ -9,9 +37,7 @@
       if (!body) { return; }
       var curPage = body.getAttribute('data-page') || '';
       var curLang = (body.getAttribute('data-lang') || 'en').toLowerCase();
-      if (curPage.indexOf('guide/') === 0 || (location.pathname || '').indexOf('/guide/') !== -1) {
-        return;
-      }
+      var isPartialEnOnly = (curPage.indexOf('guide/') === 0 || (location.pathname || '').indexOf('/guide/') !== -1);
       var search = location.search || '';
       if (search.indexOf('noredirect=1') !== -1) { return; }
       if (/[?&](hl|lang)=en(?=&|$|-)/i.test(search)) {
@@ -24,24 +50,37 @@
         ru: 1, ar: 1, vi: 1, tr: 1, bn: 1, ur: 1, fa: 1, mr: 1, te: 1, ta: 1, gu: 1, kn: 1,
         pa: 1, th: 1, ms: 1, fil: 1, it: 1, pl: 1, uk: 1, nl: 1, sw: 1
       };
-      var MAP = {
-        en: 'en', hi: 'hi', id: 'id', 'in': 'id', es: 'es', pt: 'pt', de: 'de', fr: 'fr',
-        ja: 'ja', ko: 'ko', ru: 'ru', ar: 'ar', vi: 'vi', tr: 'tr', bn: 'bn', ur: 'ur',
-        fa: 'fa', mr: 'mr', te: 'te', ta: 'ta', gu: 'gu', kn: 'kn', pa: 'pa', th: 'th',
-        ms: 'ms', fil: 'fil', tl: 'fil', it: 'it', pl: 'pl', uk: 'uk', nl: 'nl', sw: 'sw'
+      // Step 1: normalize legacy ISO 639-1 aliases before checking supported site slugs
+      var LEGACY_ALIAS = {
+        'in': 'id',
+        iw: 'he',
+        ji: 'yi',
+        mo: 'ro',
+        no: 'nb',
+        nn: 'nb',
+        tl: 'fil'
       };
+
+      function normalizeTagToSiteSlug(rawTag) {
+        var tag = String(rawTag || '').trim().toLowerCase().replace(/_/g, '-');
+        if (!tag) { return ''; }
+        var parts = tag.split('-');
+        var base = parts[0];
+        if (!base) { return ''; }
+        if (base === 'zh') {
+          var isHant = parts.indexOf('hant') !== -1 || parts.indexOf('tw') !== -1 ||
+                       parts.indexOf('hk') !== -1 || parts.indexOf('mo') !== -1;
+          return isHant ? 'zh-tw' : 'zh';
+        }
+        var canonical = LEGACY_ALIAS[base] || base;
+        return VALID[canonical] ? canonical : '';
+      }
 
       function detectSystemSlug() {
         var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'en'];
         for (var i = 0; i < list.length; i++) {
-          var tag = String(list[i] || '').toLowerCase().replace(/_/g, '-');
-          if (!tag) { continue; }
-          var base = tag.split('-')[0];
-          if (base === 'en') { return 'en'; }
-          if (base === 'zh') {
-            return (tag.indexOf('tw') !== -1 || tag.indexOf('hk') !== -1 || tag.indexOf('mo') !== -1 || tag.indexOf('hant') !== -1) ? 'zh-tw' : 'zh';
-          }
-          if (MAP[base]) { return MAP[base]; }
+          var matched = normalizeTagToSiteSlug(list[i]);
+          if (matched) { return matched; }
         }
         return 'en';
       }
@@ -58,37 +97,27 @@
         return prefix + slugFile + (location.search || '') + (location.hash || '');
       }
 
-      // Local Windows file:/// double-click convenience (100% no-op on http/https):
-      // resolves directory links like "./", "../", "zh/" directly to ".../index.html" so Chrome renders the page instead of a folder listing.
-      if (location.protocol === 'file:') {
-        document.addEventListener('click', function (ev) {
-          var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
-          if (!a) { return; }
-          var raw = a.getAttribute('href') || '';
-          if (!raw || raw.charAt(0) === '#' || /^(https?:|mailto:|tel:|javascript:)/i.test(raw)) { return; }
-          var hashIdx = raw.indexOf('#');
-          var hashPart = hashIdx >= 0 ? raw.slice(hashIdx) : '';
-          var noHash = hashIdx >= 0 ? raw.slice(0, hashIdx) : raw;
-          var qIdx = noHash.indexOf('?');
-          var qPart = qIdx >= 0 ? noHash.slice(qIdx) : '';
-          var pathPart = qIdx >= 0 ? noHash.slice(0, qIdx) : noHash;
-          if (pathPart === '.' || pathPart === '..' || pathPart.slice(-1) === '/') {
-            ev.preventDefault();
-            var dir = pathPart.slice(-1) === '/' ? pathPart : (pathPart + '/');
-            location.href = dir + 'index.html' + qPart + hashPart;
-          }
-        });
-      }
-
       var initialSys = detectSystemSlug();
       var lastSys = initialSys;
+      var sysChangedOnLoad = false;
       try {
         var storedSys = localStorage.getItem('fmradio_sys_lang_last') || '';
         if (storedSys && storedSys !== initialSys) {
+          sysChangedOnLoad = true;
           localStorage.removeItem('fmradio_lang_manual');
         }
         localStorage.setItem('fmradio_sys_lang_last', initialSys);
       } catch (e) {}
+
+      // English-only Tier-1 /guide/ articles intentionally stay in English (0 404 fallback)
+      if (isPartialEnOnly) { return; }
+
+      // Returning user whose device OS language changed while tab was closed/evicted:
+      // safe for Googlebot & fresh visitors because storedSys is empty on stateless sessions.
+      if (sysChangedOnLoad && initialSys !== curLang && VALID[initialSys]) {
+        location.replace(buildRelativeTarget(initialSys));
+        return;
+      }
 
       var sameOriginRef = false;
       try {
@@ -195,13 +224,16 @@
     var initial = html.getAttribute('data-theme') === 'riviera' ? 'riviera' : 'sapphire';
     applyTheme(initial, false);
 
-    if (btn) {
+    if (btn && btn.dataset.fmBound !== '1') {
+      btn.dataset.fmBound = '1';
       btn.addEventListener('click', function () {
         var cur = html.getAttribute('data-theme') === 'riviera' ? 'riviera' : 'sapphire';
         applyTheme(cur === 'sapphire' ? 'riviera' : 'sapphire', true);
       });
     }
     drawerOpts.forEach(function (opt) {
+      if (opt.dataset.fmBound === '1') { return; }
+      opt.dataset.fmBound = '1';
       opt.addEventListener('click', function () {
         applyTheme(opt.getAttribute('data-set-theme'), true);
       });
@@ -705,38 +737,9 @@
   function initNavigation() {
     var menuBtn = document.getElementById('menuBtn');
     var drawer = document.getElementById('siteDrawer');
-    var dock = document.getElementById('mobileDock');
-    var heroCta = document.getElementById('heroCta');
-    var footer = document.getElementById('siteFooter');
     var langModal = document.getElementById('langModal');
     var langBtn = document.getElementById('langModalBtn');
     var langClose = document.getElementById('langModalClose');
-
-    function syncDock() {
-      if (!dock) { return; }
-      var vw = window.innerWidth || 390;
-      var vh = window.innerHeight || 800;
-      if (vw >= 640 || vh <= 520) {
-        dock.classList.remove('is-visible');
-        return;
-      }
-      var scrollY = window.pageYOffset || window.scrollY || 0;
-      var drawerOpen = drawer && !drawer.hasAttribute('hidden');
-      var modalOpen = langModal && langModal.classList.contains('show');
-      var heroVisible = false;
-      if (heroCta) {
-        var hr = heroCta.getBoundingClientRect();
-        heroVisible = hr.bottom > 0 && hr.top < vh;
-      }
-      var footerVisible = false;
-      if (footer) {
-        var fr = footer.getBoundingClientRect();
-        footerVisible = fr.top < vh + 24;
-      }
-      var docH = Math.max(document.body ? document.body.scrollHeight : 0, document.documentElement ? document.documentElement.scrollHeight : 0);
-      var nearBottom = (vh + scrollY) >= (docH - 120);
-      dock.classList.toggle('is-visible', scrollY > 180 && !drawerOpen && !modalOpen && !heroVisible && !footerVisible && !nearBottom);
-    }
 
     function setDrawer(open) {
       if (!menuBtn || !drawer) { return; }
@@ -748,11 +751,12 @@
       } else {
         drawer.setAttribute('hidden', '');
       }
-      syncDock();
     }
 
-    if (menuBtn && drawer) {
+    if (menuBtn && drawer && menuBtn.dataset.fmBound !== '1') {
+      menuBtn.dataset.fmBound = '1';
       menuBtn.addEventListener('click', function (e) {
+        e.preventDefault();
         e.stopPropagation();
         setDrawer(menuBtn.getAttribute('aria-expanded') !== 'true');
       });
@@ -765,12 +769,22 @@
       if (!langModal) { return; }
       langModal.classList.toggle('show', open);
       langModal.setAttribute('aria-hidden', open ? 'false' : 'true');
-      syncDock();
     }
 
-    if (langBtn) { langBtn.addEventListener('click', function () { setLangModal(true); }); }
-    if (langClose) { langClose.addEventListener('click', function () { setLangModal(false); }); }
-    if (langModal) {
+    if (langBtn && langBtn.dataset.fmBound !== '1') {
+      langBtn.dataset.fmBound = '1';
+      langBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        setDrawer(false);
+        setLangModal(true);
+      });
+    }
+    if (langClose && langClose.dataset.fmBound !== '1') {
+      langClose.dataset.fmBound = '1';
+      langClose.addEventListener('click', function () { setLangModal(false); });
+    }
+    if (langModal && langModal.dataset.fmBound !== '1') {
+      langModal.dataset.fmBound = '1';
       langModal.addEventListener('click', function (e) {
         if (e.target === langModal) { setLangModal(false); return; }
         var opt = e.target && e.target.closest ? e.target.closest('.lang-opt') : null;
@@ -789,35 +803,6 @@
         setLangModal(false);
       }
     });
-
-    if (dock) {
-      window.addEventListener('scroll', syncDock, { passive: true });
-      window.addEventListener('resize', syncDock);
-      syncDock();
-    }
-  }
-
-  function initRelatedAppDetection() {
-    if (!navigator || typeof navigator.getInstalledRelatedApps !== 'function') { return; }
-    navigator.getInstalledRelatedApps().then(function (apps) {
-      var installed = Array.isArray(apps) && apps.some(function (a) {
-        return a && a.id === 'com.hifiradio.fmradio';
-      });
-      if (!installed) { return; }
-      var dockBtn = document.getElementById('dockActionBtn');
-      var dockLabel = document.getElementById('dockActionLabel');
-      if (dockBtn) {
-        var openHref = dockBtn.getAttribute('data-open-href');
-        var openLabel = dockBtn.getAttribute('data-open-label');
-        if (openHref) {
-          dockBtn.setAttribute('href', openHref);
-          dockBtn.removeAttribute('target');
-        }
-        if (dockLabel && openLabel) {
-          dockLabel.textContent = openLabel;
-        }
-      }
-    }).catch(function () {});
   }
 
   function initHubPillars() {
@@ -828,7 +813,8 @@
     }
   }
 
-  document.addEventListener('DOMContentLoaded', function () {
+  function bootApp() {
+    initLocalFilePreview();
     initLanguageSync();
     initDualTheme();
     initHeroVideo();
@@ -836,6 +822,11 @@
     initGallery();
     initHubPillars();
     initNavigation();
-    initRelatedAppDetection();
-  });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bootApp);
+  } else {
+    bootApp();
+  }
 })();
