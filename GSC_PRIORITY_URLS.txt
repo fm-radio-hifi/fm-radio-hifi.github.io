@@ -1,39 +1,25 @@
-# FM Radio: HiFi Radio AM FM — Google Search Console Priority Seed URLs
-# Step 1: Submit sitemap index in GSC -> Sitemaps: https://hifiradio.app/sitemap.xml
-# Step 2: Optionally URL-Inspect these top seed hubs first:
-
 https://hifiradio.app/
-https://hifiradio.app/fm-radio-online.html
 https://hifiradio.app/am-fm-radio-app.html
 https://hifiradio.app/analog-fm-tuner.html
 https://hifiradio.app/fm-radio-without-headphones.html
 https://hifiradio.app/local-radio-stations-nearby.html
-https://hifiradio.app/high-bitrate-hifi-radio.html
 https://hifiradio.app/english-radio-live-subtitles.html
-https://hifiradio.app/bilingual-radio-translation.html
 https://hifiradio.app/learn-english-with-radio.html
-https://hifiradio.app/podcast-live-subtitles.html
-https://hifiradio.app/offline-ai-speech-privacy.html
 https://hifiradio.app/32-band-equalizer-android.html
-https://hifiradio.app/hifi-mastering-console.html
-https://hifiradio.app/acoustic-presets-profiles.html
-https://hifiradio.app/pro-eco-battery-audio.html
 https://hifiradio.app/offline-flac-music-player.html
-https://hifiradio.app/synced-lrc-lyrics-player.html
-https://hifiradio.app/local-playlists-library.html
 https://hifiradio.app/open-rss-podcast-player.html
 https://hifiradio.app/android-auto-car-radio.html
 https://hifiradio.app/dlna-google-cast-radio.html
-https://hifiradio.app/sleep-timer-bedtime-radio.html
-https://hifiradio.app/studio-themes-tablet-mode.html
-https://hifiradio.app/music-genres-live-channels.html
 https://hifiradio.app/user-guide.html
-https://hifiradio.app/guide-analog-tuner-search.html
-https://hifiradio.app/guide-equalizer-mastering.html
-https://hifiradio.app/guide-subtitles-lyrics.html
-https://hifiradio.app/guide-cast-android-auto.html
 https://hifiradio.app/faq-help-center.html
 https://hifiradio.app/privacy-legal-dmca.html
+https://hifiradio.app/guide/tunein-alternative.html
+https://hifiradio.app/guide/simple-radio-alternative.html
+https://hifiradio.app/guide/nextradio-replacement-android.html
+https://hifiradio.app/guide/wear-os-smartwatch-radio-app.html
+https://hifiradio.app/guide/chromebook-tablet-radio-tuner.html
+https://hifiradio.app/guide/live-radio-podcast-subtitles-english.html
+https://hifiradio.app/guide/audiophile-internet-radio-flac-equalizer.html
 https://hifiradio.app/zh/
 https://hifiradio.app/zh-tw/
 https://hifiradio.app/hi/

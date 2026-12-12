@@ -1,7 +1,112 @@
-/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Video Facade, Console, Multi-Device Gallery & Smart Dock (v9) */
+/* FM Radio: HiFi Radio AM FM — Obsidian Gold / Alabaster Theme Switcher, Zero-UA Language Auto-Sync, Video Facade, Console, Multi-Device Gallery & Smart Dock (v16) */
 (function () {
   var THEME_KEY = 'fmradio_theme';
   var THEME_COLORS = { sapphire: '#08090C', riviera: '#F8F7F4' };
+
+  function initLanguageSync() {
+    try {
+      var body = document.body;
+      if (!body) { return; }
+      var curPage = body.getAttribute('data-page') || '';
+      var curLang = (body.getAttribute('data-lang') || 'en').toLowerCase();
+      if (curPage.indexOf('guide/') === 0 || (location.pathname || '').indexOf('/guide/') !== -1) {
+        return;
+      }
+      var search = location.search || '';
+      if (search.indexOf('noredirect=1') !== -1) { return; }
+      if (/[?&](hl|lang)=en(?=&|$|-)/i.test(search)) {
+        try { localStorage.setItem('fmradio_lang_manual', 'en'); } catch (e) {}
+        return;
+      }
+
+      var VALID = {
+        en: 1, zh: 1, 'zh-tw': 1, hi: 1, id: 1, es: 1, pt: 1, de: 1, fr: 1, ja: 1, ko: 1,
+        ru: 1, ar: 1, vi: 1, tr: 1, bn: 1, ur: 1, fa: 1, mr: 1, te: 1, ta: 1, gu: 1, kn: 1,
+        pa: 1, th: 1, ms: 1, fil: 1, it: 1, pl: 1, uk: 1, nl: 1, sw: 1
+      };
+      var MAP = {
+        en: 'en', hi: 'hi', id: 'id', 'in': 'id', es: 'es', pt: 'pt', de: 'de', fr: 'fr',
+        ja: 'ja', ko: 'ko', ru: 'ru', ar: 'ar', vi: 'vi', tr: 'tr', bn: 'bn', ur: 'ur',
+        fa: 'fa', mr: 'mr', te: 'te', ta: 'ta', gu: 'gu', kn: 'kn', pa: 'pa', th: 'th',
+        ms: 'ms', fil: 'fil', tl: 'fil', it: 'it', pl: 'pl', uk: 'uk', nl: 'nl', sw: 'sw'
+      };
+
+      function detectSystemSlug() {
+        var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'en'];
+        for (var i = 0; i < list.length; i++) {
+          var tag = String(list[i] || '').toLowerCase().replace(/_/g, '-');
+          if (!tag) { continue; }
+          var base = tag.split('-')[0];
+          if (base === 'en') { return 'en'; }
+          if (base === 'zh') {
+            return (tag.indexOf('tw') !== -1 || tag.indexOf('hk') !== -1 || tag.indexOf('mo') !== -1 || tag.indexOf('hant') !== -1) ? 'zh-tw' : 'zh';
+          }
+          if (MAP[base]) { return MAP[base]; }
+        }
+        return 'en';
+      }
+
+      function buildRelativeTarget(targetSlug) {
+        var slugFile = (curPage && curPage !== 'index') ? (curPage + '.html') : '';
+        var prefix = '';
+        if (curLang === 'en') {
+          prefix = (targetSlug === 'en') ? './' : (targetSlug + '/');
+        } else {
+          prefix = (targetSlug === 'en') ? '../' : ('../' + targetSlug + '/');
+        }
+        return prefix + slugFile + (location.search || '') + (location.hash || '');
+      }
+
+      var initialSys = detectSystemSlug();
+      var lastSys = initialSys;
+      try {
+        var storedSys = localStorage.getItem('fmradio_sys_lang_last') || '';
+        if (storedSys && storedSys !== initialSys) {
+          localStorage.removeItem('fmradio_lang_manual');
+        }
+        localStorage.setItem('fmradio_sys_lang_last', initialSys);
+      } catch (e) {}
+
+      var sameOriginRef = false;
+      try {
+        if (document.referrer) {
+          var refHost = new URL(document.referrer).hostname;
+          if (refHost && refHost === location.hostname) { sameOriginRef = true; }
+        }
+      } catch (e) {}
+
+      if (curLang === 'en' && !sameOriginRef) {
+        var manual = '';
+        try { manual = localStorage.getItem('fmradio_lang_manual') || ''; } catch (e) {}
+        if (manual !== 'en') {
+          var target = (manual && VALID[manual]) ? manual : initialSys;
+          if (target && target !== 'en') {
+            location.replace(buildRelativeTarget(target));
+            return;
+          }
+        }
+      }
+
+      function syncOnSystemChange() {
+        var nextSys = detectSystemSlug();
+        if (nextSys === lastSys) { return; }
+        lastSys = nextSys;
+        try {
+          localStorage.setItem('fmradio_sys_lang_last', nextSys);
+          localStorage.removeItem('fmradio_lang_manual');
+        } catch (e) {}
+        if (nextSys !== curLang && VALID[nextSys]) {
+          location.replace(buildRelativeTarget(nextSys));
+        }
+      }
+
+      window.addEventListener('languagechange', syncOnSystemChange);
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'visible') { syncOnSystemChange(); }
+      });
+      window.addEventListener('pageshow', syncOnSystemChange);
+    } catch (e) {}
+  }
 
   var FM_PRESETS = [
     { freq: 98.5, label: 'Skyline Acoustic FM', kbps: '320 kbps' },
@@ -701,6 +806,7 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    initLanguageSync();
     initDualTheme();
     initHeroVideo();
     initConsole();

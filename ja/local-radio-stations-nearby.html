@@ -6,12 +6,11 @@
   <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{if(/SamsungBrowser/i.test(navigator.userAgent))document.documentElement.classList.add('is-sbrowser');var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>周辺エリア＆世界の都市別FMラジオ検索 — 海外在住・旅行にも最適 | HiFi Radio</title>
   <meta name="description" content="現在地周辺の放送局から海外の懐かしい地元ラジオまで自在に探索。局名・ジャンル検索と都市・地域ロケーション検索のデュアルモード、さらに世界32×32人気都市に対応。">
-  <meta name="keywords" content="周辺ラジオ, 地域別FMラジオ, 都市名 ラジオ検索, 海外在住 日本のラジオ, 世界の都市 FM放送">
   <meta name="author" content="Phoenix Global Studios">
   <meta name="application-name" content="HiFi Radio">
   <meta name="google-site-verification" content="_GZ_AbaN8pt8D5GMZo3gd3CmGAd6_VD7O_Kkf0ePces">
@@ -80,7 +79,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preload" as="image" href="../assets/media/video-posters/poster-ja.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/site.css?v=20">
+  <link rel="stylesheet" href="../assets/site.css?v=21">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"and": [{"selector_matches": "a[href$='.html']"}, {"not": {"selector_matches": "[rel~='nofollow']"}}]}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -92,8 +91,9 @@
         "MobileApplication"
       ],
       "@id": "https://hifiradio.app/#app",
-      "name": "FM Radio: HiFi Radio AM FM",
+      "name": "HiFi Radio: Live AM FM Tuner",
       "alternateName": [
+        "FM Radio: HiFi Radio AM FM",
         "周辺エリア＆世界の都市",
         "HiFi Radio AM FM",
         "FM Radio Android",
@@ -104,13 +104,13 @@
       "applicationCategory": "MusicApplication",
       "applicationSubCategory": "Online FM/AM Radio, 32-Band Equalizer & Offline Lossless Player",
       "inLanguage": "ja",
-      "softwareVersion": "1.50.61",
+      "softwareVersion": "1.50.62",
       "identifier": "com.hifiradio.fmradio",
       "url": "https://hifiradio.app/ja/local-radio-stations-nearby.html",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=ja-JP&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=ja-JP&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby",
       "sameAs": [
-        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=ja-JP",
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
         "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
         "https://github.com/fm-radio-hifi"
       ],
@@ -140,7 +140,7 @@
           "@type": "InstallAction",
           "target": {
             "@type": "EntryPoint",
-            "urlTemplate": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=ja-JP&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby",
+            "urlTemplate": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby",
             "actionPlatform": [
               "http://schema.org/AndroidPlatform",
               "http://schema.org/MobileWebPlatform"
@@ -182,7 +182,7 @@
         "contentUrl": "https://www.youtube.com/watch?v=ceTHjUPrpiQ",
         "embedUrl": "https://www.youtube.com/embed/ceTHjUPrpiQ"
       },
-      "dateModified": "2026-12-08"
+      "dateModified": "2026-12-11"
     },
     {
       "@type": "BreadcrumbList",
@@ -198,7 +198,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "世界のオンラインFM・AMラジオ",
-          "item": "https://hifiradio.app/ja/fm-radio-online.html"
+          "item": "https://hifiradio.app/ja/am-fm-radio-app.html"
         },
         {
           "@type": "ListItem",
@@ -328,14 +328,14 @@
 
 <header class="topbar">
   <div class="container topbar__inner">
-    <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
+    <a href="./" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
       <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
       <span class="brand__name">FM Radio</span>
       <span class="brand__tag">HiFi</span>
     </a>
 
     <nav class="nav" aria-label="Primary Navigation">
-      <a href="fm-radio-online.html">FM・AMラジオ</a>
+      <a href="am-fm-radio-app.html">FM・AMラジオ</a>
       <a href="english-radio-live-subtitles.html">AIライブ字幕</a>
       <a href="32-band-equalizer-android.html">32バンドEQ</a>
       <a href="offline-flac-music-player.html">ロスレス＆ポッドキャスト</a>
@@ -353,7 +353,7 @@
         <svg aria-hidden="true"><use href="#i-globe"/></svg>
         <span>日本語</span>
       </button>
-      <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
+      <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
         <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
         <span>Google Play で入手</span>
       </a>
@@ -374,7 +374,7 @@
   <nav class="container" aria-label="全ページ・ガイド一覧">
     <div class="drawer__head">
       <div class="drawer__title">全ページ・ガイド一覧</div>
-      <span class="drawer__badge">32ページ · 32言語対応</span>
+      <span class="drawer__badge">15コアガイド · 32言語対応</span>
     </div>
     <div class="drawer-themes">
       <button type="button" class="drawer-theme-opt is-active" data-set-theme="sapphire">
@@ -390,40 +390,30 @@
       <div class="drawer__group pastel-0">
         <div class="drawer__group-title">世界のオンラインFM・AMラジオ</div>
         <div class="drawer__links">
-          <a class="drawer__link" href="index.html"><span>FM Radio ホーム</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="fm-radio-online.html"><span>オンラインFMラジオ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="./"><span>FM Radio ホーム</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="am-fm-radio-app.html"><span>AM・FMラジオアプリ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="analog-fm-tuner.html"><span>アナログFMチューナー</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="fm-radio-without-headphones.html"><span>イヤホン不要FMラジオ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link is-current" href="local-radio-stations-nearby.html"><span>周辺エリア＆世界の都市</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="high-bitrate-hifi-radio.html"><span>HiFiマスター高音質ラジオ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="drawer__group pastel-1">
         <div class="drawer__group-title">オフラインAIライブ字幕</div>
         <div class="drawer__links">
           <a class="drawer__link" href="english-radio-live-subtitles.html"><span>英語ライブ字幕</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="bilingual-radio-translation.html"><span>日英バイリンガル字幕</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="learn-english-with-radio.html"><span>英語ラジオでリスニング学習</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="podcast-live-subtitles.html"><span>ポッドキャストAI字幕</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="offline-ai-speech-privacy.html"><span>オフラインAI＆プライバシー</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="drawer__group pastel-2">
         <div class="drawer__group-title">32バンドEQ＆マスタリング</div>
         <div class="drawer__links">
           <a class="drawer__link" href="32-band-equalizer-android.html"><span>32バンド量子EQ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="hifi-mastering-console.html"><span>マスタリング・コンソール</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="acoustic-presets-profiles.html"><span>12種プリセット＆機材別マップ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="pro-eco-battery-audio.html"><span>PRO/ECO＆バックグラウンド保護</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="drawer__group pastel-3">
         <div class="drawer__group-title">ロスレス再生＆ポッドキャスト</div>
         <div class="drawer__links">
           <a class="drawer__link" href="offline-flac-music-player.html"><span>オフラインFLAC再生</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="synced-lrc-lyrics-player.html"><span>同期LRC歌詞ステージ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="local-playlists-library.html"><span>プレイリスト＆ライブラリ管理</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="open-rss-podcast-player.html"><span>オープンRSSポッドキャスト</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
@@ -432,19 +422,12 @@
         <div class="drawer__links">
           <a class="drawer__link" href="android-auto-car-radio.html"><span>Android Auto 車載ラジオ</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="dlna-google-cast-radio.html"><span>DLNA＆Google Cast</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="sleep-timer-bedtime-radio.html"><span>スリープタイマー</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="studio-themes-tablet-mode.html"><span>13デザインテーマ＆タブレット</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="music-genres-live-channels.html"><span>8つの厳選ライブチャンネル</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="drawer__group pastel-5">
         <div class="drawer__group-title">使い方ガイド＆プライバシー</div>
         <div class="drawer__links">
           <a class="drawer__link" href="user-guide.html"><span>総合使い方ガイド</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="guide-analog-tuner-search.html"><span>ガイド：チューナー＆検索</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="guide-equalizer-mastering.html"><span>ガイド：32バンドEQ設定</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="guide-subtitles-lyrics.html"><span>ガイド：AI字幕＆LRC歌詞</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="guide-cast-android-auto.html"><span>ガイド：キャスト・車載・電源</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="faq-help-center.html"><span>FAQ＆ヘルプセンター</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="privacy-legal-dmca.html"><span>プライバシー・OSS・DMCA</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
@@ -457,9 +440,9 @@
   <nav class="crumb-bar" aria-label="Breadcrumb">
     <div class="container">
       <ol class="crumb-list">
-        <li><a href="index.html">ホーム</a></li>
+        <li><a href="./">ホーム</a></li>
         <li class="crumb-sep" aria-hidden="true">/</li>
-        <li><a class="crumb-pillar" href="fm-radio-online.html">世界のオンラインFM・AMラジオ</a></li>
+        <li><a class="crumb-pillar" href="am-fm-radio-app.html">世界のオンラインFM・AMラジオ</a></li>
         <li class="crumb-sep" aria-hidden="true">/</li>
         <li class="crumb-current" aria-current="page">周辺エリア＆世界の都市</li>
       </ol>
@@ -598,7 +581,7 @@
 
           <div class="console-panel" data-panel="cc">
             <div class="cc-box">
-              <div class="cc-en-line"><button type="button" class="cc-word" data-def="Welcome — greeting / warm start">Welcome</button><button type="button" class="cc-word" data-def="to — preposition">to</button><button type="button" class="cc-word is-picked" data-def="global — worldwide, international">global</button><button type="button" class="cc-word" data-def="acoustic — natural sound clarity">acoustic</button><button type="button" class="cc-word" data-def="live — real-time broadcast">live</button><button type="button" class="cc-word" data-def="radio — AM/FM audio broadcast">radio</button><button type="button" class="cc-word" data-def="with — accompanied by">with</button><button type="button" class="cc-word" data-def="crystal — ultra-clear tone">crystal</button><button type="button" class="cc-word" data-def="clarity — crisp, sharp speech">clarity.</button></div>
+              <div class="cc-en-line"><button type="button" class="cc-word" data-def="Welcome — greeting / warm start">Welcome</button> <button type="button" class="cc-word" data-def="to — preposition">to</button><button type="button" class="cc-word is-picked" data-def="global — worldwide, international">global</button> <button type="button" class="cc-word" data-def="acoustic — natural sound clarity">acoustic</button> <button type="button" class="cc-word" data-def="live — real-time broadcast">live</button> <button type="button" class="cc-word" data-def="radio — AM/FM audio broadcast">radio</button> <button type="button" class="cc-word" data-def="with — accompanied by">with</button> <button type="button" class="cc-word" data-def="crystal — ultra-clear tone">crystal</button> <button type="button" class="cc-word" data-def="clarity — crisp, sharp speech">clarity.</button></div>
               <div class="cc-native-line">英語ライブ字幕を端末内でリアルタイム生成。32言語のバイリンガル翻訳表示にも対応します。</div>
             </div>
             <div class="cc-tip-bar">
@@ -607,7 +590,7 @@
             </div>
           </div>
 
-          <a class="console-play-strip" id="consoleGpCta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby_console" target="_blank" rel="noopener"
+          <a class="console-play-strip" id="consoleGpCta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby_console" target="_blank" rel="noopener"
              data-hook-tuner="世界50,000局以上・本格HiFi音響・車載対応・リアルタイム字幕を解放"
              data-hook-eq="32バンドEQ・150機種のイヤホン補正・10種の空間リバーブを解放"
              data-hook-cc="完全オフラインAIリアルタイム字幕と120Hz同期歌詞を解放"
@@ -635,7 +618,7 @@
           <div class="gp-eyebrow-live">機能プレビュー</div>
           <h2 class="sec-title">周辺エリア＆世界の都市</h2>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
@@ -797,7 +780,7 @@
         <h2 class="sec-title">あわせて読みたい機能・ガイド</h2>
       </div>
       <div class="card-grid card-grid--3">
-        <a href="fm-radio-online.html" class="card pastel-2">
+        <a href="am-fm-radio-app.html" class="card pastel-2">
           <div>
             <span class="card__tag">世界のオンラインFM・AMラジオ</span>
             <h3 style="margin-top:8px;margin-bottom:6px">オンラインFMラジオ</h3>
@@ -810,30 +793,6 @@
             <span class="card__tag">世界のオンラインFM・AMラジオ</span>
             <h3 style="margin-top:8px;margin-bottom:6px">アナログFMチューナー</h3>
             <p>本格的なステレオレシーバーの選局体験をAndroidで再現。120Hz滑らかスライド操作、SEEK +/- 自動選局、STEREOオンエア表示、世界32×32人気都市へのジャンプに対応。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="am-fm-radio-app.html" class="card pastel-4">
-          <div>
-            <span class="card__tag">世界のオンラインFM・AMラジオ</span>
-            <h3 style="margin-top:8px;margin-bottom:6px">AM・FMラジオアプリ</h3>
-            <p>地域別FM放送と専用の国別AMバンドをワンタップで切替。ニュース、トーク番組、経済解説、スポーツ中継をノイズなしで聴取でき、ラジオ・ボーカルEQで声もくっきり。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="music-genres-live-channels.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">車載・キャスト＆デザインテーマ</span>
-            <h3 style="margin-top:8px;margin-bottom:6px">8つの厳選ライブチャンネル</h3>
-            <p>カフェジャズ、ポップヒット、ハードロック、国際ニュース、HiFiマスター、世界の人気局、周辺エリア、マイラジオの8厳選チャンネルをAndroidで快適聴取。ジャンル・タグ検索も充実。</p>
-          </div>
-          <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-analog-tuner-search.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">使い方ガイド＆プライバシー</span>
-            <h3 style="margin-top:8px;margin-bottom:6px">ガイド：チューナー＆検索</h3>
-            <p>地域FM選局、国別AMモード切替、世界32×32人気都市の巡り方、さらにラジオ・ポッドキャスト・ローカル音楽・RSS URLを一括検索するコツをわかりやすく解説します。</p>
           </div>
           <div class="card__foot"><span>詳しく見る</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
         </a>
@@ -862,7 +821,7 @@
         <p>Android 8.0以降に FM Radio: HiFi Radio AM FM をインストールして、世界のネットラジオ、32バンドEQ、オフラインFLAC再生、端末内英語ライブ字幕をひとつに。</p>
       </div>
       <div class="footer-cta__btns">
-        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby" target="_blank" rel="noopener" class="btn btn--cta-main">
+        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby" target="_blank" rel="noopener" class="btn btn--cta-main">
           <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
           <span>Google Play で入手</span>
         </a>
@@ -874,7 +833,7 @@
 
     <div class="footer-cols">
       <div class="footer-brand">
-        <a href="index.html" class="brand">
+        <a href="./" class="brand">
           <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="brand__text">
             <span class="brand__name">FM Radio: HiFi Radio AM FM</span>
@@ -882,32 +841,23 @@
           </span>
         </a>
         <p>Android向けに設計された、世界のオンラインAM/FMラジオ、32バンドスタジオEQ、オフライン・ロスレス音楽プレイヤー、オープンRSSポッドキャスト＆端末内AIライブ字幕アプリ。</p>
-        <div class="footer-ph-badge">
-          <a href="https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-fm-radio-hifi-radio-am-fm" target="_blank" rel="noopener noreferrer" aria-label="FM Radio: HiFi Radio AM FM — Product Hunt">
-            <img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1343705&amp;theme=dark" alt="FM Radio: HiFi Radio AM FM — Product Hunt" width="220" height="48" loading="lazy" decoding="async">
-          </a>
-        </div>
       </div>
       <div class="footer-col">
         <h4>FM・AMネットラジオ</h4>
         <ul>
-          <li><a href="fm-radio-online.html">オンラインFMラジオ</a></li>
-          <li><a href="am-fm-radio-app.html">AM・FMラジオアプリ</a></li>
+          <li><a href="am-fm-radio-app.html">オンラインFMラジオ</a></li>
           <li><a href="analog-fm-tuner.html">アナログFMチューナー</a></li>
           <li><a href="fm-radio-without-headphones.html">イヤホン不要FMラジオ</a></li>
           <li><a href="local-radio-stations-nearby.html">周辺エリア＆世界の都市</a></li>
-          <li><a href="high-bitrate-hifi-radio.html">HiFiマスター高音質ラジオ</a></li>
+          <li><a href="32-band-equalizer-android.html">HiFiマスター高音質ラジオ</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>AI字幕＆HiFi音質調整</h4>
         <ul>
           <li><a href="english-radio-live-subtitles.html">英語ライブ字幕</a></li>
-          <li><a href="bilingual-radio-translation.html">日英バイリンガル字幕</a></li>
           <li><a href="learn-english-with-radio.html">英語ラジオでリスニング学習</a></li>
-          <li><a href="32-band-equalizer-android.html">32バンド量子EQ</a></li>
           <li><a href="offline-flac-music-player.html">オフラインFLAC再生</a></li>
-          <li><a href="synced-lrc-lyrics-player.html">同期LRC歌詞ステージ</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -923,39 +873,14 @@
       </div>
     </div>
 
-    <div class="studio-ecosystem">
-      <div class="studio-promo-card" aria-label="コードエディタ: SuperCode IDE">
-        <a class="studio-promo-main" href="https://supercodeide.app/ja/" target="_blank" rel="noopener noreferrer nofollow" aria-label="コードエディタ: SuperCode IDE">
-          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
-          <span class="studio-promo-meta">
-            <span class="studio-promo-eyebrow">Phoenix Global Studios の姉妹アプリ</span>
-            <span class="studio-promo-title">コードエディタ: SuperCode IDE</span>
-            <span class="studio-promo-sub">オフラインPython・C17・C++20・Java 17・Web/PHP・SQL対応 AndroidモバイルIDE</span>
-          </span>
-        </a>
-        <div class="studio-promo-actions">
-          <a class="studio-promo-web" href="https://supercodeide.app/ja/" target="_blank" rel="noopener noreferrer nofollow" title="公式サイト">
-            <svg class="promo-mico" aria-hidden="true"><use href="#i-globe"/></svg>
-            <span class="promo-lbl-full">公式サイト</span>
-            <span class="promo-lbl-short">公式</span>
-          </a>
-          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener noreferrer nofollow" title="Google Play">
-            <svg class="promo-mico" aria-hidden="true"><use href="#i-play-mono"/></svg>
-            <span class="promo-lbl-full">Google Play</span>
-            <span class="promo-lbl-short">Play</span>
-          </a>
-        </div>
-      </div>
-    </div>
 
     <div class="footer-legal">
       <div class="footer-legal__row">
         <span>© 2026 Phoenix Global Studios. All rights reserved.</span>
         <span class="mono">com.hifiradio.fmradio</span>
         <a href="mailto:support@hifiradio.app">support@hifiradio.app</a>
-        <a href="https://supercodeide.app/ja/" target="_blank" rel="noopener noreferrer nofollow">SuperCode IDE</a>
       </div>
-      <div>Android Auto &amp; Google Cast are trademarks of Google LLC. DLNA is a trademark of the Digital Living Network Alliance.</div>
+      <div>Android Auto、Wear OS、Google Cast は Google LLC の商標です。DLNA は Digital Living Network Alliance の商標です。</div>
     </div>
   </div>
 </footer>
@@ -973,7 +898,7 @@
   </div>
   <div class="mobile-dock__actions">
     <a href="user-guide.html" class="mobile-dock__guide">ガイド</a>
-    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=ja-JP&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby" data-open-href="../open/?to=search&amp;lang=ja" data-open-label="アプリ" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
+    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dja%26utm_campaign%3Dlocal-radio-stations-nearby" data-open-href="../open/?to=search&amp;lang=ja" data-open-label="アプリ" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
       <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
       <span id="dockActionLabel">入手</span>
     </a>
@@ -990,7 +915,7 @@
   </div>
   <div class="lb-stage">
     <button type="button" class="lb-arrow lb-arrow--prev" id="lbPrev" aria-label="Previous">&#8249;</button>
-    <img class="lb-img" id="lbImg" src="" alt="FM Radio: HiFi Radio AM FM">
+    <img class="lb-img" id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="FM Radio: HiFi Radio AM FM">
     <button type="button" class="lb-arrow lb-arrow--next" id="lbNext" aria-label="Next">&#8250;</button>
   </div>
 </div>
@@ -1038,7 +963,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=15"></script>
+<script defer src="../assets/app.js?v=16"></script>
 <script defer src="../assets/tuner-engine.min.js?v=11"></script>
 </body>
 </html>

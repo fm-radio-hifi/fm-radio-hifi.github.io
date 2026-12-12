@@ -6,12 +6,11 @@
   <meta name="theme-color" content="#08090C">
   <meta name="color-scheme" content="only dark">
   <meta name="supported-color-schemes" content="dark">
-  <script>(function(){try{if(/SamsungBrowser/i.test(navigator.userAgent))document.documentElement.classList.add('is-sbrowser');var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <title>Radio Anglaise avec Sous-titres en Direct — IA Hors Ligne</title>
   <meta name="description" content="Lisez des sous-titres anglais synchronisés en temps réel en écoutant la radio FM anglophone sur Android.">
-  <meta name="keywords" content="radio anglaise avec sous-titres, sous-titres anglais en direct, transcription radio android, sous-titres ia hors ligne, écouter radio anglaise">
   <meta name="author" content="Phoenix Global Studios">
   <meta name="application-name" content="HiFi Radio">
   <meta name="google-site-verification" content="_GZ_AbaN8pt8D5GMZo3gd3CmGAd6_VD7O_Kkf0ePces">
@@ -80,7 +79,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preload" as="image" href="../assets/media/video-posters/poster-fr.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/site.css?v=20">
+  <link rel="stylesheet" href="../assets/site.css?v=21">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"and": [{"selector_matches": "a[href$='.html']"}, {"not": {"selector_matches": "[rel~='nofollow']"}}]}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -92,8 +91,9 @@
         "MobileApplication"
       ],
       "@id": "https://hifiradio.app/#app",
-      "name": "FM Radio: HiFi Radio AM FM",
+      "name": "HiFi Radio: Live AM FM Tuner",
       "alternateName": [
+        "FM Radio: HiFi Radio AM FM",
         "Sous-titres Anglais en Direct",
         "HiFi Radio AM FM",
         "FM Radio Android",
@@ -104,13 +104,13 @@
       "applicationCategory": "MusicApplication",
       "applicationSubCategory": "Online FM/AM Radio, 32-Band Equalizer & Offline Lossless Player",
       "inLanguage": "fr",
-      "softwareVersion": "1.50.61",
+      "softwareVersion": "1.50.62",
       "identifier": "com.hifiradio.fmradio",
       "url": "https://hifiradio.app/fr/english-radio-live-subtitles.html",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=subtitles&hl=fr-FR&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=subtitles&hl=fr-FR&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=subtitles&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=subtitles&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles",
       "sameAs": [
-        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&hl=fr-FR",
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
         "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
         "https://github.com/fm-radio-hifi"
       ],
@@ -140,7 +140,7 @@
           "@type": "InstallAction",
           "target": {
             "@type": "EntryPoint",
-            "urlTemplate": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=subtitles&hl=fr-FR&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles",
+            "urlTemplate": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=subtitles&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles",
             "actionPlatform": [
               "http://schema.org/AndroidPlatform",
               "http://schema.org/MobileWebPlatform"
@@ -182,7 +182,7 @@
         "contentUrl": "https://www.youtube.com/watch?v=ceTHjUPrpiQ",
         "embedUrl": "https://www.youtube.com/embed/ceTHjUPrpiQ"
       },
-      "dateModified": "2026-12-08"
+      "dateModified": "2026-12-11"
     },
     {
       "@type": "BreadcrumbList",
@@ -322,14 +322,14 @@
 
 <header class="topbar">
   <div class="container topbar__inner">
-    <a href="index.html" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
+    <a href="./" class="brand" aria-label="FM Radio: HiFi Radio AM FM">
       <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
       <span class="brand__name">FM Radio</span>
       <span class="brand__tag">HiFi</span>
     </a>
 
     <nav class="nav" aria-label="Primary Navigation">
-      <a href="fm-radio-online.html">Radio FM &amp; AM</a>
+      <a href="am-fm-radio-app.html">Radio FM &amp; AM</a>
       <a href="english-radio-live-subtitles.html" class="is-current">Sous-titres IA</a>
       <a href="32-band-equalizer-android.html">Égaliseur 32 Bandes</a>
       <a href="offline-flac-music-player.html">Sans Perte &amp; Podcasts</a>
@@ -347,7 +347,7 @@
         <svg aria-hidden="true"><use href="#i-globe"/></svg>
         <span>FR</span>
       </button>
-      <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
+      <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" class="btn btn--primary btn--sm topbar__play">
         <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
         <span>Télécharger sur Google Play</span>
       </a>
@@ -368,7 +368,7 @@
   <nav class="container" aria-label="Plan Complet du Site">
     <div class="drawer__head">
       <div class="drawer__title">Plan Complet du Site</div>
-      <span class="drawer__badge">32 Pages · 32 Langues</span>
+      <span class="drawer__badge">15 Guides · 32 Langues</span>
     </div>
     <div class="drawer-themes">
       <button type="button" class="drawer-theme-opt is-active" data-set-theme="sapphire">
@@ -384,40 +384,30 @@
       <div class="drawer__group pastel-0">
         <div class="drawer__group-title">Radio FM &amp; AM Mondiale en Direct</div>
         <div class="drawer__links">
-          <a class="drawer__link" href="index.html"><span>Accueil FM Radio</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="fm-radio-online.html"><span>Radio FM en Ligne</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="drawer__link" href="./"><span>Accueil FM Radio</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="am-fm-radio-app.html"><span>Appli Radio AM &amp; FM</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="analog-fm-tuner.html"><span>Tuner FM Analogique</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="fm-radio-without-headphones.html"><span>Radio FM Sans Écouteurs</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="local-radio-stations-nearby.html"><span>Radios Locales &amp; Villes</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="high-bitrate-hifi-radio.html"><span>Radio Master HiFi</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="drawer__group pastel-1">
         <div class="drawer__group-title">Sous-titres IA Hors Ligne en Direct</div>
         <div class="drawer__links">
           <a class="drawer__link is-current" href="english-radio-live-subtitles.html"><span>Sous-titres Anglais en Direct</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="bilingual-radio-translation.html"><span>Traduction Bilingue Radio</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="learn-english-with-radio.html"><span>Apprendre l&#x27;Anglais par Radio</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="podcast-live-subtitles.html"><span>Sous-titres Podcasts Live</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="offline-ai-speech-privacy.html"><span>IA Hors Ligne &amp; Vie Privée</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="drawer__group pastel-2">
         <div class="drawer__group-title">Égaliseur 32 Bandes &amp; Mastering</div>
         <div class="drawer__links">
           <a class="drawer__link" href="32-band-equalizer-android.html"><span>Égaliseur Graphique 32 Bandes</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="hifi-mastering-console.html"><span>Console de Mastering HiFi</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="acoustic-presets-profiles.html"><span>12 Préréglages &amp; Profils Matériels</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="pro-eco-battery-audio.html"><span>Modes PRO/ECO &amp; Énergie</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="drawer__group pastel-3">
         <div class="drawer__group-title">Lecteur Sans Perte &amp; Podcasts</div>
         <div class="drawer__links">
           <a class="drawer__link" href="offline-flac-music-player.html"><span>Lecteur FLAC Hors Ligne</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="synced-lrc-lyrics-player.html"><span>Paroles Synchronisées LRC</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="local-playlists-library.html"><span>Playlists &amp; Bibliothèque Locale</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="open-rss-podcast-player.html"><span>Podcasts RSS Ouverts</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
@@ -426,19 +416,12 @@
         <div class="drawer__links">
           <a class="drawer__link" href="android-auto-car-radio.html"><span>Radio Android Auto</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="dlna-google-cast-radio.html"><span>DLNA &amp; Google Cast</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="sleep-timer-bedtime-radio.html"><span>Minuterie de Sommeil</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="studio-themes-tablet-mode.html"><span>13 Thèmes &amp; Mode Tablette</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="music-genres-live-channels.html"><span>8 Chaînes Radio Sélectionnées</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <div class="drawer__group pastel-5">
         <div class="drawer__group-title">Guides &amp; Centre de Confiance</div>
         <div class="drawer__links">
           <a class="drawer__link" href="user-guide.html"><span>Guide Complet d&#x27;Utilisation</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="guide-analog-tuner-search.html"><span>Guide : Tuner &amp; Recherche</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="guide-equalizer-mastering.html"><span>Guide : Réglage EQ 32 Bandes</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="guide-subtitles-lyrics.html"><span>Guide : Sous-titres &amp; Paroles</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="drawer__link" href="guide-cast-android-auto.html"><span>Guide : Cast, Auto &amp; Énergie</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="faq-help-center.html"><span>FAQ &amp; Centre d&#x27;Aide</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="drawer__link" href="privacy-legal-dmca.html"><span>Confidentialité, Open Source &amp; DMCA</span><svg class="flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
@@ -451,7 +434,7 @@
   <nav class="crumb-bar" aria-label="Breadcrumb">
     <div class="container">
       <ol class="crumb-list">
-        <li><a href="index.html">Accueil</a></li>
+        <li><a href="./">Accueil</a></li>
         <li class="crumb-sep" aria-hidden="true">/</li>
         <li><span>Sous-titres IA Hors Ligne en Direct</span></li>
         <li class="crumb-sep" aria-hidden="true">/</li>
@@ -590,7 +573,7 @@
 
           <div class="console-panel is-active" data-panel="cc">
             <div class="cc-box">
-              <div class="cc-en-line"><button type="button" class="cc-word" data-def="Welcome — greeting / warm start">Welcome</button><button type="button" class="cc-word" data-def="to — preposition">to</button><button type="button" class="cc-word is-picked" data-def="global — worldwide, international">global</button><button type="button" class="cc-word" data-def="acoustic — natural sound clarity">acoustic</button><button type="button" class="cc-word" data-def="live — real-time broadcast">live</button><button type="button" class="cc-word" data-def="radio — AM/FM audio broadcast">radio</button><button type="button" class="cc-word" data-def="with — accompanied by">with</button><button type="button" class="cc-word" data-def="crystal — ultra-clear tone">crystal</button><button type="button" class="cc-word" data-def="clarity — crisp, sharp speech">clarity.</button></div>
+              <div class="cc-en-line"><button type="button" class="cc-word" data-def="Welcome — greeting / warm start">Welcome</button> <button type="button" class="cc-word" data-def="to — preposition">to</button><button type="button" class="cc-word is-picked" data-def="global — worldwide, international">global</button> <button type="button" class="cc-word" data-def="acoustic — natural sound clarity">acoustic</button> <button type="button" class="cc-word" data-def="live — real-time broadcast">live</button> <button type="button" class="cc-word" data-def="radio — AM/FM audio broadcast">radio</button> <button type="button" class="cc-word" data-def="with — accompanied by">with</button> <button type="button" class="cc-word" data-def="crystal — ultra-clear tone">crystal</button> <button type="button" class="cc-word" data-def="clarity — crisp, sharp speech">clarity.</button></div>
               <div class="cc-native-line">Sous-titres anglais synchronisés sur l&#x27;appareil avec traduction bilingue optionnelle en 32 langues.</div>
             </div>
             <div class="cc-tip-bar">
@@ -599,7 +582,7 @@
             </div>
           </div>
 
-          <a class="console-play-strip" id="consoleGpCta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles_console" target="_blank" rel="noopener"
+          <a class="console-play-strip" id="consoleGpCta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles_console" target="_blank" rel="noopener"
              data-hook-tuner="Plus de 50 000 radios, son HiFi intégral, Android Auto et sous-titres en direct"
              data-hook-eq="Égaliseur 32 bandes, 150 profils de casques et 10 espaces acoustiques"
              data-hook-cc="Sous-titres IA bilingues hors ligne et paroles synchronisées à 120Hz"
@@ -627,7 +610,7 @@
           <div class="gp-eyebrow-live">APERÇU DE LA FONCTION</div>
           <h2 class="sec-title">Sous-titres Anglais en Direct</h2>
         </div>
-        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
+        <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" aria-label="FM Radio: HiFi Radio AM FM — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="gp-store-bar__meta">
             <span class="gp-store-bar__name">FM Radio: HiFi Radio AM FM</span>
@@ -789,7 +772,7 @@
         <h2 class="sec-title">Fonctions &amp; Guides Associés</h2>
       </div>
       <div class="card-grid card-grid--3">
-        <a href="bilingual-radio-translation.html" class="card pastel-2">
+        <a href="english-radio-live-subtitles.html" class="card pastel-2">
           <div>
             <span class="card__tag">Sous-titres IA Hors Ligne en Direct</span>
             <h3 style="margin-top:8px;margin-bottom:6px">Traduction Bilingue Radio</h3>
@@ -805,7 +788,7 @@
           </div>
           <div class="card__foot"><span>Lire le guide</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
         </a>
-        <a href="podcast-live-subtitles.html" class="card pastel-4">
+        <a href="open-rss-podcast-player.html" class="card pastel-4">
           <div>
             <span class="card__tag">Sous-titres IA Hors Ligne en Direct</span>
             <h3 style="margin-top:8px;margin-bottom:6px">Sous-titres Podcasts Live</h3>
@@ -813,23 +796,7 @@
           </div>
           <div class="card__foot"><span>Lire le guide</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
         </a>
-        <a href="offline-ai-speech-privacy.html" class="card pastel-5">
-          <div>
-            <span class="card__tag">Sous-titres IA Hors Ligne en Direct</span>
-            <h3 style="margin-top:8px;margin-bottom:6px">IA Hors Ligne &amp; Vie Privée</h3>
-            <p>Découvrez comment FM Radio: HiFi Radio AM FM exécute reconnaissance vocale et traduction bilingue 100 % localement sur Android sans envoi cloud et avec gestion simple du cache.</p>
-          </div>
-          <div class="card__foot"><span>Lire le guide</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="guide-subtitles-lyrics.html" class="card pastel-0">
-          <div>
-            <span class="card__tag">Guides &amp; Centre de Confiance</span>
-            <h3 style="margin-top:8px;margin-bottom:6px">Guide : Sous-titres &amp; Paroles</h3>
-            <p>Instructions étape par étape pour activer les sous-titres IA anglais 100 % hors ligne, la traduction bilingue, le dictionnaire tactile, l&#x27;import .lrc et le calage ±0,2s.</p>
-          </div>
-          <div class="card__foot"><span>Lire le guide</span><svg class="icon-sm flip-rtl" aria-hidden="true"><use href="#i-arrow"/></svg></div>
-        </a>
-        <a href="fm-radio-online.html" class="card pastel-1">
+        <a href="am-fm-radio-app.html" class="card pastel-1">
           <div>
             <span class="card__tag">Radio FM &amp; AM Mondiale en Direct</span>
             <h3 style="margin-top:8px;margin-bottom:6px">Radio FM en Ligne</h3>
@@ -854,7 +821,7 @@
         <p>Installez FM Radio: HiFi Radio AM FM sur Android 8.0+ pour profiter des radios mondiales en direct, de l&#x27;égaliseur 32 bandes, du lecteur FLAC hors ligne et des sous-titres anglais bilingues locaux.</p>
       </div>
       <div class="footer-cta__btns">
-        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" class="btn btn--cta-main">
+        <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles" target="_blank" rel="noopener" class="btn btn--cta-main">
           <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
           <span>Télécharger sur Google Play</span>
         </a>
@@ -866,7 +833,7 @@
 
     <div class="footer-cols">
       <div class="footer-brand">
-        <a href="index.html" class="brand">
+        <a href="./" class="brand">
           <span class="brand__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
           <span class="brand__text">
             <span class="brand__name">FM Radio: HiFi Radio AM FM</span>
@@ -874,32 +841,23 @@
           </span>
         </a>
         <p>Webradio AM/FM mondiale en ligne, égaliseur studio 32 bandes, lecteur musical sans perte hors ligne, podcasts RSS ouverts et sous-titres IA en direct conçus pour Android.</p>
-        <div class="footer-ph-badge">
-          <a href="https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-fm-radio-hifi-radio-am-fm" target="_blank" rel="noopener noreferrer" aria-label="FM Radio: HiFi Radio AM FM — Product Hunt">
-            <img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1343705&amp;theme=dark" alt="FM Radio: HiFi Radio AM FM — Product Hunt" width="220" height="48" loading="lazy" decoding="async">
-          </a>
-        </div>
       </div>
       <div class="footer-col">
         <h4>Radio FM &amp; AM</h4>
         <ul>
-          <li><a href="fm-radio-online.html">Radio FM en Ligne</a></li>
-          <li><a href="am-fm-radio-app.html">Appli Radio AM &amp; FM</a></li>
+          <li><a href="am-fm-radio-app.html">Radio FM en Ligne</a></li>
           <li><a href="analog-fm-tuner.html">Tuner FM Analogique</a></li>
           <li><a href="fm-radio-without-headphones.html">Radio FM Sans Écouteurs</a></li>
           <li><a href="local-radio-stations-nearby.html">Radios Locales &amp; Villes</a></li>
-          <li><a href="high-bitrate-hifi-radio.html">Radio Master HiFi</a></li>
+          <li><a href="32-band-equalizer-android.html">Radio Master HiFi</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Sous-titres IA &amp; EQ HiFi</h4>
         <ul>
           <li><a href="english-radio-live-subtitles.html">Sous-titres Anglais en Direct</a></li>
-          <li><a href="bilingual-radio-translation.html">Traduction Bilingue Radio</a></li>
           <li><a href="learn-english-with-radio.html">Apprendre l&#x27;Anglais par Radio</a></li>
-          <li><a href="32-band-equalizer-android.html">Égaliseur Graphique 32 Bandes</a></li>
           <li><a href="offline-flac-music-player.html">Lecteur FLAC Hors Ligne</a></li>
-          <li><a href="synced-lrc-lyrics-player.html">Paroles Synchronisées LRC</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -915,39 +873,14 @@
       </div>
     </div>
 
-    <div class="studio-ecosystem">
-      <div class="studio-promo-card" aria-label="Éditeur de code : SuperCode IDE">
-        <a class="studio-promo-main" href="https://supercodeide.app/fr/" target="_blank" rel="noopener noreferrer nofollow" aria-label="Éditeur de code : SuperCode IDE">
-          <svg class="studio-promo-icon" aria-hidden="true"><use href="#sc-logo-real"/></svg>
-          <span class="studio-promo-meta">
-            <span class="studio-promo-eyebrow">AUTRE CRÉATION PHOENIX GLOBAL STUDIOS</span>
-            <span class="studio-promo-title">Éditeur de code : SuperCode IDE</span>
-            <span class="studio-promo-sub">IDE mobile hors ligne pour Python, C17, C++20, Java 17, Web/PHP et SQL sur Android</span>
-          </span>
-        </a>
-        <div class="studio-promo-actions">
-          <a class="studio-promo-web" href="https://supercodeide.app/fr/" target="_blank" rel="noopener noreferrer nofollow" title="Site officiel">
-            <svg class="promo-mico" aria-hidden="true"><use href="#i-globe"/></svg>
-            <span class="promo-lbl-full">Site officiel</span>
-            <span class="promo-lbl-short">Site</span>
-          </a>
-          <a class="studio-promo-cta" href="https://play.google.com/store/apps/details?id=com.phoenixglobal.supercodeeditor&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Dstudio_ecosystem" target="_blank" rel="noopener noreferrer nofollow" title="Google Play">
-            <svg class="promo-mico" aria-hidden="true"><use href="#i-play-mono"/></svg>
-            <span class="promo-lbl-full">Google Play</span>
-            <span class="promo-lbl-short">Play</span>
-          </a>
-        </div>
-      </div>
-    </div>
 
     <div class="footer-legal">
       <div class="footer-legal__row">
         <span>© 2026 Phoenix Global Studios. Tous droits réservés.</span>
         <span class="mono">com.hifiradio.fmradio</span>
         <a href="mailto:support@hifiradio.app">support@hifiradio.app</a>
-        <a href="https://supercodeide.app/fr/" target="_blank" rel="noopener noreferrer nofollow">SuperCode IDE</a>
       </div>
-      <div>Android Auto &amp; Google Cast are trademarks of Google LLC. DLNA is a trademark of the Digital Living Network Alliance.</div>
+      <div>Android Auto, Wear OS et Google Cast sont des marques de Google LLC. DLNA est une marque de Digital Living Network Alliance.</div>
     </div>
   </div>
 </footer>
@@ -965,7 +898,7 @@
   </div>
   <div class="mobile-dock__actions">
     <a href="user-guide.html" class="mobile-dock__guide">Guide</a>
-    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;hl=fr-FR&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles" data-open-href="../open/?to=subtitles&amp;lang=fr" data-open-label="Ouvrir" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
+    <a href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=subtitles&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfr%26utm_campaign%3Denglish-radio-live-subtitles" data-open-href="../open/?to=subtitles&amp;lang=fr" data-open-label="Ouvrir" target="_blank" rel="noopener" class="mobile-dock__cta" id="dockActionBtn">
       <svg class="gp-prism" aria-hidden="true"><use href="#gp-prism"/></svg>
       <span id="dockActionLabel">Installer</span>
     </a>
@@ -982,7 +915,7 @@
   </div>
   <div class="lb-stage">
     <button type="button" class="lb-arrow lb-arrow--prev" id="lbPrev" aria-label="Previous">&#8249;</button>
-    <img class="lb-img" id="lbImg" src="" alt="FM Radio: HiFi Radio AM FM">
+    <img class="lb-img" id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="FM Radio: HiFi Radio AM FM">
     <button type="button" class="lb-arrow lb-arrow--next" id="lbNext" aria-label="Next">&#8250;</button>
   </div>
 </div>
@@ -1030,7 +963,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=15"></script>
+<script defer src="../assets/app.js?v=16"></script>
 <script defer src="../assets/tuner-engine.min.js?v=11"></script>
 </body>
 </html>
