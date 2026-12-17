@@ -1,165 +1,200 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>HiFi Radio: Live AM FM Tuner — Official Guides &amp; Features</title>
+    <title>HiFi Radio: Live AM FM Tuner — Official Updates &amp; Audio Guides</title>
     <link>https://hifiradio.app/</link>
     <atom:link href="https://hifiradio.app/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Stream live AM/FM radio stations worldwide in your browser or Android app—analog dial, 32-band EQ, offline FLAC player, Wear OS 5 &amp; on-device AI subtitles.</description>
+    <description>Official guides for live online AM/FM radio, tactile analog dial, 32-band graphic EQ, offline FLAC player, and on-device AI bilingual subtitles.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
       <title>FM Radio — Live AM/FM Radio Tuner, 32-Band EQ | HiFi Radio</title>
       <link>https://hifiradio.app/</link>
       <guid isPermaLink="true">https://hifiradio.app/</guid>
-      <description>FM Radio: stream live FM and AM radio stations worldwide in your browser or Android app—analog dial, 32-band EQ, offline FLAC player &amp; AI subtitles.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Live online AM &amp; FM radio stations over Wi-Fi or mobile data—no headphones or FM chip needed. Analog dial, 32-band EQ, local FLAC player &amp; on-device AI subtitles.</description>
+    </item>
+    <item>
+      <title>FM Radio Live &amp; Online — Stream 50,000+ Global FM Stations</title>
+      <link>https://hifiradio.app/fm-radio-online.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/fm-radio-online.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Listen to FM radio live and online from 200+ countries in your browser or on Android—real-time kbps telemetry, 8 channels, analog dial &amp; 32-band EQ.</description>
     </item>
     <item>
       <title>AM FM Radio App for Android — Live National AM &amp; FM Tuner</title>
       <link>https://hifiradio.app/am-fm-radio-app.html</link>
       <guid isPermaLink="true">https://hifiradio.app/am-fm-radio-app.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Stream live AM (530–1710 kHz) and FM (76–108 MHz) stations on Android with zero RF static, National AM talk/sports mode, 32-band EQ &amp; Android Auto.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Analog FM &amp; AM Tuner Dial — Live Online Frequency Scanner</title>
       <link>https://hifiradio.app/analog-fm-tuner.html</link>
       <guid isPermaLink="true">https://hifiradio.app/analog-fm-tuner.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Spin a real tactile analog FM &amp; AM dial online or on Android. Lock local &amp; global stations by city, switch AM/FM bands &amp; enjoy studio 32-band HiFi audio.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>FM Radio Without Headphones (Android) — No Earphone Antenna</title>
       <link>https://hifiradio.app/fm-radio-without-headphones.html</link>
       <guid isPermaLink="true">https://hifiradio.app/fm-radio-without-headphones.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Listen to live FM and AM radio on Android without headphones, 3.5mm jack, or FM chip. Stream crisp stereo stations over Wi-Fi, 4G, 5G &amp; Bluetooth.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Local Radio Stations Near Me &amp; 32x32 World City Directory</title>
       <link>https://hifiradio.app/local-radio-stations-nearby.html</link>
       <guid isPermaLink="true">https://hifiradio.app/local-radio-stations-nearby.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Find local radio stations near you or tune hometown broadcasts across 32x32 global cities. Search by station name, genre, or city on Android.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Live English Radio Subtitles — Offline On-Device AI Captions</title>
       <link>https://hifiradio.app/english-radio-live-subtitles.html</link>
       <guid isPermaLink="true">https://hifiradio.app/english-radio-live-subtitles.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Follow live English radio and podcasts with 100% on-device offline AI subtitles, 32-language bilingual translation &amp; tap-to-translate lookup—zero uploads.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bilingual Audio Translation Across 32 Languages Offline</title>
+      <link>https://hifiradio.app/bilingual-radio-translation.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/bilingual-radio-translation.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Listen to live English FM radio with real-time synchronized bilingual subtitles in 32 languages on Android. 100% on-device offline AI + tap-to-translate.</description>
     </item>
     <item>
       <title>Learn English With Live Radio Broadcasts &amp; Word Lookup</title>
       <link>https://hifiradio.app/learn-english-with-radio.html</link>
       <guid isPermaLink="true">https://hifiradio.app/learn-english-with-radio.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Improve real-world English listening with live news radio, English podcasts, offline AI bilingual subtitles, tap-to-translate lookup &amp; vocal Tutor EQ.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>32-Band Equalizer for Android — Pro Graphic EQ &amp; Sound DSP</title>
       <link>https://hifiradio.app/32-band-equalizer-android.html</link>
       <guid isPermaLink="true">https://hifiradio.app/32-band-equalizer-android.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Shape live radio, podcasts &amp; offline FLAC with a true 32-band ISO graphic equalizer (20 Hz–20 kHz), Mid/Side mastering, 10 reverb rooms &amp; device profiles.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>12 Studio Sound Presets &amp; Speaker/Headphone Audio Profiles</title>
+      <link>https://hifiradio.app/acoustic-presets-profiles.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/acoustic-presets-profiles.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Switch instantly between 12 crafted acoustic presets and automatic Hardware Acoustic Maps for Phone Speakers, Headphones, and Car Audio on Android.</description>
+    </item>
+    <item>
+      <title>Guide: Graphic EQ Curves, Mid/Side Vocal Balance &amp; Reverb</title>
+      <link>https://hifiradio.app/guide-equalizer-mastering.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/guide-equalizer-mastering.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Step-by-step guide to shaping bass, vocals, and air with the 32-band EQ, setting Phone/Headphone/Car maps, saving 3 presets &amp; choosing PRO vs ECO.</description>
     </item>
     <item>
       <title>FLAC Player for Android — Offline Lossless WAV &amp; ALAC Audio</title>
       <link>https://hifiradio.app/offline-flac-music-player.html</link>
       <guid isPermaLink="true">https://hifiradio.app/offline-flac-music-player.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Play 16/24-bit offline FLAC, WAV, ALAC &amp; APE music on Android with SAF folder browsing, 32-band EQ, 120Hz synced LRC lyrics, DLNA/Cast &amp; Android Auto.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Synced LRC Lyrics Viewer — 120Hz Tap-to-Seek Timing</title>
+      <link>https://hifiradio.app/synced-lrc-lyrics-player.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/synced-lrc-lyrics-player.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Enjoy a smooth 120Hz synchronized LRC lyrics stage for offline music on Android. Mount .lrc files, tap lines to seek, adjust ±0.2s sync &amp; translate.</description>
     </item>
     <item>
       <title>Open RSS Podcast Player for Android — 14 Global Categories</title>
       <link>https://hifiradio.app/open-rss-podcast-player.html</link>
       <guid isPermaLink="true">https://hifiradio.app/open-rss-podcast-player.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Subscribe to any open RSS 2.0 podcast on Android with zero lock-in. 14 global genres, direct RSS paste, 32-band HiFi EQ &amp; offline AI English subtitles.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Android Auto Radio App — Live Car Streams &amp; Offline Music</title>
       <link>https://hifiradio.app/android-auto-car-radio.html</link>
       <guid isPermaLink="true">https://hifiradio.app/android-auto-car-radio.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Stream live AM/FM radio and offline FLAC music on your car dashboard with Android Auto, voice search, navigation ducking &amp; 3-stage in-dash HiFi mode.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>DLNA / UPnP &amp; Google Cast Audio Streamer for Android</title>
       <link>https://hifiradio.app/dlna-google-cast-radio.html</link>
       <guid isPermaLink="true">https://hifiradio.app/dlna-google-cast-radio.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Cast live AM/FM radio and offline FLAC albums to Smart TVs, AV receivers &amp; Chromecast speakers via DLNA/UPnP and Google Cast with volume control.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Radio Sleep Timer (1–720 Min) &amp; Night Fade-Out Audio Mode</title>
+      <link>https://hifiradio.app/sleep-timer-bedtime-radio.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/sleep-timer-bedtime-radio.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Drift off to calm jazz, talk radio, or soft lossless music on Android with a flexible 1–720 minute Sleep Timer, Deep Sleep EQ &amp; dark studio themes.</description>
     </item>
     <item>
       <title>Complete Android Audio &amp; Radio Manual — Setup &amp; Shortcuts</title>
       <link>https://hifiradio.app/user-guide.html</link>
       <guid isPermaLink="true">https://hifiradio.app/user-guide.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Master every feature of HiFi Radio: Live AM FM Tuner on Android: 5 navigation tabs, Analog FM/AM Tuner, 32-Band EQ, Offline AI Subtitles, FLAC &amp; Cast.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Help Center &amp; Audio Troubleshooting FAQ — HiFi Radio</title>
       <link>https://hifiradio.app/faq-help-center.html</link>
       <guid isPermaLink="true">https://hifiradio.app/faq-help-center.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Answers to common questions about HiFi Radio: Live AM FM Tuner: headphone-free radio, offline music vs streaming, VIP plans, AI subtitles &amp; casting.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Privacy Policy &amp; DMCA — HiFi Radio: Live AM FM Tuner</title>
-      <link>https://hifiradio.app/privacy-legal-dmca.html</link>
-      <guid isPermaLink="true">https://hifiradio.app/privacy-legal-dmca.html</guid>
-      <description>Official privacy policy, Google Play compliance disclosures, open RSS and third-party audio directory disclaimer, DMCA contact, and trademark notices.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Best TuneIn Alternative on Android (2026) — Live AM/FM, 32-Band EQ &amp; AI Subtitles</title>
-      <link>https://hifiradio.app/guide/tunein-alternative.html</link>
-      <guid isPermaLink="true">https://hifiradio.app/guide/tunein-alternative.html</guid>
-      <description>Looking for a fast TuneIn Radio alternative on Android with zero sign-up walls? Stream global AM/FM stations free with a 32-band EQ, offline FLAC &amp; on-device AI subtitles.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Best Simple Radio Alternative for Android — Analog Dial, 32-Band EQ &amp; FLAC</title>
-      <link>https://hifiradio.app/guide/simple-radio-alternative.html</link>
-      <guid isPermaLink="true">https://hifiradio.app/guide/simple-radio-alternative.html</guid>
-      <description>Love Simple Radio&#x27;s fast launch but want a real analog FM/AM dial, 32-band graphic equalizer, offline FLAC playback, Wear OS 5 &amp; live English subtitles? Compare here.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NextRadio Replacement for Android (2026) — Live Local FM/AM Without an FM Chip</title>
-      <link>https://hifiradio.app/guide/nextradio-replacement-android.html</link>
-      <guid isPermaLink="true">https://hifiradio.app/guide/nextradio-replacement-android.html</guid>
-      <description>Missing NextRadio on Samsung Galaxy, Google Pixel, or Android 15/16? Stream local FM &amp; AM radio stations without a hardware FM chip or wired headphone antenna.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Best Wear OS 5 Smartwatch Radio App — Live AM/FM on Galaxy &amp; Pixel Watch</title>
-      <link>https://hifiradio.app/guide/wear-os-smartwatch-radio-app.html</link>
-      <guid isPermaLink="true">https://hifiradio.app/guide/wear-os-smartwatch-radio-app.html</guid>
-      <description>Stream live global AM/FM radio right from your Wear OS 5 smartwatch. Native circular UI, rotary crown volume, 13 AMOLED themes &amp; zero watch ads on Galaxy Watch and Pixel Watch.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Best AM/FM Radio &amp; FLAC Player for Chromebook, Android Tablets &amp; Android XR</title>
-      <link>https://hifiradio.app/guide/chromebook-tablet-radio-tuner.html</link>
-      <guid isPermaLink="true">https://hifiradio.app/guide/chromebook-tablet-radio-tuner.html</guid>
-      <description>Enjoy a true dual-pane desktop workstation for live AM/FM radio, 32-band studio EQ, offline FLAC playback &amp; live English subtitles on Chromebook, tablets, and Android XR.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Offline Live Subtitles for English Radio &amp; Podcasts — On-Device Bilingual Captions</title>
-      <link>https://hifiradio.app/guide/live-radio-podcast-subtitles-english.html</link>
-      <guid isPermaLink="true">https://hifiradio.app/guide/live-radio-podcast-subtitles-english.html</guid>
-      <description>Turn live English FM radio and open RSS podcasts into real-time bilingual subtitles in 32 languages—100% on-device offline AI with tap-to-translate lookup and zero audio uploads.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Audiophile Internet Radio &amp; Offline FLAC — 32-Band ISO EQ, 150 Profiles &amp; Reverb</title>
+      <title>Audiophile Internet Radio &amp; FLAC — 32-Band EQ &amp; 10 Reverbs</title>
       <link>https://hifiradio.app/guide/audiophile-internet-radio-flac-equalizer.html</link>
       <guid isPermaLink="true">https://hifiradio.app/guide/audiophile-internet-radio-flac-equalizer.html</guid>
-      <description>Master live high-bitrate internet radio and offline 16/24-bit FLAC/WAV/ALAC audio on Android with a 32-band ISO graphic EQ, Mid/Side console, 150 device profiles &amp; 10 reverb spaces.</description>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Master high-bitrate internet radio and offline 16/24-bit FLAC/WAV/ALAC audio on Android with a 32-band ISO EQ, Mid/Side console, 150 device profiles &amp; 10 reverb spaces.</description>
+    </item>
+    <item>
+      <title>AM/FM Radio &amp; FLAC Player for Chromebook, Tablets &amp; XR</title>
+      <link>https://hifiradio.app/guide/chromebook-tablet-radio-tuner.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/guide/chromebook-tablet-radio-tuner.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Dual-pane desktop workstation for live AM/FM radio, 32-band studio EQ, offline FLAC playback &amp; on-device English subtitles on Chromebook, Android tablets &amp; XR.</description>
+    </item>
+    <item>
+      <title>Live Subtitles for English Radio &amp; Podcasts (On-Device AI)</title>
+      <link>https://hifiradio.app/guide/live-radio-podcast-subtitles-english.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/guide/live-radio-podcast-subtitles-english.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Turn live English FM radio and open RSS podcasts into real-time bilingual subtitles in 32 languages—100% on-device AI with tap-to-translate lookup &amp; zero uploads.</description>
+    </item>
+    <item>
+      <title>NextRadio Replacement (2026) — Live AM/FM Without FM Chip</title>
+      <link>https://hifiradio.app/guide/nextradio-replacement-android.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/guide/nextradio-replacement-android.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Missing NextRadio on Samsung Galaxy or Pixel? Stream live local FM &amp; AM stations over Wi-Fi or mobile data—no hardware FM chip or wired headphone antenna required.</description>
+    </item>
+    <item>
+      <title>Simple Radio Alternative — Analog AM/FM Dial &amp; 32-Band EQ</title>
+      <link>https://hifiradio.app/guide/simple-radio-alternative.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/guide/simple-radio-alternative.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Compare Simple Radio vs HiFi Radio: instant live AM/FM streaming over Wi-Fi/5G plus a tactile analog dial, 32-band EQ, offline FLAC playback &amp; Wear OS 5.</description>
+    </item>
+    <item>
+      <title>TuneIn Alternative for Android — Live AM/FM &amp; 32-Band EQ</title>
+      <link>https://hifiradio.app/guide/tunein-alternative.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/guide/tunein-alternative.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Fast TuneIn Radio alternative on Android with zero sign-up walls: live online AM/FM stations, 32-band graphic EQ, offline FLAC player &amp; on-device AI subtitles.</description>
+    </item>
+    <item>
+      <title>Wear OS 5 Radio App — Live AM/FM for Galaxy &amp; Pixel Watch</title>
+      <link>https://hifiradio.app/guide/wear-os-smartwatch-radio-app.html</link>
+      <guid isPermaLink="true">https://hifiradio.app/guide/wear-os-smartwatch-radio-app.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Stream live global AM/FM radio right from Wear OS 5 smartwatches. Native circular UI, rotary crown volume, 13 AMOLED themes &amp; zero watch ads on Galaxy &amp; Pixel Watch.</description>
     </item>
   </channel>
 </rss>

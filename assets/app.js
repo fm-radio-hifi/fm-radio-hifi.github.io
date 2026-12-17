@@ -1,4 +1,4 @@
-/* HiFi Radio: Live AM FM Tuner — Wave-18 Obsidian Gold / Alabaster Theme, Zero-UA Realtime Language Sync, Video Facade, Console & Multi-Device Gallery (v17) */
+/* HiFi Radio: Live AM FM Tuner — Wave-19 Obsidian Gold / Alabaster Theme, Google-Compliant Non-Blocking Language Banner, Video Facade, Console & Multi-Device Gallery (v19) */
 (function () {
   if (window.__FM_APP_INIT_DONE) { return; }
   window.__FM_APP_INIT_DONE = true;
@@ -31,35 +31,63 @@
     });
   }
 
-  function initLanguageSync() {
+  // Google Search Central compliant non-blocking language suggestion banner:
+  // Zero automatic URL redirection; preserves stable HTTP 200 URLs for all search crawlers and users.
+  function initLanguageSuggestionBanner() {
     try {
       var body = document.body;
       if (!body) { return; }
+      if (navigator.webdriver || /bot|crawl|spider|slurp|google|bing|duckduck|applebot|yandex|baidu|lighthouse|inspectiontool/i.test(navigator.userAgent || '')) {
+        return;
+      }
       var curPage = body.getAttribute('data-page') || '';
       var curLang = (body.getAttribute('data-lang') || 'en').toLowerCase();
       var isPartialEnOnly = (curPage.indexOf('guide/') === 0 || (location.pathname || '').indexOf('/guide/') !== -1);
-      var search = location.search || '';
-      if (search.indexOf('noredirect=1') !== -1) { return; }
-      if (/[?&](hl|lang)=en(?=&|$|-)/i.test(search)) {
-        try { localStorage.setItem('fmradio_lang_manual', 'en'); } catch (e) {}
-        return;
-      }
+      if (isPartialEnOnly) { return; }
 
-      var VALID = {
-        en: 1, zh: 1, 'zh-tw': 1, hi: 1, id: 1, es: 1, pt: 1, de: 1, fr: 1, ja: 1, ko: 1,
-        ru: 1, ar: 1, vi: 1, tr: 1, bn: 1, ur: 1, fa: 1, mr: 1, te: 1, ta: 1, gu: 1, kn: 1,
-        pa: 1, th: 1, ms: 1, fil: 1, it: 1, pl: 1, uk: 1, nl: 1, sw: 1
+      var search = location.search || '';
+      if (search.indexOf('noredirect=1') !== -1 || /[?&](hl|lang)=/i.test(search)) { return; }
+
+      try {
+        if (localStorage.getItem('fmradio_lang_banner_dismissed') === '1') { return; }
+        if (localStorage.getItem('fmradio_lang_manual')) { return; }
+      } catch (e) {}
+
+      var LANG_META = {
+        en: ['View this page in English?', 'Switch to English'],
+        zh: ['检测到浏览器语言为简体中文，切换至中文版？', '切换简体中文'],
+        'zh-tw': ['偵測到瀏覽器語言為繁體中文，切換至繁體中文版？', '切換繁體中文'],
+        hi: ['क्या आप इस पेज को हिन्दी में देखना चाहते हैं?', 'हिन्दी में देखें'],
+        id: ['Lihat halaman ini dalam Bahasa Indonesia?', 'Ganti ke Indonesia'],
+        es: ['¿Prefieres ver esta página en Español?', 'Cambiar a Español'],
+        pt: ['Prefere ver esta página em Português?', 'Mudar para Português'],
+        de: ['Diese Seite auf Deutsch anzeigen?', 'Auf Deutsch wechseln'],
+        fr: ['Afficher cette page en Français ?', 'Passer en Français'],
+        ja: ['このページを日本語で表示しますか？', '日本語に切替'],
+        ko: ['이 페이지를 한국어로 보시겠습니까?', '한국어로 전환'],
+        ru: ['Открыть эту страницу на русском языке?', 'Перейти на русский'],
+        ar: ['هل تفضل عرض هذه الصفحة باللغة العربية؟', 'التبديل للعربية'],
+        vi: ['Xem trang này bằng Tiếng Việt?', 'Chuyển sang Tiếng Việt'],
+        tr: ['Bu sayfayı Türkçe görüntülemek ister misiniz?', 'Türkçeye geç'],
+        bn: ['এই পৃষ্ঠাটি বাংলায় দেখতে চান?', 'বাংলায় দেখুন'],
+        ur: ['کیا آپ یہ صفحہ اردو میں دیکھنا چاہتے ہیں؟', 'اردو میں دیکھیں'],
+        fa: ['آیا می‌خواهید این صفحه را به فارسی ببینید؟', 'تغییر به فارسی'],
+        mr: ['हे पृष्ठ मराठीत पाहायचे आहे का?', 'मराठीत पहा'],
+        te: ['ఈ పేజీని తెలుగులో చూడాలా?', 'తెలుగులోకి మార్చండి'],
+        ta: ['இந்தப் பக்கத்தைத் தமிழில் பார்க்கவா?', 'தமிழில் பார்க்க'],
+        gu: ['આ પેજ ગુજરાતીમાં જોવું છે?', 'ગુજરાતીમાં જુઓ'],
+        kn: ['ಈ ಪುಟವನ್ನು ಕನ್ನಡದಲ್ಲಿ ನೋಡಬೇಕೇ?', 'ಕನ್ನಡಕ್ಕೆ ಬದಲಿಸಿ'],
+        pa: ['ਕੀ ਤੁਸੀਂ ਇਹ ਪੰਨਾ ਪੰਜਾਬੀ ਵਿੱਚ ਦੇਖਣਾ ਚਾਹੁੰਦੇ ਹੋ?', 'ਪੰਜਾਬੀ ਵਿੱਚ ਦੇਖੋ'],
+        th: ['ต้องการดูหน้านี้เป็นภาษาไทยหรือไม่?', 'เปลี่ยนเป็นภาษาไทย'],
+        ms: ['Lihat halaman ini dalam Bahasa Melayu?', 'Tukar ke Melayu'],
+        fil: ['Tingnan ang pahinang ito sa Filipino?', 'Lumipat sa Filipino'],
+        it: ['Vuoi visualizzare questa pagina in Italiano?', 'Passa a Italiano'],
+        pl: ['Wyświetlić tę stronę po polsku?', 'Przełącz na polski'],
+        uk: ['Переглянути цю сторінку українською?', 'Перейти на українську'],
+        nl: ['Deze pagina in het Nederlands bekijken?', 'Naar Nederlands'],
+        sw: ['Tazama ukurasa huu kwa Kiswahili?', 'Badili kwa Kiswahili']
       };
-      // Step 1: normalize legacy ISO 639-1 aliases before checking supported site slugs
-      var LEGACY_ALIAS = {
-        'in': 'id',
-        iw: 'he',
-        ji: 'yi',
-        mo: 'ro',
-        no: 'nb',
-        nn: 'nb',
-        tl: 'fil'
-      };
+      var LEGACY_ALIAS = { 'in': 'id', iw: 'he', ji: 'yi', mo: 'ro', no: 'nb', nn: 'nb', tl: 'fil' };
 
       function normalizeTagToSiteSlug(rawTag) {
         var tag = String(rawTag || '').trim().toLowerCase().replace(/_/g, '-');
@@ -73,7 +101,7 @@
           return isHant ? 'zh-tw' : 'zh';
         }
         var canonical = LEGACY_ALIAS[base] || base;
-        return VALID[canonical] ? canonical : '';
+        return LANG_META[canonical] ? canonical : '';
       }
 
       function detectSystemSlug() {
@@ -94,69 +122,53 @@
         } else {
           prefix = (targetSlug === 'en') ? '../' : ('../' + targetSlug + '/');
         }
-        return prefix + slugFile + (location.search || '') + (location.hash || '');
+        return prefix + slugFile + (location.hash || '');
       }
 
-      var initialSys = detectSystemSlug();
-      var lastSys = initialSys;
-      var sysChangedOnLoad = false;
-      try {
-        var storedSys = localStorage.getItem('fmradio_sys_lang_last') || '';
-        if (storedSys && storedSys !== initialSys) {
-          sysChangedOnLoad = true;
-          localStorage.removeItem('fmradio_lang_manual');
-        }
-        localStorage.setItem('fmradio_sys_lang_last', initialSys);
-      } catch (e) {}
+      var preferred = detectSystemSlug();
+      if (!preferred || preferred === curLang || !LANG_META[preferred]) { return; }
+      if (document.getElementById('fmLangBanner')) { return; }
 
-      // English-only Tier-1 /guide/ articles intentionally stay in English (0 404 fallback)
-      if (isPartialEnOnly) { return; }
-
-      // Returning user whose device OS language changed while tab was closed/evicted:
-      // safe for Googlebot & fresh visitors because storedSys is empty on stateless sessions.
-      if (sysChangedOnLoad && initialSys !== curLang && VALID[initialSys]) {
-        location.replace(buildRelativeTarget(initialSys));
-        return;
+      var copy = LANG_META[preferred];
+      var banner = document.createElement('aside');
+      banner.id = 'fmLangBanner';
+      banner.className = 'fm-lang-banner';
+      banner.setAttribute('role', 'region');
+      banner.setAttribute('aria-label', copy[0]);
+      if (preferred === 'ar' || preferred === 'ur' || preferred === 'fa') {
+        banner.setAttribute('dir', 'rtl');
       }
 
-      var sameOriginRef = false;
-      try {
-        if (document.referrer) {
-          var refHost = new URL(document.referrer).hostname;
-          if (refHost && refHost === location.hostname) { sameOriginRef = true; }
-        }
-      } catch (e) {}
+      var msg = document.createElement('span');
+      msg.className = 'fm-lang-banner__text';
+      msg.textContent = copy[0];
 
-      if (curLang === 'en' && !sameOriginRef) {
-        var manual = '';
-        try { manual = localStorage.getItem('fmradio_lang_manual') || ''; } catch (e) {}
-        if (manual !== 'en') {
-          var target = (manual && VALID[manual]) ? manual : initialSys;
-          if (target && target !== 'en') {
-            location.replace(buildRelativeTarget(target));
-            return;
-          }
-        }
-      }
+      var actions = document.createElement('div');
+      actions.className = 'fm-lang-banner__actions';
 
-      function syncOnSystemChange() {
-        var nextSys = detectSystemSlug();
-        if (nextSys === lastSys) { return; }
-        lastSys = nextSys;
-        try {
-          localStorage.setItem('fmradio_sys_lang_last', nextSys);
-          localStorage.removeItem('fmradio_lang_manual');
-        } catch (e) {}
-        if (nextSys !== curLang && VALID[nextSys]) {
-          location.replace(buildRelativeTarget(nextSys));
-        }
-      }
-
-      window.addEventListener('languagechange', syncOnSystemChange);
-      document.addEventListener('visibilitychange', function () {
-        if (document.visibilityState === 'visible') { syncOnSystemChange(); }
+      var link = document.createElement('a');
+      link.className = 'fm-lang-banner__cta';
+      link.href = buildRelativeTarget(preferred);
+      link.textContent = copy[1];
+      link.addEventListener('click', function () {
+        try { localStorage.setItem('fmradio_lang_manual', preferred); } catch (e) {}
       });
-      window.addEventListener('pageshow', syncOnSystemChange);
+
+      var closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'fm-lang-banner__close';
+      closeBtn.setAttribute('aria-label', 'Dismiss');
+      closeBtn.textContent = '\u00D7';
+      closeBtn.addEventListener('click', function () {
+        try { localStorage.setItem('fmradio_lang_banner_dismissed', '1'); } catch (e) {}
+        if (banner.parentNode) { banner.parentNode.removeChild(banner); }
+      });
+
+      actions.appendChild(link);
+      actions.appendChild(closeBtn);
+      banner.appendChild(msg);
+      banner.appendChild(actions);
+      body.appendChild(banner);
     } catch (e) {}
   }
 
@@ -815,7 +827,7 @@
 
   function bootApp() {
     initLocalFilePreview();
-    initLanguageSync();
+    initLanguageSuggestionBanner();
     initDualTheme();
     initHeroVideo();
     initConsole();

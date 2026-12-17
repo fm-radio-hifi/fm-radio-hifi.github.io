@@ -79,7 +79,7 @@
   <link rel="manifest" href="../manifest.webmanifest">
   <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <link rel="preload" as="image" href="../assets/media/video-posters/poster-fil.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/site.css?v=24">
+  <link rel="stylesheet" href="../assets/site.css?v=25">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"and": [{"selector_matches": "a[href$='.html']"}, {"not": {"selector_matches": "[rel~='nofollow']"}}]}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -99,9 +99,10 @@
         "caption": "HiFi Radio: Live AM FM Tuner"
       },
       "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
         "https://github.com/fm-radio-hifi",
-        "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-        "https://www.youtube.com/@weixiewu6928"
+        "https://www.saashub.com/hifi-radio",
+        "https://www.youtube.com/watch?v=ceTHjUPrpiQ"
       ]
     },
     {
@@ -123,15 +124,16 @@
       "applicationCategory": "MusicApplication",
       "applicationSubCategory": "Online FM/AM Radio, 32-Band Equalizer & Offline Lossless Player",
       "inLanguage": "fil",
-      "softwareVersion": "1.50.62",
+      "softwareVersion": "1.50.63",
       "identifier": "com.hifiradio.fmradio",
       "url": "https://hifiradio.app/fil/offline-flac-music-player.html",
       "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=lossless&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfil%26utm_campaign%3Doffline-flac-music-player",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=lossless&referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfil%26utm_campaign%3Doffline-flac-music-player",
       "sameAs": [
         "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
-        "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-        "https://github.com/fm-radio-hifi"
+        "https://github.com/fm-radio-hifi",
+        "https://www.saashub.com/hifi-radio",
+        "https://www.youtube.com/watch?v=ceTHjUPrpiQ"
       ],
       "image": "https://hifiradio.app/assets/media/og-cover.png",
       "screenshot": [
@@ -185,11 +187,7 @@
           "width": 512,
           "height": 512
         },
-        "sameAs": [
-          "https://github.com/fm-radio-hifi",
-          "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-          "https://www.youtube.com/@weixiewu6928"
-        ]
+        "@id": "https://hifiradio.app/#organization"
       },
       "video": {
         "@type": "VideoObject",
@@ -201,7 +199,7 @@
         "contentUrl": "https://www.youtube.com/watch?v=ceTHjUPrpiQ",
         "embedUrl": "https://www.youtube.com/embed/ceTHjUPrpiQ"
       },
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "BreadcrumbList",
@@ -216,75 +214,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Offline FLAC Player",
-          "item": "https://hifiradio.app/fil/offline-flac-music-player.html"
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "name": "Magsimula sa 3 Simpleng Hakbang: Offline FLAC Player",
-      "description": "Magpatugtog ng lokal na FLAC, WAV, ALAC, APE, M4A, OGG, at MP3 nang 100% offline sa Android. Ligtas na folder import, 32-band EQ, synced LRC lyrics, at DLNA/Google Cast.",
-      "totalTime": "PT2M",
-      "inLanguage": "fil",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Buksan ang Tab na Lokal",
-          "text": "I-tap ang Lokal sa ibabang navigation bar upang pumasok sa iyong personal na offline lossless audio hub.",
-          "url": "https://hifiradio.app/fil/offline-flac-music-player.html#step-1"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Mag-import ng Folder o Indibidwal na Kanta",
-          "text": "I-tap ang Import Folder o Add Tracks at piliin ang iyong mga FLAC, WAV, ALAC, o MP3 directory sa Android file picker.",
-          "url": "https://hifiradio.app/fil/offline-flac-music-player.html#step-2"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Mag-play Offline May EQ at Lyrics",
-          "text": "I-tap ang alinmang kanta para tumugtog nang 100% offline—buksan ang tab na HiFi para sa 32-band EQ o CC/LRC para sa synced lyrics.",
-          "url": "https://hifiradio.app/fil/offline-flac-music-player.html#step-3"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://hifiradio.app/fil/offline-flac-music-player.html#faq",
-      "inLanguage": "fil",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Anong mga lokal na audio format ang puwedeng i-play nang offline?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Direktang sinusuportahan ng Lokal na Library ang FLAC, WAV, ALAC, APE, M4A, OGG, at MP3 nang 100% offline kahit walang internet."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Kinokopya o dinodoble ba ng app ang music files ko kapag nag-import?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hindi. Ligtas na reference lang sa mga napiling folder ang ini-index ng app kaya hindi nasasayang ang storage ng telepono mo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Puwede ko bang patugtugin ang offline FLAC albums ko sa kotse gamit ang Android Auto?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oo. Lalabas sa media library ng Android Auto ang mga na-import na lokal na kanta at playlist para sa ligtas na hands-free na pakikinig."
-          }
+          "name": "Offline FLAC Player"
         }
       ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body data-page="offline-flac-music-player" data-lang="fil">
 
@@ -610,7 +546,7 @@
       <div class="gp-head">
         <div class="gp-head__left">
           <div class="gp-eyebrow-live">PREVIEW NG TAMPOK</div>
-          <h2 class="sec-title">Offline FLAC Player</h2>
+          <p class="sec-title">Offline FLAC Player</p>
         </div>
         <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=lossless&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Dfil%26utm_campaign%3Doffline-flac-music-player" target="_blank" rel="noopener" aria-label="HiFi Radio: Live AM FM Tuner — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
@@ -848,7 +784,7 @@
       <div class="footer-col">
         <h4>FM at AM Radyo</h4>
         <ul>
-          <li><a href="am-fm-radio-app.html">Live FM Radio Online</a></li>
+          <li><a href="fm-radio-online.html">Live FM Radio Online</a></li>
           <li><a href="analog-fm-tuner.html">Analog FM Tuner</a></li>
           <li><a href="fm-radio-without-headphones.html">FM Radio Walang Earphone</a></li>
           <li><a href="local-radio-stations-nearby.html">Lokal at Lungsod na Radyo</a></li>
@@ -947,7 +883,7 @@
   </div>
 </div>
 
-<script defer src="../assets/app.js?v=18"></script>
+<script defer src="../assets/app.js?v=19"></script>
 <script defer src="../assets/tuner-engine.min.js?v=11"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # HiFi Radio: Live AM FM Tuner (formerly FM Radio: HiFi Radio AM FM)
 
-> Official 32-language web portal & live browser analog AM/FM tuner by Phoenix Global Studios (v1.50.62).
+> Official 32-language web portal & live browser analog AM/FM tuner by Phoenix Global Studios (v1.50.63).
 > Official Website & Instant Browser Tuner: https://hifiradio.app/
 > Google Play Store: https://play.google.com/store/apps/details?id=com.hifiradio.fmradio
 > Google Play Custom Listings: AI Subtitles (?id=com.hifiradio.fmradio&listing=subtitles) | 32-Band EQ (?id=com.hifiradio.fmradio&listing=equalizer) | Offline FLAC (?id=com.hifiradio.fmradio&listing=lossless)

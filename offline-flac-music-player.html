@@ -79,7 +79,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <link rel="preload" as="image" href="assets/media/video-posters/poster-en.webp" fetchpriority="high">
-  <link rel="stylesheet" href="assets/site.css?v=24">
+  <link rel="stylesheet" href="assets/site.css?v=25">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"and": [{"selector_matches": "a[href$='.html']"}, {"not": {"selector_matches": "[rel~='nofollow']"}}]}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -99,9 +99,10 @@
         "caption": "HiFi Radio: Live AM FM Tuner"
       },
       "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
         "https://github.com/fm-radio-hifi",
-        "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-        "https://www.youtube.com/@weixiewu6928"
+        "https://www.saashub.com/hifi-radio",
+        "https://www.youtube.com/watch?v=ceTHjUPrpiQ"
       ]
     },
     {
@@ -123,15 +124,16 @@
       "applicationCategory": "MusicApplication",
       "applicationSubCategory": "Online FM/AM Radio, 32-Band Equalizer & Offline Lossless Player",
       "inLanguage": "en",
-      "softwareVersion": "1.50.62",
+      "softwareVersion": "1.50.63",
       "identifier": "com.hifiradio.fmradio",
       "url": "https://hifiradio.app/offline-flac-music-player.html",
       "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=lossless&referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Doffline-flac-music-player",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&listing=lossless&referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Doffline-flac-music-player",
       "sameAs": [
         "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
-        "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-        "https://github.com/fm-radio-hifi"
+        "https://github.com/fm-radio-hifi",
+        "https://www.saashub.com/hifi-radio",
+        "https://www.youtube.com/watch?v=ceTHjUPrpiQ"
       ],
       "image": "https://hifiradio.app/assets/media/og-cover.png",
       "screenshot": [
@@ -185,11 +187,7 @@
           "width": 512,
           "height": 512
         },
-        "sameAs": [
-          "https://github.com/fm-radio-hifi",
-          "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-          "https://www.youtube.com/@weixiewu6928"
-        ]
+        "@id": "https://hifiradio.app/#organization"
       },
       "video": {
         "@type": "VideoObject",
@@ -201,7 +199,7 @@
         "contentUrl": "https://www.youtube.com/watch?v=ceTHjUPrpiQ",
         "embedUrl": "https://www.youtube.com/embed/ceTHjUPrpiQ"
       },
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "BreadcrumbList",
@@ -216,99 +214,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Offline FLAC Player",
-          "item": "https://hifiradio.app/offline-flac-music-player.html"
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "name": "Get Started in 3 Simple Steps: Offline FLAC Player",
-      "description": "Play 16/24-bit offline FLAC, WAV, ALAC & APE music on Android with SAF folder browsing, 32-band EQ, 120Hz synced LRC lyrics, DLNA/Cast & Android Auto.",
-      "totalTime": "PT2M",
-      "inLanguage": "en",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Open the Local Tab",
-          "text": "Tap Local in the bottom navigation bar to open your personal offline lossless audio hub.",
-          "url": "https://hifiradio.app/offline-flac-music-player.html#step-1"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Import Folders or Individual Tracks",
-          "text": "Tap Import Folder or Add Tracks and choose your FLAC, WAV, ALAC, or MP3 directories using the Android system picker.",
-          "url": "https://hifiradio.app/offline-flac-music-player.html#step-2"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Play Offline With EQ & Lyrics",
-          "text": "Tap any track to play 100% offline—open the HiFi tab for 32-band EQ or tap CC/LRC to enjoy synced lyrics.",
-          "url": "https://hifiradio.app/offline-flac-music-player.html#step-3"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://hifiradio.app/offline-flac-music-player.html#faq",
-      "inLanguage": "en",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which local audio formats are supported offline?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Local Library natively plays FLAC, WAV, ALAC, APE, M4A, OGG, and MP3 audio files completely offline with zero internet connection."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does importing local music copy or duplicate my audio files?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The app indexes secure references to the folders you select so your phone storage is never wasted with duplicate copies."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I play my offline FLAC songs in my car via Android Auto?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Imported local tracks and playlists appear inside your Android Auto media library for safe hands-free driving playback."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can this FLAC player play 24-bit / 96 kHz and 192 kHz Hi-Res audio files?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Local 16-bit and 24-bit high-resolution FLAC, WAV, ALAC, and APE files decode natively through an uncompromising floating-point audio pipeline optimized for wired USB-C DACs and high-resolution Bluetooth codecs."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does offline local music playback work in airplane mode with zero Wi-Fi or mobile data?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Once your folders are imported from device storage or SD card, all local music playback, playlists, 32-band EQ shaping, and synchronized LRC lyrics run 100% offline."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it automatically read embedded cover art and external .lrc lyric files?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Album artwork, artist/album metadata, embedded lyrics, and sidecar UTF-8 .lrc files load automatically and render on the smooth 120Hz tap-to-seek lyrics stage."
-          }
+          "name": "Offline FLAC Player"
         }
       ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body data-page="offline-flac-music-player" data-lang="en">
 
@@ -411,7 +323,7 @@
   <nav class="container" aria-label="Complete Site Directory">
     <div class="drawer__head">
       <div class="drawer__title">Complete Site Directory</div>
-      <span class="drawer__badge">15 Core Hubs · 32 Languages</span>
+      <span class="drawer__badge">21 Core Hubs · 32 Languages</span>
     </div>
     <div class="drawer-themes">
       <button type="button" class="drawer-theme-opt is-active" data-set-theme="sapphire">
@@ -634,7 +546,7 @@
       <div class="gp-head">
         <div class="gp-head__left">
           <div class="gp-eyebrow-live">FOCUSED APP PREVIEW</div>
-          <h2 class="sec-title">Offline FLAC Player</h2>
+          <p class="sec-title">Offline FLAC Player</p>
         </div>
         <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;listing=lossless&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Doffline-flac-music-player" target="_blank" rel="noopener" aria-label="HiFi Radio: Live AM FM Tuner — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
@@ -842,6 +754,18 @@
       </div>
     </div>
   </section>
+
+  <section class="section" style="padding-top:16px;padding-bottom:32px">
+    <div class="container">
+      <div class="guide-crosslinks">
+        <div class="guide-crosslinks__title">In-Depth Android Radio &amp; Audio Guides</div>
+        <div class="guide-crosslinks__list">
+          <a class="guide-crosslinks__chip" href="guide/audiophile-internet-radio-flac-equalizer.html">Audiophile FLAC &amp; 32-Band EQ Guide</a>
+          <a class="guide-crosslinks__chip" href="guide/chromebook-tablet-radio-tuner.html">Chromebook, Tablet &amp; XR Guide</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer" id="siteFooter">
@@ -876,7 +800,7 @@
       <div class="footer-col">
         <h4>FM &amp; AM Radio</h4>
         <ul>
-          <li><a href="am-fm-radio-app.html">Live FM Radio Online</a></li>
+          <li><a href="fm-radio-online.html">Live FM Radio Online</a></li>
           <li><a href="analog-fm-tuner.html">Analog FM Tuner</a></li>
           <li><a href="fm-radio-without-headphones.html">FM Radio Without Headphones</a></li>
           <li><a href="local-radio-stations-nearby.html">Local &amp; City Radio</a></li>
@@ -975,7 +899,7 @@
   </div>
 </div>
 
-<script defer src="assets/app.js?v=18"></script>
+<script defer src="assets/app.js?v=19"></script>
 <script defer src="assets/tuner-engine.min.js?v=11"></script>
 </body>
 </html>

@@ -79,7 +79,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <script>(function(){try{var t=localStorage.getItem('fmradio_theme');if(t==='riviera'){document.documentElement.setAttribute('data-theme','riviera');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F8F7F4');var c=document.querySelector('meta[name="color-scheme"]');if(c)c.setAttribute('content','light');}}catch(e){}})();</script>
   <link rel="preload" as="image" href="assets/media/video-posters/poster-en.webp" fetchpriority="high">
-  <link rel="stylesheet" href="assets/site.css?v=24">
+  <link rel="stylesheet" href="assets/site.css?v=25">
   <script type="speculationrules">{"prefetch": [{"source": "document", "where": {"and": [{"selector_matches": "a[href$='.html']"}, {"not": {"selector_matches": "[rel~='nofollow']"}}]}, "eagerness": "moderate"}]}</script>
   <script type="application/ld+json">
 {
@@ -99,9 +99,10 @@
         "caption": "HiFi Radio: Live AM FM Tuner"
       },
       "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
         "https://github.com/fm-radio-hifi",
-        "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-        "https://www.youtube.com/@weixiewu6928"
+        "https://www.saashub.com/hifi-radio",
+        "https://www.youtube.com/watch?v=ceTHjUPrpiQ"
       ]
     },
     {
@@ -123,15 +124,16 @@
       "applicationCategory": "MusicApplication",
       "applicationSubCategory": "Online FM/AM Radio, 32-Band Equalizer & Offline Lossless Player",
       "inLanguage": "en",
-      "softwareVersion": "1.50.62",
+      "softwareVersion": "1.50.63",
       "identifier": "com.hifiradio.fmradio",
       "url": "https://hifiradio.app/fm-radio-without-headphones.html",
       "installUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Dfm-radio-without-headphones",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Dfm-radio-without-headphones",
       "sameAs": [
         "https://play.google.com/store/apps/details?id=com.hifiradio.fmradio",
-        "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-        "https://github.com/fm-radio-hifi"
+        "https://github.com/fm-radio-hifi",
+        "https://www.saashub.com/hifi-radio",
+        "https://www.youtube.com/watch?v=ceTHjUPrpiQ"
       ],
       "image": "https://hifiradio.app/assets/media/og-cover.png",
       "screenshot": [
@@ -185,11 +187,7 @@
           "width": 512,
           "height": 512
         },
-        "sameAs": [
-          "https://github.com/fm-radio-hifi",
-          "https://www.producthunt.com/products/fm-radio-hifi-radio-am-fm",
-          "https://www.youtube.com/@weixiewu6928"
-        ]
+        "@id": "https://hifiradio.app/#organization"
       },
       "video": {
         "@type": "VideoObject",
@@ -201,7 +199,7 @@
         "contentUrl": "https://www.youtube.com/watch?v=ceTHjUPrpiQ",
         "embedUrl": "https://www.youtube.com/embed/ceTHjUPrpiQ"
       },
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "BreadcrumbList",
@@ -222,99 +220,13 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "FM Radio Without Headphones",
-          "item": "https://hifiradio.app/fm-radio-without-headphones.html"
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "name": "Get Started in 3 Simple Steps: FM Radio Without Headphones",
-      "description": "Listen to live FM and AM radio on Android without headphones, 3.5mm jack, or FM chip. Stream crisp stereo stations over Wi-Fi, 4G, 5G & Bluetooth.",
-      "totalTime": "PT2M",
-      "inLanguage": "en",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Connect to Wi-Fi or Mobile Data",
-          "text": "Ensure your Android phone or tablet has an active Wi-Fi, 4G, or 5G connection—no wired earphones required.",
-          "url": "https://hifiradio.app/fm-radio-without-headphones.html#step-1"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Pick Nearby or Search Your City",
-          "text": "Open Nearby or the Analog FM Tuner to find local broadcasts from your city and start streaming through speakers or Bluetooth.",
-          "url": "https://hifiradio.app/fm-radio-without-headphones.html#step-2"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Import Local Tracks for Flights",
-          "text": "For zero-internet travel, import music folders into Local Library to enjoy full 32-band EQ playback offline.",
-          "url": "https://hifiradio.app/fm-radio-without-headphones.html#step-3"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://hifiradio.app/fm-radio-without-headphones.html#faq",
-      "inLanguage": "en",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Does this app work offline without Wi-Fi or mobile data for live FM radio?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. To comply with full transparency and work on all modern phones lacking an internal FM radio chip, live online AM/FM radio requires Wi-Fi or mobile data. Imported local audio files and downloaded subtitle models work 100% offline."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I play FM radio on my phone speaker or Bluetooth headphones?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Audio routes seamlessly to built-in phone speakers, Bluetooth earbuds, wired USB-C DACs, Android Auto, DLNA, and Google Cast devices."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much mobile data does online FM radio use?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Standard radio streams typically use roughly 30 to 60 MB per hour depending on the broadcaster's bitrate, which is visible directly inside the app."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can ANY Android app receive offline FM radio waves without headphones or an FM chip?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Receiving over-the-air VHF radio waves offline requires both physical FM tuner hardware inside the phone and a wired antenna. On modern Android devices without FM chips or 3.5mm jacks, internet radio streaming over Wi-Fi or mobile data is the reliable way to play live FM stations without headphones."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will a USB-C to 3.5mm dongle make a hardware FM chip app work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. USB-C audio adapters handle digital-to-analog audio conversion over USB data pins and are not wired to an internal RF receiver pin. Streaming live FM stations via Wi-Fi or 4G/5G works immediately on every USB-C Android phone without adapters."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I play radio out loud through my phone speaker or Bluetooth speaker?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Because live stations stream over IP, audio plays straight out of your phone's built-in speakers, wireless Bluetooth headphones, living-room smart speakers via Cast/DLNA, or your car stereo with zero cables plugged in."
-          }
+          "name": "FM Radio Without Headphones"
         }
       ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body data-page="fm-radio-without-headphones" data-lang="en">
 
@@ -417,7 +329,7 @@
   <nav class="container" aria-label="Complete Site Directory">
     <div class="drawer__head">
       <div class="drawer__title">Complete Site Directory</div>
-      <span class="drawer__badge">15 Core Hubs · 32 Languages</span>
+      <span class="drawer__badge">21 Core Hubs · 32 Languages</span>
     </div>
     <div class="drawer-themes">
       <button type="button" class="drawer-theme-opt is-active" data-set-theme="sapphire">
@@ -625,7 +537,7 @@
           <a class="console-play-strip" id="consoleGpCta" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Dfm-radio-without-headphones_console" target="_blank" rel="noopener"
              data-hook-tuner="Unlock 50,000+ global stations, full HiFi audio, Android Auto &amp; live subtitles"
              data-hook-eq="Studio 32-band EQ, 150 headphone tunings &amp; 10 acoustic spaces on Android"
-             data-hook-cc="Live offline AI bilingual subtitles &amp; 120Hz synced lyrics on Android"
+             data-hook-cc="Live on-device AI bilingual subtitles &amp; 120Hz synced lyrics on Android"
              aria-label="HiFi Radio: Live AM FM Tuner — Google Play">
             <span class="console-play-strip__copy">
               <span class="console-play-strip__dot" aria-hidden="true"></span>
@@ -648,7 +560,7 @@
       <div class="gp-head">
         <div class="gp-head__left">
           <div class="gp-eyebrow-live">FOCUSED APP PREVIEW</div>
-          <h2 class="sec-title">FM Radio Without Headphones</h2>
+          <p class="sec-title">FM Radio Without Headphones</p>
         </div>
         <a class="gp-store-bar" href="https://play.google.com/store/apps/details?id=com.hifiradio.fmradio&amp;referrer=utm_source%3Dfmradio_web%26utm_medium%3Den%26utm_campaign%3Dfm-radio-without-headphones" target="_blank" rel="noopener" aria-label="HiFi Radio: Live AM FM Tuner — Google Play">
           <span class="gp-store-bar__icon"><svg aria-hidden="true"><use href="#fm-logo"/></svg></span>
@@ -665,7 +577,7 @@
       <div class="gp-stage">
         <button type="button" class="gp-nav gp-nav--prev is-hidden" id="gpPrev" aria-label="Previous">&#8249;</button>
         <div class="gp-rail" id="gpRail">
-          <button type="button" class="gp-item gp-item--feature" data-cat="feature" aria-label="HiFi Radio: Live AM FM Tuner — Live Online AM/FM Radio, 32-Band EQ &amp; Offline AI Subtitles"><img src="assets/media/feature-graphic.webp" data-cap="HiFi Radio: Live AM FM Tuner — Live Online AM/FM Radio, 32-Band EQ &amp; Offline AI Subtitles" alt="HiFi Radio: Live AM FM Tuner — Live Online AM/FM Radio, 32-Band EQ &amp; Offline AI Subtitles" width="1024" height="500" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
+          <button type="button" class="gp-item gp-item--feature" data-cat="feature" aria-label="HiFi Radio: Live AM FM Tuner — Live Online AM/FM Radio, 32-Band EQ &amp; On-Device AI Subtitles"><img src="assets/media/feature-graphic.webp" data-cap="HiFi Radio: Live AM FM Tuner — Live Online AM/FM Radio, 32-Band EQ &amp; On-Device AI Subtitles" alt="HiFi Radio: Live AM FM Tuner — Live Online AM/FM Radio, 32-Band EQ &amp; On-Device AI Subtitles" width="1024" height="500" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
           <button type="button" class="gp-item gp-item--shot" data-cat="phone" aria-label="FM Radio Without Headphones — Global Live AM &amp; FM Radio"><img src="assets/gallery/en/01_global_radio_hifi.webp" data-cap="FM Radio Without Headphones — Global Live AM &amp; FM Radio" alt="FM Radio Without Headphones — Global Live AM &amp; FM Radio" width="540" height="960" loading="eager" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
           <button type="button" class="gp-item gp-item--shot" data-cat="phone" aria-label="FM Radio Without Headphones — Studio 32-Band Equalizer &amp; DSP"><img src="assets/gallery/en/02_32band_eq_dsp.webp" data-cap="FM Radio Without Headphones — Studio 32-Band Equalizer &amp; DSP" alt="FM Radio Without Headphones — Studio 32-Band Equalizer &amp; DSP" width="540" height="960" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
           <button type="button" class="gp-item gp-item--wide" data-cat="tablet" aria-label="Dual-Pane Global AM &amp; FM Radio — Curated live channels, nearby stations &amp; always-on vinyl console"><img src="assets/gallery/en/tab_01.webp" data-cap="Dual-Pane Global AM &amp; FM Radio — Curated live channels, nearby stations &amp; always-on vinyl console" alt="Dual-Pane Global AM &amp; FM Radio — Curated live channels, nearby stations &amp; always-on vinyl console" width="960" height="540" loading="lazy" decoding="async"><span class="gp-zoom-cue" aria-hidden="true"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span></button>
@@ -864,6 +776,19 @@
       </div>
     </div>
   </section>
+
+  <section class="section" style="padding-top:16px;padding-bottom:32px">
+    <div class="container">
+      <div class="guide-crosslinks">
+        <div class="guide-crosslinks__title">In-Depth Android Radio &amp; Audio Guides</div>
+        <div class="guide-crosslinks__list">
+          <a class="guide-crosslinks__chip" href="guide/nextradio-replacement-android.html">NextRadio Replacement (2026)</a>
+          <a class="guide-crosslinks__chip" href="guide/tunein-alternative.html">TuneIn Alternative (Android)</a>
+          <a class="guide-crosslinks__chip" href="guide/simple-radio-alternative.html">Simple Radio Alternative</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer" id="siteFooter">
@@ -898,7 +823,7 @@
       <div class="footer-col">
         <h4>FM &amp; AM Radio</h4>
         <ul>
-          <li><a href="am-fm-radio-app.html">Live FM Radio Online</a></li>
+          <li><a href="fm-radio-online.html">Live FM Radio Online</a></li>
           <li><a href="analog-fm-tuner.html">Analog FM Tuner</a></li>
           <li><a href="fm-radio-without-headphones.html">FM Radio Without Headphones</a></li>
           <li><a href="local-radio-stations-nearby.html">Local &amp; City Radio</a></li>
@@ -997,7 +922,7 @@
   </div>
 </div>
 
-<script defer src="assets/app.js?v=18"></script>
+<script defer src="assets/app.js?v=19"></script>
 <script defer src="assets/tuner-engine.min.js?v=11"></script>
 </body>
 </html>
