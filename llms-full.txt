@@ -5,10 +5,10 @@
 > Google Play Store: https://play.google.com/store/apps/details?id=com.hifiradio.fmradio
 > Google Play Custom Listings: AI Subtitles (?id=com.hifiradio.fmradio&listing=subtitles) | 32-Band EQ (?id=com.hifiradio.fmradio&listing=equalizer) | Offline FLAC (?id=com.hifiradio.fmradio&listing=lossless)
 > Official Demo Video (1080p60): https://youtu.be/ceTHjUPrpiQ
-> Sitemap Index (487 URLs across 32 languages + 7 English Tier-1 Guides): https://hifiradio.app/sitemap.xml
+> Sitemap Index (679 URLs across 32 languages + 7 English Tier-1 Guides): https://hifiradio.app/sitemap.xml
 > RSS Feed: https://hifiradio.app/feed.xml
 
-## Core Multilingual Hubs (15 Hubs × 32 Languages = 480 Pages)
+## Core Multilingual Hubs (21 Hubs × 32 Languages = 480 Pages)
 - [FM Radio — Live AM/FM Radio Tuner, 32-Band EQ | HiFi Radio](https://hifiradio.app/): FM Radio: stream live FM and AM radio stations worldwide in your browser or Android app—analog dial, 32-band EQ, offline FLAC player & AI subtitles.
 - [AM FM Radio App for Android — Live National AM & FM Tuner](https://hifiradio.app/am-fm-radio-app.html): Stream live AM (530–1710 kHz) and FM (76–108 MHz) stations on Android with zero RF static, National AM talk/sports mode, 32-band EQ & Android Auto.
 - [Analog FM & AM Tuner Dial — Live Online Frequency Scanner](https://hifiradio.app/analog-fm-tuner.html): Spin a real tactile analog FM & AM dial online or on Android. Lock local & global stations by city, switch AM/FM bands & enjoy studio 32-band HiFi audio.
@@ -36,3 +36,47 @@
 
 ## Legal & Compliance
 - Independent audio player & directory only. Live radio requires Wi-Fi or mobile data; imported local FLAC/WAV/ALAC/MP3 files play 100% offline. Privacy & DMCA: https://hifiradio.app/privacy-legal-dmca.html | Contact: support@hifiradio.app.
+
+## Featured English Comparison & Device Guides (/guide/)
+
+### Audiophile Internet Radio & FLAC — 32-Band EQ & 10 Reverbs (https://hifiradio.app/guide/audiophile-internet-radio-flac-equalizer.html)
+Quick Answer: Built for discerning Android listeners, HiFi Radio pairs high-bitrate internet radio and local 16/24-bit offline FLAC, WAV, ALAC, and APE playback with a studio 32-band ISO graphic equalizer (20 Hz–20 kHz), Mid/Side vocal/accompaniment mastering, 150 hardware acoustic calibrations, 10 true-stereo space reverb rooms, and 120Hz synchronized LRC lyrics.
+- **Q: Does the 32-band equalizer work on live online FM/AM radio as well as offline FLAC files?** — Yes. The exact same 32-band graphic EQ, Mid/Side mastering console, 150 hardware profiles, and 10 spatial reverb rooms process live AM/FM radio streams, open RSS podcasts, and offline local lossless files.
+- **Q: What lossless audio formats does HiFi Radio play offline?** — It plays local FLAC, WAV, ALAC, and APE files in addition to M4A, OGG, and MP3 directly from folders you choose via Android SAF, with zero internet required.
+- **Q: What is the difference between PRO and ECO HiFi modes?** — PRO delivers full flagship mastering resolution and multi-stage processing for critical listening; ECO reduces CPU load for ultra-long battery life on commutes and bedtime sleep-timer sessions.
+
+### AM/FM Radio & FLAC Player for Chromebook, Tablets & XR (https://hifiradio.app/guide/chromebook-tablet-radio-tuner.html)
+Quick Answer: Unlike stretched phone radio apps, HiFi Radio adapts into a true dual-pane desktop workstation on Chromebooks (ChromeOS), 7&quot;/10&quot; Android tablets, and Android XR headsets—combining live AM/FM radio, a full-width 32-band mastering equalizer, offline FLAC/WAV folder playback, synced LRC lyrics, and floating on-device AI English subtitles with keyboard shortcuts.
+- **Q: Does HiFi Radio support landscape mode on tablets and Chromebooks?** — Yes. Both 7-inch and 10-inch tablets, Chromebooks, and Android XR automatically activate a responsive dual-pane widescreen workstation layout in landscape and desktop windows.
+- **Q: Can I drag and browse local FLAC folders on a Chromebook?** — Yes. Use Android's Storage Access Framework (SAF) folder picker inside the Local tab to browse and play local FLAC, WAV, ALAC, APE, and MP3 folders seamlessly.
+- **Q: Does the web analog tuner work on Windows and macOS browsers too?** — Yes. Visit the homepage of hifiradio.app from any modern desktop or mobile browser to spin the live analog AM/FM dial directly.
+
+### Live Subtitles for English Radio & Podcasts (On-Device AI) (https://hifiradio.app/guide/live-radio-podcast-subtitles-english.html)
+Quick Answer: HiFi Radio generates real-time synchronized English subtitles and instant bilingual translations into 32 languages for live English AM/FM broadcasts and open RSS podcasts—running 100% locally on your Android device with zero audio uploads, tap-to-translate word definitions, and a dedicated English Tutor vocal clarity EQ preset.
+- **Q: Does the live subtitle engine upload audio from my device to any server?** — No. Once the compact speech and translation models are downloaded to your device, all speech recognition and bilingual translation execute 100% locally on your Android device.
+- **Q: Can I use live AI subtitles without buying a subscription?** — Yes. Non-subscribers receive generous free daily live AI subtitle sessions, and the timer automatically pauses whenever playback is paused or buffering. Optional VIP unlocks unlimited continuous live subtitles and removes ads.
+- **Q: Which languages can live English radio captions be translated into?** — Bilingual real-time translation supports 32 languages including Chinese (Simplified &amp; Traditional), Spanish, Portuguese, Japanese, Korean, German, French, Arabic, Hindi, Indonesian, Vietnamese, Turkish, Italian, Russian, and more.
+
+### NextRadio Replacement (2026) — Live AM/FM Without FM Chip (https://hifiradio.app/guide/nextradio-replacement-android.html)
+Quick Answer: Modern Samsung Galaxy, Google Pixel, and Android 15/16 phones no longer include a wired 3.5mm antenna jack or active FM receiver chip—which is why NextRadio no longer works. HiFi Radio: Live AM FM Tuner replaces NextRadio by streaming local and national AM/FM stations over Wi-Fi, 4G/5G, and Bluetooth with a classic FM (76–108 MHz) &amp; AM (530–1710 kHz) dial across 559 hot cities worldwide.
+- **Q: Can any app receive over-the-air FM radio without internet on a phone that lacks an FM chip?** — No. Over-the-air offline FM reception requires physical RF tuner hardware and an antenna circuit inside the smartphone. On modern phones without an FM chip, streaming live AM/FM stations over Wi-Fi or mobile data is the reliable solution, while local audio files play 100% offline.
+- **Q: Does HiFi Radio work with wireless Bluetooth earbuds and speakers?** — Yes. Because no wired headphone antenna is needed, you can listen on Galaxy Buds, Pixel Buds, Sony/Bose headphones, Bluetooth speakers, or phone speakers.
+- **Q: How much mobile data does streaming live radio use?** — A typical 64–128 kbps radio stream uses roughly 28–57 MB per hour—far less than streaming video—and you can monitor live stream kbps directly inside the app.
+
+### Simple Radio Alternative — Analog AM/FM Dial & 32-Band EQ (https://hifiradio.app/guide/simple-radio-alternative.html)
+Quick Answer: If you love fast 1-tap tuning like Simple Radio but want studio sound and multi-device depth, HiFi Radio: Live AM FM Tuner launches straight into live AM/FM streams with zero account walls while adding a physical-feel analog FM/AM dial, a 32-band graphic equalizer, offline FLAC/WAV playback, synced LRC lyrics, Wear OS 5 smartwatch support, and 100% on-device English live subtitles.
+- **Q: Will HiFi Radio slow down older Android phones?** — No. HiFi Radio runs on Android 8.0 through Android 16 and offers both PRO studio fidelity mode and a battery-friendly ECO mode with automatic thermal protection.
+- **Q: Can I listen to both AM talk/sports and FM music stations?** — Yes. Browse live AM and FM streams across curated channels or switch between FM (76–108 MHz) and National AM (530–1710 kHz) on the analog dial.
+- **Q: Does it support a sleep timer for bedtime listening?** — Yes. Set a precision sleep timer from 1 to 720 minutes and optionally pair it with the warm Deep Sleep EQ preset and dark studio themes.
+
+### TuneIn Alternative for Android — Live AM/FM & 32-Band EQ (https://hifiradio.app/guide/tunein-alternative.html)
+Quick Answer: HiFi Radio: Live AM FM Tuner is a zero-login Android alternative to TuneIn Radio that opens straight into live global AM/FM stations with a tactile analog frequency dial, a 32-band ISO graphic equalizer (150 hardware profiles + 10 acoustic spaces), offline FLAC/WAV playback with 120Hz LRC lyrics, open RSS podcasts, and 100% on-device offline AI English bilingual subtitles—plus native Wear OS 5, Chromebook, Android XR, DLNA/Cast, and Android Auto support.
+- **Q: Is HiFi Radio free to listen to live AM and FM radio stations?** — Yes. All live online AM/FM radio channels, the 32-band graphic equalizer, offline FLAC/WAV playback, open RSS podcasts, Android Auto, Wear OS, and DLNA/Google Cast are free to use with ads. An optional VIP subscription removes ads and unlocks unlimited continuous live AI subtitles.
+- **Q: Does HiFi Radio require creating an account or signing in?** — No. You can stream global and local radio stations, use the 32-band equalizer, import local music folders, and subscribe to open RSS podcasts immediately without signing in.
+- **Q: Can I test the analog FM/AM tuner before installing the Android app?** — Yes. Visit the hifiradio.app homepage from any desktop or mobile browser to spin our live web analog FM/AM dial instantly with zero installation.
+
+### Wear OS 5 Radio App — Live AM/FM for Galaxy & Pixel Watch (https://hifiradio.app/guide/wear-os-smartwatch-radio-app.html)
+Quick Answer: HiFi Radio includes a native Wear OS 5 smartwatch app built specifically for circular screens on Samsung Galaxy Watch and Google Pixel Watch. Enjoy live global AM/FM radio, rotary crown/bezel volume control, 13 AMOLED watch themes, local watch audio playback, zero smartwatch ads, and seamless phone companion sync.
+- **Q: Which smartwatches are supported?** — Any smartwatch running Wear OS 5 or newer—including Samsung Galaxy Watch series, Google Pixel Watch series, and compatible Wear OS 5+ watches.
+- **Q: Does the Wear OS smartwatch app show ads?** — No. The Wear OS module has zero ads so the circular watch screen stays clean, fast, and battery-efficient.
+- **Q: Can I read the watch screen if I use large accessibility fonts?** — Yes. The Wear OS interface dynamically adapts to system font scaling (1.0x–1.8x) with safe margins so buttons and titles never collide.

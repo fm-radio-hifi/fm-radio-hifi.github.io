@@ -1,4 +1,4 @@
-/* HiFi Radio: Live AM FM Tuner — Wave-19 Obsidian Gold / Alabaster Theme, Google-Compliant Non-Blocking Language Banner, Video Facade, Console & Multi-Device Gallery (v19) */
+/* HiFi Radio: Live AM FM Tuner — Wave-20 Obsidian Gold / Alabaster Theme, Zero-Firebase Play Attribution, 25s Live Tuner CRO, Lazy Multi-Device Gallery & Lightweight PWA (v20) */
 (function () {
   if (window.__FM_APP_INIT_DONE) { return; }
   window.__FM_APP_INIT_DONE = true;
@@ -633,20 +633,64 @@
     if (!rail || !modal) { return; }
 
     function items() { return Array.prototype.slice.call(rail.querySelectorAll('.gp-item:not(.is-filtered-out)')); }
+
+    // Lazy multi-device gallery hydration (keeps initial homepage HTML lean for SEO while preserving 100% of all 39 items on interaction)
+    var extraHydrated = false;
+    var extraScript = document.getElementById('gpExtraData');
+    function hydrateExtraGallery() {
+      if (extraHydrated || !extraScript) { return; }
+      extraHydrated = true;
+      try {
+        var extraList = JSON.parse(extraScript.textContent || '[]');
+        if (!Array.isArray(extraList) || !extraList.length) { return; }
+        var frag = document.createDocumentFragment();
+        var clsByCat = { tablet: 'gp-item--wide', chromebook: 'gp-item--wide', xr: 'gp-item--xr', wear: 'gp-item--wear' };
+        var dimByCat = { tablet: [960, 540], chromebook: [960, 540], xr: [960, 600], wear: [454, 454] };
+        for (var k = 0; k < extraList.length; k++) {
+          var row = extraList[k];
+          if (!row || row.length < 3) { continue; }
+          var cat = row[0], src = row[1], cap = row[2];
+          var dims = dimByCat[cat] || [960, 540];
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'gp-item ' + (clsByCat[cat] || 'gp-item--wide');
+          btn.setAttribute('data-cat', cat);
+          btn.setAttribute('aria-label', cap);
+          var imgEl = document.createElement('img');
+          imgEl.src = src;
+          imgEl.setAttribute('data-cap', cap);
+          imgEl.alt = cap;
+          imgEl.width = dims[0];
+          imgEl.height = dims[1];
+          imgEl.loading = 'lazy';
+          imgEl.decoding = 'async';
+          var cue = document.createElement('span');
+          cue.className = 'gp-zoom-cue';
+          cue.setAttribute('aria-hidden', 'true');
+          cue.innerHTML = '<svg aria-hidden="true"><use href="#i-zoom"/></svg>';
+          btn.appendChild(imgEl);
+          btn.appendChild(cue);
+          frag.appendChild(btn);
+        }
+        rail.appendChild(frag);
+      } catch (e) {}
+    }
+
     function syncArrows() {
       if (!prev || !next) { return; }
       var maxScroll = Math.max(0, rail.scrollWidth - rail.clientWidth);
       var pos = Math.abs(rail.scrollLeft);
       prev.classList.toggle('is-hidden', pos <= 8);
-      next.classList.toggle('is-hidden', pos >= maxScroll - 8);
+      next.classList.toggle('is-hidden', !extraScript && pos >= maxScroll - 8);
     }
 
     if (filterBar) {
       var filterTabs = Array.prototype.slice.call(filterBar.querySelectorAll('.gp-tab'));
-      var allItems = Array.prototype.slice.call(rail.querySelectorAll('.gp-item'));
       filterTabs.forEach(function (tab) {
         tab.addEventListener('click', function () {
           var cat = tab.getAttribute('data-cat') || 'all';
+          if (cat !== 'phone') { hydrateExtraGallery(); }
+          var allItems = Array.prototype.slice.call(rail.querySelectorAll('.gp-item'));
           filterTabs.forEach(function (t) {
             var active = t === tab;
             t.classList.toggle('is-active', active);
@@ -666,8 +710,11 @@
       });
     }
     if (prev) { prev.addEventListener('click', function () { rail.scrollBy({ left: -Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
-    if (next) { next.addEventListener('click', function () { rail.scrollBy({ left: Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
-    rail.addEventListener('scroll', syncArrows, { passive: true });
+    if (next) { next.addEventListener('click', function () { hydrateExtraGallery(); rail.scrollBy({ left: Math.max(280, rail.clientWidth * 0.72), behavior: 'smooth' }); }); }
+    rail.addEventListener('scroll', function () {
+      if (!extraHydrated && extraScript && Math.abs(rail.scrollLeft) > 220) { hydrateExtraGallery(); }
+      syncArrows();
+    }, { passive: true });
     window.addEventListener('resize', syncArrows, { passive: true });
     syncArrows();
 
@@ -702,6 +749,7 @@
       if (lbCounter) { lbCounter.textContent = (cur + 1) + ' / ' + list.length; }
     }
     function open(idx) {
+      hydrateExtraGallery();
       show(idx);
       modal.classList.add('is-open');
       modal.setAttribute('aria-hidden', 'false');
@@ -825,12 +873,181 @@
     }
   }
 
+  // Zero-Firebase Search-Engine Referrer Attribution for Google Play Console Acquisition Reports:
+  // Preserves session-first external source in sessionStorage (zero cookies, zero PII) and maps to 5 macro utm_campaign pillars.
+  function initPlayAttribution() {
+    try {
+      var STORE_KEY = 'fmradio_acq_src';
+      var src = '';
+      try { src = sessionStorage.getItem(STORE_KEY) || ''; } catch (e) {}
+
+      if (!src) {
+        var ref = (document.referrer || '').toLowerCase();
+        if (ref) {
+          var host = '';
+          try { host = (new URL(ref)).hostname.toLowerCase(); } catch (e) { host = ref; }
+          if (host.indexOf('hifiradio.app') !== -1 || host.indexOf('fm-radio-hifi.github.io') !== -1) {
+            src = 'web_direct';
+          } else if (/(^|\.)google\./.test(host) || ref.indexOf('com.google.android.googlequicksearchbox') !== -1) {
+            src = 'web_google';
+          } else if (/(^|\.)bing\.com$/.test(host) || host.indexOf('.bing.') !== -1) {
+            src = 'web_bing';
+          } else if (/(chatgpt\.com|chat\.openai\.com|perplexity\.ai|claude\.ai|copilot\.microsoft\.com|gemini\.google\.com|you\.com|phind\.com)/.test(host)) {
+            src = 'web_ai';
+          } else if (/(youtube\.com|youtu\.be)$/.test(host)) {
+            src = 'web_youtube';
+          } else if (/(alternativeto\.net|saashub\.com|uptodown\.com|reddit\.com|github\.com|producthunt\.com|xdaforums\.com|news\.ycombinator\.com|t\.co|x\.com|facebook\.com)/.test(host)) {
+            src = 'web_ref';
+          } else if (host) {
+            src = 'web_ref';
+          }
+        }
+        if (!src) { src = 'web_direct'; }
+        try { sessionStorage.setItem(STORE_KEY, src); } catch (e) {}
+      }
+
+      var pageId = (document.body && document.body.getAttribute('data-page')) || 'index';
+      function macroCampaign(rawCamp) {
+        var k = String(rawCamp || pageId || 'tuner').toLowerCase();
+        if (k === 'tuner' || k === 'eq_flac' || k === 'subtitles' || k === 'multidevice' || k === 'guide') { return k; }
+        if (k.indexOf('guide/') === 0 || k.indexOf('alternative') !== -1 || k.indexOf('replacement') !== -1 || k.indexOf('smartwatch') !== -1 || k.indexOf('chromebook') !== -1) { return 'guide'; }
+        if (k.indexOf('subtitle') !== -1 || k.indexOf('bilingual') !== -1 || k.indexOf('learn-english') !== -1) { return 'subtitles'; }
+        if (k.indexOf('equalizer') !== -1 || k.indexOf('flac') !== -1 || k.indexOf('lrc') !== -1 || k.indexOf('acoustic') !== -1 || k.indexOf('mastering') !== -1 || k.indexOf('lossless') !== -1) { return 'eq_flac'; }
+        if (k.indexOf('auto') !== -1 || k.indexOf('dlna') !== -1 || k.indexOf('cast') !== -1 || k.indexOf('podcast') !== -1 || k.indexOf('sleep') !== -1) { return 'multidevice'; }
+        return 'tuner';
+      }
+
+      var links = document.querySelectorAll('a[href*="play.google.com/store/apps/details?id=com.hifiradio.fmradio"]');
+      links.forEach(function (a) {
+        try {
+          var u = new URL(a.getAttribute('href'), location.href);
+          u.searchParams.delete('hl');
+          var existingRef = u.searchParams.get('referrer') || '';
+          var refParams = new URLSearchParams(existingRef);
+          var camp = macroCampaign(refParams.get('utm_campaign') || pageId);
+          u.searchParams.set('referrer', 'utm_source=' + src + '&utm_campaign=' + camp);
+          a.setAttribute('href', u.toString());
+        } catch (e) {}
+      });
+    } catch (e) {}
+  }
+
+  // Contextual 25-second active listening conversion highlight (zero blocking popups)
+  function initTunerConversionNudge() {
+    try {
+      var playBtn = document.getElementById('tunerPlayBtn');
+      var ctaStrip = document.getElementById('consoleGpCta');
+      var ctaHook = document.getElementById('consoleGpHook');
+      if (!playBtn || !ctaStrip) { return; }
+
+      var ENGAGED_COPY = {
+        en: 'Enjoying live radio? Unlock 32-Band EQ, Offline AI Subtitles & Screen-Off Background Play free',
+        zh: '听得尽兴？前往 Android 版解锁 32 段均衡器、离线 AI 双语字幕与息屏省电后台播放',
+        'zh-tw': '聽得盡興？前往 Android 版解鎖 32 段等化器、離線 AI 雙語字幕與息屏省電背景播放',
+        es: '¿Te gusta la radio en vivo? Desbloquea EQ de 32 bandas, subtítulos IA y audio en segundo plano',
+        pt: 'Curtindo a rádio ao vivo? Desbloqueie EQ de 32 bandas, legendas IA e reprodução em segundo plano',
+        de: 'Gefällt Ihnen das Live-Radio? 32-Band-EQ, Offline-KI-Untertitel & Hintergrundwiedergabe kostenlos',
+        fr: 'Vous aimez la radio en direct ? Débloquez EQ 32 bandes, sous-titres IA et écoute écran éteint',
+        ja: 'ライブ放送を楽しんでいますか？32バンドEQ・オフラインAI字幕・バックグラウンド再生を無料で',
+        ko: '라이브 라디오가 마음에 드시나요? 32밴드 EQ · 오프라인 AI 자막 · 화면 끄고 백그라운드 재생 무료',
+        ru: 'Нравится прямой эфир? Откройте 32-полосный EQ, офлайн ИИ-субтитры и фоновое воспроизведение',
+        ar: 'هل تستمتع بالبث المباشر؟ افتح معادل 32 نطاقاً والترجمة الفورية والتشغيل في الخلفية مجاناً',
+        tr: 'Canlı radyoyu beğendiniz mi? 32 Bant EQ, Çevrimdışı AI Altyazı ve Arka Planda Çalmayı açın',
+        id: 'Suka radio langsung ini? Buka EQ 32-Band, Subtitle AI Offline & Putar Latar Belakang gratis',
+        hi: 'लाइव रेडियो पसंद आया? 32-बैंड EQ, ऑफलाइन AI सबटाइटल और बैकग्राउंड प्ले मुफ्त अनलॉक करें',
+        fa: 'از رادیو زنده لذت می‌برید؟ اکولایزر ۳۲ بانده، زیرنویس آفلاین و پخش پس‌زمینه را رایگان باز کنید'
+      };
+
+      var listenedSec = 0;
+      var triggered = false;
+      var timerId = null;
+
+      function stopTicker() {
+        if (timerId) { clearInterval(timerId); timerId = null; }
+      }
+
+      function startTicker() {
+        if (triggered || timerId) { return; }
+        timerId = setInterval(function () {
+          if (document.hidden) { return; }
+          var isPlaying = playBtn.getAttribute('aria-pressed') === 'true' || playBtn.classList.contains('is-playing');
+          if (!isPlaying) { stopTicker(); return; }
+          listenedSec += 1;
+          if (listenedSec >= 25 && !triggered) {
+            triggered = true;
+            stopTicker();
+            ctaStrip.classList.add('is-engaged');
+            var lang = ((document.body && document.body.getAttribute('data-lang')) || 'en').toLowerCase();
+            if (ctaHook && ENGAGED_COPY[lang]) {
+              ctaHook.textContent = ENGAGED_COPY[lang];
+            }
+          }
+        }, 1000);
+      }
+
+      window.addEventListener('fm:tuner-play', startTicker);
+      window.addEventListener('fm:pause-tuner', stopTicker);
+    } catch (e) {}
+  }
+
+  // Lightweight static-shell PWA registration + subtle non-blocking Home-Screen Install chip (zero APK, zero cloaking)
+  function initPwaSupport() {
+    try {
+      if (location.protocol !== 'https:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+        return;
+      }
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {});
+      }
+      var isStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+      if (isStandalone) { return; }
+
+      var deferredPrompt = null;
+      var legalBar = document.querySelector('.tuner-legal-micro');
+      var lang = ((document.body && document.body.getAttribute('data-lang')) || 'en').toLowerCase();
+      var PWA_LABELS = {
+        zh: '添加到主屏幕',
+        'zh-tw': '加入主畫面',
+        ja: 'ホーム画面に追加',
+        ko: '홈 화면에 추가',
+        es: 'Añadir acceso',
+        pt: 'Adicionar à tela',
+        de: 'Zum Startbildschirm',
+        fr: 'Ajouter à l’écran',
+        ru: 'На экран «Домой»'
+      };
+
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        deferredPrompt = e;
+        if (!legalBar || document.getElementById('fmPwaInstallBtn')) { return; }
+        var btn = document.createElement('button');
+        btn.id = 'fmPwaInstallBtn';
+        btn.type = 'button';
+        btn.className = 'tuner-pwa-btn';
+        btn.textContent = PWA_LABELS[lang] || 'Add Web App';
+        btn.addEventListener('click', function () {
+          if (!deferredPrompt) { return; }
+          deferredPrompt.prompt();
+          deferredPrompt.userChoice.then(function () {
+            deferredPrompt = null;
+            if (btn.parentNode) { btn.parentNode.removeChild(btn); }
+          }).catch(function () {});
+        });
+        legalBar.appendChild(btn);
+      });
+    } catch (e) {}
+  }
+
   function bootApp() {
     initLocalFilePreview();
+    initPlayAttribution();
     initLanguageSuggestionBanner();
     initDualTheme();
     initHeroVideo();
     initConsole();
+    initTunerConversionNudge();
+    initPwaSupport();
     initGallery();
     initHubPillars();
     initNavigation();

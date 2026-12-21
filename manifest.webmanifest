@@ -4,7 +4,7 @@
   "description": "Global live online AM & FM radio tuner, offline AI live English subtitles, 32-band studio equalizer, and lossless offline FLAC player for Android.",
   "start_url": "./",
   "scope": "./",
-  "display": "browser",
+  "display": "standalone",
   "background_color": "#08090C",
   "theme_color": "#08090C",
   "icons": [
@@ -31,7 +31,7 @@
       "purpose": "any maskable"
     }
   ],
-  "prefer_related_applications": true,
+  "prefer_related_applications": false,
   "related_applications": [
     {
       "platform": "play",

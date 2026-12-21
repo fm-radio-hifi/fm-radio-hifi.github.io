@@ -17,7 +17,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="manifest" href="../manifest.webmanifest">
   <script>(function(){try{if(localStorage.getItem('fmradio_theme')==='riviera')document.documentElement.setAttribute('data-theme','riviera');}catch(e){}})();</script>
-  <link rel="stylesheet" href="../assets/site.css?v=25">
+  <link rel="stylesheet" href="../assets/site.css?v=26">
 </head>
 <body style="display:grid;place-items:center;min-height:100vh;padding:20px">
   <main class="studio-console" style="max-width:480px;width:100%;text-align:center;padding:28px">
@@ -47,9 +47,12 @@
         if (loc.sub) { document.getElementById('bridgeDesc').textContent = loc.sub; }
       }
       var csl = (to === 'subtitles') ? '&listing=subtitles' : (to === 'hifi') ? '&listing=equalizer' : (to === 'local') ? '&listing=lossless' : '';
-      var gp = 'https://play.google.com/store/apps/details?id=com.hifiradio.fmradio' + csl + '&hl=' + encodeURIComponent(hl) + '&referrer=' + encodeURIComponent('utm_source=fmradio_web&utm_medium=' + lang + '&utm_campaign=open_' + to);
+      var camp = (to === 'subtitles') ? 'subtitles' : (to === 'hifi' || to === 'local') ? 'eq_flac' : (to === 'podcasts' || to === 'profile') ? 'multidevice' : 'tuner';
+      var acqSrc = 'web_direct';
+      try { acqSrc = sessionStorage.getItem('fmradio_acq_src') || 'web_direct'; } catch (e) {}
+      var gp = 'https://play.google.com/store/apps/details?id=com.hifiradio.fmradio' + csl + '&referrer=' + encodeURIComponent('utm_source=' + acqSrc + '&utm_campaign=' + camp);
       document.getElementById('playBtn').href = gp;
-      document.getElementById('webBtn').href = (lang === 'en' ? '../?hl=en' : '../' + lang + '/');
+      document.getElementById('webBtn').href = (lang === 'en' ? '../' : '../' + lang + '/');
       var openBtn = document.getElementById('openAppBtn');
       if (/Android/i.test(navigator.userAgent)) {
         var intentUrl = 'intent://hifiradio.app/open/' + encodeURIComponent(to) + '#Intent;scheme=https;package=com.hifiradio.fmradio;S.browser_fallback_url=' + encodeURIComponent(gp) + ';end';

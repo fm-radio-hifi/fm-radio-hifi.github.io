@@ -2858,6 +2858,132 @@ a.card:hover { transform: translateY(-2px); border-color: var(--line-gold); box-
   color: var(--gold-hi);
 }
 
+/* Wave-20: 25s Active Listening CRO Highlight, Subtle PWA Chip & GEO TL;DR Direct-Answer Box (v26) */
+.console-play-strip.is-engaged {
+  margin-top: 12px;
+  padding: 11px 13px;
+  border: 1px solid var(--line-gold-hi);
+  border-radius: 12px;
+  background: var(--gold-soft);
+  box-shadow: 0 0 0 1px rgba(230, 195, 120, 0.22), 0 8px 24px rgba(230, 195, 120, 0.14);
+}
+.console-play-strip.is-engaged .console-play-strip__dot {
+  background: var(--live);
+  box-shadow: 0 0 10px var(--live);
+}
+.console-play-strip.is-engaged .console-play-strip__hook {
+  color: var(--fg);
+  font-weight: 650;
+}
+[data-theme="riviera"] .console-play-strip.is-engaged {
+  background: #FBF5E6;
+  border-color: rgba(176, 134, 48, 0.65);
+}
+[data-theme="riviera"] .console-play-strip.is-engaged .console-play-strip__hook {
+  color: #141824;
+}
+
+.tuner-pwa-btn {
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--line-gold);
+  background: var(--gold-soft);
+  color: var(--gold-hi);
+  font-size: 0.66rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  flex: none;
+  transition: border-color 0.16s var(--ease), color 0.16s var(--ease);
+}
+.tuner-pwa-btn:hover {
+  border-color: var(--line-gold-hi);
+  color: var(--fg);
+}
+[data-theme="riviera"] .tuner-pwa-btn {
+  background: #FBF7EC;
+  border-color: rgba(176, 134, 48, 0.55);
+  color: #8A5E0C;
+}
+
+/* GEO Direct-Answer TL;DR Card & Instant Web Tuner Strip on /guide/ pages */
+.guide-tldr {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-gold);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.guide-tldr__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+.guide-tldr__badge {
+  font-size: 0.71rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.guide-tldr__meta {
+  font-size: 0.73rem;
+  color: var(--fg-4);
+  font-family: var(--font-mono);
+}
+.guide-tldr__body {
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--fg-2);
+  margin: 0;
+}
+.guide-tldr__body strong {
+  color: var(--fg);
+}
+.guide-tuner-strip {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg-elev);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.guide-tuner-strip__text {
+  font-size: 0.84rem;
+  color: var(--fg-2);
+  line-height: 1.45;
+  flex: 1 1 220px;
+}
+.guide-tuner-strip__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--gold-soft);
+  border: 1px solid var(--line-gold);
+  color: var(--gold-hi);
+  font-size: 0.8rem;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.guide-tuner-strip__btn:hover {
+  border-color: var(--line-gold-hi);
+  color: var(--fg);
+}
+[data-theme="riviera"] .guide-tuner-strip__btn {
+  background: #FBF7EC;
+  color: #8A5E0C;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .fm-hero-marquee__track { animation: none; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
